@@ -226,25 +226,28 @@ def build_denuncia_betty_detallada(tmp: Path, sig_t: Path, sig_a: Path):
                 st_dest,
             ),
             Paragraph(
-                "SUMA: INTERPONE DENUNCIA DISCIPLINARIA AUTÓNOMA E INDIVIDUAL (INTUITU PERSONAE) CONTRA LA "
-                "DRA. M. BETTY NOGALES BOHÓRQUEZ, JUEZA TITULAR DEL JUZGADO PÚBLICO CIVIL Y COMERCIAL N° 7 DE LA CAPITAL, "
-                "POR LA COMISIÓN DE LA FALTA GRAVE TIPIFICADA EN EL ARTÍCULO 187 NUMERAL 5 DE LA LEY N° 025 "
-                "(EMITIR OPINIÓN ANTICIPADA SOBRE ASUNTO LLAMADO A DECIDIR DENTRO DEL MISMO AUTO SIMPLE N° 1126/26 DE "
-                "10 DE NOVIEMBRE DE 2026), EN CONEXIDAD FUNCIONAL CON EL ARTÍCULO 186 NUMERALES 6, 7 Y 8 Y ARTÍCULO 3 NUMERAL 3 "
-                "DE LA LEY N° 025 (MENOSCABO OSTENSIBLE DE IMPARCIALIDAD, ASIMETRÍA PROCESAL ENTRE PODER BANCARIO REVOCADO "
-                "FRENTE A PRECLUSIÓN DURANTE RECLUSIÓN CARCELARIA Y DEVOLUCIÓN CON HORA EN BLANCO), Y SOLICITA APLICACIÓN DE "
-                "OFICIO DEL ARTÍCULO 188 PARÁGRAFO II DE LA LEY N° 025.— OTROSÍES.",
+                "SUMA: INTERPONE DENUNCIA DISCIPLINARIA AUTÓNOMA E INDIVIDUAL (INTUITU PERSONAE, POR SÍ SOLO Y POR DERECHO PROPIO — "
+                "ART. 195.I LEY N° 025 Y ART. 43 ACUERDO N° 020/2018) CONTRA LA DRA. M. BETTY NOGALES BOHÓRQUEZ, JUEZA TITULAR DEL "
+                "JUZGADO PÚBLICO CIVIL Y COMERCIAL N° 7 DE LA CAPITAL, POR LA COMISIÓN DE LA FALTA GRAVE TIPIFICADA EN EL ARTÍCULO 187 "
+                "NUMERAL 5 DE LA LEY N° 025 (EMITIR OPINIÓN ANTICIPADA SOBRE ASUNTO LLAMADO A DECIDIR DENTRO DEL MISMO AUTO SIMPLE "
+                "N° 1126/26 DE 10 DE NOVIEMBRE DE 2026) Y DE LAS FALTAS LEVES DE LOS NUMERALES 6 Y 7 DEL ARTÍCULO 186 DE LA LEY N° 025 "
+                "(CONSTANCIA DE DEVOLUCIÓN CON HORA EN BLANCO EN FOJA 3611), BAJO AMPARO DEL PRINCIPIO DE INFORMALISMO (ART. 7.VII "
+                "ACUERDO N° 020/2018 Y ART. 4.L LEY N° 2341), PRUEBA TRASLADADA Y VALIDACIÓN QR (ART. 78.I LEY N° 164), CON PREVISIÓN "
+                "DE OFICIO DEL ARTÍCULO 188 PARÁGRAFO II DE LA LEY N° 025.— OTROSÍES.",
                 st_suma,
             ),
             HRFlowable(width="100%", thickness=0.5, color=colors.black, spaceAfter=8),
             Paragraph(
                 "<b>IGNACIO PASTOR TAPIA VARGAS</b>, mayor de edad, hábil por derecho, con Cédula de Identidad N° 1115682 CH. "
                 "(vinculada a Ciudadanía Digital conforme a la Ley N° 1080), Médico Cirujano Plástico con Matrícula Profesional N° T-677, "
-                "con domicilio procesal en Calle Colón N° 526, Planta Baja, Oficina N° 1 de esta ciudad de Sucre, asistido por el "
-                "abogado patrocinante <b>Dr. Julio César Saavedra Gonzales (Matrícula RPA N° 5571820JCSG — Registro ICACH N° 4582)</b>, "
-                "al amparo de los Artículos 24, 115 Parágrafos I y II y 180 Parágrafo I de la Constitución Política del Estado y "
-                "Artículos 184 Parágrafos I y III, 186, 187, 188 Parágrafo II y 195 Parágrafos I y II de la Ley N° 025 del Órgano Judicial, "
-                "ante Su Autoridad con el debido respeto interpongo formal <b>DENUNCIA DISCIPLINARIA NUEVA Y AUTÓNOMA</b>:",
+                "compareciendo <b>POR SÍ SOLO Y POR DERECHO PROPIO</b> (Art. 195.I de la Ley N° 025 y Art. 43 del Reglamento de Procesos "
+                "Disciplinarios — Acuerdo N° 020/2018), con <b>domicilio real</b> en Condominio Bancario, Lote A-4, Casa N° 103, Zona Bajo "
+                "Tucsupaya de Sucre, y <b>domicilio procesal físico</b> en Calle Colón N° 526, Planta Baja, Oficina N° 1, Zona Central de "
+                "esta ciudad de Sucre (Art. 44.I nums. 1 al 3 del Acuerdo N° 020/2018), asistido por el abogado patrocinante "
+                "<b>Dr. Julio César Saavedra Gonzales (Matrícula RPA N° 5571820JCSG — Registro ICACH N° 4582)</b>, al amparo de los "
+                "Artículos 24, 115 Parágrafos I y II y 180 Parágrafo I de la Constitución Política del Estado, Artículos 184 Parágrafos "
+                "I y III, 186 numerales 6 y 7, 187 numeral 5, 188 Parágrafo II y 195 Parágrafos I y II de la Ley N° 025 y Artículo 7 "
+                "Parágrafos VII y VIII del Acuerdo N° 020/2018, ante Su Autoridad con respeto interpongo <b>DENUNCIA DISCIPLINARIA NUEVA Y AUTÓNOMA</b>:",
                 st_b,
             ),
         ]
