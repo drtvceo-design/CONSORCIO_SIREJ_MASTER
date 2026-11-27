@@ -1,0 +1,121 @@
+{
+  "nurej": "10208118",
+  "ok": true,
+  "unidad": "JUZGADO PUBLICO CIVIL 11",
+  "estado": "PRESENTADO",
+  "fecha": "23-06-2026 11:04:00",
+  "proceso": "ORDINARIO",
+  "partes": [
+    "JAIME EDUARDO SANTIESTEVEZ PADILLA (DENUNCIADO)",
+    "IGNACIO PASTOR TAPIA VARGAS (DENUNCIANTE)"
+  ],
+  "totalAct": 23,
+  "ultimos": [
+    {
+      "f": "08-07-2026 15:45:26",
+      "a": "DECRETO (Decreto)",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "n": ""
+    },
+    {
+      "f": "08-07-2026 15:46:41",
+      "a": "DECRETO (Decreto)",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "n": ""
+    },
+    {
+      "f": "20-10-2026 15:44:01",
+      "a": "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18449446",
+      "u": "PLATAFORMA - SUCRE",
+      "n": ""
+    },
+    {
+      "f": "21-10-2026 14:58:37",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "n": ""
+    },
+    {
+      "f": "28-10-2026 15:44:12",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "n": ""
+    },
+    {
+      "f": "28-10-2026 16:23:48",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "n": ""
+    },
+    {
+      "f": "26-11-2026 07:30:18",
+      "a": "NOTIFICADO POR SIREJ-WEB",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "n": ""
+    },
+    {
+      "f": "26-11-2026 07:30:18",
+      "a": "NOTIFICADO POR SIREJ-WEB",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "n": ""
+    }
+  ],
+  "casilleroRows": [
+    {
+      "f": "08-07-2026 11:53:25",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "nro": "10208118-4",
+      "rec": false
+    },
+    {
+      "f": "08-07-2026 11:53:25",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "nro": "10208118-3",
+      "rec": false
+    },
+    {
+      "f": "08-07-2026 11:53:25",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "nro": "10208118-6",
+      "rec": false
+    },
+    {
+      "f": "08-07-2026 11:53:25",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "nro": "10208118-5",
+      "rec": false
+    },
+    {
+      "f": "08-07-2026 15:45:26",
+      "a": "DECRETO (Decreto)",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "08-07-2026 15:46:41",
+      "a": "DECRETO (Decreto)",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "20-10-2026 15:44:01",
+      "a": "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18449446",
+      "u": "PLATAFORMA - SUCRE",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "28-10-2026 16:23:48",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 11",
+      "nro": "10208118-7",
+      "rec": false
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "i": 22,
+  "nurej": "10169732",
+  "status": "HABILITADO",
+  "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+  "estado": "APELACION DE SENTENCIA  ",
+  "fecha": "15-08-2024 18:28:41",
+  "proceso": "Derechos y Beneficios Sociales",
+  "casillero": true,
+  "despacho": true,
+  "partes": [
+    "CLINICA VASER LIPO CENTER (DENUNCIADO)",
+    "IGNACIO PASTOR TAPIA VARGAS (DENUNCIADO)",
+    "JHIMY MAMANI CALLAPA (DENUNCIANTE)",
+    "MARIA CECILIA GARCIA LOAYZA (DENUNCIANTE)"
+  ],
+  "totalAct": 125,
+  "ultimos": [
+    {
+      "f": "17-09-2026 17:18:10",
+      "a": "REMISION A DESPACHO",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "LVC00"
+    },
+    {
+      "f": "18-09-2026 18:48:25",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "RHMI1"
+    },
+    {
+      "f": "22-09-2026 12:17:35",
+      "a": "REMISION A DESPACHO",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "LVC00"
+    },
+    {
+      "f": "12-10-2026 11:55:44",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "MFER0"
+    },
+    {
+      "f": "12-10-2026 11:56:26",
+      "a": "REMISION A DESPACHO",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "LVC00"
+    },
+    {
+      "f": "16-10-2026 10:03:36",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "RHMI1"
+    }
+  ]
+}

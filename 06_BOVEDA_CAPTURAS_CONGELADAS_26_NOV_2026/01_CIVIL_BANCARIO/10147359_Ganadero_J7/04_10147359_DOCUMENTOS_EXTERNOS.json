@@ -1,0 +1,58 @@
+[
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18608457",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "26-11-2026 12:39:31",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 357571,
+    "idseguimiento": 18608457,
+    "idunidad": 18168009,
+    "recepcionado": true,
+    "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18608463",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "26-11-2026 12:40:39",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 357571,
+    "idseguimiento": 18608463,
+    "idunidad": 18168009,
+    "recepcionado": true,
+    "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18608472",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "26-11-2026 12:41:47",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 357571,
+    "idseguimiento": 18608472,
+    "idunidad": 18168009,
+    "recepcionado": true,
+    "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18608522",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "26-11-2026 12:47:18",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 357571,
+    "idseguimiento": 18608522,
+    "idunidad": 18168009,
+    "recepcionado": true,
+    "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+  }
+]

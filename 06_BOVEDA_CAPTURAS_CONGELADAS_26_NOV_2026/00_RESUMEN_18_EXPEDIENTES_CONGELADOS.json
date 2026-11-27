@@ -1,0 +1,168 @@
+{
+  "corte_bolivia": "2026-11-26 13:22:33 -0400",
+  "total_archivos_sellados": 261,
+  "expedientes": [
+    {
+      "nurej": "10137920",
+      "fuero": "01_CIVIL_BANCARIO",
+      "etiqueta": "BISA_J14",
+      "idexpediente": 343201,
+      "actuados_capturados": 316,
+      "docs_externos": 1,
+      "notificaciones_casillero": 298
+    },
+    {
+      "nurej": "10147359",
+      "fuero": "01_CIVIL_BANCARIO",
+      "etiqueta": "Ganadero_J7",
+      "idexpediente": 357571,
+      "actuados_capturados": 421,
+      "docs_externos": 4,
+      "notificaciones_casillero": 413
+    },
+    {
+      "nurej": "10208118",
+      "fuero": "01_CIVIL_BANCARIO",
+      "etiqueta": "Desalojo_Pokonas_J11",
+      "idexpediente": 446282,
+      "actuados_capturados": 23,
+      "docs_externos": 1,
+      "notificaciones_casillero": 15
+    },
+    {
+      "nurej": "10215380",
+      "fuero": "01_CIVIL_BANCARIO",
+      "etiqueta": "Cobro_Civil_Loayza_J13",
+      "idexpediente": 454954,
+      "actuados_capturados": 15,
+      "docs_externos": 1,
+      "notificaciones_casillero": 4
+    },
+    {
+      "nurej": "10110331",
+      "fuero": "02_LABORAL_CNS",
+      "etiqueta": "Marcela_Lab4",
+      "idexpediente": 301042,
+      "actuados_capturados": 400,
+      "docs_externos": 1,
+      "notificaciones_casillero": 262
+    },
+    {
+      "nurej": "10140091",
+      "fuero": "02_LABORAL_CNS",
+      "etiqueta": "CNS1_Lab3",
+      "idexpediente": 346505,
+      "actuados_capturados": 279,
+      "docs_externos": 1,
+      "notificaciones_casillero": 189
+    },
+    {
+      "nurej": "10169732",
+      "fuero": "02_LABORAL_CNS",
+      "etiqueta": "Cecilia_Garcia_Lab3",
+      "idexpediente": 391954,
+      "actuados_capturados": 125,
+      "docs_externos": 1,
+      "notificaciones_casillero": 56
+    },
+    {
+      "nurej": "10169733",
+      "fuero": "02_LABORAL_CNS",
+      "etiqueta": "Sarah_Lab3",
+      "idexpediente": 391955,
+      "actuados_capturados": 203,
+      "docs_externos": 1,
+      "notificaciones_casillero": 125
+    },
+    {
+      "nurej": "10170309",
+      "fuero": "02_LABORAL_CNS",
+      "etiqueta": "Daniela_Paniagua_Lab1",
+      "idexpediente": 392884,
+      "actuados_capturados": 138,
+      "docs_externos": 1,
+      "notificaciones_casillero": 88
+    },
+    {
+      "nurej": "10170498",
+      "fuero": "02_LABORAL_CNS",
+      "etiqueta": "Nohelia_Nunez_Lab3",
+      "idexpediente": 393158,
+      "actuados_capturados": 123,
+      "docs_externos": 1,
+      "notificaciones_casillero": 59
+    },
+    {
+      "nurej": "10172234",
+      "fuero": "02_LABORAL_CNS",
+      "etiqueta": "Milton_Chavez_Lab4",
+      "idexpediente": 395855,
+      "actuados_capturados": 98,
+      "docs_externos": 1,
+      "notificaciones_casillero": 64
+    },
+    {
+      "nurej": "10172236",
+      "fuero": "02_LABORAL_CNS",
+      "etiqueta": "Pedro_Lab3",
+      "idexpediente": 395860,
+      "actuados_capturados": 191,
+      "docs_externos": 1,
+      "notificaciones_casillero": 114
+    },
+    {
+      "nurej": "10212822",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "etiqueta": "Magis_J3_Conexo",
+      "idexpediente": 451896,
+      "actuados_capturados": 28,
+      "docs_externos": 1,
+      "notificaciones_casillero": 14
+    },
+    {
+      "nurej": "10214583",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "etiqueta": "SalaDisc_45",
+      "idexpediente": 454010,
+      "actuados_capturados": 18,
+      "docs_externos": 1,
+      "notificaciones_casillero": 7
+    },
+    {
+      "nurej": "10215025",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "etiqueta": "Magis_J3_TD39",
+      "idexpediente": 454525,
+      "actuados_capturados": 16,
+      "docs_externos": 1,
+      "notificaciones_casillero": 7
+    },
+    {
+      "nurej": "10215137",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "etiqueta": "Magis_J7_TD40",
+      "idexpediente": 454663,
+      "actuados_capturados": 26,
+      "docs_externos": 1,
+      "notificaciones_casillero": 13
+    },
+    {
+      "nurej": "10216299",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "etiqueta": "Magis_Nuevo_10216299",
+      "idexpediente": 456053,
+      "actuados_capturados": 4,
+      "docs_externos": 1,
+      "notificaciones_casillero": 0
+    },
+    {
+      "nurej": "10216301",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "etiqueta": "Magis_Nuevo_10216301",
+      "idexpediente": 456056,
+      "actuados_capturados": 7,
+      "docs_externos": 1,
+      "notificaciones_casillero": 0
+    }
+  ]
+}

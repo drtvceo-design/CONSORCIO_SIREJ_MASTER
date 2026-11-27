@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SIREJ: Sincronizar Todos los Procesos",
+      "type": "shell",
+      "command": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/gestor_sirej.py --sincronizar",
+      "problemMatcher": []
+    },
+    {
+      "label": "SIREJ: Abrir Sesion Persistente Chrome",
+      "type": "shell",
+      "command": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/gestor_sirej.py --login",
+      "problemMatcher": []
+    }
+  ]
+}

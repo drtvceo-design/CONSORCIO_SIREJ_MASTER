@@ -1,0 +1,9 @@
+================================================================================
+EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10147359 (Ganadero_J7)
+Verificación (America/La_Paz): 2026-11-26 09:40:55 -0400 | RPA: 5571820JCSG
+Unidad Jurisdiccional : JUZGADO PUBLICO CIVIL 7
+Estado Actual         : con sentencia inicial | Proceso: EJECUTIVOS
+Fecha Registro        : 12-07-2023 11:40:59 | Casillero: SI
+Total Actuados        : 250
+Última Actuación      : 18-11-2026 -> Ejecutivo Banco Ganadero S.A. c/ Ignacio Tapia y Claudia Drew (6 cargos SIREJ + Alzada Reg. Sala 3346)
+================================================================================

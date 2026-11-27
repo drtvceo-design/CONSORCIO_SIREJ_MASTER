@@ -1,0 +1,95 @@
+{
+  "nurej": "10215380",
+  "ok": true,
+  "unidad": "JUZGADO PUBLICO CIVIL 13",
+  "estado": "observada",
+  "fecha": "09-11-2026 17:56:00",
+  "proceso": "RECONOCIMIENTO DE FIRMAS Y RUBRICAS",
+  "partes": [
+    "MARIA CECILIA GARCIA LOAYZA (DENUNCIADO)",
+    "SARAH IRMA LOAYZA ROJAS (DENUNCIADO)",
+    "MARVIN GILMAR MEDRANO CHAMOSO (DENUNCIANTE)",
+    "VASER LIPO CENTER S.R.L. (DENUNCIANTE)"
+  ],
+  "totalAct": 12,
+  "ultimos": [
+    {
+      "f": "11-11-2026 09:27:16",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "n": ""
+    },
+    {
+      "f": "11-11-2026 16:23:50",
+      "a": "DECRETO (OBSERVADA)",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "n": ""
+    },
+    {
+      "f": "11-11-2026 16:24:09",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "n": ""
+    },
+    {
+      "f": "12-11-2026 16:35:27",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "n": ""
+    },
+    {
+      "f": "18-11-2026 11:09:29",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "n": ""
+    },
+    {
+      "f": "19-11-2026 09:53:06",
+      "a": "AUTO (-)",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "n": ""
+    },
+    {
+      "f": "19-11-2026 09:54:40",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "n": ""
+    },
+    {
+      "f": "23-11-2026 14:49:19",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "n": ""
+    }
+  ],
+  "casilleroRows": [
+    {
+      "f": "11-11-2026 16:23:50",
+      "a": "DECRETO (OBSERVADA)",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "12-11-2026 16:35:27",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "nro": "10215380-1",
+      "rec": false
+    },
+    {
+      "f": "19-11-2026 09:53:06",
+      "a": "AUTO (-)",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "23-11-2026 14:49:19",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 13",
+      "nro": "10215380-2",
+      "rec": false
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "nurej": "10170309",
+  "ok": true,
+  "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+  "estado": "CON ADMISIÓN ",
+  "fecha": "26-08-2024 17:40:13",
+  "proceso": "Derechos y Beneficios Sociales",
+  "partes": [
+    "CLINICA VASER LIPO CENTER (DENUNCIADO)",
+    "IGNACIO PASTOR TAPIA VARGAS (DENUNCIADO)",
+    "JHIMY MAMANI CALLAPA (DENUNCIANTE)",
+    "KAREN DANIELA PANIAGUA ECHALAR (DENUNCIANTE)"
+  ],
+  "totalAct": 138,
+  "ultimos": [
+    {
+      "f": "02-07-2026 18:33:55",
+      "a": "REMISION A DESPACHO",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "n": ""
+    },
+    {
+      "f": "03-07-2026 10:59:55",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "n": ""
+    },
+    {
+      "f": "17-09-2026 17:18:42",
+      "a": "REMISION A DESPACHO",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "n": ""
+    },
+    {
+      "f": "18-09-2026 18:49:05",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "n": ""
+    },
+    {
+      "f": "22-09-2026 12:17:56",
+      "a": "REMISION A DESPACHO",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "n": ""
+    },
+    {
+      "f": "13-10-2026 14:33:18",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "n": ""
+    },
+    {
+      "f": "13-10-2026 14:33:24",
+      "a": "REMISION A DESPACHO",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "n": ""
+    },
+    {
+      "f": "15-10-2026 10:16:18",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "n": ""
+    }
+  ],
+  "casilleroRows": [
+    {
+      "f": "12-06-2026 19:58:04",
+      "a": "DECRETO (-)",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1.",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "12-06-2026 20:00:50",
+      "a": "AUTO (ADMISION)",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1.",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "12-06-2026 20:02:34",
+      "a": "DECRETO (-)",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1.",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "15-06-2026 11:19:03",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1.",
+      "nro": "10170309-37",
+      "rec": false
+    },
+    {
+      "f": "15-06-2026 11:19:03",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1.",
+      "nro": "10170309-36",
+      "rec": false
+    },
+    {
+      "f": "30-06-2026 15:53:58",
+      "a": "AUTO (-)",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1.",
+      "nro": "",
+      "rec": false
+    },
+    {
+      "f": "01-07-2026 14:40:43",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1.",
+      "nro": "10170309-38",
+      "rec": false
+    },
+    {
+      "f": "01-07-2026 14:40:43",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1.",
+      "nro": "10170309-39",
+      "rec": false
+    }
+  ]
+}

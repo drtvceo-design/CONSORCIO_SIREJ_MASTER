@@ -1,0 +1,56 @@
+{
+  "i": 14,
+  "nurej": "10172236",
+  "status": "HABILITADO",
+  "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+  "estado": "APELACION DE SENTENCIA  ",
+  "fecha": "27-09-2024 09:16:44",
+  "proceso": "Derechos y Beneficios Sociales",
+  "casillero": true,
+  "despacho": false,
+  "partes": [
+    "IGNACIO PASTOR TAPIA VARGAS (DDO. REPRESENTANTE)",
+    "CLINICA VASER LIPO (DENUNCIADO)",
+    "PEDRO LUIS CHAVEZ ROMERO (DENUNCIANTE)",
+    "JHIMY MAMANI CALLAPA (DTE. REPRESENTANTE)"
+  ],
+  "totalAct": 191,
+  "ultimos": [
+    {
+      "f": "18-11-2026 11:20:05",
+      "a": "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-18570550",
+      "u": "PLATAFORMA - SUCRE",
+      "usr": "CMSR0"
+    },
+    {
+      "f": "19-11-2026 07:48:59",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "GGJJ0"
+    },
+    {
+      "f": "19-11-2026 14:44:01",
+      "a": "DECRETO, (-)",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "BVG00"
+    },
+    {
+      "f": "19-11-2026 14:54:03",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "BVG00"
+    },
+    {
+      "f": "20-11-2026 09:32:13",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "RFA00"
+    },
+    {
+      "f": "25-11-2026 11:24:02",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "MFER0"
+    }
+  ]
+}

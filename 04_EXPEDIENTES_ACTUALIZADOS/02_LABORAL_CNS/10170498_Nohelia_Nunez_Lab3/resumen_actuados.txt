@@ -1,0 +1,9 @@
+================================================================================
+EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10170498 (Nohelia_Nunez_Lab3)
+Verificación (America/La_Paz): 2026-11-26 09:40:56 -0400 | RPA: 5571820JCSG
+Unidad Jurisdiccional : SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.
+Estado Actual         : APELACION DE SENTENCIA | Proceso: Derechos y Beneficios Sociales
+Fecha Registro        : 26-08-2024 | Casillero: SI
+Total Actuados        : 123
+Última Actuación      : Noviembre 2026 -> Nohelia Sarina Núñez Sarabia — Radicado en Sala Social y Administrativa 1.
+================================================================================

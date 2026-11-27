@@ -1,0 +1,56 @@
+{
+  "i": 12,
+  "nurej": "10110331",
+  "status": "HABILITADO",
+  "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+  "estado": "CON SENTENCIA",
+  "fecha": "27-07-2021 16:22:00",
+  "proceso": "Derechos y Beneficios Sociales",
+  "casillero": true,
+  "despacho": false,
+  "partes": [
+    "CLINICA VASER LIPO CENTER (DENUNCIADO)",
+    "IGNACIO PASTOR TAPIA VARGAS (DENUNCIADO)",
+    "MARCELA IVONNE VARGAS VARGAS (DENUNCIANTE)",
+    "EDWIN TARRAGA GUTIERRES (DTE. REPRESENTANTE)"
+  ],
+  "totalAct": 396,
+  "ultimos": [
+    {
+      "f": "20-11-2026 11:55:19",
+      "a": "REPARTO VOCALES SALA SOCIAL ADMINISTRATIVA",
+      "u": "Dr. Erick Rodrigo Miranda Flores Vocal 1 - SALA SOCIAL 1.",
+      "usr": "GEST7"
+    },
+    {
+      "f": "20-11-2026 12:13:49",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "usr": "GAA00"
+    },
+    {
+      "f": "23-11-2026 10:37:36",
+      "a": "REMISION A DESPACHO",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "LVC00"
+    },
+    {
+      "f": "23-11-2026 19:48:48",
+      "a": "DECRETO (-)",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "RHMI1"
+    },
+    {
+      "f": "23-11-2026 19:57:15",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "RHMI1"
+    },
+    {
+      "f": "24-11-2026 17:20:21",
+      "a": "NOTIFICACION A PARTES",
+      "u": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "usr": "LVC00"
+    }
+  ]
+}

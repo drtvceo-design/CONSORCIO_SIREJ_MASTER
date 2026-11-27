@@ -1,0 +1,59 @@
+{
+  "i": 31,
+  "nurej": "10212822",
+  "status": "HABILITADO",
+  "unidad": "JUZGADO DISCIPLINARIO 2.",
+  "estado": "CONCLUIDO",
+  "fecha": "22-09-2026 13:53:48",
+  "proceso": "FALTA GRAVISIMA",
+  "casillero": true,
+  "despacho": false,
+  "partes": [
+    "GRANNY BOLLING VIRUEZ (DDO. REPRESENTANTE)",
+    "JUZGADO DE PARTIDO TERCERO DE TRABAJO Y SEGURIDAD SOCIAL DE SUCRE (DENUNCIADO)",
+    "PERSONAL SUBALTERNO A CARGO DE LOS PROCESOS (DENUNCIADO)",
+    "VASER LIPO S.R.L. (DENUNCIANTE)",
+    "CLAUDIA DANIELA DREW HURTADO (DTE. REPRESENTANTE)",
+    "IGNACIO PASTOR TAPIA VARGAS (DTE. REPRESENTANTE)",
+    "ROLANDO GERMAN TAPIA VARGAS (DTE. REPRESENTANTE)"
+  ],
+  "totalAct": 28,
+  "ultimos": [
+    {
+      "f": "21-10-2026 08:14:31",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "PCJD0"
+    },
+    {
+      "f": "21-10-2026 09:54:35",
+      "a": "DECRETO (-)",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "RMN00"
+    },
+    {
+      "f": "21-10-2026 09:55:01",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "RMN00"
+    },
+    {
+      "f": "21-10-2026 09:55:23",
+      "a": "DECRETO (-)",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "RMN00"
+    },
+    {
+      "f": "21-10-2026 09:55:40",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "RMN00"
+    },
+    {
+      "f": "21-10-2026 11:51:31",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "GRR02"
+    }
+  ]
+}

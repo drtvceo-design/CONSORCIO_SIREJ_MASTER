@@ -1,0 +1,77 @@
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 10:19:08,133 [INFO] ✓ Nuevo movimiento detectado y descargado en 10137920 (BISA_J14).
+2026-11-26 10:19:21,620 [INFO] ✓ Nuevo movimiento detectado y descargado en 10208118 (Desalojo_Pokonas_J11).
+2026-11-26 10:19:55,876 [INFO] ✓ Nuevo movimiento detectado y descargado en 10110331 (Marcela_Lab4).
+2026-11-26 10:20:08,973 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169733 (Sarah_Lab3).
+2026-11-26 10:20:41,824 [INFO] ✓ Nuevo movimiento detectado y descargado en 10172236 (Pedro_Lab3).
+2026-11-26 10:21:17,132 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169732 (Cecilia_Garcia_Lab3).
+2026-11-26 10:21:49,967 [INFO] ✓ Nuevo movimiento detectado y descargado en 10214583 (SalaDisc_45).
+2026-11-26 10:22:22,605 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215025 (Magis_J3_TD39).
+2026-11-26 10:22:53,663 [INFO] ✓ Nuevo movimiento detectado y descargado en 10170309 (Daniela_Paniagua_Lab1).
+2026-11-26 10:23:07,344 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216301 (Magis_Nuevo_10216301).
+2026-11-26 10:23:37,835 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 10:53:58,953 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-26 10:53:59,309 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 11:24:54,817 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215380 (Cobro_Civil_Loayza_J13).
+2026-11-26 11:25:41,971 [INFO] ✓ Nuevo movimiento detectado y descargado en 10140091 (CNS1_Lab3).
+2026-11-26 11:26:11,242 [INFO] ✓ Nuevo movimiento detectado y descargado en 10172234 (Milton_Chavez_Lab4).
+2026-11-26 11:26:45,611 [INFO] ✓ Nuevo movimiento detectado y descargado en 10170498 (Nohelia_Nunez_Lab3).
+2026-11-26 11:27:10,594 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215137 (Magis_J7_TD40).
+2026-11-26 11:27:39,507 [INFO] ✓ Nuevo movimiento detectado y descargado en 10212822 (Magis_J3_Conexo).
+2026-11-26 11:28:26,972 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216299 (Magis_Nuevo_10216299).
+2026-11-26 11:28:36,169 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 12:30:08,819 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 12:30:08,867 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 13:00:09,223 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 13:00:09,270 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 13:30:09,729 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 13:30:09,795 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 14:00:10,297 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 14:00:10,355 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 14:31:19,514 [INFO] ✓ Nuevo movimiento detectado y descargado en 10110331 (Marcela_Lab4).
+2026-11-26 14:31:34,157 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169733 (Sarah_Lab3).
+2026-11-26 14:34:08,585 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216299 (Magis_Nuevo_10216299).
+2026-11-26 14:34:18,945 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 15:08:23,886 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 15:39:07,014 [INFO] ✓ Nuevo movimiento detectado y descargado en 10208118 (Desalojo_Pokonas_J11).
+2026-11-26 15:42:34,999 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 16:13:24,118 [INFO] ✓ Nuevo movimiento detectado y descargado en 10208118 (Desalojo_Pokonas_J11).
+2026-11-26 16:16:55,197 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 16:49:16,792 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169732 (Cecilia_Garcia_Lab3).
+2026-11-26 16:50:14,901 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215025 (Magis_J3_TD39).
+2026-11-26 16:51:29,295 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 17:25:39,720 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 17:59:49,277 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 18:34:03,492 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 19:04:03,852 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 19:04:03,907 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 19:34:04,302 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 19:34:04,352 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 20:04:04,792 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 20:04:04,845 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 20:34:05,230 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 20:34:05,287 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 21:04:05,600 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 21:04:05,653 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 21:34:06,209 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 21:34:06,466 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 22:04:06,933 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 22:04:06,986 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 22:34:07,366 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 22:34:07,447 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 23:04:07,818 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 23:04:07,874 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
