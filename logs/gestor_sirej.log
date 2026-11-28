@@ -1,3 +1,1021 @@
 2026-11-26 18:25:43,364 [INFO] Memoria viva actualizada en /Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md
 2026-11-26 18:29:08,976 [WARNING] Ventana Chrome abierta en SIREJ React. Inicia sesion manualmente en la ventana abierta (esperando hasta 120s o hasta detectar ingreso al panel)...
 2026-11-26 18:31:09,810 [WARNING] Tiempo de espera concluido sin detectar ingreso al panel de SIREJ.
+2026-11-26 23:55:46,540 [INFO] Memoria viva actualizada en /Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md
+2026-11-27 06:53:52,397 [INFO] Memoria viva actualizada en /Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md
+2026-11-27 08:30:12,827 [WARNING] Ventana Chrome abierta en SIREJ React. Inicia sesion manualmente en la ventana abierta (esperando hasta 45s o hasta detectar ingreso al panel)...
+2026-11-27 08:30:58,992 [INFO] Revisando 10147359 (Ganadero_J7)...
+2026-11-27 08:31:29,014 [ERROR] Error en 10147359: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:31:38,948 [INFO] Revisando 10137920 (BISA_J14)...
+2026-11-27 08:32:08,962 [ERROR] Error en 10137920: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:32:19,806 [INFO] Revisando 10137921 (BISA_J11)...
+2026-11-27 08:32:49,819 [ERROR] Error en 10137921: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:33:00,766 [INFO] Revisando 10172582 (Lisandro_J14)...
+2026-11-27 08:33:30,780 [ERROR] Error en 10172582: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:33:38,300 [INFO] Revisando 10172582-1 (Lisandro_J14_Inc)...
+2026-11-27 08:34:08,314 [ERROR] Error en 10172582-1: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:34:16,899 [INFO] Revisando 10122780 (Hoffmann_J14)...
+2026-11-27 08:34:46,909 [ERROR] Error en 10122780: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:34:57,317 [INFO] Revisando 10171640 (Rojas_Pokonas_J8)...
+2026-11-27 08:35:27,331 [ERROR] Error en 10171640: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:35:36,860 [INFO] Revisando 1070782 (Conde_Pokonas_J8)...
+2026-11-27 08:36:06,921 [ERROR] Error en 1070782: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    56 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+
+2026-11-27 08:36:16,310 [INFO] Revisando 10208118 (Desalojo_Pokonas_J11)...
+2026-11-27 08:36:46,324 [ERROR] Error en 10208118: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:36:56,783 [INFO] Revisando 10171639 (Rojas_Florida_J13)...
+2026-11-27 08:37:26,794 [ERROR] Error en 10171639: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:37:35,352 [INFO] Revisando 10215380 (Cobro_Civil_Loayza_J13)...
+2026-11-27 08:38:05,367 [ERROR] Error en 10215380: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:38:15,457 [INFO] Revisando 10121458 (Palacios_Fam3)...
+2026-11-27 08:38:45,472 [ERROR] Error en 10121458: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:38:53,354 [INFO] Revisando 10110331 (Marcela_Lab4)...
+2026-11-27 08:39:23,368 [ERROR] Error en 10110331: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:39:32,778 [INFO] Revisando 10209417 (Carla_Lab3)...
+2026-11-27 08:40:02,793 [ERROR] Error en 10209417: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:40:13,449 [INFO] Revisando 10169733 (Sarah_Lab3)...
+2026-11-27 08:40:43,465 [ERROR] Error en 10169733: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:40:53,997 [INFO] Revisando 10140091 (CNS1_Lab3)...
+2026-11-27 08:41:24,010 [ERROR] Error en 10140091: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+
+2026-11-27 08:41:31,823 [INFO] Revisando 10156331 (CNS2_Lab3)...
+2026-11-27 08:42:01,837 [ERROR] Error en 10156331: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:42:10,072 [INFO] Revisando 10170321 (Yovana_Lab3)...
+2026-11-27 08:42:40,086 [ERROR] Error en 10170321: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:42:48,190 [INFO] Revisando 10170325 (Blanca_Lab3)...
+2026-11-27 08:43:18,203 [ERROR] Error en 10170325: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:43:28,893 [INFO] Revisando 10172236 (Pedro_Lab3)...
+2026-11-27 08:43:58,906 [ERROR] Error en 10172236: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:44:08,497 [INFO] Revisando 10172230 (Pedro_Compulsa_SalaSoc)...
+2026-11-27 08:44:38,512 [ERROR] Error en 10172230: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:44:46,858 [INFO] Revisando 10172234 (Milton_Chavez_Lab4)...
+2026-11-27 08:45:16,868 [ERROR] Error en 10172234: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:45:27,497 [INFO] Revisando 10169732 (Cecilia_Garcia_Lab3)...
+2026-11-27 08:45:57,510 [ERROR] Error en 10169732: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:46:06,591 [INFO] Revisando 10170497 (Alejandra_Garcia_Lab1)...
+2026-11-27 08:46:36,604 [ERROR] Error en 10170497: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:46:45,122 [INFO] Revisando 10170498 (Nohelia_Nunez_Lab3)...
+2026-11-27 08:47:15,136 [ERROR] Error en 10170498: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:47:23,260 [INFO] Revisando 10170328 (Fernanda_Salazar_Lab4)...
+2026-11-27 08:47:53,270 [ERROR] Error en 10170328: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:48:04,252 [INFO] Revisando 10170320 (Elizabeth_Barrios_Lab4)...
+2026-11-27 08:48:34,271 [ERROR] Error en 10170320: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:48:44,002 [INFO] Revisando 10214583 (SalaDisc_45)...
+2026-11-27 08:49:14,330 [ERROR] Error en 10214583: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    56 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:49:23,637 [INFO] Revisando 10215137 (Magis_J7_TD40)...
+2026-11-27 08:49:53,653 [ERROR] Error en 10215137: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    58 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:50:03,736 [INFO] Revisando 10215025 (Magis_J3_TD39)...
+2026-11-27 08:50:33,755 [ERROR] Error en 10215025: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:50:44,269 [INFO] Revisando 10212822 (Magis_J3_Conexo)...
+2026-11-27 08:51:14,284 [ERROR] Error en 10212822: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:51:22,283 [INFO] Revisando 102200842 (Accion_Libertad_36)...
+2026-11-27 08:51:52,295 [ERROR] Error en 102200842: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:52:01,016 [INFO] Revisando 11010150187335 (Penal_Conexo_Marcela)...
+2026-11-27 08:52:31,031 [ERROR] Error en 11010150187335: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:52:41,299 [INFO] Revisando 10191502-2 (Valentina_Gonzales_J7)...
+2026-11-27 08:53:11,309 [ERROR] Error en 10191502-2: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:53:20,859 [INFO] Revisando 10191502 (Valentina_Gonzales_Base_J7)...
+2026-11-27 08:53:50,871 [ERROR] Error en 10191502: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:54:01,678 [INFO] Revisando 10199786 (Rojas3_Pokonas_J8)...
+2026-11-27 08:54:31,688 [ERROR] Error en 10199786: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:54:42,603 [INFO] Revisando 10170309 (Daniela_Paniagua_Lab1)...
+2026-11-27 08:55:12,622 [ERROR] Error en 10170309: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    56 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:55:22,542 [INFO] Revisando 10216301 (Magis_Nuevo_10216301)...
+2026-11-27 08:55:52,553 [ERROR] Error en 10216301: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:56:01,490 [INFO] Revisando 10216299 (Magis_Nuevo_10216299)...
+2026-11-27 08:56:31,502 [ERROR] Error en 10216299: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:56:42,299 [INFO] Revisando 110101022600186 (Jaylin_Nicolas_SP2)...
+2026-11-27 08:57:12,312 [ERROR] Error en 110101022600186: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:57:22,772 [INFO] Revisando 10151264 (Ganadero_Segundo_Tarjetas_J14)...
+2026-11-27 08:57:52,783 [ERROR] Error en 10151264: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:58:01,373 [INFO] Revisando 10191502-1 (Valentina_Gonzales_Cautelar_J7)...
+2026-11-27 08:58:31,381 [ERROR] Error en 10191502-1: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+
+2026-11-27 08:58:40,237 [INFO] Revisando 1010169733 (Auditoria_Alterado_Sarah)...
+2026-11-27 08:59:10,251 [ERROR] Error en 1010169733: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 08:59:21,060 [INFO] Revisando 50133091 (Nayeli_Huarachi_Penal)...
+2026-11-27 08:59:51,160 [ERROR] Error en 50133091: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 09:00:01,129 [INFO] Revisando 10216352 (Magis_Nuevo_Sarah_JD1)...
+2026-11-27 09:00:31,147 [ERROR] Error en 10216352: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_placeholder("Nurej")
+    - locator resolved to <input value="" id="nurej" type="text" aria-invalid="false" placeholder="Ingrese Nurej" class="MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMarginDense MuiOutlinedInput-inputMarginDense"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-11-27 10:27:46,219 [INFO] Perfil fijo sin sesion activa; cerrando ventana auxiliar para conectar al Chrome principal autenticado (CDP 9222)...
+2026-11-27 10:27:53,230 [INFO] [1/45] Escaneando 10171640 (Rojas_Pokonas_J8)...
+2026-11-27 10:27:59,496 [INFO] [2/45] Escaneando 1070782 (Conde_Pokonas_J8)...
+2026-11-27 10:28:04,580 [INFO] [3/45] Escaneando 10151264 (Ganadero_Segundo_Tarjetas_J14)...
+2026-11-27 10:28:10,286 [INFO] [4/45] Escaneando 10191502-1 (Valentina_Gonzales_Cautelar_J7)...
+2026-11-27 10:28:15,803 [INFO] [5/45] Escaneando 10122780 (Hoffmann_J14)...
+2026-11-27 10:28:21,363 [INFO] [6/45] Escaneando 10137920 (BISA_J14)...
+2026-11-27 10:28:26,255 [INFO] [7/45] Escaneando 10137921 (BISA_J11)...
+2026-11-27 10:28:31,973 [INFO] [8/45] Escaneando 10147359 (Ganadero_J7)...
+2026-11-27 10:28:36,943 [INFO] [9/45] Escaneando 10171639 (Rojas_Florida_J13)...
+2026-11-27 10:28:41,964 [INFO] [10/45] Escaneando 10172582 (Lisandro_J14)...
+2026-11-27 10:28:47,685 [INFO] [11/45] Escaneando 10172582-1 (Lisandro_J14_Inc)...
+2026-11-27 10:28:53,390 [INFO] [12/45] Escaneando 10191502 (Valentina_Gonzales_Base_J7)...
+2026-11-27 10:28:58,928 [INFO] [13/45] Escaneando 10191502-2 (Valentina_Gonzales_J7)...
+2026-11-27 10:29:04,155 [INFO] [14/45] Escaneando 10199786 (Rojas3_Pokonas_J8)...
+2026-11-27 10:29:09,068 [INFO] [15/45] Escaneando 10208118 (Desalojo_Pokonas_J11)...
+2026-11-27 10:29:14,447 [INFO] [16/45] Escaneando 10215380 (Cobro_Civil_Loayza_J13)...
+2026-11-27 10:29:19,901 [INFO] [17/45] Escaneando 1010169733 (Auditoria_Alterado_Sarah)...
+2026-11-27 10:29:25,297 [INFO] [18/45] Escaneando 10110331 (Marcela_Lab4)...
+2026-11-27 10:29:30,261 [INFO] [19/45] Escaneando 10140091 (CNS1_Lab3)...
+2026-11-27 10:29:36,011 [INFO] [20/45] Escaneando 10156331 (CNS2_Lab3)...
+2026-11-27 10:29:41,143 [INFO] [21/45] Escaneando 10169732 (Cecilia_Garcia_Lab3)...
+2026-11-27 10:29:46,789 [INFO] [22/45] Escaneando 10169733 (Sarah_Lab3)...
+2026-11-27 10:29:52,460 [INFO] [23/45] Escaneando 10170309 (Daniela_Paniagua_Lab1)...
+2026-11-27 10:29:57,538 [INFO] [24/45] Escaneando 10170320 (Elizabeth_Barrios_Lab4)...
+2026-11-27 10:30:03,228 [INFO] [25/45] Escaneando 10170321 (Yovana_Lab3)...
+2026-11-27 10:30:08,644 [INFO] [26/45] Escaneando 10170325 (Blanca_Lab3)...
+2026-11-27 10:30:14,136 [INFO] [27/45] Escaneando 10170328 (Fernanda_Salazar_Lab4)...
+2026-11-27 10:30:19,332 [INFO] [28/45] Escaneando 10170497 (Alejandra_Garcia_Lab1)...
+2026-11-27 10:30:24,447 [INFO] [29/45] Escaneando 10170498 (Nohelia_Nunez_Lab3)...
+2026-11-27 10:30:29,600 [INFO] [30/45] Escaneando 10172230 (Pedro_Compulsa_SalaSoc)...
+2026-11-27 10:30:34,753 [INFO] [31/45] Escaneando 10172234 (Milton_Chavez_Lab4)...
+2026-11-27 10:30:39,805 [INFO] [32/45] Escaneando 10172236 (Pedro_Lab3)...
+2026-11-27 10:30:44,769 [INFO] [33/45] Escaneando 10209417 (Carla_Lab3)...
+2026-11-27 10:30:50,306 [INFO] [34/45] Escaneando 10121458 (Palacios_Fam3)...
+2026-11-27 10:30:55,459 [INFO] [35/45] Escaneando 10212822 (Magis_J3_Conexo)...
+2026-11-27 10:31:00,462 [INFO] [36/45] Escaneando 10214583 (SalaDisc_45)...
+2026-11-27 10:31:05,930 [INFO] [37/45] Escaneando 10215025 (Magis_J3_TD39)...
+2026-11-27 10:31:11,321 [INFO] [38/45] Escaneando 10215137 (Magis_J7_TD40)...
+2026-11-27 10:31:16,562 [INFO] [39/45] Escaneando 10216299 (Magis_Nuevo_10216299)...
+2026-11-27 10:31:21,608 [INFO] [40/45] Escaneando 10216301 (Magis_Nuevo_10216301)...
+2026-11-27 10:31:27,293 [INFO] [41/45] Escaneando 10216352 (Magis_Nuevo_Sarah_JD1)...
+2026-11-27 10:31:32,405 [INFO] [42/45] Escaneando 102200842 (Accion_Libertad_36)...
+2026-11-27 10:31:37,787 [INFO] ESCANEO COMPLETADO: 0 habilitados | 0 con novedades | 42 aun restringidos por Secretaria.
+2026-11-27 12:30:18,425 [INFO] [1/45] Escaneando 10171640 (Rojas_Pokonas_J8)...
+2026-11-27 12:30:25,238 [INFO] [2/45] Escaneando 1070782 (Conde_Pokonas_J8)...
+2026-11-27 12:30:32,100 [INFO] [3/45] Escaneando 10151264 (Ganadero_Segundo_Tarjetas_J14)...
+2026-11-27 12:30:39,078 [INFO] [4/45] Escaneando 10191502-1 (Valentina_Gonzales_Cautelar_J7)...
+2026-11-27 12:30:46,330 [INFO] [5/45] Escaneando 10122780 (Hoffmann_J14)...
+2026-11-27 12:30:52,974 [INFO] [6/45] Escaneando 10137920 (BISA_J14)...
+2026-11-27 12:31:01,365 [INFO]    -> Novedades / captura actualizada en 10137920. Guardando PDFs y extracto...
+2026-11-27 12:31:04,971 [INFO] [7/45] Escaneando 10137921 (BISA_J11)...
+2026-11-27 12:31:11,818 [INFO] [8/45] Escaneando 10147359 (Ganadero_J7)...
+2026-11-27 12:31:20,631 [INFO]    -> Novedades / captura actualizada en 10147359. Guardando PDFs y extracto...
+2026-11-27 12:31:24,297 [INFO] [9/45] Escaneando 10171639 (Rojas_Florida_J13)...
+2026-11-27 12:31:31,302 [INFO] [10/45] Escaneando 10172582 (Lisandro_J14)...
+2026-11-27 12:31:38,268 [INFO] [11/45] Escaneando 10172582-1 (Lisandro_J14_Inc)...
+2026-11-27 12:31:45,408 [INFO] [12/45] Escaneando 10191502 (Valentina_Gonzales_Base_J7)...
+2026-11-27 12:31:52,176 [INFO] [13/45] Escaneando 10191502-2 (Valentina_Gonzales_J7)...
+2026-11-27 12:31:59,009 [INFO] [14/45] Escaneando 10199786 (Rojas3_Pokonas_J8)...
+2026-11-27 12:32:05,632 [INFO] [15/45] Escaneando 10208118 (Desalojo_Pokonas_J11)...
+2026-11-27 12:32:14,277 [INFO]    -> Novedades / captura actualizada en 10208118. Guardando PDFs y extracto...
+2026-11-27 12:32:17,552 [INFO] [16/45] Escaneando 10215380 (Cobro_Civil_Loayza_J13)...
+2026-11-27 12:32:25,839 [INFO]    -> Novedades / captura actualizada en 10215380. Guardando PDFs y extracto...
+2026-11-27 12:32:29,261 [INFO] [17/45] Escaneando 1010169733 (Auditoria_Alterado_Sarah)...
+2026-11-27 12:32:36,136 [INFO] [18/45] Escaneando 10110331 (Marcela_Lab4)...
+2026-11-27 12:32:44,671 [INFO]    -> Novedades / captura actualizada en 10110331. Guardando PDFs y extracto...
+2026-11-27 12:32:48,397 [INFO] [19/45] Escaneando 10140091 (CNS1_Lab3)...
+2026-11-27 12:32:56,868 [INFO]    -> Novedades / captura actualizada en 10140091. Guardando PDFs y extracto...
+2026-11-27 12:33:00,645 [INFO] [20/45] Escaneando 10156331 (CNS2_Lab3)...
+2026-11-27 12:33:07,287 [INFO] [21/45] Escaneando 10169732 (Cecilia_Garcia_Lab3)...
+2026-11-27 12:33:16,112 [INFO]    -> Novedades / captura actualizada en 10169732. Guardando PDFs y extracto...
+2026-11-27 12:33:19,739 [INFO] [22/45] Escaneando 10169733 (Sarah_Lab3)...
+2026-11-27 12:33:28,104 [INFO]    -> Novedades / captura actualizada en 10169733. Guardando PDFs y extracto...
+2026-11-27 12:33:31,515 [INFO] [23/45] Escaneando 10170309 (Daniela_Paniagua_Lab1)...
+2026-11-27 12:33:39,990 [INFO]    -> Novedades / captura actualizada en 10170309. Guardando PDFs y extracto...
+2026-11-27 12:33:43,645 [INFO] [24/45] Escaneando 10170320 (Elizabeth_Barrios_Lab4)...
+2026-11-27 12:33:50,187 [INFO] [25/45] Escaneando 10170321 (Yovana_Lab3)...
+2026-11-27 12:33:56,971 [INFO] [26/45] Escaneando 10170325 (Blanca_Lab3)...
+2026-11-27 12:34:03,532 [INFO] [27/45] Escaneando 10170328 (Fernanda_Salazar_Lab4)...
+2026-11-27 12:34:10,613 [INFO] [28/45] Escaneando 10170497 (Alejandra_Garcia_Lab1)...
+2026-11-27 12:34:17,278 [INFO] [29/45] Escaneando 10170498 (Nohelia_Nunez_Lab3)...
+2026-11-27 12:34:25,882 [INFO]    -> Novedades / captura actualizada en 10170498. Guardando PDFs y extracto...
+2026-11-27 12:34:29,596 [INFO] [30/45] Escaneando 10172230 (Pedro_Compulsa_SalaSoc)...
+2026-11-27 12:34:36,594 [INFO] [31/45] Escaneando 10172234 (Milton_Chavez_Lab4)...
+2026-11-27 12:34:45,042 [INFO]    -> Novedades / captura actualizada en 10172234. Guardando PDFs y extracto...
+2026-11-27 12:34:48,380 [INFO] [32/45] Escaneando 10172236 (Pedro_Lab3)...
+2026-11-27 12:34:56,718 [INFO]    -> Novedades / captura actualizada en 10172236. Guardando PDFs y extracto...
+2026-11-27 12:35:00,723 [INFO] [33/45] Escaneando 10209417 (Carla_Lab3)...
+2026-11-27 12:35:07,363 [INFO] [34/45] Escaneando 10121458 (Palacios_Fam3)...
+2026-11-27 12:35:14,094 [INFO] [35/45] Escaneando 10212822 (Magis_J3_Conexo)...
+2026-11-27 12:35:22,542 [INFO]    -> Novedades / captura actualizada en 10212822. Guardando PDFs y extracto...
+2026-11-27 12:35:25,978 [INFO] [36/45] Escaneando 10214583 (SalaDisc_45)...
+2026-11-27 12:35:34,041 [INFO]    -> Novedades / captura actualizada en 10214583. Guardando PDFs y extracto...
+2026-11-27 12:35:37,302 [INFO] [37/45] Escaneando 10215025 (Magis_J3_TD39)...
+2026-11-27 12:35:45,361 [INFO]    -> Novedades / captura actualizada en 10215025. Guardando PDFs y extracto...
+2026-11-27 12:35:48,650 [INFO] [38/45] Escaneando 10215137 (Magis_J7_TD40)...
+2026-11-27 12:35:56,816 [INFO]    -> Novedades / captura actualizada en 10215137. Guardando PDFs y extracto...
+2026-11-27 12:36:00,147 [INFO] [39/45] Escaneando 10216299 (Magis_Nuevo_10216299)...
+2026-11-27 12:36:08,391 [INFO]    -> Novedades / captura actualizada en 10216299. Guardando PDFs y extracto...
+2026-11-27 12:36:11,735 [INFO] [40/45] Escaneando 10216301 (Magis_Nuevo_10216301)...
+2026-11-27 12:36:19,905 [INFO]    -> Novedades / captura actualizada en 10216301. Guardando PDFs y extracto...
+2026-11-27 12:36:23,131 [INFO] [41/45] Escaneando 10216352 (Magis_Nuevo_Sarah_JD1)...
+2026-11-27 12:36:31,489 [INFO]    -> Novedades / captura actualizada en 10216352. Guardando PDFs y extracto...
+2026-11-27 12:36:34,855 [INFO] [42/45] Escaneando 102200842 (Accion_Libertad_36)...
+2026-11-27 12:36:41,971 [INFO] ESCANEO COMPLETADO: 19 habilitados | 19 con novedades | 23 aun restringidos por Secretaria.
+2026-11-27 13:52:40,200 [INFO] Memoria viva actualizada en /Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md
+2026-11-27 13:53:28,132 [INFO] Memoria viva actualizada en /Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md
+2026-11-27 13:57:49,057 [INFO] Memoria viva actualizada en /Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md
+2026-11-27 13:58:34,342 [INFO] Memoria viva actualizada en /Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md
+2026-11-27 15:00:11,800 [INFO] [1/45] Escaneando 10171640 (Rojas_Pokonas_J8)...
+2026-11-27 15:00:19,136 [INFO] [2/45] Escaneando 1070782 (Conde_Pokonas_J8)...
+2026-11-27 15:00:26,560 [INFO] [3/45] Escaneando 10151264 (Ganadero_Segundo_Tarjetas_J14)...
+2026-11-27 15:00:33,698 [INFO] [4/45] Escaneando 10191502-1 (Valentina_Gonzales_Cautelar_J7)...
+2026-11-27 15:00:41,153 [INFO] [5/45] Escaneando 10122780 (Hoffmann_J14)...
+2026-11-27 15:00:48,498 [INFO] [6/45] Escaneando 10137920 (BISA_J14)...
+2026-11-27 15:00:57,942 [INFO] [7/45] Escaneando 10137921 (BISA_J11)...
+2026-11-27 15:01:04,936 [INFO] [8/45] Escaneando 10147359 (Ganadero_J7)...
+2026-11-27 15:01:14,135 [INFO]    -> Novedades / captura actualizada en 10147359. Guardando PDFs y extracto...
+2026-11-27 15:01:18,845 [INFO] [9/45] Escaneando 10171639 (Rojas_Florida_J13)...
+2026-11-27 15:01:25,908 [INFO] [10/45] Escaneando 10172582 (Lisandro_J14)...
+2026-11-27 15:01:33,017 [INFO] [11/45] Escaneando 10172582-1 (Lisandro_J14_Inc)...
+2026-11-27 15:01:40,503 [INFO] [12/45] Escaneando 10191502 (Valentina_Gonzales_Base_J7)...
+2026-11-27 15:01:47,760 [INFO] [13/45] Escaneando 10191502-2 (Valentina_Gonzales_J7)...
+2026-11-27 15:01:55,339 [INFO] [14/45] Escaneando 10199786 (Rojas3_Pokonas_J8)...
+2026-11-27 15:02:02,907 [INFO] [15/45] Escaneando 10208118 (Desalojo_Pokonas_J11)...
+2026-11-27 15:02:12,545 [INFO]    -> Novedades / captura actualizada en 10208118. Guardando PDFs y extracto...
+2026-11-27 15:02:16,424 [INFO] [16/45] Escaneando 10215380 (Cobro_Civil_Loayza_J13)...
+2026-11-27 15:02:25,669 [INFO] [17/45] Escaneando 1010169733 (Auditoria_Alterado_Sarah)...
+2026-11-27 15:02:33,235 [INFO] [18/45] Escaneando 10110331 (Marcela_Lab4)...
+2026-11-27 15:02:43,065 [INFO] [19/45] Escaneando 10140091 (CNS1_Lab3)...
+2026-11-27 15:02:52,823 [INFO] [20/45] Escaneando 10156331 (CNS2_Lab3)...
+2026-11-27 15:03:00,086 [INFO] [21/45] Escaneando 10169732 (Cecilia_Garcia_Lab3)...
+2026-11-27 15:03:10,014 [INFO] [22/45] Escaneando 10169733 (Sarah_Lab3)...
+2026-11-27 15:03:19,734 [INFO] [23/45] Escaneando 10170309 (Daniela_Paniagua_Lab1)...
+2026-11-27 15:03:29,445 [INFO] [24/45] Escaneando 10170320 (Elizabeth_Barrios_Lab4)...
+2026-11-27 15:03:36,591 [INFO] [25/45] Escaneando 10170321 (Yovana_Lab3)...
+2026-11-27 15:03:44,206 [INFO] [26/45] Escaneando 10170325 (Blanca_Lab3)...
+2026-11-27 15:03:51,443 [INFO] [27/45] Escaneando 10170328 (Fernanda_Salazar_Lab4)...
+2026-11-27 15:03:58,765 [INFO] [28/45] Escaneando 10170497 (Alejandra_Garcia_Lab1)...
+2026-11-27 15:04:06,131 [INFO] [29/45] Escaneando 10170498 (Nohelia_Nunez_Lab3)...
+2026-11-27 15:04:16,078 [INFO] [30/45] Escaneando 10172230 (Pedro_Compulsa_SalaSoc)...
+2026-11-27 15:04:23,457 [INFO] [31/45] Escaneando 10172234 (Milton_Chavez_Lab4)...
+2026-11-27 15:04:33,241 [INFO] [32/45] Escaneando 10172236 (Pedro_Lab3)...
+2026-11-27 15:04:42,838 [INFO] [33/45] Escaneando 10209417 (Carla_Lab3)...
+2026-11-27 15:04:49,932 [INFO] [34/45] Escaneando 10121458 (Palacios_Fam3)...
+2026-11-27 15:04:57,138 [INFO] [35/45] Escaneando 10212822 (Magis_J3_Conexo)...
+2026-11-27 15:05:06,813 [INFO] [36/45] Escaneando 10214583 (SalaDisc_45)...
+2026-11-27 15:05:16,471 [INFO] [37/45] Escaneando 10215025 (Magis_J3_TD39)...
+2026-11-27 15:05:25,726 [INFO] [38/45] Escaneando 10215137 (Magis_J7_TD40)...
+2026-11-27 15:05:34,496 [INFO]    -> Novedades / captura actualizada en 10215137. Guardando PDFs y extracto...
+2026-11-27 15:05:38,251 [INFO] [39/45] Escaneando 10216299 (Magis_Nuevo_10216299)...
+2026-11-27 15:05:47,696 [INFO] [40/45] Escaneando 10216301 (Magis_Nuevo_10216301)...
+2026-11-27 15:05:56,905 [INFO]    -> Novedades / captura actualizada en 10216301. Guardando PDFs y extracto...
+2026-11-27 15:06:00,829 [INFO] [41/45] Escaneando 10216352 (Magis_Nuevo_Sarah_JD1)...
+2026-11-27 15:06:11,099 [INFO] [42/45] Escaneando 102200842 (Accion_Libertad_36)...
+2026-11-27 15:06:19,327 [INFO] ESCANEO COMPLETADO: 19 habilitados | 4 con novedades | 23 aun restringidos por Secretaria.

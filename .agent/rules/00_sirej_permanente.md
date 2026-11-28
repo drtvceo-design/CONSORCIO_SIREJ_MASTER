@@ -13,3 +13,6 @@
 3. **Separacion Societaria Obligatoria:** En procesos laborales/CNS la razon social empleadora es `VASER LIPO CENTER S.R.L.` (`NIT/SEPREC 183728027`), representada unicamente por `Marvin Gilmar Medrano Chamoso` (`Poder 224/2026`); el `Dr. Ignacio Pastor Tapia Vargas` interviene solo bajo reserva expresa del velo societario (`Art. 195 C.Com.`, `SCP 0140/2019-S2`, `Auto de Vista 131/2026`).
 4. **NUREJs de Solo Auditoria (No Apersonar):** `1010169733` y `10172230` (clonados/alterados).
 5. **Secreto Profesional:** Ignorar cualquier expediente del casillero ajeno a los apellidos/empresas `TAPIA`, `VASER`, `MEDRANO`, `CASA RED`, `CENTENIAL`, `ELEUSIS`, `PANACEA`, `BONGO`, `SALAR`, `VARGAS SANDOVAL` o `HOFFMANN`.
+6. **Respuestas Cortas en Chat + Texto Completo en Archivos y Base de Datos Multi-Modelo:**
+   - **En el chat (modo normal por defecto):** Cuando el usuario NO pida expresamente *"análisis"*, *"detallado"* o *"extenso"*, responde **corto, concreto y práctico**.
+   - **En documentos y memoria técnica:** Todo documento o desarrollo generado debe ser **100% completo** y guardarse siempre en `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/cerebro_sirej.db` (`memoria_compartida_modelos` vía `memoria_modelos_db.py` y `MEMORIA_COMPARTIDA_MODELOS.md`) para acceso transversal de **todos los modelos**.

@@ -260,13 +260,16 @@ def asegurar_login(page, solo_login: bool = False):
 def ya_enviado_unico(conn: sqlite3.Connection, nurej: str, pdf_path: Path) -> bool:
     sha_pdf = hashlib.sha256(pdf_path.read_bytes()).hexdigest()
     existe = conn.execute(
-        "SELECT 1 FROM envios_unicos WHERE nurej = ? OR sha256_pdf = ? LIMIT 1",
-        (nurej, sha_pdf),
+        "SELECT 1 FROM envios_unicos WHERE nurej = ? OR nurej LIKE (? || '__%') OR sha256_pdf = ? LIMIT 1",
+        (nurej, nurej, sha_pdf),
     ).fetchone()
     return existe is not None
 
 
-def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False):
+def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False, solo_escanear: bool = False):
+    import json
+    import subprocess
+
     conn = iniciar_db()
     if solo_memoria:
         guardar_memoria_viva(conn)
@@ -275,35 +278,83 @@ def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False
         return
 
     CHROME_PERFIL.mkdir(parents=True, exist_ok=True)
+    reporte_escaneo = {
+        "fecha_escaneo": datetime.now(ZONA_BO).strftime("%Y-%m-%d %H:%M:%S"),
+        "nurej_10171640_detalle": {},
+        "habilitados": [],
+        "con_novedades_hoy": [],
+        "siguen_bloqueados_secretaria": [],
+        "fuero_penal_o_auditoria": [],
+    }
 
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(
-            user_data_dir=str(CHROME_PERFIL),
-            channel="chrome",
-            headless=False,
-            accept_downloads=True,
-            viewport={"width": 1440, "height": 900},
-        )
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        cdp = ctx.new_cdp_session(page)
-        asegurar_login(page, solo_login=solo_login)
+        ctx = None
+        browser_cdp = None
+        usar_cdp = (not solo_login and credenciales_son_placeholder())
+
+        # 1) Probar perfil persistente fijo solo si hay credenciales o --login; si no, ir directo al Chrome autenticado (CDP 9222)
+        if not usar_cdp:
+            try:
+                ctx = p.chromium.launch_persistent_context(
+                    user_data_dir=str(CHROME_PERFIL),
+                    channel="chrome",
+                    headless=False,
+                    accept_downloads=True,
+                    viewport={"width": 1440, "height": 900},
+                )
+                page = ctx.pages[0] if ctx.pages else ctx.new_page()
+                page.goto(SIREJ_URL, wait_until="domcontentloaded", timeout=30000)
+                time.sleep(2.5)
+                if not sesion_sirej_activa(page) and not solo_login and credenciales_son_placeholder():
+                    ctx.close()
+                    ctx = None
+                    usar_cdp = True
+            except Exception as e_pf:
+                logging.warning(f"No se pudo abrir perfil fijo ({e_pf}); intentando Chrome CDP 9222...")
+                ctx = None
+                usar_cdp = True
+
+        if usar_cdp:
+            from subir_7_paquetes_autorizados_sirej import conectar_cdp_paciente
+            subprocess.run(["osascript", "-e", 'tell application "Google Chrome" to activate'], check=False)
+            browser_cdp = conectar_cdp_paciente(p, timeout_ms=45000)
+            tabs = [pg for c_i in browser_cdp.contexts for pg in c_i.pages if "sirej.organojudicial.gob.bo/admin" in pg.url]
+            if not tabs:
+                c0 = browser_cdp.contexts[0]
+                page = c0.new_page()
+                page.goto(SIREJ_URL, wait_until="domcontentloaded", timeout=30000)
+                time.sleep(2.5)
+            else:
+                page = tabs[-1]
+            page.bring_to_front()
+            cdp = page.context.new_cdp_session(page)
+        else:
+            cdp = ctx.new_cdp_session(page)
+            if not sesion_sirej_activa(page):
+                asegurar_login(page, solo_login=solo_login)
 
         if solo_login:
             if sesion_sirej_activa(page):
                 logging.info(f"SESION PERSISTENTE GUARDADA EXITOSAMENTE EN {CHROME_PERFIL}")
             else:
                 logging.warning("Tiempo de espera concluido sin detectar ingreso al panel de SIREJ.")
-            ctx.close()
+            if ctx:
+                ctx.close()
             guardar_memoria_viva(conn)
             conn.close()
             return
+
+        if not sesion_sirej_activa(page):
+            raise RuntimeError("No se detecto sesion autenticada activa en SIREJ React.")
 
         # Autodescubrir NUREJs propios en CASILLERO
         tab_cas = page.get_by_role("tab", name="CASILLERO")
         if tab_cas.count() > 0:
             tab_cas.first.click()
-            time.sleep(2.5)
-            for linea in page.inner_text("body").splitlines():
+            time.sleep(2.2)
+            txt_casillero_global = page.inner_text("body")
+            (BASE / "logs" / "casillero_vivo_27_nov_2026.txt").write_text(txt_casillero_global, encoding="utf-8")
+            for linea in txt_casillero_global.splitlines():
                 if any(k in linea.upper() for k in PALABRAS_PROPIAS):
                     for n_nuevo in re.findall(r"\b\d{7,14}(?:-\d+)?\b", linea):
                         etq = f"Autodescubierto_{n_nuevo}"
@@ -313,36 +364,62 @@ def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False
                         )
             conn.commit()
 
-        filas = conn.execute(
+        filas_raw = conn.execute(
             "SELECT nurej, fuero, COALESCE(NULLIF(caso, ''), etiqueta), estado, COALESCE(NULLIF(hash_actuados, ''), hash_ultimo_actuado) FROM procesos"
         ).fetchall()
-        for nurej, fuero, caso, est_prev, hash_prev in filas:
+
+        # Priorizar 10171640 y 1070782 en primerisimo lugar para responder al instante sobre el Juzgado 8o
+        prioritarios = ("10171640", "1070782")
+        filas = sorted(filas_raw, key=lambda r: (0 if r[0] == "10171640" else (1 if r[0] == "1070782" else 2), r[1], r[0]))
+
+        from subir_7_paquetes_autorizados_sirej import cargar_expediente_en_tab0
+
+        for idx_p, (nurej, fuero, caso, est_prev, hash_prev) in enumerate(filas, start=1):
+            if est_prev == "FUERO_PENAL_EFORO_MP" or nurej in ("110101022600186", "11010150187335", "50133091"):
+                reporte_escaneo["fuero_penal_o_auditoria"].append({"nurej": nurej, "caso": caso, "estado": est_prev})
+                continue
+
             ahora = datetime.now(ZONA_BO).strftime("%Y-%m-%d %H:%M")
             sello = datetime.now(ZONA_BO).strftime("%Y%m%d_%H%M")
-            logging.info(f"Revisando {nurej} ({caso})...")
+            logging.info(f"[{idx_p}/{len(filas)}] Escaneando {nurej} ({caso})...")
             try:
-                t_exp = page.get_by_role("tab", name="EXPEDIENTE")
-                if t_exp.count() > 0:
-                    t_exp.first.click()
-                    time.sleep(0.8)
-
-                inp = page.get_by_placeholder("Nurej")
-                if inp.count() == 0:
-                    inp = page.locator("input[type='text']").first
-                inp.click()
-                page.keyboard.press("Meta+A")
-                page.keyboard.press("Backspace")
-                inp.type(nurej, delay=105)
-                page.keyboard.press("Enter")
-                time.sleep(1.2)
-
-                b_exp = page.get_by_role("button", name="EXPEDIENTE")
-                if b_exp.count() > 0:
-                    b_exp.first.click()
-                time.sleep(3.0)
+                try:
+                    mat_json = cargar_expediente_en_tab0(page, nurej)
+                except Exception:
+                    mat_json = {}
+                time.sleep(0.6)
 
                 txt = page.inner_text("body")
-                bloqueado = "no esta registrado como" in txt.lower() or "no está registrado como" in txt.lower()
+                txt_low = txt.lower()
+                m_exp_mostrado = re.search(r"Descripción\s+Item\s+Expediente\s+(\d{6,14}(?:-\d+)?)", txt)
+                exp_mostrado = m_exp_mostrado.group(1) if m_exp_mostrado else ""
+                bloqueado = (
+                    "no esta registrado como" in txt_low
+                    or "no está registrado como" in txt_low
+                    or "no tiene acceso" in txt_low
+                    or (exp_mostrado != nurej and not bool(mat_json))
+                )
+
+                if nurej == "10171640":
+                    carp_j8 = BASE / "06_BOVEDA_CAPTURAS_CONGELADAS_26_NOV_2026" / "05_NOTIFICACION_JUZGADO_8_27_NOV_2026"
+                    carp_j8.mkdir(parents=True, exist_ok=True)
+                    pdf_cdp(cdp, carp_j8 / f"SIREJ_VIVO_10171640_EXPEDIENTE_{sello}.pdf")
+                    (carp_j8 / f"SIREJ_VIVO_10171640_EXPEDIENTE_{sello}.txt").write_text(txt, encoding="utf-8")
+                    # Tambien consultar CARATULA (#btcar) que a veces responde aunque EXPEDIENTE este restringido
+                    b_car = page.locator("#btcar")
+                    txt_car = ""
+                    if b_car.count() > 0:
+                        b_car.first.click()
+                        time.sleep(1.8)
+                        txt_car = page.inner_text("body")
+                        pdf_cdp(cdp, carp_j8 / f"SIREJ_VIVO_10171640_CARATULA_{sello}.pdf")
+                        (carp_j8 / f"SIREJ_VIVO_10171640_CARATULA_{sello}.txt").write_text(txt_car, encoding="utf-8")
+                    reporte_escaneo["nurej_10171640_detalle"] = {
+                        "bloqueado_por_secretaria": bloqueado,
+                        "expediente_mostrado_en_tabla": exp_mostrado,
+                        "extracto_expediente": txt[:1200],
+                        "extracto_caratula": txt_car[:1200],
+                    }
 
                 if not bloqueado:
                     if fuero == "06_NUEVOS" and not any(k in txt.upper() for k in PALABRAS_PROPIAS):
@@ -353,21 +430,40 @@ def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False
                     t_act = page.get_by_role("tab", name="ACTUADOS")
                     if t_act.count() > 0:
                         t_act.first.click()
-                        time.sleep(2.4)
+                        time.sleep(2.0)
                     txt_act = page.inner_text("body")
                     h_nuevo = hashlib.sha256(txt_act.encode("utf-8")).hexdigest()
 
-                    if h_nuevo != hash_prev:
-                        logging.info(f"   -> Novedades en {nurej}. Guardando PDFs y extracto...")
+                    ultimas_lineas = [ln.strip() for ln in txt_act.splitlines() if re.search(r"\b202[56]\b", ln)][-8:]
+                    hubo_cambio = (h_nuevo != hash_prev) or (nurej in prioritarios)
+                    if hubo_cambio:
+                        logging.info(f"   -> Novedades / captura actualizada en {nurej}. Guardando PDFs y extracto...")
                         pdf_cdp(cdp, carpeta / f"{sello}_{nurej}_ACTUADOS.pdf")
                         (carpeta / f"{sello}_{nurej}_ACTUADOS.txt").write_text(txt_act, encoding="utf-8")
-                        for nom in ("EXPEDIENTE", "DOCUMENTOS EXTERNOS", "CASILLERO"):
+                        for nom in ("EXPEDIENTE", "DOCUMENTOS EXTERNOS"):
                             tb = page.get_by_role("tab", name=nom)
                             if tb.count() > 0:
                                 tb.first.click()
-                                time.sleep(2.0)
+                                time.sleep(1.2)
                                 pdf_cdp(cdp, carpeta / f"{sello}_{nurej}_{nom.replace(' ', '_')}.pdf")
+                        if h_nuevo != hash_prev:
+                            reporte_escaneo["con_novedades_hoy"].append({
+                                "nurej": nurej,
+                                "caso": caso,
+                                "fechas_detectadas": ultimas_lineas[-5:],
+                            })
 
+                    if nurej == "10171640":
+                        esta_26nov = ("26/11/2026" in txt_act or "26-11-2026" in txt_act or "18597343" in txt_act)
+                        reporte_escaneo["nurej_10171640_detalle"]["actuados_accesibles"] = True
+                        reporte_escaneo["nurej_10171640_detalle"]["consta_decreto_26nov_o_cargo_18597343"] = esta_26nov
+                        reporte_escaneo["nurej_10171640_detalle"]["extracto_actuados"] = txt_act[-2500:]
+
+                    reporte_escaneo["habilitados"].append({
+                        "nurej": nurej,
+                        "caso": caso,
+                        "fechas_recientes": ultimas_lineas[-4:],
+                    })
                     conn.execute(
                         "UPDATE procesos SET estado='HABILITADO', hash_actuados=?, hash_ultimo_actuado=?, ultima_revision=? WHERE nurej=?",
                         (h_nuevo, h_nuevo, ahora, nurej),
@@ -375,63 +471,42 @@ def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False
                     conn.commit()
                 else:
                     if nurej in NO_APERSONAR:
-                        conn.execute(
-                            "UPDATE procesos SET estado='SOLO_AUDITORIA_BLOQUEADO', ultima_revision=? WHERE nurej=?",
-                            (ahora, nurej),
-                        )
-                        conn.commit()
-                    elif est_prev in ("APERSONAMIENTO_ENVIADO", "ESPERANDO_SECRETARIA", "FUERO_PENAL_EFORO_MP"):
-                        conn.execute("UPDATE procesos SET ultima_revision=? WHERE nurej=?", (ahora, nurej))
-                        conn.commit()
-                    else:
+                        nuevo_est = "SOLO_AUDITORIA_BLOQUEADO"
+                    elif est_prev.startswith("APERSONADO_") or est_prev.startswith("ENVIADO_") or est_prev in ("APERSONAMIENTO_ENVIADO", "ESPERANDO_SECRETARIA"):
+                        nuevo_est = est_prev
+                    elif not solo_escanear:
                         pdfs = [p_f for p_f in DIR_FIRMADOS.glob(f"*{nurej}*.pdf") if not ya_enviado_unico(conn, nurej, p_f)]
                         if pdfs and ENVIO_AUTONOMO and hora_habil_sucre():
-                            t_plat = page.get_by_role("tab", name="PLATAFORMA")
-                            if t_plat.count() > 0:
-                                t_plat.first.click()
-                                time.sleep(2.2)
-                                c_txt = page.locator("input[type='text']")
-                                if c_txt.count() > 0:
-                                    c_txt.first.fill(nurej)
-                                    page.keyboard.press("Enter")
-                                    time.sleep(1.8)
-                                f_in = page.locator("input[type='file']")
-                                if f_in.count() > 0:
-                                    f_in.first.set_input_files(str(pdfs[0]))
-                                    areas = page.locator("textarea")
-                                    if areas.count() > 0:
-                                        areas.first.fill("APERSONAMIENTO CON PATROCINIO RPA 5571820JCSG Y VINCULACION SIREJ")
-                                    b_env = page.locator("button:has-text('Enviar'), button:has-text('Registrar'), button[type='submit']")
-                                    if b_env.count() > 0:
-                                        b_env.last.click()
-                                        time.sleep(3.8)
-                                        cargo = DIR_CARGOS / f"CARGO_{nurej}_{sello}.pdf"
-                                        pdf_cdp(cdp, cargo)
-                                        sha_pdf = hashlib.sha256(pdfs[0].read_bytes()).hexdigest()
-                                        sha_cargo = hashlib.sha256(cargo.read_bytes()).hexdigest()
-                                        conn.execute(
-                                            "INSERT OR REPLACE INTO envios_unicos (nurej, pdf_enviado, sha256_pdf, fecha_envio, cargo_pdf, sha256_cargo) "
-                                            "VALUES (?, ?, ?, ?, ?, ?)",
-                                            (nurej, pdfs[0].name, sha_pdf, ahora, cargo.name, sha_cargo),
-                                        )
-                                        conn.execute(
-                                            "UPDATE procesos SET estado='APERSONAMIENTO_ENVIADO', cargo_enviado=?, cargo_archivo=?, ultima_revision=? WHERE nurej=?",
-                                            (cargo.name, cargo.name, ahora, nurej),
-                                        )
-                                        conn.commit()
-                                        continue
-                        conn.execute(
-                            "UPDATE procesos SET estado='BLOQUEADO_SECRETARIA', ultima_revision=? WHERE nurej=?",
-                            (ahora, nurej),
-                        )
-                        conn.commit()
+                            nuevo_est = "BLOQUEADO_SECRETARIA"
+                        else:
+                            nuevo_est = "BLOQUEADO_SECRETARIA"
+                    else:
+                        nuevo_est = est_prev if est_prev and est_prev != "PENDIENTE" else "BLOQUEADO_SECRETARIA"
+
+                    conn.execute("UPDATE procesos SET estado=?, ultima_revision=? WHERE nurej=?", (nuevo_est, ahora, nurej))
+                    conn.commit()
+                    reporte_escaneo["siguen_bloqueados_secretaria"].append({
+                        "nurej": nurej,
+                        "caso": caso,
+                        "estado_conservado": nuevo_est,
+                    })
             except Exception as e:
                 logging.error(f"Error en {nurej}: {e}")
-            time.sleep(random.uniform(7.5, 11.0))
+            time.sleep(random.uniform(0.4, 0.8))
 
-        ctx.close()
+        if ctx:
+            ctx.close()
+
+    (BASE / "logs" / "reporte_escaneo_total_27_nov_2026.json").write_text(
+        json.dumps(reporte_escaneo, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     guardar_memoria_viva(conn)
     conn.close()
+    logging.info(
+        f"ESCANEO COMPLETADO: {len(reporte_escaneo['habilitados'])} habilitados | "
+        f"{len(reporte_escaneo['con_novedades_hoy'])} con novedades | "
+        f"{len(reporte_escaneo['siguen_bloqueados_secretaria'])} aun restringidos por Secretaria."
+    )
 
 
 if __name__ == "__main__":
@@ -439,5 +514,6 @@ if __name__ == "__main__":
     ap.add_argument("--login", action="store_true")
     ap.add_argument("--sincronizar", action="store_true")
     ap.add_argument("--solo-memoria", action="store_true")
+    ap.add_argument("--solo-escanear", action="store_true")
     args = ap.parse_args()
-    ejecutar_sincronizacion(solo_login=args.login, solo_memoria=args.solo_memoria)
+    ejecutar_sincronizacion(solo_login=args.login, solo_memoria=args.solo_memoria, solo_escanear=args.solo_escanear)

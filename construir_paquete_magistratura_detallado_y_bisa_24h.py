@@ -406,23 +406,21 @@ def build_denuncia_betty_detallada(tmp: Path, sig_t: Path, sig_a: Path):
             Spacer(1, 5),
         ]
 
-        s += titulo("III. TIPIFICACIÓN DISCIPLINARIA EXACTA Y NEXO DE CAUSALIDAD CONGRUENTE EN LA LEY N° 025 DEL ÓRGANO JUDICIAL")
+        s += titulo("III. TIPIFICACIÓN DISCIPLINARIA EXACTA 1-A-1 Y PRINCIPIO DE INFORMALISMO (LEY N° 025 Y ACUERDO N° 020/2018)")
         s += [
             Paragraph(
-                "Atendiendo con rigor técnico el principio de legalidad, tipicidad y taxatividad administrativa, el hecho único perpetrado "
-                "el <b>10 de noviembre de 2026</b> bajo la firma de la <b>Dra. M. Betty Nogales Bohórquez</b> se subsume de manera principal, "
-                "directa y autónoma en la <b>Falta Grave del Artículo 187 numeral 5 de la Ley N° 025</b>, en conexidad funcional sobre el "
-                "mismo acto con el <b>Artículo 186 numerales 6, 7 y 8</b> y el principio orgánico de <b>Imparcialidad del Artículo 3 numeral 3 "
-                "de la Ley N° 025</b>:",
+                "Atendiendo con rigor técnico el principio de legalidad, tipicidad y taxatividad administrativa (<b>Art. 7.VIII y Art. 44.I "
+                "numeral 4 del Acuerdo N° 020/2018; SCP 0140/2012, SCP 0770/2012 y SCP 0893/2014</b>), cada sub-hecho fechado de <b>10 de "
+                "noviembre de 2026</b> bajo la firma de la <b>Dra. M. Betty Nogales Bohórquez</b> se subsume individualmente en tipos "
+                "plenamente vigentes y constitucionales de competencia del Juez Disciplinario Unipersonal (<b>Art. 189 numeral 2 de la Ley N° 025</b>):",
                 st_b,
             ),
             Paragraph(
-                "<b>1. Subsunción Principal en la Falta Grave del Artículo 187 numeral 5 de la Ley N° 025 (Causal de Suspensión de 1 a 6 "
-                "meses sin goce de haberes conforme al Artículo 208 Parágrafo II):</b><br/>"
+                "<b>1. Hecho Funcional Principal (Foja 3608 anverso vs. Foja 3608 vuelta) — Falta Grave del Artículo 187 numeral 5 de la "
+                "Ley N° 025 (Causal de Suspensión de 1 a 6 meses sin goce de haberes conforme al Artículo 208 Parágrafo II):</b><br/>"
                 "El texto oficial vigente del <b>Artículo 187 numeral 5 de la Ley N° 025</b> establece literalmente: <i>«Artículo 187. "
                 "(FALTAS GRAVES). Son faltas graves y causales de suspensión cuando: (...) 5. Emita opinión anticipadamente sobre asuntos que "
-                "está llamado a decidir y sobre aquellos pendientes en otros tribunales»</i>. Concurren uno por uno todos sus elementos "
-                "constitutivos:<br/>"
+                "está llamado a decidir y sobre aquellos pendientes en otros tribunales»</i>. Concurren uno por uno todos sus elementos:<br/>"
                 "<b>• Sujeto activo calificado:</b> Jueza Pública en ejercicio titular de sus funciones jurisdiccionales (Art. 184.I Ley N° 025).<br/>"
                 "<b>• Existencia de un asunto concreto que está llamada a decidir:</b> El <i>Incidente de Nulidad de Notificaciones Clandestinas</i> "
                 "formalmente admitido a trámite y corrido en traslado por tres días por la propia Jueza en el punto <b>«Al II» de la foja 3608 "
@@ -439,24 +437,25 @@ def build_denuncia_betty_detallada(tmp: Path, sig_t: Path, sig_a: Path):
                 st_b,
             ),
             Paragraph(
-                "<b>2. Conexidad Funcional sobre el Mismo Acto de 10 de noviembre de 2026 con el Artículo 186 numerales 6, 7 y 8 en relación "
-                "al Artículo 3 numeral 3 y Artículo 124 de la Ley N° 025:</b><br/>"
-                "El <b>Artículo 3 numeral 3 de la Ley N° 025</b> define la Imparcialidad exigiendo que los asuntos se resuelvan <i>«sin "
-                "prejuicio, discriminación o trato diferenciado que los separe de su objetividad y sentido de justicia»</i>; y el <b>Artículo "
-                "186 de la Ley N° 025</b> tipifica en sus <b>numerales 6 y 7</b> el manejo inadecuado o irregular de los libros y registros "
-                "del juzgado, y en su <b>numeral 8</b> toda acción que represente <i>«negligencia, descuido o retardo en el ejercicio de sus "
-                "funciones o menoscabo de su imparcialidad»</i>. En el mismo Auto Simple N° 1126/26 convergen objetivamente dicho trato "
-                "diferenciado (prejuzgar la preclusión contra quien estuvo recluido en San Roque del 12/02 al 05/03/2026 frente a la ausencia "
-                "total de control sobre la revocatoria del Poder N° 365/2020 y la falta de actualización de matrícula 2023–2024 certificadas "
-                "por el SEPREC) y la irregularidad material del registro de devolución en la <b>foja 3611 con la hora en blanco</b>.",
+                "<b>2. Sub-hecho Registral Conexo (Foja 3611 con hora en blanco) — Faltas Leves del Artículo 186 numerales 6 y 7 en relación "
+                "al Artículo 3 numeral 3 y Artículo 124 de la Ley N° 025 (excluyendo expresamente todo numeral derogado o inconstitucional):</b><br/>"
+                "El <b>Artículo 186 numerales 6 y 7 de la Ley N° 025</b> sanciona el manejo inadecuado e irregular de los libros, registros y "
+                "constancias de despacho del juzgado. Al suscribir y devolver a Secretaría el mismo Auto Simple N° 1126/26 en la <b>foja 3611 "
+                "con la hora de entrega totalmente en blanco («a hrs........»)</b>, se impidió verificar la prelación horaria frente al "
+                "<b>Certificado Específico SEPREC N° 1199780/2026 (QR: 9W29XVMAN6)</b> ingresado a horas 11:43:11, evidenciando además el "
+                "contexto de trato asimétrico vedado por el <b>Artículo 3 numeral 3 de la Ley N° 025</b> (aplicar preclusión corrida durante "
+                "la reclusión certificada en el <b>Auto de Vista Firme N° 131/2026, fs. 329</b> —Prueba Trasladada— frente a la revocatoria del "
+                "Poder N° 365/2020 de Pág. 40 y falta de actualización de matrícula 2023–2024 de Pág. 49 del SEPREC). Asimismo, conforme al "
+                "<b>Principio de Informalismo (Art. 7.VII del Acuerdo N° 020/2018 y Art. 4 inc. l de la Ley N° 2341)</b> y Verdad Material "
+                "(<b>Art. 180.I CPE</b>), resultan plenamente admisibles las reproducciones fotográficas con indicación exacta del archivo "
+                "original (<b>Art. 196.II Ley N° 025</b>) y los documentos estatales verificables en tres segundos mediante <b>Código QR "
+                "(Art. 78.I Ley N° 164 y D.S. N° 3525)</b>.",
                 st_b,
             ),
             Paragraph(
-                "<b>3. Deber Legal de Remisión de Oficio al Ministerio Público (Artículo 188 Parágrafo II de la Ley N° 025):</b><br/>"
-                "El <b>Artículo 188 Parágrafo II de la Ley N° 025</b> prescribe de modo imperativo: <i>«II. Si los hechos configuran una "
-                "conducta delictiva, se remitirán los antecedentes al Ministerio Público o a la instancia correspondiente»</i>. Estando "
-                "preservada la pureza estrictamente disciplinaria de la presente demanda administrativa, solicito que en el estado "
-                "correspondiente Su Autoridad evalúe y cumpla de oficio dicha remisión legal.",
+                "<b>3. Previsión Legal Ulterior de Oficio (Artículo 188 Parágrafo II y Artículo 205 Parágrafo IV de la Ley N° 025):</b><br/>"
+                "Preservando la pureza estrictamente administrativa-disciplinaria de la presente demanda sin calificación penal alguna, "
+                "se deja señalada para su evaluación ulterior de oficio la previsión del <b>Artículo 188 Parágrafo II de la Ley N° 025</b>.",
                 st_b,
             ),
         ]
@@ -473,27 +472,29 @@ def build_denuncia_betty_detallada(tmp: Path, sig_t: Path, sig_a: Path):
             ),
         ]
 
-        s += titulo("V. PETITORIO")
+        s += titulo("V. PETITORIO DISCIPLINARIO PURO")
         s += [
             Paragraph(
-                "Por lo expuesto y documentalmente acreditado, al amparo de los Artículos 24 y 115 de la Constitución Política del Estado y "
-                "Artículos 184 Parágrafo I, 186 numerales 6, 7 y 8, 187 numeral 5, 188 Parágrafo II, 195 y 208 Parágrafo II de la Ley N° 025 "
-                "del Órgano Judicial, pido respetuosamente a Su Autoridad:",
+                "Por lo expuesto y documentalmente acreditado, al amparo de los Artículos 24, 115 y 180.I de la Constitución Política del Estado, "
+                "Artículos 184 Parágrafo I, 186 numerales 6 y 7, 187 numeral 5, 188 Parágrafo II, 189 numeral 2, 195, 196 Parágrafo II, 197 "
+                "Parágrafos I y II y 208 Parágrafo II de la Ley N° 025, y Artículos 7.VII–VIII, 43 y 44 del Acuerdo N° 020/2018, pido a Su Autoridad:",
                 st_b,
             ),
             Paragraph(
-                "<b>PRIMERO.- ADMITIR</b> la presente denuncia disciplinaria autónoma e individual contra la <b>Dra. M. Betty Nogales "
-                "Bohórquez</b>, Jueza Titular del Juzgado Público Civil y Comercial N° 7 de la Capital (Sucre), disponiendo la apertura "
-                "del proceso disciplinario por la comisión de la <b>Falta Grave prevista en el Artículo 187 numeral 5 de la Ley N° 025</b> "
-                "(en conexidad funcional con el Artículo 186 numerales 6, 7 y 8 y Artículo 3 numeral 3 de la misma Ley) respecto al "
-                "prejuzgamiento y opinión anticipada emitidos en el Auto Simple N° 1126/26 de 10 de noviembre de 2026.",
+                "<b>PRIMERO.- ADMITIR</b> mediante Auto de Apertura de Proceso Disciplinario la presente denuncia autónoma e individual contra la "
+                "<b>Dra. M. Betty Nogales Bohórquez</b>, Jueza Titular del Juzgado Público Civil y Comercial N° 7 de la Capital (Sucre), por la "
+                "comisión de la <b>Falta Grave prevista en el Artículo 187 numeral 5 de la Ley N° 025</b> (opinión anticipada en el Auto Simple "
+                "N° 1126/26 de 10/11/2026, fs. 3608 anverso vs. fs. 3608 vuelta) y de las <b>Faltas Leves previstas en el Artículo 186 numerales "
+                "6 y 7 de la Ley N° 025</b> (constancia de devolución con hora en blanco en fs. 3611), disponiendo como <b>medida precautoria "
+                "disciplinaria (Art. 197.I y II Ley N° 025)</b> el resguardo y verificación del Libro de Tomas de Razón (Folios 1226 a 1232) y "
+                "la vinculación inmediata de la matrícula <b>RPA N° 5571820JCSG</b> en el sistema SIREJ React.",
                 st_b,
             ),
             Paragraph(
-                "<b>SEGUNDO.-</b> Previo el trámite procesal de ley, dictar Resolución Definitiva declarando <b>PROBADA LA DENUNCIA</b> e "
+                "<b>SEGUNDO.-</b> Previo el trámite procesal sumario de ley, dictar Resolución Definitiva declarando <b>PROBADA LA DENUNCIA</b> e "
                 "imponiendo a la autoridad denunciada la sanción de <b>suspensión del ejercicio de sus funciones sin goce de haberes</b> "
-                "establecida en el <b>Artículo 208 Parágrafo II de la Ley N° 025</b>, disponiendo asimismo en aplicación del <b>Artículo 188 "
-                "Parágrafo II de la Ley N° 025</b> la remisión de antecedentes al Ministerio Público.",
+                "establecida en el <b>Artículo 208 Parágrafo II de la Ley N° 025</b>, evaluando en su oportunidad de oficio la previsión del "
+                "<b>Artículo 188 Parágrafo II de la Ley N° 025</b>.",
                 st_b,
             ),
         ]

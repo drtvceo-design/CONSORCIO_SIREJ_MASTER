@@ -1,0 +1,943 @@
+2026-11-26 23:39:15,888 [WARNING] Inicia sesion manualmente en la ventana de Chrome (tienes 45s)...
+2026-11-26 23:40:00,981 [INFO] 
+=== [1/15] SUBIENDO MAGIS_NUEVA_JUEZA7__Denuncia_Autonoma_Betty_Nogales_Art187_5_Ley025 (6.57 MB) ===
+2026-11-26 23:40:30,993 [ERROR]     [ERROR EN MAGIS_NUEVA_JUEZA7__Denuncia_Autonoma_Betty_Nogales_Art187_5_Ley025] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-5")
+
+2026-11-26 23:40:33,495 [INFO] 
+=== [2/15] SUBIENDO 10147359__02E_SalaCivil2_Yoselin_Cloe_Alana_Firmado (7.08 MB) ===
+2026-11-26 23:41:03,498 [ERROR]     [ERROR EN 10147359__02E_SalaCivil2_Yoselin_Cloe_Alana_Firmado] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+
+2026-11-26 23:41:06,001 [INFO] 
+=== [3/15] SUBIENDO 10147359__02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas (5.88 MB) ===
+2026-11-26 23:41:36,005 [WARNING]     [FALLBACK A ARCHIVO en 10147359] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+); subiendo via ARCHIVO...
+2026-11-26 23:42:06,330 [ERROR]     [ERROR EN 10147359__02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:42:08,836 [INFO] 
+=== [4/15] SUBIENDO 10147359__02G_Juzgado7_Lucia_Vargas_AdultaMayor_Pruebas (1.46 MB) ===
+2026-11-26 23:42:38,839 [WARNING]     [FALLBACK A ARCHIVO en 10147359] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+); subiendo via ARCHIVO...
+2026-11-26 23:43:09,151 [ERROR]     [ERROR EN 10147359__02G_Juzgado7_Lucia_Vargas_AdultaMayor_Pruebas] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:43:11,654 [INFO] 
+=== [5/15] SUBIENDO 10147359__02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas (5.26 MB) ===
+2026-11-26 23:43:41,656 [WARNING]     [FALLBACK A ARCHIVO en 10147359] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+); subiendo via ARCHIVO...
+2026-11-26 23:44:11,971 [ERROR]     [ERROR EN 10147359__02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:44:14,477 [INFO] 
+=== [6/15] SUBIENDO 10122780__03C_Juzgado14_Hoffmann_Martirio_Espejo_Pruebas (2.49 MB) ===
+2026-11-26 23:44:44,800 [ERROR]     [ERROR EN 10122780__03C_Juzgado14_Hoffmann_Martirio_Espejo_Pruebas] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:44:47,306 [INFO] 
+=== [7/15] SUBIENDO 10137921__05B_Juzgado11_BISA_Espejo_SEPREC_Pruebas (1.57 MB) ===
+2026-11-26 23:45:17,621 [ERROR]     [ERROR EN 10137921__05B_Juzgado11_BISA_Espejo_SEPREC_Pruebas] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:45:20,124 [INFO] 
+=== [8/15] SUBIENDO 10208118__Apersonamiento_Desalojo_Pokonas_J11 (0.51 MB) ===
+2026-11-26 23:45:50,129 [WARNING]     [FALLBACK A ARCHIVO en 10208118] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+); subiendo via ARCHIVO...
+2026-11-26 23:46:20,443 [ERROR]     [ERROR EN 10208118__Apersonamiento_Desalojo_Pokonas_J11] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:46:22,949 [INFO] 
+=== [9/15] SUBIENDO 10121458__APERSONAMIENTO_ARCHIVO_26NOV (0.41 MB) ===
+2026-11-26 23:46:53,262 [ERROR]     [ERROR EN 10121458__APERSONAMIENTO_ARCHIVO_26NOV] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:46:55,768 [INFO] 
+=== [10/15] SUBIENDO 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas (3.22 MB) ===
+2026-11-26 23:47:25,772 [WARNING]     [FALLBACK A ARCHIVO en 10169733] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+); subiendo via ARCHIVO...
+2026-11-26 23:47:56,082 [ERROR]     [ERROR EN 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:47:58,588 [INFO] 
+=== [11/15] SUBIENDO 10209417__07B_Juzgado3Lab_Carla_Martirio_Espejo_Pruebas (3.17 MB) ===
+2026-11-26 23:48:28,902 [ERROR]     [ERROR EN 10209417__07B_Juzgado3Lab_Carla_Martirio_Espejo_Pruebas] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:48:31,407 [INFO] 
+=== [12/15] SUBIENDO 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7 (1.85 MB) ===
+2026-11-26 23:49:01,409 [WARNING]     [FALLBACK A ARCHIVO en 10215137] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+); subiendo via ARCHIVO...
+2026-11-26 23:49:31,717 [ERROR]     [ERROR EN 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:49:34,222 [INFO] 
+=== [13/15] SUBIENDO 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h (3.00 MB) ===
+2026-11-26 23:50:04,225 [WARNING]     [FALLBACK A ARCHIVO en 10216301] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+); subiendo via ARCHIVO...
+2026-11-26 23:50:34,539 [ERROR]     [ERROR EN 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:50:37,046 [INFO] 
+=== [14/15] SUBIENDO 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h (3.00 MB) ===
+2026-11-26 23:51:07,049 [WARNING]     [FALLBACK A ARCHIVO en 10216299] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0")
+); subiendo via ARCHIVO...
+2026-11-26 23:51:37,363 [ERROR]     [ERROR EN 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-0").first
+
+2026-11-26 23:51:39,868 [INFO] 
+=== [15/15] SUBIENDO MAGIS_CONTROL_FISC__Remisiones_Oficio_Art17_IV_Ley025 (0.34 MB) ===
+2026-11-26 23:52:09,871 [ERROR]     [ERROR EN MAGIS_CONTROL_FISC__Remisiones_Oficio_Art17_IV_Ley025] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tab-5")
+
+2026-11-26 23:55:12,794 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:14,597 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 2 pag(s) | Comprobantes: 4
+2026-11-26 23:55:16,139 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-26 23:55:17,640 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:19,178 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:20,457 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:21,999 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:23,315 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:24,788 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:26,221 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-26 23:55:27,711 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:29,050 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:30,498 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:31,907 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:33,243 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:34,490 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:35,737 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:37,041 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10199786 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:38,269 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:39,567 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_1_TRABAJO__NUREJ_10170497 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:40,979 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:42,237 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:43,507 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170325 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:44,905 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170320 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:55:46,302 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:59:43,315 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-26 23:59:45,047 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 4
+2026-11-26 23:59:46,550 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-26 23:59:47,913 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:59:49,406 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 2 pag(s) | Comprobantes: 1
+2026-11-26 23:59:50,781 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-26 23:59:52,334 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-26 23:59:53,696 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-26 23:59:54,993 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-26 23:59:56,315 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-26 23:59:57,615 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-26 23:59:58,949 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:00,295 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:02,194 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:04,327 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:06,819 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:08,388 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:09,872 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10199786 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:13,020 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:14,645 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_1_TRABAJO__NUREJ_10170497 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:16,233 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:17,732 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:19,140 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170325 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:20,582 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170320 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:22,120 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:00:24,354 [INFO] [CANON COLA LISTA] 29 comprobantes (1x) + 25 memoriales (4x impares) -> ~129 hojas en Canon_G2000_series
+2026-11-27 00:02:43,636 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:02:45,399 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 4
+2026-11-27 00:02:47,196 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 00:02:48,875 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:02:50,517 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:02:52,146 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:02:53,627 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:02:55,020 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:02:56,419 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:02:57,857 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:02:59,207 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:00,523 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:01,902 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:03,227 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:04,642 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:05,961 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:07,269 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:08,725 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10199786 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:10,068 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:11,463 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_1_TRABAJO__NUREJ_10170497 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:12,889 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:14,190 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:15,684 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170325 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:17,038 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170320 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 00:03:18,447 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:47:17,947 [INFO] [SUBIDO EN VIVO] 10110331__10A_SalaSocial1_Marcela_5Llaves_AV157_Pruebas -> CARGO_SIREJ_10110331_10A_SalaSocial1_Marcela_5Llaves_QR_20261127_064717_A4.pdf
+2026-11-27 06:47:55,505 [WARNING] [FALLBACK ARCHIVO 10110331__10B_Juzgado4Lab_Marcela_Resguardo_Doble_Alzada] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="310" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+
+2026-11-27 06:48:09,390 [INFO]     • ARCHIVO Paso 1 Unidad: 18010007 -> 'JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.' (busqueda='JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.')
+2026-11-27 06:49:15,101 [INFO] [SUBIDO EN VIVO] 10110331__10B_Juzgado4Lab_Marcela_Resguardo_Doble_Alzada -> CARGO_SIREJ_10110331_10B_Juzgado4Lab_Marcela_DobleAlzada_QR_20261127_064914_A4.pdf
+2026-11-27 06:49:44,158 [INFO] [SUBIDO EN VIVO] 10140091__11A_SalaSocial1_CNS_091_CosaJuzgada_AV131 -> CARGO_SIREJ_10140091_11A_SalaSocial1_CNS_091_AV131_QR_20261127_064943_A4.pdf
+2026-11-27 06:50:21,709 [WARNING] [FALLBACK ARCHIVO 10140091__11B_Juzgado3Lab_CNS_091_Ejecucion_AV131] Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="310" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+
+2026-11-27 06:50:35,535 [INFO]     • ARCHIVO Paso 1 Unidad: 18010003 -> 'JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.' (busqueda='JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.')
+2026-11-27 06:51:40,919 [INFO] [SUBIDO EN VIVO] 10140091__11B_Juzgado3Lab_CNS_091_Ejecucion_AV131 -> CARGO_SIREJ_10140091_11B_Juzgado3Lab_CNS_091_AV131_QR_20261127_065140_A4.pdf
+2026-11-27 06:51:54,597 [INFO]     • ARCHIVO Paso 1 Unidad: 18010003 -> 'JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.' (busqueda='JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.')
+2026-11-27 06:53:00,118 [INFO] [SUBIDO EN VIVO] 10209417__07B_Juzgado3Lab_Carla_Martirio_Espejo_Pruebas -> CARGO_SIREJ_10209417_07B_Juzgado3Lab_Carla_Espejo_Pruebas_20261127_065259_A4.pdf
+2026-11-27 06:53:03,397 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:05,806 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 4
+2026-11-27 06:53:07,623 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 06:53:09,434 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:11,308 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:12,902 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:14,474 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170320 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:15,875 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170325 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:17,336 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170497 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:19,077 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:20,705 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:22,151 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:23,693 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10199786 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:25,249 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:26,848 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:28,245 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:29,757 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:31,346 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:33,020 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:34,504 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:36,021 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:37,531 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:38,949 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:40,333 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:42,066 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:43,725 [INFO] [OK RATIFICACION #26] 26__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:45,422 [INFO] [OK RATIFICACION #27] 27__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:46,854 [INFO] [OK RATIFICACION #28] 28__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:48,231 [INFO] [OK RATIFICACION #29] 29__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:49,772 [INFO] [OK RATIFICACION #30] 30__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 06:53:52,187 [INFO] [COMPLEMENTO CANON ENVIADO] 18 comprobantes (1x) + 15 memoriales (57 hojas) = 75 hojas totales en Canon_G2000_series
+2026-11-27 09:00:26,829 [INFO] [CANON 4X ENVIADO] 01_P1_10122780_SALA_CIVIL -> 6 hojas (el id de la petición es Canon_G2000_series-3475 (1 archivos))
+2026-11-27 09:00:26,914 [INFO] [CANON 4X ENVIADO] 02_P1_10122780_JUZGADO_14_CIVIL -> 5 hojas (el id de la petición es Canon_G2000_series-3476 (1 archivos))
+2026-11-27 09:00:26,985 [INFO] [CANON 4X ENVIADO] 03_P1_10170328_JUZGADO_4_LABORAL -> 5 hojas (el id de la petición es Canon_G2000_series-3477 (1 archivos))
+2026-11-27 09:00:27,048 [INFO] [CANON 4X ENVIADO] 04_P1_10169733_SARAH_JUZGADO_3_COMPLETO -> 5 hojas (el id de la petición es Canon_G2000_series-3478 (1 archivos))
+2026-11-27 09:00:27,114 [INFO] [CANON 4X ENVIADO] 05_P1_18168005_SARAH_10169733_SALA_SOCIAL -> 5 hojas (el id de la petición es Canon_G2000_series-3479 (1 archivos))
+2026-11-27 09:00:27,708 [INFO] [CANON 4X ENVIADO] 06_P1_18168005_CARLA_10209417_SALA_SOCIAL -> 5 hojas (el id de la petición es Canon_G2000_series-3480 (1 archivos))
+2026-11-27 09:00:27,773 [INFO] [CANON 4X ENVIADO] 07_P1_CNS_10140091_SALA_SOCIAL -> 5 hojas (el id de la petición es Canon_G2000_series-3481 (1 archivos))
+2026-11-27 09:00:28,290 [INFO] [CANON 4X ENVIADO] 08_P1_CNS_10140091_JUZGADO_3_LABORAL -> 5 hojas (el id de la petición es Canon_G2000_series-3482 (1 archivos))
+2026-11-27 09:00:28,351 [INFO] [CANON 4X ENVIADO] 09_P1_CNS_10156331_JUZGADO_3_LABORAL -> 5 hojas (el id de la petición es Canon_G2000_series-3483 (1 archivos))
+2026-11-27 09:00:28,414 [INFO] [CANON 4X ENVIADO] 10_P2_MARCELA_10110331_SALA_SOCIAL -> 5 hojas (el id de la petición es Canon_G2000_series-3484 (1 archivos))
+2026-11-27 09:00:28,478 [INFO] [CANON 4X ENVIADO] 11_P2_MARCELA_10110331_JUZGADO_4_LABORAL -> 5 hojas (el id de la petición es Canon_G2000_series-3485 (1 archivos))
+2026-11-27 09:00:28,539 [INFO] [CANON 4X ENVIADO] 12_P2_CARLA_10209417_JUZGADO_3_LABORAL -> 5 hojas (el id de la petición es Canon_G2000_series-3486 (1 archivos))
+2026-11-27 09:00:28,601 [INFO] [CANON 4X ENVIADO] 13_P2_18168005_10170320_SALA_SOCIAL -> 5 hojas (el id de la petición es Canon_G2000_series-3487 (1 archivos))
+2026-11-27 09:00:28,683 [INFO] [CANON 4X ENVIADO] 14_P2_18168005_10170325_SALA_SOCIAL -> 5 hojas (el id de la petición es Canon_G2000_series-3488 (1 archivos))
+2026-11-27 09:00:28,755 [INFO] [CANON 4X ENVIADO] 15_P2_18168005_10170497_SALA_SOCIAL -> 5 hojas (el id de la petición es Canon_G2000_series-3489 (1 archivos))
+2026-11-27 09:00:28,844 [INFO] [CANON 4X ENVIADO] 16_P2_BISA_10137920_SALA_CIVIL_2 -> 5 hojas (el id de la petición es Canon_G2000_series-3490 (1 archivos))
+2026-11-27 09:00:28,907 [INFO] [CANON 4X ENVIADO] 17_P2_10170321_YOVANA_JUZGADO_3_LABORAL -> 5 hojas (el id de la petición es Canon_G2000_series-3491 (1 archivos))
+2026-11-27 09:00:28,969 [INFO] [CANON 4X ENVIADO] 18_P2_10199786_JUZGADO_11_CIVIL -> 5 hojas (el id de la petición es Canon_G2000_series-3492 (1 archivos))
+2026-11-27 09:00:29,026 [INFO] [CANON 4X ENVIADO] 19_P2_10171640_POKONAS_JUZGADO_8_CIVIL -> 5 hojas (el id de la petición es Canon_G2000_series-3493 (1 archivos))
+2026-11-27 09:00:29,083 [INFO] [CANON 4X ENVIADO] 20_P2_1070782_CREDIOFF_JUZGADO_8_CIVIL -> 5 hojas (el id de la petición es Canon_G2000_series-3494 (1 archivos))
+2026-11-27 09:00:29,145 [INFO] [CANON 4X ENVIADO] 21_P2_10191502-1_VALENTINA_JUZGADO_7_CIVIL -> 5 hojas (el id de la petición es Canon_G2000_series-3495 (1 archivos))
+2026-11-27 09:00:29,209 [INFO] [CANON 4X ENVIADO] 22_P2_10191502-2_VALENTINA_JUZGADO_7_CIVIL -> 5 hojas (el id de la petición es Canon_G2000_series-3496 (1 archivos))
+2026-11-27 09:43:24,285 [INFO] [10122780 SIN CDP EN 12s -> USANDO CONSTANCIAS ROTULADAS] BrowserType.connect_over_cdp: Timeout 12000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 09:43:24,385 [INFO] [SOLO SIREJ 4X] 01A_SIREJ_10122780_HOFFMANN_TOMO_1 -> 4 hojas (el id de la petición es Canon_G2000_series-3497 (1 archivos))
+2026-11-27 09:43:24,778 [INFO] [SOLO SIREJ 4X] 01B_SIREJ_10122780_HOFFMANN_TOMO_2 -> 4 hojas (el id de la petición es Canon_G2000_series-3498 (1 archivos))
+2026-11-27 09:43:24,814 [INFO] [SOLO SIREJ 4X] 02A_SIREJ_CNS_10140091_SALA_SOCIAL_1 -> 4 hojas (el id de la petición es Canon_G2000_series-3499 (1 archivos))
+2026-11-27 09:43:24,852 [INFO] [SOLO SIREJ 4X] 02B_SIREJ_CNS_10140091_JUZGADO_3_LAB -> 4 hojas (el id de la petición es Canon_G2000_series-3500 (1 archivos))
+2026-11-27 09:43:25,050 [INFO] [SOLO SIREJ 4X] 02C_SIREJ_CNS_10156331_JUZGADO_3_LAB -> 4 hojas (el id de la petición es Canon_G2000_series-3501 (1 archivos))
+2026-11-27 09:43:25,090 [INFO] [SOLO SIREJ 4X] 03A_SIREJ_MARCELA_10110331_SALA_SOCIAL_1 -> 4 hojas (el id de la petición es Canon_G2000_series-3502 (1 archivos))
+2026-11-27 09:43:25,126 [INFO] [SOLO SIREJ 4X] 03B_SIREJ_MARCELA_10110331_JUZGADO_4_LAB -> 4 hojas (el id de la petición es Canon_G2000_series-3503 (1 archivos))
+2026-11-27 09:43:25,188 [INFO] [SOLO SIREJ 4X] 04A_SIREJ_CARLA_10209417_SALA_SOCIAL_18168005 -> 4 hojas (el id de la petición es Canon_G2000_series-3504 (1 archivos))
+2026-11-27 09:43:25,231 [INFO] [SOLO SIREJ 4X] 04B_SIREJ_CARLA_10209417_JUZGADO_3_LAB -> 4 hojas (el id de la petición es Canon_G2000_series-3505 (1 archivos))
+2026-11-27 09:43:25,267 [INFO] [SOLO SIREJ 4X] 05A_SIREJ_18168005_SARAH_10169733 -> 4 hojas (el id de la petición es Canon_G2000_series-3506 (1 archivos))
+2026-11-27 09:43:25,317 [INFO] [SOLO SIREJ 4X] 05B_SIREJ_18168005_ELIZABETH_10170320 -> 4 hojas (el id de la petición es Canon_G2000_series-3507 (1 archivos))
+2026-11-27 09:43:25,355 [INFO] [SOLO SIREJ 4X] 05C_SIREJ_18168005_BLANCA_10170325 -> 4 hojas (el id de la petición es Canon_G2000_series-3508 (1 archivos))
+2026-11-27 09:43:25,391 [INFO] [SOLO SIREJ 4X] 05D_SIREJ_18168005_ALEJANDRA_10170497 -> 4 hojas (el id de la petición es Canon_G2000_series-3509 (1 archivos))
+2026-11-27 09:43:25,426 [INFO] [SOLO SIREJ 4X] 06A_SIREJ_BISA_10137920_SALA_CIVIL_2 -> 4 hojas (el id de la petición es Canon_G2000_series-3510 (1 archivos))
+2026-11-27 09:43:25,459 [INFO] [SOLO SIREJ 4X] 06B_SIREJ_BISA_10137920_JUZGADO_14_CIVIL -> 4 hojas (el id de la petición es Canon_G2000_series-3511 (1 archivos))
+2026-11-27 09:43:25,494 [INFO] [SOLO SIREJ 4X] 07A_SIREJ_GANADERO_10147359_TOMO_1 -> 4 hojas (el id de la petición es Canon_G2000_series-3512 (1 archivos))
+2026-11-27 09:43:25,527 [INFO] [SOLO SIREJ 4X] 07B_SIREJ_GANADERO_10147359_TOMO_2 -> 4 hojas (el id de la petición es Canon_G2000_series-3513 (1 archivos))
+2026-11-27 09:43:25,567 [INFO] [SOLO SIREJ 4X] 07C_SIREJ_GANADERO_10147359_TOMO_3 -> 4 hojas (el id de la petición es Canon_G2000_series-3514 (1 archivos))
+2026-11-27 09:43:25,601 [INFO] [SOLO SIREJ 4X] 07D_SIREJ_GANADERO_10147359_LUCIA_VARGAS -> 4 hojas (el id de la petición es Canon_G2000_series-3515 (1 archivos))
+2026-11-27 09:43:25,633 [INFO] [SOLO SIREJ 4X] 08A_SIREJ_VALENTINA_10191502_BASE -> 4 hojas (el id de la petición es Canon_G2000_series-3516 (1 archivos))
+2026-11-27 09:43:25,668 [INFO] [SOLO SIREJ 4X] 08B_SIREJ_VALENTINA_10191502-1_CAUTELAR -> 4 hojas (el id de la petición es Canon_G2000_series-3517 (1 archivos))
+2026-11-27 09:43:25,701 [INFO] [SOLO SIREJ 4X] 08C_SIREJ_VALENTINA_10191502-2_PRINCIPAL -> 4 hojas (el id de la petición es Canon_G2000_series-3518 (1 archivos))
+2026-11-27 12:54:42,012 [INFO] [OMITIDO YA ENVIADO] 10209417__07B_Juzgado3Lab_Carla_Martirio_Espejo_Pruebas
+2026-11-27 12:54:42,013 [INFO] [OMITIDO YA ENVIADO] 10110331__10A_SalaSocial1_Marcela_5Llaves_AV157_Pruebas
+2026-11-27 12:54:42,013 [INFO] [OMITIDO YA ENVIADO] 10110331__10B_Juzgado4Lab_Marcela_Resguardo_Doble_Alzada
+2026-11-27 12:54:42,013 [INFO] [OMITIDO YA ENVIADO] 10140091__11A_SalaSocial1_CNS_091_CosaJuzgada_AV131
+2026-11-27 12:54:42,013 [INFO] [OMITIDO YA ENVIADO] 10140091__11B_Juzgado3Lab_CNS_091_Ejecucion_AV131
+2026-11-27 13:33:24,083 [INFO] [OMITIDO YA ENVIADO] 10209417__07B_Juzgado3Lab_Carla_Martirio_Espejo_Pruebas
+2026-11-27 13:33:24,084 [INFO] [OMITIDO YA ENVIADO] 10110331__10A_SalaSocial1_Marcela_5Llaves_AV157_Pruebas
+2026-11-27 13:33:24,084 [INFO] [OMITIDO YA ENVIADO] 10110331__10B_Juzgado4Lab_Marcela_Resguardo_Doble_Alzada
+2026-11-27 13:33:24,084 [INFO] [OMITIDO YA ENVIADO] 10140091__11A_SalaSocial1_CNS_091_CosaJuzgada_AV131
+2026-11-27 13:33:24,084 [INFO] [OMITIDO YA ENVIADO] 10140091__11B_Juzgado3Lab_CNS_091_Ejecucion_AV131
+2026-11-27 13:33:29,286 [INFO] 
+=== [1/16] SUBIENDO 10171640__12_Juzgado8_DobleCerrojo_Aclaracion_Reposicion_Fs780vta (2.33 MB) ===
+2026-11-27 13:33:43,114 [INFO]     • ARCHIVO Paso 1 Unidad: 18266008 -> 'JUZGADO PUBLICO CIVIL 8' (busqueda='JUZGADO PUBLICO CIVIL 8')
+2026-11-27 13:34:48,571 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10171640__12_Juzgado8_DobleCerrojo_Aclaracion_Reposicion_Fs780vta -> CARGO_SIREJ_10171640_12_Juzgado8_10171640_DobleCerrojo_Fs780vta_20261127_133447_A4.pdf
+2026-11-27 13:34:51,074 [INFO] 
+=== [2/16] SUBIENDO MAGIS_NUEVA_JUEZA7__Denuncia_Autonoma_Betty_Nogales_Art187_5_Ley025 (6.57 MB) ===
+2026-11-27 13:35:11,091 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: MAGIS_NUEVA_JUEZA7__Denuncia_Autonoma_Betty_Nogales_Art187_5_Ley025 -> CARGO_PLATAFORMA_NUEVA-J7_00_MagisNueva_Denuncia_Jueza7_BettyNogales_Art187_5_20261127_133510_A4.pdf
+2026-11-27 13:35:13,594 [INFO] 
+=== [3/16] SUBIENDO 10147359__02E_SalaCivil2_Yoselin_Cloe_Alana_Firmado (7.08 MB) ===
+2026-11-27 13:35:37,995 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10147359__02E_SalaCivil2_Yoselin_Cloe_Alana_Firmado -> CARGO_SIREJ_10147359_02E_SalaCivil2_Yoselin_Cloe_Alana_20261127_133537_A4.pdf
+2026-11-27 13:35:40,501 [INFO] 
+=== [4/16] SUBIENDO 10147359__02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas (5.88 MB) ===
+2026-11-27 13:36:40,926 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10147359__02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas -> CARGO_SIREJ_10147359_02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas_20261127_133640_A4.pdf
+2026-11-27 13:36:43,430 [INFO] 
+=== [5/16] SUBIENDO 10147359__02G_Juzgado7_Lucia_Vargas_AdultaMayor_Pruebas (1.46 MB) ===
+2026-11-27 13:37:42,785 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10147359__02G_Juzgado7_Lucia_Vargas_AdultaMayor_Pruebas -> CARGO_SIREJ_10147359_02G_Juzgado7_LuciaVargas_AdultaMayor_Pruebas_20261127_133742_A4.pdf
+2026-11-27 13:37:45,289 [INFO] 
+=== [6/16] SUBIENDO 10147359__02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas (5.26 MB) ===
+2026-11-27 13:38:46,356 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10147359__02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas -> CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas_20261127_133845_A4.pdf
+2026-11-27 13:38:48,861 [INFO] 
+=== [7/16] SUBIENDO 10122780__03C_Juzgado14_Hoffmann_Martirio_Espejo_Pruebas (2.49 MB) ===
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10171640__12_Juzgado8_DobleCerrojo_Aclaracion_Reposicion_Fs780vta
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] MAGIS_NUEVA_JUEZA7__Denuncia_Autonoma_Betty_Nogales_Art187_5_Ley025
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10147359__02E_SalaCivil2_Yoselin_Cloe_Alana_Firmado
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10147359__02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10147359__02G_Juzgado7_Lucia_Vargas_AdultaMayor_Pruebas
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10147359__02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10209417__07B_Juzgado3Lab_Carla_Martirio_Espejo_Pruebas
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10110331__10A_SalaSocial1_Marcela_5Llaves_AV157_Pruebas
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10110331__10B_Juzgado4Lab_Marcela_Resguardo_Doble_Alzada
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10140091__11A_SalaSocial1_CNS_091_CosaJuzgada_AV131
+2026-11-27 13:39:01,758 [INFO] [OMITIDO YA ENVIADO] 10140091__11B_Juzgado3Lab_CNS_091_Ejecucion_AV131
+2026-11-27 13:39:02,625 [INFO]     • ARCHIVO Paso 1 Unidad: 18266014 -> 'JUZGADO PUBLICO CIVIL 14' (busqueda='JUZGADO PUBLICO CIVIL 14')
+2026-11-27 13:39:06,237 [INFO] 
+=== [1/10] SUBIENDO 10122780__03C_Juzgado14_Hoffmann_Martirio_Espejo_Pruebas (2.49 MB) ===
+2026-11-27 13:39:16,257 [ERROR]     [ERROR EN 10122780__03C_Juzgado14_Hoffmann_Martirio_Espejo_Pruebas] No se pudo seleccionar Chuquisaca en ARCHIVO (10122780)
+2026-11-27 13:39:18,762 [INFO] 
+=== [2/10] SUBIENDO 10137921__05B_Juzgado11_BISA_Espejo_SEPREC_Pruebas (1.57 MB) ===
+2026-11-27 13:39:32,474 [INFO]     • ARCHIVO Paso 1 Unidad: 18266011 -> 'JUZGADO PUBLICO CIVIL 11' (busqueda='JUZGADO PUBLICO CIVIL 11')
+2026-11-27 13:40:07,641 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10122780__03C_Juzgado14_Hoffmann_Martirio_Espejo_Pruebas -> CARGO_SIREJ_10122780_03C_Juzgado14_Hoffmann_Espejo_Pruebas_20261127_134006_A4.pdf
+2026-11-27 13:40:10,147 [INFO] 
+=== [8/16] SUBIENDO 10137921__05B_Juzgado11_BISA_Espejo_SEPREC_Pruebas (1.57 MB) ===
+2026-11-27 13:40:23,841 [INFO]     • ARCHIVO Paso 1 Unidad: 18266011 -> 'JUZGADO PUBLICO CIVIL 11' (busqueda='JUZGADO PUBLICO CIVIL 11')
+2026-11-27 13:40:37,572 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10137921__05B_Juzgado11_BISA_Espejo_SEPREC_Pruebas -> CARGO_SIREJ_10137921_05B_Juzgado11_BISA_SEPREC_Acumulacion_Pruebas_20261127_134037_A4.pdf
+2026-11-27 13:40:40,077 [INFO] 
+=== [3/10] SUBIENDO 10208118__13_Desalojo_Pokonas_100Alodial_Skill06_J11 (1.60 MB) ===
+2026-11-27 13:41:27,077 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10137921__05B_Juzgado11_BISA_Espejo_SEPREC_Pruebas -> CARGO_SIREJ_10137921_05B_Juzgado11_BISA_SEPREC_Acumulacion_Pruebas_20261127_134126_A4.pdf
+2026-11-27 13:41:29,584 [INFO] 
+=== [9/16] SUBIENDO 10208118__13_Desalojo_Pokonas_100Alodial_Skill06_J11 (1.60 MB) ===
+2026-11-27 13:41:39,150 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10208118__13_Desalojo_Pokonas_100Alodial_Skill06_J11 -> CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134138_A4.pdf
+2026-11-27 13:41:41,652 [INFO] 
+=== [4/10] SUBIENDO 10121458__14_Familia3_Palacios_AlzadaSuspensiva_Auto169_Pruebas (2.03 MB) ===
+2026-11-27 13:42:02,545 [ERROR]     [ERROR EN 10121458__14_Familia3_Palacios_AlzadaSuspensiva_Auto169_Pruebas] No se encontro unidad en ARCHIVO para 10121458 (fb_kw=FAM.*3(?:\.|\b)); muestra=[{'val': '18266039', 'txt': 'JUZ. PUB. CIVIL Y COMERCIAL Y DE FAMILIA 1° - PADILLA'}, {'val': '18266024', 'txt': 'JUZ. PUB. MIX. CIV. FAM. NIÑEZ E INST. PENAL 1 SAN LUCAS'}, {'val': '18266036', 'txt': 'JUZ. PUB. MIX. CIV. FAM. TRABAJO Y SENT. PENAL 1 SAN LUCAS'}, {'val': '18266021', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 CULPINA'}, {'val': '18266030', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 SOPACHUY'}, {'val': '18266027', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 TOMINA'}, {'val': '18266029', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 VILLA SERRANO'}, {'val': '18266026', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 ZUDAÑEZ'}, {'val': '18266022', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INSTR. PENAL 1 VILLA ABECIA'}, {'val': '18266034', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INTRUC. PENAL 1 HUACARETA'}, {'val': '18266035', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INTRUC. PENAL 1 MACHARETI'}, {'val': '18266023', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ SENT. PENAL 1 Y TRABAJO INCAHUASI'}, {'val': '18266032', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ TRAB. E INST. PENAL 1 AZURDUY'}, {'val': '18266028', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ TRAB. E INST. PENAL 1 REDENCION PAMPA'}, {'val': '18266031', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ TRAB. E INST. PENAL 1 TARVITA'}, {'val': '18266025', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ TRABAJO E INST. PENAL 1 POROMA'}, {'val': '18266033', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ, TRABAJO Y SENT. PENAL 1 MUYUPAMPA'}, {'val': '18171006', 'txt': 'JUZ PUB MIXTO CIV, FAM, NIÑEZ E INSTRUCCION PENAL 1° TARABUCO'}]
+2026-11-27 13:42:05,050 [INFO] 
+=== [5/10] SUBIENDO 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas (3.22 MB) ===
+2026-11-27 13:42:26,160 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10208118__13_Desalojo_Pokonas_100Alodial_Skill06_J11 -> CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134225_A4.pdf
+2026-11-27 13:42:28,665 [INFO] 
+=== [10/16] SUBIENDO 10121458__14_Familia3_Palacios_AlzadaSuspensiva_Auto169_Pruebas (2.03 MB) ===
+2026-11-27 13:42:42,394 [WARNING]     [FALLBACK A ARCHIVO en 10169733] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <li tabindex="-1" role="option" data-value="318" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="312" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:42:44,577 [ERROR]     [ERROR EN 10121458__14_Familia3_Palacios_AlzadaSuspensiva_Auto169_Pruebas] No se encontro unidad en ARCHIVO para 10121458 (fb_kw=FAM.*3(?:\.|\b)); muestra=[{'val': '18266039', 'txt': 'JUZ. PUB. CIVIL Y COMERCIAL Y DE FAMILIA 1° - PADILLA'}, {'val': '18266024', 'txt': 'JUZ. PUB. MIX. CIV. FAM. NIÑEZ E INST. PENAL 1 SAN LUCAS'}, {'val': '18266036', 'txt': 'JUZ. PUB. MIX. CIV. FAM. TRABAJO Y SENT. PENAL 1 SAN LUCAS'}, {'val': '18266021', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 CULPINA'}, {'val': '18266030', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 SOPACHUY'}, {'val': '18266027', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 TOMINA'}, {'val': '18266029', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 VILLA SERRANO'}, {'val': '18266026', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INST. PENAL 1 ZUDAÑEZ'}, {'val': '18266022', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INSTR. PENAL 1 VILLA ABECIA'}, {'val': '18266034', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INTRUC. PENAL 1 HUACARETA'}, {'val': '18266035', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ E INTRUC. PENAL 1 MACHARETI'}, {'val': '18266023', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ SENT. PENAL 1 Y TRABAJO INCAHUASI'}, {'val': '18266032', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ TRAB. E INST. PENAL 1 AZURDUY'}, {'val': '18266028', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ TRAB. E INST. PENAL 1 REDENCION PAMPA'}, {'val': '18266031', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ TRAB. E INST. PENAL 1 TARVITA'}, {'val': '18266025', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ TRABAJO E INST. PENAL 1 POROMA'}, {'val': '18266033', 'txt': 'JUZ. PUB. MIX. CIVIL FAM. NIÑEZ, TRABAJO Y SENT. PENAL 1 MUYUPAMPA'}, {'val': '18171006', 'txt': 'JUZ PUB MIXTO CIV, FAM, NIÑEZ E INSTRUCCION PENAL 1° TARABUCO'}]
+2026-11-27 13:42:47,088 [INFO] 
+=== [11/16] SUBIENDO 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas (3.22 MB) ===
+2026-11-27 13:42:51,458 [ERROR]     [ERROR EN 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas] No se pudo seleccionar Chuquisaca en ARCHIVO (10169733)
+2026-11-27 13:42:53,962 [INFO] 
+=== [6/10] SUBIENDO 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7 (1.85 MB) ===
+2026-11-27 13:43:31,388 [WARNING]     [FALLBACK A ARCHIVO en 10215137] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="277" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:43:32,271 [WARNING]     [FALLBACK A ARCHIVO en 10169733] DOC_EXT fallo (Locator.is_disabled: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #bt1").first
+); subiendo via ARCHIVO...
+2026-11-27 13:43:46,135 [INFO]     • ARCHIVO Paso 1 Unidad: 18269002 -> 'JUZGADO DISCIPLINARIO 2.' (busqueda='JUZGADO DISCIPLINARIO 2.')
+2026-11-27 13:43:46,501 [INFO]     • ARCHIVO Paso 1 Unidad: 18010003 -> 'JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.' (busqueda='JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.')
+2026-11-27 13:43:49,015 [ERROR]     [ERROR EN 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas] #bt1 deshabilitado en ARCHIVO (10169733)
+2026-11-27 13:43:51,520 [INFO] 
+=== [12/16] SUBIENDO 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7 (1.85 MB) ===
+2026-11-27 13:44:28,769 [WARNING]     [FALLBACK A ARCHIVO en 10215137] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <li tabindex="-1" role="option" data-value="283" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="277" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:44:42,430 [INFO]     • ARCHIVO Paso 1 Unidad: 18269002 -> 'JUZGADO DISCIPLINARIO 2.' (busqueda='JUZGADO DISCIPLINARIO 2.')
+2026-11-27 13:44:51,509 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7 -> CARGO_SIREJ_10215137_08A_Magis_JD2_10215137_Arrime_J7_20261127_134451_A4.pdf
+2026-11-27 13:44:54,015 [INFO] 
+=== [7/10] SUBIENDO 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h (3.00 MB) ===
+2026-11-27 13:45:31,378 [WARNING]     [FALLBACK A ARCHIVO en 10216301] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <li tabindex="-1" role="option" data-value="283" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="277" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:45:45,169 [INFO]     • ARCHIVO Paso 1 Unidad: 18269001 -> 'JUZGADO DISCIPLINARIO 1.' (busqueda='JUZGADO DISCIPLINARIO 1.')
+2026-11-27 13:45:47,508 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7 -> CARGO_SIREJ_10215137_08A_Magis_JD2_10215137_Arrime_J7_20261127_134547_A4.pdf
+2026-11-27 13:45:50,013 [INFO] 
+=== [13/16] SUBIENDO 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h (3.00 MB) ===
+2026-11-27 13:46:27,765 [WARNING]     [FALLBACK A ARCHIVO en 10216301] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <li tabindex="-1" role="option" data-value="283" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="277" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:46:41,492 [INFO]     • ARCHIVO Paso 1 Unidad: 18269001 -> 'JUZGADO DISCIPLINARIO 1.' (busqueda='JUZGADO DISCIPLINARIO 1.')
+2026-11-27 13:46:51,352 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h -> CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134650_A4.pdf
+2026-11-27 13:46:53,858 [INFO] 
+=== [8/10] SUBIENDO 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h (3.00 MB) ===
+2026-11-27 13:47:31,356 [WARNING]     [FALLBACK A ARCHIVO en 10216299] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <li tabindex="-1" role="option" data-value="283" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="277" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:47:45,112 [INFO]     • ARCHIVO Paso 1 Unidad: 18269002 -> 'JUZGADO DISCIPLINARIO 2.' (busqueda='JUZGADO DISCIPLINARIO 2.')
+2026-11-27 13:47:47,192 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h -> CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134746_A4.pdf
+2026-11-27 13:47:49,695 [INFO] 
+=== [14/16] SUBIENDO 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h (3.00 MB) ===
+2026-11-27 13:48:27,080 [WARNING]     [FALLBACK A ARCHIVO en 10216299] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <li tabindex="-1" role="option" data-value="283" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="277" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:48:41,023 [INFO]     • ARCHIVO Paso 1 Unidad: 18269002 -> 'JUZGADO DISCIPLINARIO 2.' (busqueda='JUZGADO DISCIPLINARIO 2.')
+2026-11-27 13:48:51,419 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h -> CARGO_SIREJ_10216299_08C_Magis_JD2_10216299_Complementacion_72h_20261127_134850_A4.pdf
+2026-11-27 13:48:53,921 [INFO] 
+=== [9/10] SUBIENDO 10216352__08D_Magis_JD1_Complementacion_Preventiva_72h (3.00 MB) ===
+2026-11-27 13:49:31,174 [WARNING]     [FALLBACK A ARCHIVO en 10216352] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <li tabindex="-1" role="option" data-value="283" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="277" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:49:44,973 [INFO]     • ARCHIVO Paso 1 Unidad: 18269001 -> 'JUZGADO DISCIPLINARIO 1.' (busqueda='JUZGADO DISCIPLINARIO 1.')
+2026-11-27 13:49:46,634 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h -> CARGO_SIREJ_10216299_08C_Magis_JD2_10216299_Complementacion_72h_20261127_134946_A4.pdf
+2026-11-27 13:49:49,140 [INFO] 
+=== [15/16] SUBIENDO 10216352__08D_Magis_JD1_Complementacion_Preventiva_72h (3.00 MB) ===
+2026-11-27 13:50:26,472 [WARNING]     [FALLBACK A ARCHIVO en 10216352] DOC_EXT fallo (Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#full-width-tabpanel-2 #combotd").first
+    - locator resolved to <div tabindex="0" id="combotd" role="button" aria-expanded="true" aria-haspopup="listbox" aria-labelledby="demo-simple-select-label combotd" class="MuiSelect-root MuiSelect-select MuiSelect-selectMenu MuiInputBase-input MuiInput-input">…</div>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <li tabindex="-1" role="option" data-value="283" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div aria-hidden="true"></div> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <li tabindex="-1" role="option" data-value="277" aria-disabled="false" class="MuiButtonBase-root MuiListItem-root MuiMenuItem-root MuiMenuItem-gutters MuiListItem-gutters MuiListItem-button">…</li> from <div id="menu-" role="presentation" class="MuiPopover-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+); subiendo via ARCHIVO...
+2026-11-27 13:50:40,237 [INFO]     • ARCHIVO Paso 1 Unidad: 18269001 -> 'JUZGADO DISCIPLINARIO 1.' (busqueda='JUZGADO DISCIPLINARIO 1.')
+2026-11-27 13:50:50,573 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10216352__08D_Magis_JD1_Complementacion_Preventiva_72h -> CARGO_SIREJ_10216352_08D_Magis_JD1_10216352_Complementacion_72h_20261127_135050_A4.pdf
+2026-11-27 13:50:53,075 [INFO] 
+=== [10/10] SUBIENDO MAGIS_CONTROL_FISC__15_Remisiones_Oficio_Art17_IV_Inspeccion_Secretarias (2.28 MB) ===
+2026-11-27 13:51:11,107 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: MAGIS_CONTROL_FISC__15_Remisiones_Oficio_Art17_IV_Inspeccion_Secretarias -> CARGO_PLATAFORMA_REMISIONES-17-IV_15_MagisControlFisc_Remisiones_Art17_IV_Inspeccion_20261127_135110_A4.pdf
+2026-11-27 13:51:14,058 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:16,424 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 5
+2026-11-27 13:51:18,437 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:51:19,835 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:21,342 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:22,834 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:25,104 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170320 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:27,446 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170325 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:28,983 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170497 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:30,644 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:32,156 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_CONTROL_Y_FISCALIZACION_MAGISTRATURA__NUREJ_REMISIONES_ART17_IV | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:33,646 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:35,177 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10215137 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:36,742 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10216299 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:38,332 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_PLATAFORMA_JUZGADO_DISCIPLINARIO_TURNO__NUREJ_NUEVA_DISC_JUEZA7 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:39,846 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:41,391 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:51:43,046 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10199786 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:44,021 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10216352__08D_Magis_JD1_Complementacion_Preventiva_72h -> CARGO_SIREJ_10216352_08D_Magis_JD1_10216352_Complementacion_72h_20261127_135143_A4.pdf
+2026-11-27 13:51:44,598 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:46,333 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:46,524 [INFO] 
+=== [16/16] SUBIENDO MAGIS_CONTROL_FISC__15_Remisiones_Oficio_Art17_IV_Inspeccion_Secretarias (2.28 MB) ===
+2026-11-27 13:51:48,225 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:49,820 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:51,460 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:53,114 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:55,994 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:51:58,489 [INFO] [OK RATIFICACION #26] 26__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:01,175 [INFO] [OK RATIFICACION #27] 27__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 3
+2026-11-27 13:52:03,588 [INFO] [OK RATIFICACION #28] 28__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:04,831 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: MAGIS_CONTROL_FISC__15_Remisiones_Oficio_Art17_IV_Inspeccion_Secretarias -> CARGO_PLATAFORMA_REMISIONES-17-IV_15_MagisControlFisc_Remisiones_Art17_IV_Inspeccion_20261127_135204_A4.pdf
+2026-11-27 13:52:07,605 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:07,769 [INFO] [OK RATIFICACION #29] 29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:10,989 [INFO] [OK RATIFICACION #30] 30__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:12,041 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 5
+2026-11-27 13:52:13,640 [INFO] [OK RATIFICACION #31] 31__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:52:14,173 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:52:17,149 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:17,402 [INFO] [OK RATIFICACION #32] 32__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:20,914 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:20,959 [INFO] [OK RATIFICACION #33] 33__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:23,709 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:24,414 [INFO] [OK RATIFICACION #34] 34__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:27,147 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170320 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:28,553 [INFO] [OK RATIFICACION #35] 35__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:29,709 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170325 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:31,479 [INFO] [OK RATIFICACION #36] 36__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:31,944 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170497 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:34,451 [INFO] [OK RATIFICACION #37] 37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10216352 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:34,504 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:37,025 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_CONTROL_Y_FISCALIZACION_MAGISTRATURA__NUREJ_REMISIONES_ART17_IV | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:37,328 [INFO] [OK RATIFICACION #38] 38__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:39,699 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:39,708 [INFO] [OK RATIFICACION #39] 39__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:42,378 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10215137 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:44,957 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10216299 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:47,570 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_PLATAFORMA_JUZGADO_DISCIPLINARIO_TURNO__NUREJ_NUEVA_DISC_JUEZA7 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:49,154 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:50,984 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:52:52,552 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10199786 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:54,062 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:55,380 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:56,708 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:58,278 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:52:59,620 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:00,962 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:02,247 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:03,679 [INFO] [OK RATIFICACION #26] 26__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:05,310 [INFO] [OK RATIFICACION #27] 27__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 3
+2026-11-27 13:53:06,771 [INFO] [OK RATIFICACION #28] 28__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:08,323 [INFO] [OK RATIFICACION #29] 29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:10,188 [INFO] [OK RATIFICACION #30] 30__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:12,226 [INFO] [OK RATIFICACION #31] 31__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:53:13,956 [INFO] [OK RATIFICACION #32] 32__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:15,768 [INFO] [OK RATIFICACION #33] 33__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:17,777 [INFO] [OK RATIFICACION #34] 34__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:20,102 [INFO] [OK RATIFICACION #35] 35__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:22,013 [INFO] [OK RATIFICACION #36] 36__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:23,658 [INFO] [OK RATIFICACION #37] 37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10216352 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:25,637 [INFO] [OK RATIFICACION #38] 38__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:53:27,827 [INFO] [OK RATIFICACION #39] 39__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:54:38,401 [INFO] [OMITIDO YA ENVIADO] 10171640__12_Juzgado8_DobleCerrojo_Aclaracion_Reposicion_Fs780vta
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] MAGIS_NUEVA_JUEZA7__Denuncia_Autonoma_Betty_Nogales_Art187_5_Ley025
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10147359__02E_SalaCivil2_Yoselin_Cloe_Alana_Firmado
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10147359__02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10147359__02G_Juzgado7_Lucia_Vargas_AdultaMayor_Pruebas
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10147359__02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10122780__03C_Juzgado14_Hoffmann_Martirio_Espejo_Pruebas
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10137921__05B_Juzgado11_BISA_Espejo_SEPREC_Pruebas
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10208118__13_Desalojo_Pokonas_100Alodial_Skill06_J11
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10209417__07B_Juzgado3Lab_Carla_Martirio_Espejo_Pruebas
+2026-11-27 13:54:38,402 [INFO] [OMITIDO YA ENVIADO] 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7
+2026-11-27 13:54:38,404 [INFO] [OMITIDO YA ENVIADO] 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h
+2026-11-27 13:54:38,404 [INFO] [OMITIDO YA ENVIADO] 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h
+2026-11-27 13:54:38,404 [INFO] [OMITIDO YA ENVIADO] 10216352__08D_Magis_JD1_Complementacion_Preventiva_72h
+2026-11-27 13:54:38,404 [INFO] [OMITIDO YA ENVIADO] MAGIS_CONTROL_FISC__15_Remisiones_Oficio_Art17_IV_Inspeccion_Secretarias
+2026-11-27 13:54:38,404 [INFO] [OMITIDO YA ENVIADO] 10110331__10A_SalaSocial1_Marcela_5Llaves_AV157_Pruebas
+2026-11-27 13:54:38,404 [INFO] [OMITIDO YA ENVIADO] 10110331__10B_Juzgado4Lab_Marcela_Resguardo_Doble_Alzada
+2026-11-27 13:54:38,404 [INFO] [OMITIDO YA ENVIADO] 10140091__11A_SalaSocial1_CNS_091_CosaJuzgada_AV131
+2026-11-27 13:54:38,404 [INFO] [OMITIDO YA ENVIADO] 10140091__11B_Juzgado3Lab_CNS_091_Ejecucion_AV131
+2026-11-27 13:54:42,359 [INFO] 
+=== [1/2] SUBIENDO 10121458__14_Familia3_Palacios_AlzadaSuspensiva_Auto169_Pruebas (2.03 MB) ===
+2026-11-27 13:55:00,291 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10121458__14_Familia3_Palacios_AlzadaSuspensiva_Auto169_Pruebas -> CARGO_PLATAFORMA_10121458_14_Familia3_10121458_Palacios_Auto169_Pruebas_20261127_135459_A4.pdf
+2026-11-27 13:55:02,798 [INFO] 
+=== [2/2] SUBIENDO 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas (3.22 MB) ===
+2026-11-27 13:55:16,567 [INFO]     • ARCHIVO Paso 1 Unidad: 18010003 -> 'JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.' (busqueda='JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.')
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10171640__12_Juzgado8_DobleCerrojo_Aclaracion_Reposicion_Fs780vta
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] MAGIS_NUEVA_JUEZA7__Denuncia_Autonoma_Betty_Nogales_Art187_5_Ley025
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10147359__02E_SalaCivil2_Yoselin_Cloe_Alana_Firmado
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10147359__02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10147359__02G_Juzgado7_Lucia_Vargas_AdultaMayor_Pruebas
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10147359__02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10122780__03C_Juzgado14_Hoffmann_Martirio_Espejo_Pruebas
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10137921__05B_Juzgado11_BISA_Espejo_SEPREC_Pruebas
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10208118__13_Desalojo_Pokonas_100Alodial_Skill06_J11
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10121458__14_Familia3_Palacios_AlzadaSuspensiva_Auto169_Pruebas
+2026-11-27 13:55:37,351 [INFO] [OMITIDO YA ENVIADO] 10209417__07B_Juzgado3Lab_Carla_Martirio_Espejo_Pruebas
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] 10216352__08D_Magis_JD1_Complementacion_Preventiva_72h
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] MAGIS_CONTROL_FISC__15_Remisiones_Oficio_Art17_IV_Inspeccion_Secretarias
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] 10110331__10A_SalaSocial1_Marcela_5Llaves_AV157_Pruebas
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] 10110331__10B_Juzgado4Lab_Marcela_Resguardo_Doble_Alzada
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] 10140091__11A_SalaSocial1_CNS_091_CosaJuzgada_AV131
+2026-11-27 13:55:37,352 [INFO] [OMITIDO YA ENVIADO] 10140091__11B_Juzgado3Lab_CNS_091_Ejecucion_AV131
+2026-11-27 13:55:51,756 [INFO] 
+=== [1/1] SUBIENDO 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas (3.22 MB) ===
+2026-11-27 13:56:05,887 [INFO]     • ARCHIVO Paso 1 Unidad: 18010003 -> 'JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.' (busqueda='JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.')
+2026-11-27 13:56:22,508 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas -> CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135621_A4.pdf
+2026-11-27 13:56:25,064 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:27,647 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 5
+2026-11-27 13:56:29,218 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:56:31,012 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:32,383 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:33,882 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:35,560 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170320 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:37,478 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170325 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:39,281 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170497 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:41,374 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:43,021 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_CONTROL_Y_FISCALIZACION_MAGISTRATURA__NUREJ_REMISIONES_ART17_IV | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:44,295 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:45,840 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10215137 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:47,423 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10216299 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:49,059 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_PLATAFORMA_JUZGADO_DISCIPLINARIO_TURNO__NUREJ_NUEVA_DISC_JUEZA7 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:50,565 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:52,382 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:56:54,358 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10199786 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:56,338 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:58,287 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:56:59,829 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:01,410 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:03,109 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:04,772 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:07,234 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:09,005 [INFO] [OK RATIFICACION #26] 26__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:10,582 [INFO]     ✓ REGISTRADO EN CEREBRO_SIREJ: 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas -> CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135709_A4.pdf
+2026-11-27 13:57:14,151 [INFO] [OK RATIFICACION #27] 27__ENVIAR_A_JUZGADO_3_FAMILIA__NUREJ_10121458 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:14,887 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:17,365 [INFO] [OK RATIFICACION #28] 28__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 3
+2026-11-27 13:57:19,831 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 5
+2026-11-27 13:57:19,860 [INFO] [OK RATIFICACION #29] 29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:21,892 [INFO] [OK RATIFICACION #30] 30__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:22,299 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:57:24,229 [INFO] [OK RATIFICACION #31] 31__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:24,801 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:26,755 [INFO] [OK RATIFICACION #32] 32__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:57:26,876 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:29,094 [INFO] [OK RATIFICACION #33] 33__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:29,107 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:31,321 [INFO] [OK RATIFICACION #34] 34__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:31,373 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170320 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:33,605 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170325 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:33,805 [INFO] [OK RATIFICACION #35] 35__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:35,737 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170497 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:35,912 [INFO] [OK RATIFICACION #36] 36__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:38,340 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:38,765 [INFO] [OK RATIFICACION #37] 37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:40,575 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_CONTROL_Y_FISCALIZACION_MAGISTRATURA__NUREJ_REMISIONES_ART17_IV | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:40,764 [INFO] [OK RATIFICACION #38] 38__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:43,336 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:43,498 [INFO] [OK RATIFICACION #39] 39__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10216352 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:45,661 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10215137 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:45,783 [INFO] [OK RATIFICACION #40] 40__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:47,924 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10216299 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:48,668 [INFO] [OK RATIFICACION #41] 41__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:49,850 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_PLATAFORMA_JUZGADO_DISCIPLINARIO_TURNO__NUREJ_NUEVA_DISC_JUEZA7 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:51,656 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:53,236 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:57:55,084 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10199786 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:57,208 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:57:58,819 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:00,467 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:02,244 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:03,997 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:05,572 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:07,444 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:09,066 [INFO] [OK RATIFICACION #26] 26__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:10,714 [INFO] [OK RATIFICACION #27] 27__ENVIAR_A_JUZGADO_3_FAMILIA__NUREJ_10121458 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:12,452 [INFO] [OK RATIFICACION #28] 28__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 3
+2026-11-27 13:58:14,149 [INFO] [OK RATIFICACION #29] 29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:15,846 [INFO] [OK RATIFICACION #30] 30__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:17,861 [INFO] [OK RATIFICACION #31] 31__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:19,481 [INFO] [OK RATIFICACION #32] 32__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:58:20,954 [INFO] [OK RATIFICACION #33] 33__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:22,459 [INFO] [OK RATIFICACION #34] 34__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:24,215 [INFO] [OK RATIFICACION #35] 35__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:25,662 [INFO] [OK RATIFICACION #36] 36__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:27,872 [INFO] [OK RATIFICACION #37] 37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:29,393 [INFO] [OK RATIFICACION #38] 38__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:31,111 [INFO] [OK RATIFICACION #39] 39__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10216352 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:32,553 [INFO] [OK RATIFICACION #40] 40__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:58:33,993 [INFO] [OK RATIFICACION #41] 41__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:10,919 [INFO] [OK RATIFICACION #01] 01__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:13,079 [INFO] [OK RATIFICACION #02] 02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 5
+2026-11-27 13:59:14,760 [INFO] [OK RATIFICACION #03] 03__ENVIAR_A_SALA_CIVIL_TDJ__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:59:16,481 [INFO] [OK RATIFICACION #04] 04__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:18,469 [INFO] [OK RATIFICACION #05] 05__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:20,086 [INFO] [OK RATIFICACION #06] 06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:21,905 [INFO] [OK RATIFICACION #07] 07__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170320 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:23,640 [INFO] [OK RATIFICACION #08] 08__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170325 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:25,101 [INFO] [OK RATIFICACION #09] 09__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10170497 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:26,783 [INFO] [OK RATIFICACION #10] 10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:28,811 [INFO] [OK RATIFICACION #11] 11__ENVIAR_A_CONTROL_Y_FISCALIZACION_MAGISTRATURA__NUREJ_REMISIONES_ART17_IV | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:29,950 [INFO] [OK RATIFICACION #12] 12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:31,811 [INFO] [OK RATIFICACION #13] 13__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216352 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:33,351 [INFO] [OK RATIFICACION #14] 14__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10215137 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:35,159 [INFO] [OK RATIFICACION #15] 15__ENVIAR_A_JUZGADO_DISCIPLINARIO_2__NUREJ_10216299 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:36,743 [INFO] [OK RATIFICACION #16] 16__ENVIAR_A_PLATAFORMA_JUZGADO_DISCIPLINARIO_TURNO__NUREJ_NUEVA_DISC_JUEZA7 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:38,555 [INFO] [OK RATIFICACION #17] 17__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:40,173 [INFO] [OK RATIFICACION #18] 18__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10137921 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 13:59:42,050 [INFO] [OK RATIFICACION #19] 19__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10199786 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:43,373 [INFO] [OK RATIFICACION #20] 20__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:45,795 [INFO] [OK RATIFICACION #21] 21__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10171639 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:47,534 [INFO] [OK RATIFICACION #22] 22__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:49,178 [INFO] [OK RATIFICACION #23] 23__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10122780 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:50,750 [INFO] [OK RATIFICACION #24] 24__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10137920 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:52,236 [INFO] [OK RATIFICACION #25] 25__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10151264 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:53,996 [INFO] [OK RATIFICACION #26] 26__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:55,400 [INFO] [OK RATIFICACION #27] 27__ENVIAR_A_JUZGADO_14_CIVIL__NUREJ_10172582-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:57,379 [INFO] [OK RATIFICACION #28] 28__ENVIAR_A_JUZGADO_3_FAMILIA__NUREJ_10121458 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 13:59:59,229 [INFO] [OK RATIFICACION #29] 29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359 | Memorial: 1 pag(s) | Comprobantes: 3
+2026-11-27 14:00:00,824 [INFO] [OK RATIFICACION #30] 30__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:02,512 [INFO] [OK RATIFICACION #31] 31__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-1 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:04,050 [INFO] [OK RATIFICACION #32] 32__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10191502-2 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:05,803 [INFO] [OK RATIFICACION #33] 33__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_10171640 | Memorial: 1 pag(s) | Comprobantes: 2
+2026-11-27 14:00:07,544 [INFO] [OK RATIFICACION #34] 34__ENVIAR_A_JUZGADO_8_CIVIL__NUREJ_1070782 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:09,213 [INFO] [OK RATIFICACION #35] 35__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10140091 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:10,936 [INFO] [OK RATIFICACION #36] 36__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10156331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:12,789 [INFO] [OK RATIFICACION #37] 37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10169733 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:14,357 [INFO] [OK RATIFICACION #38] 38__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10170321 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:15,988 [INFO] [OK RATIFICACION #39] 39__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:17,680 [INFO] [OK RATIFICACION #40] 40__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10110331 | Memorial: 1 pag(s) | Comprobantes: 1
+2026-11-27 14:00:19,230 [INFO] [OK RATIFICACION #41] 41__ENVIAR_A_JUZGADO_4_TRABAJO__NUREJ_10170328 | Memorial: 1 pag(s) | Comprobantes: 1

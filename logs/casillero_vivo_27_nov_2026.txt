@@ -1,0 +1,24 @@
+Sistema Integrado de Registro Judicial SIREJ
+Salir del sistema
+	
+Expediente
+Nurej
+EXPEDIENTE
+CARATULA
+	
+EXPEDIENTE
+ACTUADOS
+DOCUMENTOS EXTERNOS
+CASILLERO
+ARCHIVO
+PLATAFORMA
+CONTRASEÑA
+
+Fecha	Actuado	Usuario	Unidad	Cerrado	Nro. Notificación	Opciones
+
+Sistema Sirej de consulta para partes
+
+©CopyRight: Unidad de Servicios Informáticos y Electrónicos
+Consejo de la Magistratura
+Sucre-Bolivia
+2020

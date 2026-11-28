@@ -1,0 +1,539 @@
+[
+  {
+    "nurej": "10171640",
+    "frente": "POKONAS_CIVIL_COACTIVO_J8",
+    "caratula": "Franklin Rojas (+) y Miriam Cabrera c/ Ignacio Tapia Vargas (Casa Pokonas)",
+    "sede": "Juzgado Publico Civil y Comercial 8vo",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "tiene_web_id": false,
+    "plazo_parte": {
+      "acto": "Doble Cerrojo contra Decreto fs. 780 vta. notificado hoy 27/11/2026 (Aclaracion NUREJ unico + Reposicion con Apelacion)",
+      "fecha_notif": "2026-11-27 09:40",
+      "unidad": "DIAS",
+      "cantidad": 3
+    },
+    "memoriales": [
+      {
+        "id_mem": "POK-10171640-FS775",
+        "suma": "Incidente Reduccion Embargo a 1/3 (AI 1069/2026) y Alta SIREJ",
+        "fecha_ingreso": "2026-11-24 16:00",
+        "via": "FISICO_BARANDILLA",
+        "cargo": "18597343",
+        "estado": "ACEPTADO_PROVEIDO",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Decreto evasivo 26/11/2026 fs. 780 vta.: Previamente aclare NUREJ bajo conminatoria de multas"
+      },
+      {
+        "id_mem": "POK-10171640-DOBLE",
+        "suma": "Cumple Aclaracion Previa + Reposicion con Apelacion + Exige AI 1/3 y Alta SIREJ",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10171640_12_Juzgado8_10171640_Do",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Paquete firmado 01 con pruebas de bloqueo 27/11/2026"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "QR-CONSORCIO-901A4BUK1U",
+        "tipo": "CERTIFICADO_QR",
+        "monto_bs": 130.0,
+        "fecha_pago": "2026-11-06 10:00",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": true
+      }
+    ]
+  },
+  {
+    "nurej": "10171639",
+    "frente": "LA_FLORIDA_CIVIL_COACTIVO_J13",
+    "caratula": "Franklin Rojas (+) y Miriam Cabrera c/ Ignacio Tapia Vargas (Lote La Florida)",
+    "sede": "Juzgado Publico Civil y Comercial 13vo",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "POK-10171639-APER",
+        "suma": "Apersonamiento Conjunto Poder 186/2026 QR y Resguardo CDJ Bs. 90.454",
+        "fecha_ingreso": "2026-11-26 23:01",
+        "via": "SIREJ_WEB",
+        "cargo": "18611732",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "DECRETO_24H",
+        "detalle_estado": "Enviado por modulo Archivo SIREJ"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "CDJ-0113670-0113669",
+        "tipo": "DEPOSITO_CDJ",
+        "monto_bs": 90454.0,
+        "fecha_pago": "2026-10-29 11:00",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": true
+      }
+    ]
+  },
+  {
+    "nurej": "1070782",
+    "frente": "POKONAS_ADJUDICACION_1_3_J8",
+    "caratula": "Juan Felix Conde Angulo (+) c/ Walter Pacheco Zarate (AI 1069/2026 fs. 669-670)",
+    "sede": "Juzgado Publico Civil y Comercial 8vo",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "BLOQUEADO_TERCERO_ADJUDICATARIO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "POK-1070782-APER",
+        "suma": "Apersonamiento Adjudicatario Asiento A-5 y Entrega Fotocopias AI 1069/2026",
+        "fecha_ingreso": "2026-11-26 22:58",
+        "via": "SIREJ_WEB",
+        "cargo": "18611730",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "DECRETO_24H",
+        "detalle_estado": "Enviado por modulo Archivo SIREJ"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10208118",
+    "frente": "POKONAS_ORDINARIO_DESALOJO_J11",
+    "caratula": "Ignacio Tapia Vargas c/ Jaime Eduardo Santiestevez Padilla (Reivindicacion 100% y Desalojo)",
+    "sede": "Juzgado Publico Civil y Comercial 11vo",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "HABILITADO_ROTULO_ERRONEO_DENUNCIANTE",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "POK-10208118-SKILL06",
+        "suma": "Apersonamiento 100% Alodial Asiento A-10 + SKILL_06 + Impulso Auto Admision",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10208118_13_Juzgado11_10208118_D",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Notificado SIREJ-Web 26/11/2026 07:30:18 Seg. 18605645"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "PENAL_JL",
+    "frente": "CREDIOFF_PENAL_FISCALIA_JL",
+    "caratula": "Querella Penal Orden Publico c/ CREDIOFF F & M (Art. 363 quater, 337, 346 bis, 199 y 203 CP)",
+    "sede": "Fiscalia Departamental de Chuquisaca - Justicia Libre",
+    "fuero": "PENAL_JL",
+    "bloqueo_plataforma": "SISTEMA_JUSTICIA_LIBRE_CUD",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "POK-PENAL-JL",
+        "suma": "Querella Definitiva Banca Clandestina, Estelionato Agravado y Certificacion Art. 400.II CPC",
+        "fecha_ingreso": "2026-11-26 22:35",
+        "via": "JUSTICIA_LIBRE",
+        "cargo": "PORTAFOLIO_JL",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "DECRETO_24H",
+        "detalle_estado": "Exigir requerimiento y certificacion Art. 400.II CPC"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10147359",
+    "frente": "BANCO_GANADERO_J7_Y_SALA2",
+    "caratula": "Banco Ganadero S.A. c/ Ignacio Tapia Vargas (Sorteado hoy 08:58 Vocal 1 Sala Civil 2da)",
+    "sede": "Juzgado Publico Civil 7mo y Sala Civil Segunda",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "HABILITADO_SIN_WEB_ID_COMPLETO",
+    "tiene_web_id": false,
+    "plazo_parte": {
+      "acto": "Seguimiento Vocal Relatora Dra. Sandra Medrano (sorteada 27/11 08:58) y subida 6 Cargos post fs. 3611",
+      "fecha_notif": "2026-11-27 08:58",
+      "unidad": "DIAS",
+      "cantidad": 3
+    },
+    "memoriales": [
+      {
+        "id_mem": "GAN-SALA2-TOMOS",
+        "suma": "Dossier Espejo Tomos I-III y Adulto Mayor Asiento B-2 en Sala Civil 2da",
+        "fecha_ingreso": "2026-11-26 12:35",
+        "via": "SIREJ_WEB",
+        "cargo": "18608457-18608522",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Hoy 27/11 08:58:41 sorteada Dra. Sandra Medrano Bautista"
+      },
+      {
+        "id_mem": "GAN-J7-ESPEJOS",
+        "suma": "Memoriales Espejo Dr. Tapia, Sra. Lucia Vargas (80a) y Yoselin Rosales (DNA 4301)",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cl",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "SEPREC QR 9W29XVMAN6 + VIS 10025 + Art. 427.II-IV CPC"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "REC-GAN-18557439",
+        "tipo": "RECAUDOS_48H",
+        "monto_bs": 50.0,
+        "fecha_pago": "2026-11-16 10:55",
+        "fecha_notif_plazo": "2026-11-14 16:00",
+        "entregada_digital": true,
+        "entregada_fisica": true
+      },
+      {
+        "serie": "QR-9W29XVMAN6",
+        "tipo": "CERTIFICADO_QR",
+        "monto_bs": 130.0,
+        "fecha_pago": "2026-11-06 10:00",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": true
+      }
+    ]
+  },
+  {
+    "nurej": "10137920",
+    "frente": "BANCO_BISA_J14_Y_SALA2",
+    "caratula": "Banco BISA S.A. c/ Ignacio Tapia Vargas (AV 674/2.026 y Auto Simple 1261)",
+    "sede": "Juzgado Publico Civil 14vo y Sala Civil Segunda",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": true,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "BISA-24H-AV674",
+        "suma": "Explicacion, Complementacion y Enmienda 24h AV 674/2.026 y Ejecucion Auto 1261",
+        "fecha_ingreso": "2026-11-26 18:11",
+        "via": "SIREJ_WEB",
+        "cargo": "18611384",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Radicado tempestivamente en Sala Civil 2da y J14"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "QR-6MN94L5MM5",
+        "tipo": "CERTIFICADO_QR",
+        "monto_bs": 130.0,
+        "fecha_pago": "2026-11-06 09:30",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": true
+      }
+    ]
+  },
+  {
+    "nurej": "10137921",
+    "frente": "BANCO_BISA_J11_ACUMULACION",
+    "caratula": "Banco BISA S.A. c/ Ignacio Tapia Vargas (Suspension por Acumulacion Art. 346.IV CPC al J14)",
+    "sede": "Juzgado Publico Civil y Comercial 11vo",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "BISA11-05B",
+        "suma": "Impersoneria SEPREC 1199706 QR 6MN94L5MM5, AV 674/2.026 y Suspension Acumulacion J14",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10137921_05B_Juzgado11_BISA_SEPR",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Previo apersonamiento Archivo 18611733"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "QR-6MN94L5MM5",
+        "tipo": "CERTIFICADO_QR",
+        "monto_bs": 130.0,
+        "fecha_pago": "2026-11-06 09:30",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      }
+    ]
+  },
+  {
+    "nurej": "10122780",
+    "frente": "HOFFMANN_TERCERIA_USD90000_J14",
+    "caratula": "Proceso Hoffmann — Terceria Derecho Preferente Asiento B-8 USD 90.000 (QR D0YMRD5UAn07)",
+    "sede": "Juzgado Publico Civil 14vo y Sala Civil",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "HOFF-SALA-TOMOS",
+        "suma": "Tomos I y II Dossier Espejo en Sala Civil + Espejo 03C en Juzgado 14",
+        "fecha_ingreso": "2026-11-26 12:47",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10122780_03C_Juzgado14_Hoffmann_",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Congelamiento Bs. 205.000 y rechazo planilla Bs. 392.088"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10121458",
+    "frente": "FAMILIA_PALACIOS_SUSPENSIVO_FAM3",
+    "caratula": "Incidente Honorarios Orlando Palacios Terrazas (Alzada Suspensiva Auto 169 fs. 1794)",
+    "sede": "Juzgado Publico de Familia 3ro y Sala de Familia",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "PAL-FAM3-14",
+        "suma": "Efecto Suspensivo Auto 169, Confesiones fs. 1752 y 1793 (20 Casos) y Alta SIREJ",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_PLATAFORMA_10121458_14_Familia3_101214",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "DECRETO_24H",
+        "detalle_estado": "Recaudos entregados el 23/11/2026"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "REC-FAM3-23NOV",
+        "tipo": "RECAUDOS_48H",
+        "monto_bs": 50.0,
+        "fecha_pago": "2026-11-23 11:00",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": true
+      }
+    ]
+  },
+  {
+    "nurej": "10110331",
+    "frente": "MARCELA_VARGAS_LABORAL_J4_SALA1",
+    "caratula": "Marcela Ivonne Vargas Vargas c/ Vaser Lipo Center S.R.L. (Causa 30/21)",
+    "sede": "Juzgado 4to del Trabajo y Sala Social 1ra",
+    "fuero": "LABORAL",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": true,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "MARC-10A-10B",
+        "suma": "Ejecucion 5 Llaves AV 157/2026 en Espejo con AV 131/2026 y Sobreseimiento Penal",
+        "fecha_ingreso": "2026-11-27 06:47",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10110331_10B_Juzgado4Lab_Marcela",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Radicado hoy en Sala Social 1ra y Juzgado 4to Laboral"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "TIMBRE-17740213",
+        "tipo": "TIMBRE_DAF",
+        "monto_bs": 25.0,
+        "fecha_pago": "2026-11-12 09:40",
+        "fecha_notif_plazo": "2026-11-11 16:00",
+        "entregada_digital": true,
+        "entregada_fisica": true
+      },
+      {
+        "serie": "TIMBRE-17935763",
+        "tipo": "RECAUDOS_48H",
+        "monto_bs": 50.0,
+        "fecha_pago": "2026-11-12 09:42",
+        "fecha_notif_plazo": "2026-11-11 16:00",
+        "entregada_digital": true,
+        "entregada_fisica": true
+      }
+    ]
+  },
+  {
+    "nurej": "10140091",
+    "frente": "CNS_COACTIVO_091_J3_SALA1",
+    "caratula": "Caja Nacional de Salud c/ Vaser Lipo Center S.R.L. (Cosa Juzgada AV Firme 131/2026)",
+    "sede": "Juzgado 3ro del Trabajo y Sala Social 1ra",
+    "fuero": "LABORAL",
+    "bloqueo_plataforma": "HABILITADO_FALTA_SRL_EN_LISTA_PARTES",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "CNS-11A-11B",
+        "suma": "Cumplimiento Inmodificable Cosa Juzgada AV 131/2026 y Velo Art. 195 C.Com.",
+        "fecha_ingreso": "2026-11-27 06:49",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10140091_11B_Juzgado3Lab_CNS_091",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Radicado hoy en Sala Social 1ra y Juzgado 3ro Laboral"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10209417",
+    "frente": "CARLA_LOAYZA_LABORAL_J3_SALA1",
+    "caratula": "Carla Valeria Loayza Reyes Ortiz c/ Vaser Lipo Center S.R.L. (Causa 47/2026)",
+    "sede": "Juzgado 3ro del Trabajo y Sala Social 1ra",
+    "fuero": "LABORAL",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "CARLA-QUEJA-07B",
+        "suma": "Queja Sala Social 1ra (18611718) + Espejo J3 Compulsa y Demolicion Multa Bs. 1.000",
+        "fecha_ingreso": "2026-11-27 06:51",
+        "via": "SIREJ_WEB",
+        "cargo": "18611718",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Multa suspendida por falta de ejecutoria Arts. 216 y 398 CPC"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10169733",
+    "frente": "SARAH_LOAYZA_LABORAL_J3_SALA1",
+    "caratula": "Sarah Irma Loayza Rojas c/ Vaser Lipo Center S.R.L. (Causa 63/2024)",
+    "sede": "Juzgado 3ro del Trabajo y Sala Social 1ra",
+    "fuero": "LABORAL",
+    "bloqueo_plataforma": "HABILITADO_FALTA_SRL_EN_LISTA_PARTES",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SARAH-QUEJA-06B",
+        "suma": "Queja Sala Social 1ra (18611679) + Espejo J3 Ejecucion Auto 20/2026 y Velo Art. 195",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_E",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Queja ya en Sala Social 1ra; subiendo espejo 06B a J3"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10216301",
+    "frente": "MAGISTRATURA_JD1_OBSERVADO_HOY",
+    "caratula": "Denuncia Disciplinaria Ley 025 c/ Dra. Grenny Bolling (Notificado hoy 27/11 11:09:30)",
+    "sede": "Juzgado Disciplinario 1ro de Chuquisaca",
+    "fuero": "DISCIPLINARIO",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": true,
+    "plazo_parte": {
+      "acto": "Subsanacion 72h AUTO (observacion) notificado hoy 27/11/2026 11:09:30",
+      "fecha_notif": "2026-11-27 11:09",
+      "unidad": "DIAS",
+      "cantidad": 3
+    },
+    "memoriales": [
+      {
+        "id_mem": "MAG-08B-10216301",
+        "suma": "Subsanacion Tempestiva 72h Informalismo Art. 7.VII Acuerdo 020/2018 + 4 Ejemplares + QR",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Vence miercoles 02/12/2026; se sube hoy mismo"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10216299",
+    "frente": "MAGISTRATURA_JD2_FALTA_GRAVISIMA",
+    "caratula": "Denuncia Disciplinaria Falta Gravisima c/ Dra. Grenny Bolling (PRESENTADO)",
+    "sede": "Juzgado Disciplinario 2do de Chuquisaca",
+    "fuero": "DISCIPLINARIO",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": true,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "MAG-08C-10216299",
+        "suma": "Complementacion Preventiva 72h Taxatividad 1-a-1 + AV 131/2026 + QR",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10216299_08C_Magis_JD2_10216299_",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Estado PRESENTADO 25/11/2026 13:10:14"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10216352",
+    "frente": "MAGISTRATURA_JD1_RECIBIDO_HOY",
+    "caratula": "Denuncia Disciplinaria Ley 025 c/ Dra. Grenny Bolling (Recibido hoy 27/11 11:54:09)",
+    "sede": "Juzgado Disciplinario 1ro de Chuquisaca",
+    "fuero": "DISCIPLINARIO",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": true,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "MAG-08D-10216352",
+        "suma": "Complementacion Preventiva Inmediata 72h Taxatividad 1-a-1 + AV 131/2026 + QR",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10216352_08D_Magis_JD1_10216352_",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Recepcionado hoy 27/11/2026 11:54:09 en JD 1ro"
+      }
+    ],
+    "boletas": []
+  },
+  {
+    "nurej": "10215137",
+    "frente": "MAGISTRATURA_JD2_TRAMITE_40_2026",
+    "caratula": "Denuncia Disciplinaria Tramite 40/2026 c/ Juzgado 7mo Civil (Retencion >144h y fs. 3611)",
+    "sede": "Juzgado Disciplinario 2do de Chuquisaca",
+    "fuero": "DISCIPLINARIO",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": true,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "MAG-08A-10215137",
+        "suma": "Arrime Sobreviniente Retencion >144h, Hora en Blanco fs. 3611 y Sorteo Sala Civil 2da",
+        "fecha_ingreso": "2026-11-27 13:20",
+        "via": "SIREJ_WEB",
+        "cargo": "CARGO_SIREJ_10215137_08A_Magis_JD2_10215137_",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "Medida precautoria verificacion libros Art. 197 Ley 025"
+      }
+    ],
+    "boletas": []
+  }
+]
