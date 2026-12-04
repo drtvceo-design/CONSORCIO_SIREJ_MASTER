@@ -1,5 +1,5 @@
 # MEMORIA COMPARTIDA MULTI-MODELO (`cerebro_sirej.db` -> `memoria_compartida_modelos`)
-Última actualización: `2026-12-04 03:54:09` | **Para ahorro de tokens lee primero `INDICE_CEREBROS_FEDERADOS.md` o `MEMORIA_01..04_<FRENTE>.md`** | Consulta con: `.venv/bin/python memoria_modelos_db.py --frente <01..04> --ver-id <ID>`
+Última actualización: `2026-12-04 04:11:00` | **Para ahorro de tokens lee primero `INDICE_CEREBROS_FEDERADOS.md` o `MEMORIA_01..04_<FRENTE>.md`** | Consulta con: `.venv/bin/python memoria_modelos_db.py --frente <01..04> --ver-id <ID>`
 
 | ID | Fecha | NUREJ | Frente | Tipo | Título y Resumen Práctico | Cargos SIREJ |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Memorial 10216050: compilar (sin enviar)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/memorial_contundente_v2.py",
+      "cwd": "${workspaceFolder}/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Memorial 10216050: estructura",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/estructura_memorial.py",
+      "cwd": "${workspaceFolder}/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Memoria DB: últimos 10 registros",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/memoria_modelos_db.py",
+      "args": ["--ultimos", "10"],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "SIREJ: sincronizar (abre sesión real)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/gestor_sirej.py",
+      "args": ["--sincronizar"],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Python: archivo actual",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${fileDirname}",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Pytest: todas las pruebas",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-v"],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ]
+}

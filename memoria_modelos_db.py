@@ -77,6 +77,7 @@ NUREJS_03_MARCELA_LAB4_PENAL = {
     "10170320",         # Elizabeth Barrios - Juzgado 4° Trabajo
     "10170328",         # Fernanda Salazar - Juzgado 4° Trabajo
     "10172234",         # Milton Chávez - Juzgado 4° Trabajo
+    "10216050",         # CNS Coactivo 3 (Exp. 03/26) - Juzgado 4° Trabajo
     "10170309",         # Daniela Paniagua - Juzgado 1° Trabajo
     "10170497",         # Alejandra García - Juzgado 1° Trabajo
     "11010150187335",   # Penal Conexo Marcela Vargas

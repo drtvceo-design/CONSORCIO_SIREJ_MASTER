@@ -66,3 +66,4 @@
 | `43` | **`10169733`** | Sarah_Lab3 | JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3. · `HABILITADO` | `CRITICO` | `agente-nurej-10169733-sarah-loayza` | `73` | `43_NUREJ_10169733_Sarah_Lab3.mp3` |
 | `44` | **`10110331`** | Marcela_Lab4 | Juzgado 4to del Trabajo y Sala Social 1ra · `HABILITADO` | `CRITICO` | `agente-nurej-10110331-marcela-vargas` | `238` | `44_NUREJ_10110331_Marcela_Lab4.mp3` |
 | `45` | **`10147359`** | Ganadero_J7 | JUZGADO PUBLICO CIVIL 7 · `HABILITADO` | `CRITICO` | `agente-nurej-10147359-banco-ganadero-j7` | `86` | `45_NUREJ_10147359_Ganadero_J7.mp3` |
+| `46` | **`10216050`** | CNS3_Lab4 | JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4. · `PENDIENTE (SIREJ-WEB BLOQUEADO)` | `ALTO` | `agente-nurej-10216050-cns3-lab4` | `0` | `—` |

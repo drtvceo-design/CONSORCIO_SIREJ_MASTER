@@ -1,0 +1,20 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.cwd": "${workspaceFolder}",
+  "python.testing.pytestArgs": ["tests"],
+  "files.exclude": {
+    "**/__pycache__": true,
+    ".chrome_sirej_cdp": true
+  },
+  "search.exclude": {
+    ".venv": true,
+    ".chrome_sirej_cdp": true,
+    "04_EXPEDIENTES_SIREJ": true
+  },
+  "files.watcherExclude": {
+    "**/.chrome_sirej_cdp/**": true,
+    "**/.venv/**": true
+  }
+}
