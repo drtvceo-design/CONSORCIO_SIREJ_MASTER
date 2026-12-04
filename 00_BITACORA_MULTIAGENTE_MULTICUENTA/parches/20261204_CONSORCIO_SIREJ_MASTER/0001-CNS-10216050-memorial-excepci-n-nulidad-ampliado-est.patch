@@ -1,0 +1,751 @@
+From 621213daa80a77ce32857aa0fa8d6db454cfe78b Mon Sep 17 00:00:00 2001
+From: DRTVCEO <drtvceo@gmail.com>
+Date: Fri, 4 Dec 2026 03:47:25 -0400
+Subject: [PATCH 1/6] =?UTF-8?q?CNS=2010216050:=20memorial=20excepci=C3=B3n?=
+ =?UTF-8?q?/nulidad=20ampliado,=20estructura=20y=20compilado=20(04/12/2026?=
+ =?UTF-8?q?)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .../ESTRUCTURA_MEMORIAL_10216050.md           |  55 +++++
+ .../construir_y_enviar_cns_10216050.py        | 223 ++++++++++++++++++
+ .../estructura_memorial.py                    | 208 ++++++++++++++++
+ .../memorial_contundente_v2.py                | 217 +++++++++++++++++
+ 4 files changed, 703 insertions(+)
+ create mode 100644 32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/ESTRUCTURA_MEMORIAL_10216050.md
+ create mode 100644 32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/construir_y_enviar_cns_10216050.py
+ create mode 100644 32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/estructura_memorial.py
+ create mode 100644 32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/memorial_contundente_v2.py
+
+diff --git a/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/ESTRUCTURA_MEMORIAL_10216050.md b/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/ESTRUCTURA_MEMORIAL_10216050.md
+new file mode 100644
+index 0000000..8c02fa9
+--- /dev/null
++++ b/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/ESTRUCTURA_MEMORIAL_10216050.md
+@@ -0,0 +1,55 @@
++# Estructura del Memorial (NUREJ 10216050)
++
++## Encabezado y Partes
++- **NUREJ:** 10216050 (Exp. N° 03/26, Coactivo Social C.N.S., Bs. 48.561,19)
++- **Juzgado:** Juzgado 4° de Partido del Trabajo y Seguridad Social de Sucre
++- **Parte 1 (Empleador societario):** VASER LIPO CENTER S.R.L. (NIT/SEPREC 183728027), representada por Lic. Marvin Gilmar Medrano Chamoso (C.I. 12740296, Poder N° 224/2026, Cert. SEPREC N° 1176350/2026).
++- **Parte 2 (Socio ad cautelam):** Dr. Ignacio Pastor Tapia Vargas (C.I. 1115682 CH.), comparece solo ad cautelam, no representante, bajo reserva Art. 195 C.Com., AV 131/2026 y AV 223/2026.
++- **Abogado patrocinante:** Dr. Julio César Saavedra Gonzales (RPA 5571820JCSG, ICACH 4582).
++
++## SUMA
++SUMA: 1) EXCEPCIÓN DE IMPERSONERÍA Y FALTA DE LEGITIMACIÓN PASIVA DEL DR. IGNACIO PASTOR TAPIA VARGAS (ART. 195 C.COM.; AV 131/2026; AV 223/2026) Y SOLICITUD DE EXCLUSIÓN DEFINITIVA; 2) EXCEPCIÓN DE IMPROCEDENCIA E INEXISTENCIA DE LA OBLIGACIÓN POR CERO TRABAJADORES DESDE MARZO 2022 (ERP DE LA PROPIA C.N.S.); 3) INCIDENTE DE NULIDAD POR INCONGRUENCIA, FALTA DE LÓGICA Y AUTO SIN NÚMERO DE 26/11/2026; 4) NULIDAD DE TODA OBLIGACIÓN FIRMADA EN DETENCIÓN (12/02 AL 05/03/2026); 5) PRESENTA PRUEBAS, SE APERSONA EL ABOGADO Y PIDE HABILITAR SIREJ-WEB; 6) CONMINATORIA DE EXHIBICIÓN Y NO APREMIO.- OTROSÍES.
++
++## Estructura por Secciones
++1. **I. ANTECEDENTES CRONOLÓGICOS VERIFICADOS:** 18/03/2022: Sentencia de Divorcio (NUREJ 10121458). Desde ese mes la sociedad entra en división patrimonial y cesa toda actividad con dependientes; el ERP de la...
++2. **II. FUNDAMENTOS DE DERECHO: PRESUNCIÓN NO ES PRUEBA:** El proceso coactivo social no suspende las garantías constitucionales. El debido proceso, la defensa y la verdad material (Arts. 115.II, 117 y 180.I CPE) exigen...
++3. **III. CUADRO DE CONTRADICCIONES DE LA DEMANDA:** 1. Dice no perseguir bienes personales (pág. 2), pero pide congelar los del Dr. Tapia (Otrosí 2°). 2. Reconoce a Marvin Medrano como representante (fs....
++4. **IV. LA SOCIEDAD EN DIVISIÓN: POR QUÉ ESTAR AL DÍA NO CREA TRABAJADORES:** La CNS parece razonar que, como VASER LIPO CENTER S.R.L. mantiene vigente su NIT 183728027 y su matrícula SEPREC, debe tener trabajadores. Es un salto...
++5. **V. IMPERSONERÍA Y FALTA DE LEGITIMACIÓN PASIVA: EL DR. TAPIA NO ES REPRESENTANTE NI DEMANDADO:** El Dr. Ignacio Pastor Tapia Vargas no es representante legal de VASER LIPO CENTER S.R.L. Su poder fue revocado en forma total por el Testimonio...
++6. **VI. IMPROCEDENCIA E INEXISTENCIA DE LA OBLIGACIÓN: LA CNS NO PRUEBA UN SOLO TRABAJADOR:** La Nota de Cargo cobra 38 meses (jul/2023 a ago/2026) como «Tasa de Oficio», o sea por presunción. En toda la demanda no hay el...
++7. **VII. CARGA DE LA PRUEBA Y VERDAD MATERIAL: LA CNS DEBE IDENTIFICAR A CADA TRABAJADOR:** La Nota de Cargo N° 233-0011/2026 no se funda en hechos probados sino en una presunción de oficio. Sin embargo, la presunción solo opera cuando...
++8. **VIII. INCONGRUENCIA Y FALTA DE LÓGICA: LA DEMANDA SE CONTRADICE A SÍ MISMA:** a) La demanda (pág. 2) dice que no persigue bienes personales, pero el Otrosí 2° pide congelar cuentas, registros y licencias de IGNACIO PASTOR TAPIA...
++9. **IX. EXCEPCIONES QUE SE OPONEN, PUNTO POR PUNTO:** 1) IMPERSONERÍA: la CNS dirige la acción y las medidas contra una persona que no representa a la sociedad desde la Revocatoria N° 173/2022 y...
++10. **X. INCIDENTE DE NULIDAD: VICIOS, TRASCENDENCIA Y NO CONVALIDACIÓN:** El Auto sin número de 26/11/2026 (ID 18610870) adolece de tres vicios de orden público. Primero, carece de numeración y registro en el Libro de...
++11. **XI. LA DETENCIÓN DE FEBRERO A MARZO DE 2026: TODO LO FIRMADO ES NULO Y NO PUEDE COBRARSE:** Del 12/02/2026 al 05/03/2026 el Dr. Tapia estuvo privado de libertad en San Roque. El Auto de Vista Firme N° 131/2026 de 02/09/2026 (Considerando II...
++12. **XII. NO APREMIO, DERECHO AL TRABAJO Y ACCIÓN DE LIBERTAD:** El Dr. Tapia ya fue privado de libertad una vez por una deuda de esta misma CNS, y ese hecho fue declarado ilegal en sus...
++13. **XIII. CONMINATORIA DE EXHIBICIÓN, OFICIOS Y APERCIBIMIENTO:** Por los Arts. 147, 150 y 157.III CPC (remisión del Art. 252 CPT) se pide conminar a la CNS a exhibir, en 48 horas: a)...
++14. **XIV. PERSONERÍA DEL ABOGADO Y HABILITACIÓN DE SIREJ-WEB:** Se apersona el Dr. Julio César Saavedra Gonzales (RPA 5571820JCSG) como abogado patrocinante de VASER LIPO CENTER S.R.L. y del socio ad cautelam. Se pide...
++15. **XV. LEALTAD PROCESAL Y COSTAS:** La CNS contaba con la información de su propio ERP, con el conocimiento de los autos de vista que excluyen al Dr. Tapia y con...
++16. **XVI. PETITORIO CONCRETO:** Solicitudes concretas de exclusión definitiva, nulidad, excepciones, compensación, conminatoria de exhibición en 48 horas, oficios, no apremio y habilitación SIREJ-WEB.
++
++## XVI. Petitorio Concreto
++- 1. Declarar PROBADA la excepción de impersonería y falta de legitimación pasiva y EXCLUIR definitivamente al Dr. Ignacio Pastor Tapia Vargas (Art. 195 C.Com.; AV 131/2026; AV 223/2026), reconociendo a VASER LIPO CENTER S.R.L. por el Lic. Marvin Medrano.
++- 2. Declarar PROBADA la improcedencia y la inexistencia de la obligación (cero trabajadores desde marzo de 2022) y la inhabilidad del título, Nota de Cargo N° 233-0011/2026.
++- 3. Declarar la NULIDAD del Auto sin número de 26/11/2026 (ID 18610870) por incongruencia, falta de lógica y falta de numeración, y levantar de inmediato todas las medidas contra el Dr. Tapia, oficiando a ASFI, Derechos Reales y Tránsito.
++- 4. Declarar nulo todo cobro, firma o compromiso del periodo 12/02 al 05/03/2026 y compensar los Bs. 15.000 y Bs. 10.000 ya pagados.
++- 5. Ordenar la exhibición en 48 horas y los oficios al SIN, Gestora Pública y Ministerio de Trabajo; y disponer el NO APREMIO.
++- 6. Registrar al Dr. Saavedra y habilitar SIREJ-WEB / SIREJ-React en el NUREJ 10216050.
++- 7. Subsidiariamente, reposición con alternativa de apelación en efecto devolutivo o suspensivo (Art. 260.I CPC), remitiendo testimonio íntegro en 24 horas.
++- 8. Tener por probados los antecedentes cronológicos y el cuadro de contradicciones, y condenar en costas a la CNS por la demanda temeraria contra persona que no es parte.
++
++## Otrosíes
++- **Otrosí 1° (Prueba, en copias impresas):** P-1 AV N° 223/2026, AV N° 131/2026, SEPREC 1176350/2026 y Poder 224/2026 (QR); P-2 extracto del memorial de 02/12/2026 (NUREJ 10140091) que transcribe las fs. 009 y 011 del legajo CNS ARS-293/2026 («Última Cotización: 788.96 MARZO 2022»); P-3 boletas, constancias y demás documentos impresos que se acompañan; P-4 Revocatoria 173/2022, Sentencia de Divorcio de 18/03/2022 y constancia SIAT de NIT sin movimiento. Se pide a la CNS exhibir los originales de las capturas ERP.
++- **Otrosí 2° (Domicilio telemático):** Calle Colón N° 526, Of. 1; WhatsApp +591 69674560 / +591 76123237; Ciudadanía Digital C.I. 1115682; SIREJ RPA 5571820JCSG.
++- **Otrosí 3° (Reserva):** Se reserva denuncia ante ASUSS y el Consejo de la Magistratura, y acciones constitucionales y penales ante cualquier ejecución contra el socio excluido.
++
++## Recursos siguientes
++- Enmienda y complementación en 24 horas (Art. 226 CPC) apenas se practique notificación formal válida.
++- Reposición con alternativa de apelación en efecto suspensivo o devolutivo inmediato (nunca diferido).
++- Provisión de recaudos dentro de las 48 horas si se concede alzada en efecto devolutivo.
++- Queja directa o compulsa ante la Sala Social 1ª si se deniega la apelación, se restringe el efecto o se retiene el testimonio.
++- Acción de Libertad inmediata si se libra o ejecuta mandamiento de apremio contra el socio excluido.
++- Acción de Amparo Constitucional si persiste el desacato a los Autos de Vista 131/2026 y 223/2026.
++- Denuncia disciplinaria ante el Consejo de la Magistratura por autos sin número y retención o cuaderno paralelo.
++- Queja ante la ASUSS contra la CNS por cobro mediante Tasa de Oficio sin trabajadores ni exhibición de planillas.
++- Solicitud administrativa de baja o suspensión patronal ante la CNS con efecto retroactivo a marzo de 2022.
+diff --git a/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/construir_y_enviar_cns_10216050.py b/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/construir_y_enviar_cns_10216050.py
+new file mode 100644
+index 0000000..54fa96b
+--- /dev/null
++++ b/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/construir_y_enviar_cns_10216050.py
+@@ -0,0 +1,223 @@
++#!/usr/bin/env python3
++# -*- coding: utf-8 -*-
++"""
++CNS 10216050 (Juzgado 4 Trabajo, Exp. 03/26): Excepcion + Incidente de Nulidad + Pruebas + Conminatoria.
++Reutiliza los helpers verificados de construir_y_enviar_6_sirej_cns_pedro_sarah_03dic2026.py.
++Uso:  python este.py --compilar   (solo PDF, no envia)
++      python este.py --enviar     (compila y sube por SIREJ-WEB, cero WEBSI)
++"""
++from __future__ import annotations
++
++import json
++import shutil
++import subprocess
++import sys
++import time
++from pathlib import Path
++
++BASE_DIR = Path("/Users/kuchimac/CONSORCIO_SIREJ_MASTER")
++sys.path.insert(0, str(BASE_DIR))
++import construir_y_enviar_6_sirej_cns_pedro_sarah_03dic2026 as M  # noqa: E402
++from pypdf import PdfReader, PdfWriter  # noqa: E402
++from reportlab.lib.pagesizes import A4  # noqa: E402
++from reportlab.lib.units import cm  # noqa: E402
++from reportlab.platypus import (BaseDocTemplate, Frame, Image as RLImage, KeepTogether,  # noqa: E402
++                                NextPageTemplate, PageTemplate, Paragraph, Spacer, Table, TableStyle)
++
++OUT = BASE_DIR / "32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026"
++TMP_SIG = OUT / "_sig"
++MUTAB = Path("/Users/kuchimac/.gemini/antigravity/brain/3a873218-9b90-4c18-b586-5fe98877c63f/scratch/cns_drive/MUTABILIDAD_CNS.pdf")
++W, H = A4
++
++ITEM = {
++    "orden": 1,
++    "tag": "01_CNS_10216050_JUZGADO_4_TRABAJO",
++    "nurej": "10216050",
++    "clonado": None,
++    "es_sala": False,
++    "forzar_lugar_secundario": False,
++    "idunidad_objetivo": "18010004",
++    "juzgado_objetivo_substr": "TRAB. Y SEG. SOCIAL 4",
++    "juzgado_nombre": "Juzgado 4° de Partido del Trabajo y Seguridad Social (Sucre)",
++    "actor": "CAJA NACIONAL DE SALUD REGIONAL CHUQUISACA",
++    "caso": "CNS c/ VASER LIPO CENTER S.R.L. (Exp. 03/26) — Excepción, Nulidad, Pruebas y Conminatoria de Exhibición",
++    "cargos_prev": "",
++    "descripcion": "EXCEPCION INCIDENTE NULIDAD AUTO S/N 26/11/2026 PRUEBAS CERO TRABAJADORES DESDE MARZO 2022 CONMINATORIA EXHIBICION PLANILLAS AV 223/2026 AV 131/2026",
++}
++
++SUMA = (
++    "SUMA: 1) OPONE EXCEPCIONES COACTIVAS (INEXISTENCIA DE OBLIGACIÓN, FALTA DE FUERZA EJECUTIVA DEL TÍTULO Y FALTA DE LEGITIMACIÓN PASIVA); "
++    "2) PLANTEA INCIDENTE DE NULIDAD DEL AUTO SIN NÚMERO DE 26/11/2026 Y DE LAS MEDIDAS CONTRA PERSONA NATURAL; "
++    "3) PRESENTA PRUEBAS; 4) CONMINATORIA DE EXHIBICIÓN DE PLANILLAS, NOMBRES Y C.I. EN 48 HORAS Y OFICIOS; "
++    "5) RESERVA DE NO NOTIFICACIÓN TÁCITA.- OTROSÍES."
++)
++EXORDIO = (
++    "1. VASER LIPO CENTER S.R.L. (NIT/SEPREC N° 183728027), por su Representante Legal vigente LIC. MARVIN GILMAR MEDRANO CHAMOSO "
++    "(C.I. 12740296, Poder N° 224/2026 QR: F37moRvsfJC2, Cert. SEPREC N° 1176350/2026 QR: GX5X12Y891, Art. 120 in fine CPT); y "
++    "2. DR. IGNACIO PASTOR TAPIA VARGAS (C.I. 1115682 CH.), que comparece SOLO ad cautelam, SIN ser representante de la empresa, bajo reserva expresa "
++    "del Art. 195 C.Com., SCP 0140/2019-S2, AV N° 131/2026 y AV N° 223/2026; patrocinados por el DR. JULIO CÉSAR SAAVEDRA GONZALES (RPA 5571820JCSG), "
++    "en el NUREJ 10216050 (Exp. N° 03/26, Coactivo Social, Nota de Cargo N° 233-0011/2026, Bs. 48.561,19) seguido por la CAJA NACIONAL DE SALUD, "
++    "ante Su Autoridad con respeto exponemos y pedimos:"
++)
++SECCIONES = [
++    ("I. LA CNS NO PRUEBA TRABAJADOR ALGUNO: SU PROPIO ERP CONFIESA «ÚLTIMA COTIZACIÓN MARZO 2022»", [
++        "La Nota de Cargo reclama 38 meses (jul/2023 a ago/2026) por «Tasa de Oficio», es decir, por un supuesto presuntivo. No se identifica ni UN SOLO trabajador "
++        "dependiente (nombre, C.I., aviso de afiliación, planilla, boleta o atención médica). En las citaciones administrativas a las que se asistió jamás se exhibió una planilla.",
++        "La propia CNS aportó al legajo CITE ARS-293/2026 (fs. 009 y 011; INF-UJCS 034/2026 fs. 029; TCR-312-082/26 fs. 014) las capturas de su sistema ERP (erp.cns.salud.bo, "
++        "impresas el 13/08/2026) donde consta «Última Cotización: 788.96 MARZO 2022». Marzo de 2022 es el mes de la Sentencia de Divorcio (18/03/2022, NUREJ 10121458); "
++        "luego vino la Revocatoria de Poder N° 173/2022 (15/06/2022, Notaría Amelia Acho) y el Acta de 22/09/2022. Desde entonces la sociedad está en división patrimonial, "
++        "con NIT 183728027 SIN MOVIMIENTO y matrícula SEPREC mantenida al día solo para concluir esa división; los ambientes de Calle Colón N° 526 se particionaron y alquilan "
++        "a terceros, lo que es un arrendamiento civil y no una relación laboral. Cero dependientes desde marzo de 2022.",
++        "La liquidación adjunta a la demanda es además materialmente inconsistente: fila «2032 NOVIEMBRE», cifra truncada «,74» en 2025 agosto, diferencia de 409,38 UFV "
++        "(14.366,62 frente a 13.957,24) y cobro de febrero y marzo de 2026.",
++    ]),
++    ("II. NULIDAD DEL AUTO SIN NÚMERO DE 26/11/2026 (ID 18610870) Y DE LAS MEDIDAS CONTRA PERSONA NATURAL", [
++        "El auto carece de numeración en el Libro de Tomas de Razón (Art. 94.I Ley 025), y concede medidas ASFI, Derechos Reales y Tránsito contra «IGNACIO PASTOR TAPIA VARGAS, "
++        "C.I. 1115682», cuando la propia demanda (pág. 2) declara que no persigue bienes personales (contradicción interna). El demandado es VASER LIPO CENTER S.R.L., persona "
++        "jurídica distinta de sus socios (Art. 195 C.Com.).",
++        "La Sala Social 1ª, en el Auto de Vista Firme N° 131/2026 (02/09/2026), excluyó al socio cuotista y declaró nula de pleno derecho (Art. 477 CC) toda obligación, firma o cobro "
++        "arrancado durante la detención del 12/02/2026 al 05/03/2026; y en el Auto de Vista N° 223/2026 (27/11/2026, Tomo XXXI, fs. 133-136, NUREJ 10110331, de este mismo Juzgado) "
++        "ratificó esa exclusión y dirigió todo trámite a VASER LIPO CENTER S.R.L. por el Lic. Marvin Medrano. Cobrar febrero y marzo de 2026 y congelar cuentas personales desacata ambos autos.",
++        "Los pagos ya realizados no se desconocen: Bs. 15.000 se aplicaron en el coactivo NUREJ 10156331 (deuda original Bs. 10.134,87, con restitución pendiente) y Bs. 10.000 fueron "
++        "depositados el 04/09/2026 en el NUREJ 10140091, además de Bs. 4.000 y Bs. 3.000 de 2022 reconocidos por la CNS (CITE UCJ-156/25). Procede la compensación.",
++    ]),
++    ("III. CONMINATORIA DE EXHIBICIÓN Y OFICIOS", [
++        "Conforme a los Arts. 147, 150 y 157.III CPC (por remisión del Art. 252 CPT), se pide conminar a la CNS a exhibir en 48 horas: nombre completo y C.I. de cada supuesto trabajador, "
++        "aviso de afiliación, planillas de sueldos y toda atención médica prestada en el periodo reclamado, bajo apercibimiento de tener por inexistente la relación laboral. "
++        "Se pide oficiar al SIN (NIT sin movimiento), a la Gestora Pública de la Seguridad Social (aportes) y al Ministerio de Trabajo (ROE y planillas) para informar si existió algún dependiente desde marzo de 2022.",
++    ]),
++    ("IV. RESERVA DE NO NOTIFICACIÓN TÁCITA", [
++        "Esta presentación NO constituye notificación tácita ni consentimiento del Auto sin número de 26/11/2026 ni de las diligencias previas, cuyos vicios se denuncian; "
++        "el plazo, de computarse, lo es desde la notificación personal válida de un auto numerado y registrado.",
++    ]),
++]
++PETITORIO = [
++    "1. Admitir las excepciones coactivas y declarar la inexistencia de la obligación y la inhabilidad del título (Nota de Cargo N° 233-0011/2026).",
++    "2. Declarar la NULIDAD del Auto sin número de 26/11/2026 (ID 18610870) y dejar sin efecto de inmediato toda medida contra el Dr. Ignacio Pastor Tapia Vargas, oficiando a ASFI, Derechos Reales y Tránsito (Art. 195 C.Com.; AV 131/2026; AV 223/2026).",
++    "3. Reconocer a VASER LIPO CENTER S.R.L. por el Lic. Marvin Gilmar Medrano Chamoso (Poder 224/2026; SEPREC 1176350/2026) y tener por ad cautelam la comparecencia del socio.",
++    "4. Disponer la conminatoria de exhibición en 48 horas y los oficios al SIN, Gestora Pública y Ministerio de Trabajo.",
++    "5. Subsidiariamente, reposición con alternativa de apelación en efecto devolutivo o suspensivo (Art. 260.I CPC), remitiendo testimonio íntegro en 24 horas.",
++]
++OTROSIES = [
++    ("Otrosí 1° (Prueba):",
++     "Se adjuntan: P-1 AV N° 223/2026 (27/11/2026), AV N° 131/2026 (02/09/2026), SEPREC 1176350/2026 y Poder 224/2026 (con QR); P-2 extracto (pp. 17-20) del memorial presentado el 02/12/2026 "
++     "en el NUREJ 10140091 que transcribe las fs. 009 y 011 del legajo CNS ARS-293/2026 («Última Cotización: 788.96 MARZO 2022»). Se ofrecen además, para su incorporación: "
++     "Revocatoria 173/2022, Sentencia de Divorcio de 18/03/2022, Actas 22/09/2022 y constancia SIAT de NIT sin movimiento, y se pide a la CNS exhibir los originales de las capturas ERP."),
++    ("Otrosí 2° (Domicilio telemático):",
++     "Calle Colón N° 526, Of. 1; WhatsApp +591 69674560 / +591 76123237; Ciudadanía Digital C.I. 1115682; SIREJ RPA 5571820JCSG."),
++    ("Otrosí 3° (Reserva):", "Se reserva denuncia ante ASUSS, Consejo de la Magistratura y acciones constitucionales ante cualquier ejecución contra el socio cuotista."),
++]
++
++
++def _rom(n):
++    r = ""
++    for v, sym in ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
++        while n >= v:
++            r += sym; n -= v
++    return r
++
++
++def compilar() -> Path:
++    for d in (OUT, TMP_SIG, M.ROJA_DIR):
++        d.mkdir(parents=True, exist_ok=True)
++    s_m = M.optimizar_firma(M.SIG_MARVIN_SRC, TMP_SIG / "m.png")
++    s_t = M.optimizar_firma(M.SIG_TAPIA_SRC, TMP_SIG / "t.png")
++    s_a = M.optimizar_firma(M.SIG_ABOG_SRC, TMP_SIG / "a.png")
++
++    def sig(con):
++        def cell(img, l1, l2):
++            it = [RLImage(str(img), width=3.5 * cm, height=1.3 * cm, kind="proportional")] if con else [Spacer(1, 1.3 * cm)]
++            it.append(Paragraph(f"<b>{l1}</b><br/>{l2}", M.st_sig))
++            return it
++        t = Table([[cell(s_m, "Lic. Marvin G. Medrano Ch.", "Rep. Legal VASER LIPO CENTER S.R.L.<br/>Poder 224/2026 · SEPREC 183728027"),
++                    cell(s_t, "Dr. Ignacio P. Tapia Vargas", "Socio Cuotista (Ad Cautelam, no representante)<br/>Reserva Art. 195 C.Com. · C.I. 1115682"),
++                    cell(s_a, "Dr. Julio César Saavedra G.", "Abogado Patrocinante<br/>RPA N° 5571820JCSG · ICACH 4582")]],
++                  colWidths=[5 * cm] * 3)
++        t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "BOTTOM"), ("ALIGN", (0, 0), (-1, -1), "CENTER")]))
++        return t
++
++    def render(path: Path, con: bool):
++        doc = BaseDocTemplate(str(path), pagesize=A4)
++        f1 = Frame(3 * cm, 3 * cm, W - 6 * cm, H - 8 * cm, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0, id="f1")
++        f2 = Frame(3 * cm, 3 * cm, W - 6 * cm, H - 7.6 * cm, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0, id="f2")
++        p1, p2 = _dec()
++        doc.addPageTemplates([PageTemplate(id="First", frames=[f1], onPage=p1), PageTemplate(id="Later", frames=[f2], onPage=p2)])
++        st = [NextPageTemplate("Later")]
++        st.append(Paragraph("NUREJ: 10216050  |  Exp. N° 03/26 — Coactivo Social C.N.S. c/ VASER LIPO CENTER S.R.L.", M.st_nurej_box))
++        st.append(Paragraph("SEÑORA JUEZ DEL JUZGADO CUARTO DE PARTIDO DEL TRABAJO Y SEGURIDAD SOCIAL DE SUCRE", M.st_dest))
++        st.append(Paragraph(SUMA, M.st_suma))
++        st.append(Paragraph(EXORDIO, M.st_p))
++        for tit, pars in SECCIONES:
++            st.append(Paragraph(tit, M.st_h))
++            for tx in pars:
++                st.append(Paragraph(tx, M.st_p))
++        st.append(Paragraph(_rom(len(SECCIONES) + 1) + ". PETITORIO CONCRETO", M.st_h))
++        for it in PETITORIO:
++            st.append(Paragraph(it, M.st_bullet))
++        for ot, tx in OTROSIES:
++            st.append(Paragraph(f"<b>{ot}</b> {tx}", M.st_p))
++        st.append(KeepTogether([Paragraph("Será justicia. — Sucre, 04 de diciembre de 2026.", M.st_fecha), sig(con)]))
++        doc.build(st)
++
++    def _dec():
++        from reportlab.lib import colors
++        def p1(c, d):
++            c.saveState(); c.setStrokeColor(colors.HexColor("#555555")); c.setLineWidth(0.5)
++            c.line(3 * cm, 2.35 * cm, W - 3 * cm, 2.35 * cm); c.setFont("Arial", 10.5)
++            c.drawCentredString(W / 2, 1.8 * cm, str(c.getPageNumber())); c.restoreState()
++        def p2(c, d):
++            c.saveState(); y = H - 4.05 * cm
++            c.setFont("Arial-Bold", 8.8); c.drawString(3 * cm, y, "NUREJ: 10216050  |  Juzgado 4° del Trabajo (Sucre)")
++            c.setStrokeColor(colors.HexColor("#666666")); c.setLineWidth(0.5)
++            c.line(3 * cm, y - 0.14 * cm, W - 3 * cm, y - 0.14 * cm); c.line(3 * cm, 2.35 * cm, W - 3 * cm, 2.35 * cm)
++            c.setFont("Arial", 10.5); c.drawCentredString(W / 2, 1.8 * cm, str(c.getPageNumber())); c.restoreState()
++        return p1, p2
++
++    limpio = OUT / "ENVIAR_AL_JUZGADO_4_TRABAJO_10216050_EXCEPCION_NULIDAD_PRUEBAS_A4.pdf"
++    tmp = OUT / "_tmp_firm.pdf"
++    render(limpio, False)
++    shutil.copy2(limpio, M.ROJA_DIR / limpio.name)
++    render(tmp, True)
++    w = PdfWriter()
++    for pg in PdfReader(str(tmp)).pages:
++        w.add_page(pg)
++    if M.ANEXO_AV223.exists():
++        for pg in PdfReader(str(M.ANEXO_AV223)).pages:
++            w.add_page(pg)
++    mr = PdfReader(str(MUTAB))
++    for i in range(16, 20):  # paginas 17-20
++        w.add_page(mr.pages[i])
++    final = OUT / "10216050_FIRMADO_CON_PRUEBAS_SIREJ.pdf"
++    with open(final, "wb") as f:
++        w.write(f)
++    tmp.unlink(missing_ok=True)
++    mb = final.stat().st_size / 1048576
++    ITEM.update({"pdf_sirej": final, "pdf": final, "pdf_limpio": limpio, "mb_sirej": round(mb, 2), "pags_sirej": len(PdfReader(str(final)).pages)})
++    print(f"PDF final: {final} | {ITEM['pags_sirej']}p | {mb:.2f} MB", flush=True)
++    if mb >= 1.85:
++        raise RuntimeError(f"PDF excede 1.85 MB: {mb:.2f}")
++    return final
++
++
++def enviar():
++    from playwright.sync_api import sync_playwright
++    M.OUT_CARGOS.mkdir(parents=True, exist_ok=True)
++    subprocess.run(["osascript", "-e", 'tell application "Google Chrome" to activate'], check=False)
++    with sync_playwright() as pw:
++        browser = M.conectar_cdp_paciente(pw, timeout_ms=90000)
++        tabs = [pg for ctx in browser.contexts for pg in ctx.pages if "sirej.organojudicial.gob.bo/admin" in pg.url]
++        page = tabs[-1] if tabs else browser.contexts[0].new_page()
++        if "sirej.organojudicial.gob.bo/admin" not in page.url:
++            page.goto("https://sirej.organojudicial.gob.bo/admin", wait_until="domcontentloaded", timeout=45000)
++            time.sleep(3)
++        page.bring_to_front(); page.keyboard.press("Escape"); time.sleep(0.35)
++        cdp = page.context.new_cdp_session(page); cdp.send("Page.enable")
++        res = M.enviar_uno_seguro(page, cdp, ITEM)
++    (OUT / "REPORTE_ENVIO_10216050.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
++    print(json.dumps(res, ensure_ascii=False, indent=2))
++
++
++if __name__ == "__main__":
++    compilar()
++    if "--enviar" in sys.argv:
++        enviar()
+diff --git a/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/estructura_memorial.py b/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/estructura_memorial.py
+new file mode 100644
+index 0000000..2e079d0
+--- /dev/null
++++ b/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/estructura_memorial.py
+@@ -0,0 +1,208 @@
++#!/usr/bin/env python3
++# -*- coding: utf-8 -*-
++"""Genera la estructura (Markdown y PDF A4) del memorial NUREJ 10216050."""
++from __future__ import annotations
++
++import shutil
++import sys
++from pathlib import Path
++
++from reportlab.lib import colors
++from reportlab.lib.pagesizes import A4
++from reportlab.lib.styles import ParagraphStyle
++from reportlab.lib.units import cm
++from reportlab.platypus import (
++    BaseDocTemplate,
++    Frame,
++    NextPageTemplate,
++    PageTemplate,
++    Paragraph,
++)
++
++DIR_32 = Path("/Users/kuchimac/CONSORCIO_SIREJ_MASTER/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026")
++sys.path.insert(0, str(DIR_32))
++import memorial_contundente_v2 as V  # noqa: E402
++
++W, H = A4
++MD_OUT = DIR_32 / "ESTRUCTURA_MEMORIAL_10216050.md"
++PDF_OUT = DIR_32 / "ESTRUCTURA_MEMORIAL_10216050_JUZGADO_4_TRABAJO_A4.pdf"
++PDF_ROJA = V.C.M.ROJA_DIR / PDF_OUT.name
++
++RECURSOS_SIGUIENTES = [
++    "Enmienda y complementación en 24 horas (Art. 226 CPC) apenas se practique notificación formal válida.",
++    "Reposición con alternativa de apelación en efecto suspensivo o devolutivo inmediato (nunca diferido).",
++    "Provisión de recaudos dentro de las 48 horas si se concede alzada en efecto devolutivo.",
++    "Queja directa o compulsa ante la Sala Social 1ª si se deniega la apelación, se restringe el efecto o se retiene el testimonio.",
++    "Acción de Libertad inmediata si se libra o ejecuta mandamiento de apremio contra el socio excluido.",
++    "Acción de Amparo Constitucional si persiste el desacato a los Autos de Vista 131/2026 y 223/2026.",
++    "Denuncia disciplinaria ante el Consejo de la Magistratura por autos sin número y retención o cuaderno paralelo.",
++    "Queja ante la ASUSS contra la CNS por cobro mediante Tasa de Oficio sin trabajadores ni exhibición de planillas.",
++    "Solicitud administrativa de baja o suspensión patronal ante la CNS con efecto retroactivo a marzo de 2022.",
++]
++
++
++def resumen_25_palabras(pars: list[str]) -> str:
++    texto = " ".join(pars[0].split()) if pars else ""
++    palabras = texto.split()
++    if len(palabras) <= 25:
++        return texto
++    return " ".join(palabras[:25]) + "..."
++
++
++def construir_markdown() -> str:
++    n_pet = V._rom(len(V.C.SECCIONES) + 1)
++    lineas = [
++        "# Estructura del Memorial (NUREJ 10216050)",
++        "",
++        "## Encabezado y Partes",
++        "- **NUREJ:** 10216050 (Exp. N° 03/26, Coactivo Social C.N.S., Bs. 48.561,19)",
++        "- **Juzgado:** Juzgado 4° de Partido del Trabajo y Seguridad Social de Sucre",
++        "- **Parte 1 (Empleador societario):** VASER LIPO CENTER S.R.L. (NIT/SEPREC 183728027), representada por Lic. Marvin Gilmar Medrano Chamoso (C.I. 12740296, Poder N° 224/2026, Cert. SEPREC N° 1176350/2026).",
++        "- **Parte 2 (Socio ad cautelam):** Dr. Ignacio Pastor Tapia Vargas (C.I. 1115682 CH.), comparece solo ad cautelam, no representante, bajo reserva Art. 195 C.Com., AV 131/2026 y AV 223/2026.",
++        "- **Abogado patrocinante:** Dr. Julio César Saavedra Gonzales (RPA 5571820JCSG, ICACH 4582).",
++        "",
++        "## SUMA",
++        V.C.SUMA,
++        "",
++        "## Estructura por Secciones",
++    ]
++    for idx, (tit, pars) in enumerate(V.C.SECCIONES, start=1):
++        lineas.append(f"{idx}. **{tit}:** {resumen_25_palabras(pars)}")
++    lineas.append(
++        f"{len(V.C.SECCIONES) + 1}. **{n_pet}. PETITORIO CONCRETO:** Solicitudes concretas de exclusión definitiva, nulidad, excepciones, compensación, conminatoria de exhibición en 48 horas, oficios, no apremio y habilitación SIREJ-WEB."
++    )
++    lineas.extend(["", f"## {n_pet}. Petitorio Concreto"])
++    for p in V.C.PETITORIO:
++        lineas.append(f"- {p}")
++    lineas.extend(["", "## Otrosíes"])
++    for ot, tx in V.C.OTROSIES:
++        lineas.append(f"- **{ot}** {tx}")
++    lineas.extend(["", "## Recursos siguientes"])
++    for rec in RECURSOS_SIGUIENTES:
++        lineas.append(f"- {rec}")
++    lineas.append("")
++    return "\n".join(lineas)
++
++
++def construir_pdf() -> None:
++    V.C.M.ROJA_DIR.mkdir(parents=True, exist_ok=True)
++    M = V.C.M
++    n_pet = V._rom(len(V.C.SECCIONES) + 1)
++
++    st_h_sm = ParagraphStyle(
++        "HSM",
++        parent=M.st_h,
++        fontSize=10.5,
++        leading=12.8,
++        spaceBefore=4,
++        spaceAfter=2,
++    )
++    st_p_sm = ParagraphStyle(
++        "PSM",
++        parent=M.st_p,
++        fontSize=9.8,
++        leading=12.0,
++        spaceAfter=2.2,
++    )
++    st_b_sm = ParagraphStyle(
++        "BSM",
++        parent=M.st_bullet,
++        fontSize=9.5,
++        leading=11.6,
++        leftIndent=11,
++        firstLineIndent=-8,
++        spaceAfter=1.8,
++    )
++    st_suma_sm = ParagraphStyle(
++        "SUMASM",
++        parent=M.st_suma,
++        fontSize=9.6,
++        leading=11.8,
++        spaceAfter=3,
++    )
++    st_box_sm = ParagraphStyle(
++        "BOXSM",
++        parent=M.st_nurej_box,
++        fontSize=10.8,
++        leading=13.2,
++        spaceAfter=3,
++    )
++
++    def p1(canvas, doc):
++        canvas.saveState()
++        canvas.setStrokeColor(colors.HexColor("#555555"))
++        canvas.setLineWidth(0.5)
++        canvas.line(3.0 * cm, 2.35 * cm, W - 3.0 * cm, 2.35 * cm)
++        canvas.setFont("Arial", 10.0)
++        canvas.setFillColor(colors.black)
++        canvas.drawCentredString(W / 2.0, 1.80 * cm, str(canvas.getPageNumber()))
++        canvas.restoreState()
++
++    def p2(canvas, doc):
++        canvas.saveState()
++        y_c = H - 4.05 * cm
++        canvas.setFont("Arial-Bold", 8.8)
++        canvas.setFillColor(colors.HexColor("#222222"))
++        canvas.drawString(3.0 * cm, y_c, "ESTRUCTURA MEMORIAL | NUREJ: 10216050 | Juzgado 4° del Trabajo (Sucre)")
++        canvas.setStrokeColor(colors.HexColor("#666666"))
++        canvas.setLineWidth(0.5)
++        canvas.line(3.0 * cm, y_c - 0.14 * cm, W - 3.0 * cm, y_c - 0.14 * cm)
++        canvas.line(3.0 * cm, 2.35 * cm, W - 3.0 * cm, 2.35 * cm)
++        canvas.setFont("Arial", 10.0)
++        canvas.setFillColor(colors.black)
++        canvas.drawCentredString(W / 2.0, 1.80 * cm, str(canvas.getPageNumber()))
++        canvas.restoreState()
++
++    doc = BaseDocTemplate(str(PDF_OUT), pagesize=A4)
++    f1 = Frame(3.0 * cm, 3.0 * cm, W - 6.0 * cm, H - 8.0 * cm, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0, id="f1")
++    f2 = Frame(3.0 * cm, 3.0 * cm, W - 6.0 * cm, H - 7.6 * cm, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0, id="f2")
++    doc.addPageTemplates([PageTemplate(id="First", frames=[f1], onPage=p1), PageTemplate(id="Later", frames=[f2], onPage=p2)])
++
++    story = [
++        NextPageTemplate("Later"),
++        Paragraph("ESTRUCTURA DEL MEMORIAL | NUREJ: 10216050 | Exp. N° 03/26", st_box_sm),
++        Paragraph(
++            "<b>Juzgado:</b> Juzgado 4° de Partido del Trabajo y Seguridad Social de Sucre<br/>"
++            "<b>Partes:</b> VASER LIPO CENTER S.R.L. (NIT/SEPREC 183728027) vía Lic. Marvin Gilmar Medrano Chamoso (C.I. 12740296, Poder 224/2026); "
++            "Dr. Ignacio Pastor Tapia Vargas solo ad cautelam (no representante, reserva Art. 195 C.Com., AV 131/2026 y AV 223/2026); "
++            "Abogado: Dr. Julio César Saavedra Gonzales (RPA 5571820JCSG).",
++            st_p_sm,
++        ),
++        Paragraph(V.C.SUMA, st_suma_sm),
++        Paragraph("ESTRUCTURA DE SECCIONES (16 BLOQUES)", st_h_sm),
++    ]
++    for idx, (tit, pars) in enumerate(V.C.SECCIONES, start=1):
++        story.append(Paragraph(f"{idx}. <b>{tit}:</b> {resumen_25_palabras(pars)}", st_b_sm))
++    story.append(
++        Paragraph(
++            f"{len(V.C.SECCIONES) + 1}. <b>{n_pet}. PETITORIO CONCRETO:</b> Solicitudes de exclusión, nulidad, excepciones, compensación, exhibición en 48 horas, oficios, no apremio y habilitación SIREJ-WEB.",
++            st_b_sm,
++        )
++    )
++
++    story.append(Paragraph(f"{n_pet}. PETITORIO CONCRETO", st_h_sm))
++    for p in V.C.PETITORIO:
++        story.append(Paragraph(p, st_b_sm))
++
++    story.append(Paragraph("OTROSÍES", st_h_sm))
++    for ot, tx in V.C.OTROSIES:
++        story.append(Paragraph(f"<b>{ot}</b> {tx}", st_b_sm))
++
++    story.append(Paragraph("RECURSOS SIGUIENTES", st_h_sm))
++    for i, rec in enumerate(RECURSOS_SIGUIENTES, start=1):
++        story.append(Paragraph(f"{i}. {rec}", st_b_sm))
++
++    doc.build(story)
++    shutil.copy2(PDF_OUT, PDF_ROJA)
++
++
++def main() -> None:
++    MD_OUT.write_text(construir_markdown(), encoding="utf-8")
++    construir_pdf()
++    print(f"MD: {MD_OUT}")
++    print(f"PDF: {PDF_OUT}")
++    print(f"PDF Carpeta Roja: {PDF_ROJA}")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/memorial_contundente_v2.py b/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/memorial_contundente_v2.py
+new file mode 100644
+index 0000000..cc9e5f8
+--- /dev/null
++++ b/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/memorial_contundente_v2.py
+@@ -0,0 +1,217 @@
++#!/usr/bin/env python3
++# -*- coding: utf-8 -*-
++"""Memorial contundente v2 para ventanilla Juzgado 4 (10216050). Solo compila (PDF A4 + DOCX). No envia."""
++import sys
++from pathlib import Path
++
++sys.path.insert(0, "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026")
++import construir_y_enviar_cns_10216050 as C  # noqa: E402
++
++C.SUMA = (
++    "SUMA: 1) EXCEPCIÓN DE IMPERSONERÍA Y FALTA DE LEGITIMACIÓN PASIVA DEL DR. IGNACIO PASTOR TAPIA VARGAS (ART. 195 C.COM.; AV 131/2026; AV 223/2026) Y SOLICITUD DE EXCLUSIÓN DEFINITIVA; "
++    "2) EXCEPCIÓN DE IMPROCEDENCIA E INEXISTENCIA DE LA OBLIGACIÓN POR CERO TRABAJADORES DESDE MARZO 2022 (ERP DE LA PROPIA C.N.S.); "
++    "3) INCIDENTE DE NULIDAD POR INCONGRUENCIA, FALTA DE LÓGICA Y AUTO SIN NÚMERO DE 26/11/2026; "
++    "4) NULIDAD DE TODA OBLIGACIÓN FIRMADA EN DETENCIÓN (12/02 AL 05/03/2026); "
++    "5) PRESENTA PRUEBAS, SE APERSONA EL ABOGADO Y PIDE HABILITAR SIREJ-WEB; 6) CONMINATORIA DE EXHIBICIÓN Y NO APREMIO.- OTROSÍES."
++)
++C.EXORDIO = (
++    "1. VASER LIPO CENTER S.R.L. (NIT/SEPREC N° 183728027), por su Representante Legal vigente LIC. MARVIN GILMAR MEDRANO CHAMOSO "
++    "(C.I. 12740296, Poder N° 224/2026 QR: F37moRvsfJC2, Cert. SEPREC N° 1176350/2026 QR: GX5X12Y891, Art. 120 in fine CPT); y "
++    "2. DR. IGNACIO PASTOR TAPIA VARGAS (C.I. 1115682 CH.), que comparece SOLO ad cautelam y SIN ser representante de la empresa, bajo reserva expresa "
++    "del Art. 195 C.Com., SCP 0140/2019-S2, AV N° 131/2026 y AV N° 223/2026. Se APERSONA como abogado patrocinante el DR. JULIO CÉSAR SAAVEDRA GONZALES "
++    "(RPA 5571820JCSG, ICACH 4582). En el NUREJ 10216050 (Exp. N° 03/26, Coactivo Social, Nota de Cargo N° 233-0011/2026, Bs. 48.561,19) seguido por la "
++    "CAJA NACIONAL DE SALUD, ante Su Autoridad con respeto exponemos y pedimos:"
++)
++C.SECCIONES = [
++    ("I. IMPERSONERÍA Y FALTA DE LEGITIMACIÓN PASIVA: EL DR. TAPIA NO ES REPRESENTANTE NI DEMANDADO", [
++        "El Dr. Ignacio Pastor Tapia Vargas no es representante legal de VASER LIPO CENTER S.R.L. Su poder fue revocado en forma total por el Testimonio N° 173/2022 (15/06/2022, "
++        "Notaría de Fe Pública N° 2, Abg. Amelia Acho Cazas). El único representante inscrito es el Lic. Marvin Medrano (Poder 224/2026; SEPREC 1176350/2026), y la propia CNS lo "
++        "reconoce por escrito en su demanda (fs. 14, CR-312-114/26 del 05/10/2026). Demandar y perseguir a una persona natural que ni representa ni es la empleadora es falta "
++        "manifiesta de legitimación pasiva: el patrimonio de la sociedad es distinto del de sus socios (Art. 195 C.Com.).",
++        "La Sala Social 1ª ya lo resolvió dos veces. El Auto de Vista Firme N° 131/2026 (02/09/2026) excluyó al socio cuotista y el Auto de Vista N° 223/2026 (27/11/2026, Tomo XXXI, "
++        "fs. 133-136, NUREJ 10110331, dictado en este mismo Juzgado) ratificó la exclusión y ordenó dirigir todo trámite solo contra VASER LIPO CENTER S.R.L. por el Lic. Medrano. "
++        "Se pide declarar la EXCLUSIÓN DEFINITIVA del Dr. Tapia de este proceso.",
++    ]),
++    ("II. IMPROCEDENCIA E INEXISTENCIA DE LA OBLIGACIÓN: LA CNS NO PRUEBA UN SOLO TRABAJADOR", [
++        "La Nota de Cargo cobra 38 meses (jul/2023 a ago/2026) como «Tasa de Oficio», o sea por presunción. En toda la demanda no hay el nombre de un solo trabajador, ni un C.I., "
++        "ni un aviso de afiliación, ni una planilla, ni una atención médica prestada. En las citaciones a las que se asistió la CNS nunca mostró una sola planilla. "
++        "Quien cobra aportes debe probar la relación de dependencia que los genera; la CNS solo presume.",
++        "Más grave: el propio sistema ERP de la CNS (erp.cns.salud.bo; capturas de 13/08/2026 en las fs. 009 y 011 del legajo CITE ARS-293/2026, reiteradas en INF-UJCS 034/2026 fs. 029 y "
++        "TCR-312-082/26 fs. 014) registra «Última Cotización: 788.96 MARZO 2022». Marzo de 2022 es el mes de la Sentencia de Divorcio (18/03/2022, NUREJ 10121458); siguieron la "
++        "Revocatoria 173/2022 y el Acta de 22/09/2022. Desde entonces la sociedad está en división, con NIT 183728027 SIN MOVIMIENTO y la matrícula SEPREC mantenida al día solo para "
++        "concluir esa división. No hay dependientes. Los ambientes de Calle Colón N° 526 se particionaron y se alquilan a terceros: eso es arrendamiento civil, no relación laboral. "
++        "Que la sociedad esté al día en su registro no crea empleados.",
++        "El informe INF-UJCS 034/2026 (fs. 028), firmado por el mismo abogado de la CNS que firma esta demanda, equipara «sistema CORE» con «Sistema ERP», es decir, la CNS admite que su "
++        "base de datos es esa y que dice marzo de 2022. Su propia confesión destruye la presunción.",
++    ]),
++    ("III. INCONGRUENCIA Y FALTA DE LÓGICA: LA DEMANDA SE CONTRADICE A SÍ MISMA", [
++        "a) La demanda (pág. 2) dice que no persigue bienes personales, pero el Otrosí 2° pide congelar cuentas, registros y licencias de IGNACIO PASTOR TAPIA VARGAS, y el Auto sin número del 26/11/2026 (ID 18610870) lo concede. "
++        "b) Reconoce al Lic. Medrano (fs. 14) y a la vez dirige la ejecución contra quien no representa. "
++        "c) Su ERP dice última cotización en marzo de 2022 y cobra de julio de 2023 en adelante como si hubiera dependientes. "
++        "d) La liquidación contiene la fila «2032 NOVIEMBRE», una cifra truncada «,74» en 2025 agosto y una diferencia de 409,38 UFV (14.366,62 frente a 13.957,24), y no identifica a nadie. "
++        "e) Cobra febrero y marzo de 2026, meses en que el Dr. Tapia estuvo privado de libertad. Una resolución incongruente e ilógica es nula (Arts. 115.II y 180.I CPE; Art. 213 CPC).",
++        "El Auto de 26/11/2026 no lleva número en el Libro de Tomas de Razón (Art. 94.I Ley 025). Es nulo y las medidas que dispuso deben levantarse de inmediato.",
++    ]),
++    ("IV. NULIDAD DE TODO LO FIRMADO DURANTE LA DETENCIÓN (12/02 AL 05/03/2026)", [
++        "El Dr. Tapia estuvo preso en San Roque del 12/02/2026 al 05/03/2026. El Auto de Vista Firme N° 131/2026 (02/09/2026, Considerando II inc. c) declaró nula de pleno derecho (Art. 477 CC) "
++        "toda deuda, firma o compromiso obtenido en ese periodo. Cualquier cobro de febrero y marzo de 2026, o cualquier documento que la CNS atribuya a esas fechas, es ilegal. "
++        "En el coactivo conexo del Juzgado 3° (NUREJ 10156331) se pagaron Bs. 15.000 por una deuda original de Bs. 10.134,87, con restitución pendiente; en el NUREJ 10140091 se depositaron "
++        "Bs. 10.000 el 04/09/2026, además de Bs. 4.000 y Bs. 3.000 de 2022 que la CNS reconoce (CITE UCJ-156/25). Procede la compensación y la CNS no puede cobrar dos veces.",
++    ]),
++    ("V. NO APREMIO, DERECHO AL TRABAJO Y CONMINATORIA DE EXHIBICIÓN", [
++        "Apremiar al socio excluido contraría los AV 131/2026 y 223/2026 y le impide trabajar y pagar lo que realmente corresponde (Art. 46 CPE). Se reserva expresamente Acción de Libertad "
++        "(Art. 125 CPE) ante cualquier apremio corporal.",
++        "Conforme a los Arts. 147, 150 y 157.III CPC (por remisión del Art. 252 CPT), se conmina a la CNS a exhibir en 48 horas el nombre completo y C.I. de cada supuesto trabajador, el aviso de afiliación, "
++        "las planillas y toda atención médica del periodo, bajo apercibimiento de tener por inexistente la relación laboral. Se pide oficiar al SIN (NIT sin movimiento), a la Gestora Pública y al "
++        "Ministerio de Trabajo para informar si existió algún dependiente desde marzo de 2022.",
++    ]),
++    ("VI. PERSONERÍA DEL ABOGADO Y HABILITACIÓN DE SIREJ-WEB", [
++        "Se apersona el Dr. Julio César Saavedra Gonzales (RPA 5571820JCSG) como abogado patrocinante de VASER LIPO CENTER S.R.L. y del socio ad cautelam. Se pide que el Juzgado lo registre como "
++        "patrocinante y habilite el acceso SIREJ-WEB / SIREJ-React del abogado y de la sociedad en el NUREJ 10216050 (Art. 78 Ley 164), pues sin ese registro el portal impide presentar memoriales y notificar. "
++        "Esta presentación no es notificación tácita del Auto sin número de 26/11/2026, cuyos vicios se denuncian.",
++    ]),
++]
++C.PETITORIO = [
++    "1. Declarar PROBADA la excepción de impersonería y falta de legitimación pasiva y EXCLUIR definitivamente al Dr. Ignacio Pastor Tapia Vargas (Art. 195 C.Com.; AV 131/2026; AV 223/2026), reconociendo a VASER LIPO CENTER S.R.L. por el Lic. Marvin Medrano.",
++    "2. Declarar PROBADA la improcedencia y la inexistencia de la obligación (cero trabajadores desde marzo de 2022) y la inhabilidad del título, Nota de Cargo N° 233-0011/2026.",
++    "3. Declarar la NULIDAD del Auto sin número de 26/11/2026 (ID 18610870) por incongruencia, falta de lógica y falta de numeración, y levantar de inmediato todas las medidas contra el Dr. Tapia, oficiando a ASFI, Derechos Reales y Tránsito.",
++    "4. Declarar nulo todo cobro, firma o compromiso del periodo 12/02 al 05/03/2026 y compensar los Bs. 15.000 y Bs. 10.000 ya pagados.",
++    "5. Ordenar la exhibición en 48 horas y los oficios al SIN, Gestora Pública y Ministerio de Trabajo; y disponer el NO APREMIO.",
++    "6. Registrar al Dr. Saavedra y habilitar SIREJ-WEB / SIREJ-React en el NUREJ 10216050.",
++    "7. Subsidiariamente, reposición con alternativa de apelación en efecto devolutivo o suspensivo (Art. 260.I CPC), remitiendo testimonio íntegro en 24 horas.",
++]
++C.OTROSIES = [
++    ("Otrosí 1° (Prueba, en copias impresas):",
++     "P-1 AV N° 223/2026, AV N° 131/2026, SEPREC 1176350/2026 y Poder 224/2026 (QR); P-2 extracto del memorial de 02/12/2026 (NUREJ 10140091) que transcribe las fs. 009 y 011 del legajo CNS ARS-293/2026 "
++     "(«Última Cotización: 788.96 MARZO 2022»); P-3 boletas, constancias y demás documentos impresos que se acompañan; P-4 Revocatoria 173/2022, Sentencia de Divorcio de 18/03/2022 y constancia SIAT de NIT sin movimiento. "
++     "Se pide a la CNS exhibir los originales de las capturas ERP."),
++    ("Otrosí 2° (Domicilio telemático):",
++     "Calle Colón N° 526, Of. 1; WhatsApp +591 69674560 / +591 76123237; Ciudadanía Digital C.I. 1115682; SIREJ RPA 5571820JCSG."),
++    ("Otrosí 3° (Reserva):", "Se reserva denuncia ante ASUSS y el Consejo de la Magistratura, y acciones constitucionales y penales ante cualquier ejecución contra el socio excluido."),
++]
++
++ANTECEDENTES = ("I. ANTECEDENTES CRONOLÓGICOS VERIFICADOS", [
++    "18/03/2022: Sentencia de Divorcio (NUREJ 10121458). Desde ese mes la sociedad entra en división patrimonial y cesa toda actividad con dependientes; el ERP de la CNS marca ese mismo mes como «Última Cotización» (788.96 MARZO 2022).",
++    "15/06/2022: Testimonio de Revocatoria de Poder N° 173/2022 (Notaría N° 2, Abg. Amelia Acho Cazas), que deja sin facultades al Dr. Tapia respecto de la sociedad. 22/09/2022: Acta de la sociedad.",
++    "2022 a 2025: la CNS recibe pagos parciales de Bs. 4.000 (11/08/2022) y Bs. 3.000 (25/08/2022), reconocidos en su CITE UCJ-156/25, sin que jamás exhibiera una planilla ni identificara a un trabajador.",
++    "12/02/2026 al 05/03/2026: el Dr. Tapia permanece privado de libertad en San Roque. En ese lapso se obtienen Bs. 15.000, aplicados al coactivo NUREJ 10156331 (deuda original Bs. 10.134,87, restitución pendiente).",
++    "02/09/2026: Auto de Vista Firme N° 131/2026 de la Sala Social 1ª: excluye al socio cuotista y declara nulo (Art. 477 CC) todo lo obtenido durante la detención. 04/09/2026: depósito condicional de Bs. 10.000 en el NUREJ 10140091.",
++    "08/09/2026 y 22/09/2026: Poder N° 224/2026 y Certificado SEPREC N° 1176350/2026 acreditan al Lic. Marvin Medrano. 05/10/2026: la propia CNS lo reconoce en CR-312-114/26 (fs. 14 de su demanda).",
++    "20/11/2026: la CNS presenta esta demanda (Bs. 48.561,19). 26/11/2026: Auto sin número que concede medidas contra la persona natural. 27/11/2026: Auto de Vista N° 223/2026 ratifica la exclusión del Dr. Tapia, siete días después de la demanda y un día después del auto impugnado.",
++])
++FUNDAMENTOS = ("II. FUNDAMENTOS DE DERECHO: PRESUNCIÓN NO ES PRUEBA", [
++    "El proceso coactivo social no suspende las garantías constitucionales. El debido proceso, la defensa y la verdad material (Arts. 115.II, 117 y 180.I CPE) exigen que quien reclama aportes pruebe el hecho que los genera, que es la existencia de trabajadores dependientes. "
++    "La «Tasa de Oficio» es un mecanismo para el empleador omiso con actividad real; no autoriza a cobrar durante 38 meses a una sociedad que no tiene dependientes y cuya última cotización la propia CNS fecha en marzo de 2022.",
++    "La personalidad jurídica de la sociedad es distinta de la de sus socios y de quien alguna vez la representó (Art. 195 C.Com.; SCP 0140/2019-S2). Perseguir a la persona natural por una deuda atribuida a la sociedad vulnera ese principio y la cosa juzgada formal de los autos de vista dictados por la Sala Social 1ª. "
++    "Los Arts. 410.II CPE y 17.I Ley 025 obligan a los jueces a acatar el precedente vinculante de su tribunal superior; el AV 223/2026 fue dictado en este mismo Juzgado (NUREJ 10110331).",
++    "Ninguna resolución puede basarse en un título cuyas cifras no cuadran (fila «2032 NOVIEMBRE», cifra truncada «,74», diferencia de 409,38 UFV) ni dictarse sin número de registro (Art. 94.I Ley 025). "
++    "Lo hecho en detención no tiene valor alguno (Art. 477 CC y AV 131/2026), y nadie puede ser sancionado ni apremiado sin proceso válido en que se le oiga (Art. 117 CPE).",
++])
++CUADRO = ("III. CUADRO DE CONTRADICCIONES DE LA DEMANDA", [
++    "1. Dice no perseguir bienes personales (pág. 2), pero pide congelar los del Dr. Tapia (Otrosí 2°). 2. Reconoce a Marvin Medrano como representante (fs. 14), pero ejecuta contra quien no lo es. "
++    "3. Su ERP dice última cotización en marzo de 2022, pero cobra desde julio de 2023. 4. Cobra «Tasa de Oficio» por «dos trabajadores» que nunca nombra. "
++    "5. Cobra febrero y marzo de 2026, meses de la detención que el AV 131/2026 declaró nulos. 6. Cobra Bs. 48.561,19 sin descontar los pagos reconocidos de Bs. 4.000 y Bs. 3.000 ni los Bs. 15.000 y Bs. 10.000 acreditados. "
++    "7. Su abogado firmó los informes INF-UJCS 006/2026, 012/2026 y 034/2026 que reconocen a VASER LIPO CENTER S.R.L. como sujeto y a su ERP como fuente, y luego firma una demanda que ignora ambos puntos.",
++])
++import re as _re
++
++SOCIEDAD_DIVISION = ("LA SOCIEDAD EN DIVISIÓN: POR QUÉ ESTAR AL DÍA NO CREA TRABAJADORES", [
++    "La CNS parece razonar que, como VASER LIPO CENTER S.R.L. mantiene vigente su NIT 183728027 y su matrícula SEPREC, debe tener trabajadores. Es un salto lógico inaceptable. "
++    "Una sociedad puede estar plenamente al día en su registro y sin un solo dependiente: el registro acredita existencia jurídica, no nómina. Aquí la sociedad se mantiene al día precisamente porque está en proceso de división "
++    "tras el divorcio de marzo de 2022, y cerrarla antes de concluir esa división causaría un daño patrimonial irreparable a las partes.",
++    "El NIT figura SIN MOVIMIENTO, lo que significa que no emite facturas, no tiene actividad comercial y no tiene planillas. La CNS no ha aportado ninguna constancia del SIN, de la Gestora Pública ni del Ministerio de Trabajo "
++    "que acredite un solo dependiente, aporte o planilla posterior a marzo de 2022. Se pide que sea la propia CNS la que pruebe lo contrario, porque ella afirma, y quien afirma debe probar.",
++    "Respecto de los ambientes de Calle Colón N° 526, su partición y alquiler a terceros es una relación civil de arrendamiento, sin subordinación, sin horario, sin salario y sin dependencia. "
++    "Quienes ocupan esos ambientes por su cuenta y riesgo no son dependientes de la sociedad. Confundir al inquilino con el trabajador es una presunción sin sustento que la CNS formuló sin identificar a nadie.",
++])
++CARGA_PRUEBA = ("CARGA DE LA PRUEBA Y VERDAD MATERIAL: LA CNS DEBE IDENTIFICAR A CADA TRABAJADOR", [
++    "La Nota de Cargo N° 233-0011/2026 no se funda en hechos probados sino en una presunción de oficio. Sin embargo, la presunción solo opera cuando el empleador omite informar y existen indicios de actividad con dependientes. "
++    "Aquí ocurre lo contrario: los indicios que existen, y que provienen de la propia CNS, apuntan a ausencia de dependientes desde marzo de 2022.",
++    "Un título coactivo exige certeza, liquidez y exigibilidad. La obligación que se pretende cobrar no es cierta, porque no se sabe quiénes serían los trabajadores. No es líquida, porque la tabla de la liquidación contiene errores materiales "
++    "y aritméticos que impiden determinar su monto: la fila «2032 NOVIEMBRE», que corresponde a un periodo inexistente; la cifra truncada «,74» en agosto de 2025; y la discrepancia de 409,38 UFV entre 14.366,62 y 13.957,24 UFV. "
++    "Y no es exigible, porque comprende meses de febrero y marzo de 2026 que el AV 131/2026 declaró nulos por haberse obtenido durante la detención.",
++    "El principio de verdad material impone al juez buscar la realidad por encima de la formalidad de una nota de cargo. La realidad documentada es que la propia CNS fecha la última cotización en marzo de 2022, que jamás exhibió planilla alguna en las "
++    "citaciones, y que no identifica a un solo trabajador por nombre ni C.I. Dictar o mantener medidas sobre esa base sería convalidar una ficción.",
++])
++EXCEPCIONES = ("EXCEPCIONES QUE SE OPONEN, PUNTO POR PUNTO", [
++    "1) IMPERSONERÍA: la CNS dirige la acción y las medidas contra una persona que no representa a la sociedad desde la Revocatoria N° 173/2022 y que la propia CNS sabe que no la representa, pues reconoce al Lic. Medrano en CR-312-114/26. "
++    "2) FALTA DE LEGITIMACIÓN PASIVA: el empleador, si lo hubiera, sería VASER LIPO CENTER S.R.L. y no su socio, por el Art. 195 C.Com. y los AV 131/2026 y 223/2026. "
++    "3) INEXISTENCIA DE LA OBLIGACIÓN: no hay trabajadores desde marzo de 2022, conforme al ERP de la CNS, y por tanto no hay aportes que cobrar. "
++    "4) INHABILIDAD DEL TÍTULO: la Nota de Cargo carece de certeza, liquidez y exigibilidad por los errores y las contradicciones expuestos. "
++    "5) PAGO Y COMPENSACIÓN: se acreditan Bs. 4.000 y Bs. 3.000 de 2022 reconocidos por la CNS, Bs. 15.000 aplicados en el NUREJ 10156331 y Bs. 10.000 depositados en el NUREJ 10140091. "
++    "6) LITISPENDENCIA Y CONEXIDAD: existen dos coactivos paralelos de la misma CNS contra la misma sociedad en el Juzgado 3° (NUREJ 10140091 y 10156331) sobre los mismos hechos, lo que obliga a evitar resoluciones contradictorias y doble cobro.",
++])
++INCIDENTE = ("INCIDENTE DE NULIDAD: VICIOS, TRASCENDENCIA Y NO CONVALIDACIÓN", [
++    "El Auto sin número de 26/11/2026 (ID 18610870) adolece de tres vicios de orden público. Primero, carece de numeración y registro en el Libro de Tomas de Razón (Art. 94.I Ley 025), lo que impide su existencia formal y su control. "
++    "Segundo, es incongruente, porque concede medidas contra una persona natural que la propia demanda dice no perseguir. Tercero, desconoce los autos de vista firmes de la Sala Social 1ª (AV 131/2026 y 223/2026), lo que vulnera la jerarquía y el efecto vinculante de la alzada.",
++    "La nulidad es trascendente porque causa indefensión material: se ordenan medidas sobre bienes y cuentas del Dr. Tapia sin que sea parte, sin que se le haya oído y sin que exista representación. "
++    "Los vicios de orden público no precluyen y pueden alegarse en cualquier estado del proceso (Arts. 95, 105-106, 226.II y 253.II CPC; SCP 0450/2012). Esta parte no ha convalidado nada: comparece solo para denunciar, bajo reserva, y pide que se retrotraiga el proceso al momento anterior al vicio.",
++    "Se solicita que, declarada la nulidad, se disponga el levantamiento inmediato de las medidas comunicadas a ASFI, Derechos Reales y Tránsito, y se libren los oficios correspondientes, porque cada día que permanecen causa un daño actual: el Dr. Tapia no puede operar sus cuentas ni trabajar.",
++])
++DETENCION = ("LA DETENCIÓN DE FEBRERO A MARZO DE 2026: TODO LO FIRMADO ES NULO Y NO PUEDE COBRARSE", [
++    "Del 12/02/2026 al 05/03/2026 el Dr. Tapia estuvo privado de libertad en San Roque. El Auto de Vista Firme N° 131/2026 de 02/09/2026 (Considerando II inc. c) declaró nula de pleno derecho, por el Art. 477 CC, toda deuda, firma o compromiso obtenido en ese periodo. "
++    "Lo que se firma bajo privación de libertad no puede reputarse voluntario y no genera obligación alguna.",
++    "Pese a ello, la presente liquidación incluye febrero y marzo de 2026 y la CNS ha cobrado en otro expediente sumas extraídas durante la detención. Esta parte denuncia que cualquier documento, reconocimiento o pago atribuido a esas fechas es ilegal y debe tenerse por inexistente. "
++    "Se reserva el derecho de pedir la restitución de lo pagado y de promover las acciones que correspondan contra quienes hubieran obtenido esas firmas.",
++    "Los Bs. 15.000 pagados en San Roque se aplicaron al coactivo NUREJ 10156331, cuya deuda original era de Bs. 10.134,87; hay un exceso pendiente de restitución que debe imputarse, y los Bs. 10.000 depositados el 04/09/2026 en el NUREJ 10140091 deben computarse igualmente. "
++    "Cobrar de nuevo, sin descontar nada, configura un enriquecimiento indebido.",
++])
++APREMIO = ("NO APREMIO, DERECHO AL TRABAJO Y ACCIÓN DE LIBERTAD", [
++    "El Dr. Tapia ya fue privado de libertad una vez por una deuda de esta misma CNS, y ese hecho fue declarado ilegal en sus efectos por el AV 131/2026. Apremiarlo de nuevo, sin representación y sin ser parte, vulneraría el Art. 117 CPE y los autos de vista firmes. "
++    "Además lo privaría de trabajar y de generar los recursos con los que se atiende cualquier obligación real (Art. 46 CPE). Un apremio corporal solo cabe contra el deudor legítimo con título cierto; aquí no se cumple ninguna de esas condiciones.",
++    "Se reserva de manera expresa la Acción de Libertad (Art. 125 CPE) y las acciones constitucionales ante cualquier orden de apremio, aprehensión o arraigo, así como la denuncia ante el Consejo de la Magistratura si el auto impugnado, que carece de número, se mantiene.",
++])
++CONMINATORIA = ("CONMINATORIA DE EXHIBICIÓN, OFICIOS Y APERCIBIMIENTO", [
++    "Por los Arts. 147, 150 y 157.III CPC (remisión del Art. 252 CPT) se pide conminar a la CNS a exhibir, en 48 horas: a) nombre completo y C.I. de cada trabajador supuestamente dependiente; b) aviso de afiliación; c) planillas de sueldos de todo el periodo reclamado; d) constancia de cada atención médica prestada; "
++    "e) los originales de las capturas del ERP de fs. 009 y 011 del legajo CITE ARS-293/2026; y f) el cálculo detallado de la Tasa de Oficio con su fórmula.",
++    "El apercibimiento es tener por inexistente la relación laboral y por no probada la obligación. Se pide además oficiar al SIN, a la Gestora Pública de la Seguridad Social y al Ministerio de Trabajo, para que informen si desde marzo de 2022 existió algún dependiente, aporte o planilla de VASER LIPO CENTER S.R.L.",
++])
++LEALTAD = ("LEALTAD PROCESAL Y COSTAS", [
++    "La CNS contaba con la información de su propio ERP, con el conocimiento de los autos de vista que excluyen al Dr. Tapia y con el reconocimiento expreso del representante legal, y aun así formuló la demanda y pidió medidas contra la persona natural. Eso contradice el deber de lealtad y buena fe procesal. "
++    "Corresponde imponer costas a la CNS y advertirle que persistir en cobrar a quien no es parte podrá dar lugar a las responsabilidades que la ley establece.",
++])
++_ORDEN = [ANTECEDENTES, FUNDAMENTOS, CUADRO, SOCIEDAD_DIVISION, CARGA_PRUEBA] + [(t, ps) for t, ps in C.SECCIONES[:0]]
++_VIEJAS = C.SECCIONES
++_t = {k[0][:6]: k for k in _VIEJAS}
++_IMPERS, _IMPROC, _INCONG, _DETENC, _NOAP, _ABOG = _VIEJAS
++_ORDEN = [ANTECEDENTES, FUNDAMENTOS, CUADRO, SOCIEDAD_DIVISION, _IMPERS, _IMPROC, CARGA_PRUEBA, _INCONG, EXCEPCIONES, INCIDENTE, DETENCION, APREMIO, CONMINATORIA, _ABOG, LEALTAD]
++def _rom(n):
++    r = ""
++    for v, sym in ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
++        while n >= v:
++            r += sym; n -= v
++    return r
++C.SECCIONES = [(f"{_rom(i)}. " + _re.sub(r"^[IVX]+\. ", "", t), ps) for i, (t, ps) in enumerate(_ORDEN, start=1)]
++_N = len(C.SECCIONES) + 1
++C.PETITORIO.append("8. Tener por probados los antecedentes cronológicos y el cuadro de contradicciones, y condenar en costas a la CNS por la demanda temeraria contra persona que no es parte.")
++
++if __name__ == "__main__":
++    final = C.compilar()
++    # DOCX editable
++    try:
++        from docx import Document
++        from docx.shared import Pt
++        d = Document()
++        st = d.styles["Normal"]; st.font.name = "Arial"; st.font.size = Pt(13)
++        d.add_paragraph("NUREJ: 10216050 | Exp. N° 03/26 — Coactivo Social C.N.S. c/ VASER LIPO CENTER S.R.L.").runs[0].bold = True
++        d.add_paragraph("SEÑORA JUEZ DEL JUZGADO CUARTO DE PARTIDO DEL TRABAJO Y SEGURIDAD SOCIAL DE SUCRE").runs[0].bold = True
++        d.add_paragraph(C.SUMA).runs[0].bold = True
++        d.add_paragraph(C.EXORDIO)
++        for t, ps in C.SECCIONES:
++            d.add_paragraph(t).runs[0].bold = True
++            for p in ps:
++                d.add_paragraph(p)
++        d.add_paragraph(f"{_rom(_N)}. PETITORIO CONCRETO").runs[0].bold = True
++        for p in C.PETITORIO:
++            d.add_paragraph(p)
++        for a, b in C.OTROSIES:
++            d.add_paragraph().add_run(a + " ").bold = True
++            d.paragraphs[-1].add_run(b)
++        d.add_paragraph("Será justicia. — Sucre, 04 de diciembre de 2026.")
++        out = C.OUT / "MEMORIAL_CONTUNDENTE_10216050_EDITABLE.docx"
++        d.save(str(out))
++        import shutil
++        shutil.copy2(out, C.M.ROJA_DIR / "ENVIAR_AL_JUZGADO_4_TRABAJO_10216050_MEMORIAL_CONTUNDENTE_EDITABLE.docx")
++        print("DOCX:", out)
++    except Exception as e:
++        print("DOCX omitido:", e)
+-- 
+2.50.1 (Apple Git-155)
+

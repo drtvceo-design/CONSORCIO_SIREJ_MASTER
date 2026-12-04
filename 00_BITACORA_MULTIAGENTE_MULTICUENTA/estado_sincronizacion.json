@@ -1,0 +1,219 @@
+{
+  "sello": "2026-12-04 04:20:16 -0400",
+  "areas": [
+    {
+      "ruta": "/Users/kuchimac/Desktop/00_CENTRO_AUTOMATIZADO_PROCESOS_SKILLS_Y_CONECTORES/casrpeta mixta -impresiones- capturas-notas descargadas /escritorio antiguo/frnaklin",
+      "existe": true,
+      "git": false,
+      "archivos": 19
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/00_CENTRO_AUTOMATIZADO_PROCESOS_SKILLS_Y_CONECTORES/casrpeta mixta -impresiones- capturas-notas descargadas /leyes ",
+      "existe": true,
+      "git": false,
+      "archivos": 36
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/casos civiles no bancarios /DESALOJO JUZGADO 9",
+      "existe": true,
+      "git": false,
+      "archivos": 10
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/casos civiles no bancarios /Franklin Rojas",
+      "existe": true,
+      "git": false,
+      "archivos": 17
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado 9",
+      "existe": true,
+      "git": true,
+      "archivos": 42
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado laboral 3  copia/descargas juzgado 9",
+      "existe": true,
+      "git": false,
+      "archivos": 41
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/juzgado 8-9",
+      "existe": true,
+      "git": false,
+      "archivos": 7
+    }
+  ],
+  "repos": [
+    {
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "https://github.com/drtvceo-design/CONSORCIO_SIREJ_MASTER.git",
+      "sincronia": "main...origin/main [ahead 1]",
+      "cambios_pendientes": 10,
+      "ultimo_commit": "fce1685|2026-12-04 04:19:59 -0400|chore: add Hostinger extension recommendation and update shared model memory log",
+      "commits_hoy": [
+        "fce1685",
+        "18d1afd",
+        "00d1ce1",
+        "031ac72",
+        "09b9544",
+        "621213d"
+      ],
+      "worktrees": [
+        "/Users/kuchimac/.gemini/antigravity/worktrees/CONSORCIO_SIREJ_MASTER/sd_integration",
+        "/Users/kuchimac/.gemini/antigravity/worktrees/sd_integration/revisar_ultimo_auto_franklin"
+      ]
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado 9",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "https://github.com/drtvceo-design/descargas-juzgado-9.git",
+      "sincronia": "main...origin/main",
+      "cambios_pendientes": 0,
+      "ultimo_commit": "0be9fed|2026-12-04 03:46:33 -0400|Descargas WhatsApp Juzgado 9: 40 imágenes de actuados (16-17/11/2026)",
+      "commits_hoy": [
+        "0be9fed"
+      ],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/casos civiles no bancarios /orlando palacios ",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "(sin remoto)",
+      "sincronia": "main",
+      "cambios_pendientes": 18,
+      "ultimo_commit": "68c48c1|2026-11-15 18:34:43 -0400|feat: update VS Code launch configurations and add legal case documents",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /milton",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "(sin remoto)",
+      "sincronia": "main",
+      "cambios_pendientes": 5,
+      "ultimo_commit": "abba091|2026-11-15 02:57:57 -0400|chore: add Attach to Chrome debug configuration in launch.json",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "https://github.com/drtvceo-design/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL.git",
+      "sincronia": "main...origin/main [ahead 1]",
+      "cambios_pendientes": 358,
+      "ultimo_commit": "8de7399|2026-11-26 05:55:40 -0400|feat: add legal memorials, documents, and evidentiary annexes for various NUREJ cases",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/03_CUENTA_DRIGNACIODELATV_POKONAS_PALACIOS_CIVILES_PENALES",
+      "existe": true,
+      "git": true,
+      "rama": "HEAD",
+      "remoto": "(sin remoto)",
+      "sincronia": "No commits yet on main",
+      "cambios_pendientes": 148,
+      "ultimo_commit": "",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Milton_Chavez",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "(sin remoto)",
+      "sincronia": "main",
+      "cambios_pendientes": 0,
+      "ultimo_commit": "72b4904|2026-11-16 12:03:04 -0400|refactor: update VS Code launch configurations to use Python debugpy scripts for launching Chrome",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_ECOSISTEMA_GLOBAL_PROYECTOS_Y_BOVEDA/06_KUCHIUYAS_JABANCHO_ARTE_Y_KARAPANZA_ECOMMERCE/GitHub_Biblioteca_Kuchiuya",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "https://github.com/panacea-icono/biblioteca-kuchiuya.git",
+      "sincronia": "main...origin/main",
+      "cambios_pendientes": 0,
+      "ultimo_commit": "5081fc3|2025-09-07 14:13:47 -0400|chore(docs): sync ecosystem header",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/GitHub/drtapia-voz",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "https://github.com/drtvceo-design/drtapia-voz.git",
+      "sincronia": "main...origin/main",
+      "cambios_pendientes": 0,
+      "ultimo_commit": "a5374bb|2026-01-03 02:30:34 -0400|docs: Añadir documentación completa del proyecto",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/GitHub/REPOSITORIO-codigo",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "https://github.com/drtvceo-design/REPOSITORIO-codigo.git",
+      "sincronia": "main...origin/main",
+      "cambios_pendientes": 0,
+      "ultimo_commit": "678b468|2026-06-21 02:42:21 -0400|fix: reparación estructural e integración máxima de Drive, Gmail y Gemini",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/proyectos/consorcio-master",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "(sin remoto)",
+      "sincronia": "main",
+      "cambios_pendientes": 0,
+      "ultimo_commit": "2cfae4a|2026-11-10 14:24:29 -0400|chore: respaldo inicial intacto de CONSORCIO_MASTER.ipynb",
+      "commits_hoy": [],
+      "worktrees": []
+    },
+    {
+      "ruta": "/Users/kuchimac/antigravity-gemini-gateway",
+      "existe": true,
+      "git": true,
+      "rama": "main",
+      "remoto": "https://github.com/XRSec/antigravity-gemini-gateway.git",
+      "sincronia": "main...origin/main",
+      "cambios_pendientes": 2,
+      "ultimo_commit": "0eb0785|2026-10-17 05:18:15 +0800|feat(gateway): implement Antigravity Gemini Gateway with native Gemini REST passthrough, session sticky scheduling, and Web UI",
+      "commits_hoy": [],
+      "worktrees": []
+    }
+  ],
+  "parches": [
+    {
+      "repo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BITACORA_MULTIAGENTE_MULTICUENTA/parches/20261204_CONSORCIO_SIREJ_MASTER",
+      "parches": [
+        "0001-CNS-10216050-memorial-excepci-n-nulidad-ampliado-est.patch",
+        "0002-feat-add-specialized-agent-configurations-and-NUREJ-.patch",
+        "0004-chore-launch.json-pytest-y-agente-10216050-sincroniz.patch",
+        "0005-docs-bit-cora-multiagente-y-multicuenta-con-censos-d.patch",
+        "0006-chore-add-Hostinger-extension-recommendation-and-upd.patch"
+      ],
+      "kb": 671.2
+    }
+  ]
+}

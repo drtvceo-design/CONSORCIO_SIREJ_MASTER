@@ -7,3 +7,10 @@ __pycache__/
 ACCESO_SIREJ_MANUAL.json
 *.ldb
 .DS_Store
+
+# Saneamiento 04/12/2026
+*.pyc
+*.db-shm
+*.db-wal
+*.bak_*
+*.json.tmp

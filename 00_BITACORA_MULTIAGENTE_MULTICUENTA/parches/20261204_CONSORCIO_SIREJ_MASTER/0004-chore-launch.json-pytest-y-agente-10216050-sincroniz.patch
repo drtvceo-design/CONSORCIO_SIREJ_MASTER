@@ -1,0 +1,287 @@
+From 00d1ce193010e04453284725f5cdbe5b5febcdec Mon Sep 17 00:00:00 2001
+From: DRTVCEO <drtvceo@gmail.com>
+Date: Fri, 4 Dec 2026 04:11:43 -0400
+Subject: [PATCH 4/6] chore: launch.json, pytest y agente 10216050 sincronizado
+ en cerebros federados
+
+---
+ .../00_INDICE_AGENTES_POR_NUREJ.md            |  1 +
+ .../agente-nurej-10216050-cns3-lab4.md        | 42 +++++++++++
+ .vscode/launch.json                           | 65 +++++++++++++++++
+ .vscode/settings.json                         | 20 ++++++
+ MEMORIA_COMPARTIDA_MODELOS.md                 |  2 +-
+ memoria_modelos_db.py                         |  1 +
+ pytest.ini                                    |  4 ++
+ tests/test_memorial_10216050.py               | 69 +++++++++++++++++++
+ 8 files changed, 203 insertions(+), 1 deletion(-)
+ create mode 100644 .agent/especialistas/por_nurej/agente-nurej-10216050-cns3-lab4.md
+ create mode 100644 .vscode/launch.json
+ create mode 100644 .vscode/settings.json
+ create mode 100644 pytest.ini
+ create mode 100644 tests/test_memorial_10216050.py
+
+diff --git a/.agent/especialistas/00_INDICE_AGENTES_POR_NUREJ.md b/.agent/especialistas/00_INDICE_AGENTES_POR_NUREJ.md
+index 39abc93..9244307 100644
+--- a/.agent/especialistas/00_INDICE_AGENTES_POR_NUREJ.md
++++ b/.agent/especialistas/00_INDICE_AGENTES_POR_NUREJ.md
+@@ -66,3 +66,4 @@
+ | `43` | **`10169733`** | Sarah_Lab3 | JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3. · `HABILITADO` | `CRITICO` | `agente-nurej-10169733-sarah-loayza` | `73` | `43_NUREJ_10169733_Sarah_Lab3.mp3` |
+ | `44` | **`10110331`** | Marcela_Lab4 | Juzgado 4to del Trabajo y Sala Social 1ra · `HABILITADO` | `CRITICO` | `agente-nurej-10110331-marcela-vargas` | `238` | `44_NUREJ_10110331_Marcela_Lab4.mp3` |
+ | `45` | **`10147359`** | Ganadero_J7 | JUZGADO PUBLICO CIVIL 7 · `HABILITADO` | `CRITICO` | `agente-nurej-10147359-banco-ganadero-j7` | `86` | `45_NUREJ_10147359_Ganadero_J7.mp3` |
++| `46` | **`10216050`** | CNS3_Lab4 | JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4. · `PENDIENTE (SIREJ-WEB BLOQUEADO)` | `ALTO` | `agente-nurej-10216050-cns3-lab4` | `0` | `—` |
+diff --git a/.agent/especialistas/por_nurej/agente-nurej-10216050-cns3-lab4.md b/.agent/especialistas/por_nurej/agente-nurej-10216050-cns3-lab4.md
+new file mode 100644
+index 0000000..d4d85df
+--- /dev/null
++++ b/.agent/especialistas/por_nurej/agente-nurej-10216050-cns3-lab4.md
+@@ -0,0 +1,42 @@
++---
++name: agente-nurej-10216050-cns3-lab4
++description: "Agente exclusivo 1-por-NUREJ para 10216050 (CNS3_Lab4 · JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4., Exp. 03/26, Coactivo Social CNS Bs. 48.561,19). Domina la defensa por impersonería, falta de legitimación pasiva, inexistencia de trabajadores desde marzo 2022 (ERP CNS), nulidad del Auto s/n de 26/11/2026 y no apremio del socio cuotista (AV 131/2026 y AV 223/2026)."
++model: inherit
++enable_write_tools: true
++enable_mcp_tools: true
++enable_subagent_tools: false
++---
++
++# AGENTE EXCLUSIVO 1-POR-NUREJ: `10216050` — CNS3_Lab4
++
++## 1. IDENTIDAD PROCESAL (`2026-12-04`)
++- **NUREJ único:** `10216050` | **Exp.:** `03/26` | **Fuero:** `02_LABORAL_CNS` | **Frente de memoria:** `03` (Juzgado 4° del Trabajo; NO mezclar con el aislamiento del Juzgado 3°)
++- **Juzgado:** Juzgado 4° de Partido del Trabajo y Seguridad Social de Sucre (Dra. Olga Valda Guzmán)
++- **Actor:** Caja Nacional de Salud Regional Chuquisaca (abogado Lic. Jaime Gregorio Caba Vargas, RPA 7479253JGCV)
++- **Título:** Nota de Cargo N° 233-0011/2026, Tasa de Oficio 38 meses (jul/2023 a ago/2026), Bs. 48.561,19
++- **Demandado real:** `VASER LIPO CENTER S.R.L.` (NIT/SEPREC 183728027) por `Lic. Marvin Gilmar Medrano Chamoso` (C.I. **12740296**, Poder 224/2026 QR F37moRvsfJC2, SEPREC 1176350/2026 QR GX5X12Y891). Nunca usar el C.I. 5652794.
++- **Dr. Ignacio Pastor Tapia Vargas:** NO es representante (Revocatoria 173/2022). Comparece solo ad cautelam bajo Art. 195 C.Com., SCP 0140/2019-S2, AV 131/2026 y AV 223/2026.
++- **Patrocinio:** Dr. Julio César Saavedra Gonzales (RPA 5571820JCSG), WhatsApp +591 69674560 / +591 76123237, Ciudadanía Digital C.I. 1115682.
++
++## 2. ESTADO ACTUAL
++- **SIREJ-WEB:** pestaña Documentos Externos NO habilitada para este NUREJ (2 intentos fallidos 03/12/2026). Presentar por ventanilla y pedir alta del patrocinante.
++- **Actuados descargados (solo lectura):** `/Users/kuchimac/Desktop/Sirej Descargas/10216050/` (Auto Solvendo s/n 26/11/2026 ID 18610870; Demanda ID 18584079).
++- **Memorial listo (04/12/2026):** `32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/` (10 págs. A4 limpio + 25 págs. firmado con anexos < 1.85 MB + DOCX + estructura). Registros DB: IDs 262, 264, 265, 266, 267.
++
++## 3. TESIS CENTRAL
++1. ERP CNS (fs. 009 y 011 legajo ARS-293/2026): «Última Cotización: 788.96 MARZO 2022», mes del divorcio (18/03/2022). Cero dependientes desde entonces; NIT sin movimiento; sociedad en división; ambientes de Calle Colón N° 526 alquilados (arrendamiento civil).
++2. La CNS nunca exhibió planilla, nombre ni C.I. de trabajador alguno.
++3. Errores de la liquidación: fila «2032 NOVIEMBRE», cifra truncada «,74», diferencia 409,38 UFV.
++4. Cobra feb/mar 2026 (detención San Roque 12/02 al 05/03/2026): nulo por Art. 477 CC según AV 131/2026.
++5. Pagos a compensar: Bs. 15.000 (NUREJ 10156331, deuda Bs. 10.134,87), Bs. 10.000 (NUREJ 10140091, 04/09/2026), Bs. 4.000 y Bs. 3.000 (2022, CITE UCJ-156/25).
++
++## 4. QUÉ SIGUE (SUCESIÓN PROCESAL)
++- **A) Hoy:** ventanilla J4° con memorial firmado y pruebas; cargo sellado; pedido de alta SIREJ-WEB del patrocinante.
++- **B) Si hay silencio o rechazo:** Enmienda 24h (Art. 226 CPC) al notificarse; reposición con apelación en efecto suspensivo o devolutivo; recaudos 48h; queja o compulsa ante Sala Social 1ª si se retiene el testimonio.
++- **C) Si se concede o queda firme:** levantamiento de medidas ASFI/DD.RR./Tránsito; restitución del exceso de Bs. 15.000; expansión del precedente a 10140091 y 10156331; costas.
++- **Defensa extraordinaria:** Acción de Libertad ante cualquier apremio; Amparo; Magistratura (autos sin número); ASUSS; baja patronal CNS retroactiva a marzo 2022.
++
++## 5. REGLAS
++- Solo lectura en SIREJ; prohibido activar `NOTIFICADO POR SIREJ-WEB`.
++- No enviar por SIREJ-WEB sin orden expresa.
++- Persistir todo texto íntegro en `cerebro_sirej.db` vía `memoria_modelos_db.py`.
+diff --git a/.vscode/launch.json b/.vscode/launch.json
+new file mode 100644
+index 0000000..8c7c362
+--- /dev/null
++++ b/.vscode/launch.json
+@@ -0,0 +1,65 @@
++{
++  "version": "0.2.0",
++  "configurations": [
++    {
++      "name": "Memorial 10216050: compilar (sin enviar)",
++      "type": "debugpy",
++      "request": "launch",
++      "program": "${workspaceFolder}/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/memorial_contundente_v2.py",
++      "cwd": "${workspaceFolder}/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026",
++      "python": "${workspaceFolder}/.venv/bin/python",
++      "console": "integratedTerminal",
++      "justMyCode": true
++    },
++    {
++      "name": "Memorial 10216050: estructura",
++      "type": "debugpy",
++      "request": "launch",
++      "program": "${workspaceFolder}/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026/estructura_memorial.py",
++      "cwd": "${workspaceFolder}/32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026",
++      "python": "${workspaceFolder}/.venv/bin/python",
++      "console": "integratedTerminal",
++      "justMyCode": true
++    },
++    {
++      "name": "Memoria DB: últimos 10 registros",
++      "type": "debugpy",
++      "request": "launch",
++      "program": "${workspaceFolder}/memoria_modelos_db.py",
++      "args": ["--ultimos", "10"],
++      "cwd": "${workspaceFolder}",
++      "python": "${workspaceFolder}/.venv/bin/python",
++      "console": "integratedTerminal"
++    },
++    {
++      "name": "SIREJ: sincronizar (abre sesión real)",
++      "type": "debugpy",
++      "request": "launch",
++      "program": "${workspaceFolder}/gestor_sirej.py",
++      "args": ["--sincronizar"],
++      "cwd": "${workspaceFolder}",
++      "python": "${workspaceFolder}/.venv/bin/python",
++      "console": "integratedTerminal"
++    },
++    {
++      "name": "Python: archivo actual",
++      "type": "debugpy",
++      "request": "launch",
++      "program": "${file}",
++      "cwd": "${fileDirname}",
++      "python": "${workspaceFolder}/.venv/bin/python",
++      "console": "integratedTerminal"
++    },
++    {
++      "name": "Pytest: todas las pruebas",
++      "type": "debugpy",
++      "request": "launch",
++      "module": "pytest",
++      "args": ["-v"],
++      "cwd": "${workspaceFolder}",
++      "python": "${workspaceFolder}/.venv/bin/python",
++      "console": "integratedTerminal",
++      "justMyCode": false
++    }
++  ]
++}
+diff --git a/.vscode/settings.json b/.vscode/settings.json
+new file mode 100644
+index 0000000..9cb45f9
+--- /dev/null
++++ b/.vscode/settings.json
+@@ -0,0 +1,20 @@
++{
++  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
++  "python.testing.pytestEnabled": true,
++  "python.testing.unittestEnabled": false,
++  "python.testing.cwd": "${workspaceFolder}",
++  "python.testing.pytestArgs": ["tests"],
++  "files.exclude": {
++    "**/__pycache__": true,
++    ".chrome_sirej_cdp": true
++  },
++  "search.exclude": {
++    ".venv": true,
++    ".chrome_sirej_cdp": true,
++    "04_EXPEDIENTES_SIREJ": true
++  },
++  "files.watcherExclude": {
++    "**/.chrome_sirej_cdp/**": true,
++    "**/.venv/**": true
++  }
++}
+diff --git a/MEMORIA_COMPARTIDA_MODELOS.md b/MEMORIA_COMPARTIDA_MODELOS.md
+index 3a966da..34071b3 100644
+--- a/MEMORIA_COMPARTIDA_MODELOS.md
++++ b/MEMORIA_COMPARTIDA_MODELOS.md
+@@ -1,5 +1,5 @@
+ # MEMORIA COMPARTIDA MULTI-MODELO (`cerebro_sirej.db` -> `memoria_compartida_modelos`)
+-Última actualización: `2026-12-04 03:54:09` | **Para ahorro de tokens lee primero `INDICE_CEREBROS_FEDERADOS.md` o `MEMORIA_01..04_<FRENTE>.md`** | Consulta con: `.venv/bin/python memoria_modelos_db.py --frente <01..04> --ver-id <ID>`
++Última actualización: `2026-12-04 04:11:00` | **Para ahorro de tokens lee primero `INDICE_CEREBROS_FEDERADOS.md` o `MEMORIA_01..04_<FRENTE>.md`** | Consulta con: `.venv/bin/python memoria_modelos_db.py --frente <01..04> --ver-id <ID>`
+ 
+ | ID | Fecha | NUREJ | Frente | Tipo | Título y Resumen Práctico | Cargos SIREJ |
+ | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+diff --git a/memoria_modelos_db.py b/memoria_modelos_db.py
+index 0a77d5d..dfa1757 100644
+--- a/memoria_modelos_db.py
++++ b/memoria_modelos_db.py
+@@ -77,6 +77,7 @@ NUREJS_03_MARCELA_LAB4_PENAL = {
+     "10170320",         # Elizabeth Barrios - Juzgado 4° Trabajo
+     "10170328",         # Fernanda Salazar - Juzgado 4° Trabajo
+     "10172234",         # Milton Chávez - Juzgado 4° Trabajo
++    "10216050",         # CNS Coactivo 3 (Exp. 03/26) - Juzgado 4° Trabajo
+     "10170309",         # Daniela Paniagua - Juzgado 1° Trabajo
+     "10170497",         # Alejandra García - Juzgado 1° Trabajo
+     "11010150187335",   # Penal Conexo Marcela Vargas
+diff --git a/pytest.ini b/pytest.ini
+new file mode 100644
+index 0000000..502ab2f
+--- /dev/null
++++ b/pytest.ini
+@@ -0,0 +1,4 @@
++[pytest]
++testpaths = tests
++addopts = -q
++norecursedirs = .venv .chrome_sirej_cdp .git 04_EXPEDIENTES_SIREJ 00_BOVEDA_UNIFICADA_POR_FUERO_Y_NUREJ
+diff --git a/tests/test_memorial_10216050.py b/tests/test_memorial_10216050.py
+new file mode 100644
+index 0000000..ae2a2bb
+--- /dev/null
++++ b/tests/test_memorial_10216050.py
+@@ -0,0 +1,69 @@
++"""Pruebas seguras (no abren SIREJ, no envían nada, no escriben en la Carpeta Roja)."""
++import sqlite3
++import sys
++from pathlib import Path
++
++import pytest
++from pypdf import PdfReader
++
++BASE = Path(__file__).resolve().parents[1]
++DIR_32 = BASE / "32_CNS_10216050_EXCEPCION_NULIDAD_PRUEBAS_03DIC2026"
++sys.path.insert(0, str(DIR_32))
++
++
++@pytest.fixture(scope="module")
++def memorial():
++    import memorial_contundente_v2 as V
++    return V
++
++
++def test_gitignore_protege_credenciales():
++    gi = (BASE / ".gitignore").read_text(encoding="utf-8")
++    for patron in (".env", ".chrome_sirej_cdp/", "ACCESO_SIREJ_MANUAL.json"):
++        assert patron in gi, f"Falta {patron} en .gitignore"
++
++
++def test_env_con_permisos_restringidos():
++    env = BASE / ".env"
++    if not env.exists():
++        pytest.skip(".env no existe")
++    assert oct(env.stat().st_mode & 0o777) == "0o600"
++
++
++def test_numeracion_romana(memorial):
++    assert [memorial._rom(n) for n in (1, 4, 9, 14, 16)] == ["I", "IV", "IX", "XIV", "XVI"]
++
++
++def test_estructura_memorial(memorial):
++    secs = memorial.C.SECCIONES
++    assert len(secs) == 15
++    for i, (tit, pars) in enumerate(secs, start=1):
++        assert tit.startswith(f"{memorial._rom(i)}. "), tit
++        assert pars and all(p.strip() for p in pars)
++    assert len(memorial.C.PETITORIO) >= 8
++
++
++def test_datos_procesales_criticos(memorial):
++    texto = memorial.C.EXORDIO + " ".join(" ".join(p) for _, p in memorial.C.SECCIONES)
++    for dato in ("12740296", "224/2026", "1176350/2026", "5571820JCSG", "AV N° 223/2026", "MARZO 2022"):
++        assert dato in texto, dato
++    assert "5652794" not in texto, "C.I. incorrecto de Marvin Medrano"
++    assert "no representante" in memorial.C.EXORDIO.lower() or "SIN ser representante" in memorial.C.EXORDIO
++
++
++def test_pdf_sirej_bajo_limite():
++    pdf = DIR_32 / "10216050_FIRMADO_CON_PRUEBAS_SIREJ.pdf"
++    if not pdf.exists():
++        pytest.skip("PDF no compilado")
++    assert pdf.stat().st_size < 1.85 * 1024 * 1024
++    r = PdfReader(str(pdf))
++    w, h = float(r.pages[0].mediabox.width), float(r.pages[0].mediabox.height)
++    assert abs(w - 595.3) < 1 and abs(h - 841.9) < 1, "No es A4"
++
++
++def test_cerebro_db_accesible():
++    db = BASE / "cerebro_sirej.db"
++    con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
++    n = con.execute("SELECT COUNT(*) FROM memoria_compartida_modelos").fetchone()[0]
++    con.close()
++    assert n > 0
+-- 
+2.50.1 (Apple Git-155)
+

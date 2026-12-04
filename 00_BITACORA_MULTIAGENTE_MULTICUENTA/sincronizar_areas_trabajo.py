@@ -51,7 +51,6 @@ RUTAS = [
     ("Base de datos de estado", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/cerebro_sirej.db"),
     ("Estado vivo legible", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md"),
     ("Memoria compartida (MD)", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_COMPARTIDA_MODELOS.md"),
-    ("Índice cerebros federados (en cerebro_sirej.db)", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/INDICE_CEREBROS_FEDERADOS.md"),
     ("Bitácora multiagente", str(OUT)),
     ("Agentes especialistas", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas"),
     ("Agentes por NUREJ", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas/por_nurej"),
@@ -112,8 +111,16 @@ def generar_parches(repos: list[dict]) -> list[dict]:
         rango = f"{base}..HEAD" if base and not base.startswith(("ERROR", "fatal")) and "unknown" not in base else "--root"
         args = ["git", "format-patch", "--no-binary", "-o", str(destino)]
         args += [rango] if rango != "--root" else ["--root", "HEAD"]
+        args += ["--", "*.py", "*.md", "*.ini", "*.toml", "*.yml", "*.yaml", "*.sh", ".gitignore", ".vscode/*.json"]
         sh(args, cwd=r["ruta"], timeout=180)
         archivos = sorted(destino.glob("*.patch"))
+        for a in list(archivos):
+            if a.stat().st_size > 3 * 1024 * 1024 or a.stat().st_size == 0:
+                a.unlink()
+                archivos.remove(a)
+        if not archivos:
+            destino.rmdir()
+            continue
         res.append({"repo": r["ruta"], "carpeta": str(destino), "parches": [a.name for a in archivos],
                     "kb": round(sum(a.stat().st_size for a in archivos) / 1024, 1)})
     return res
@@ -152,7 +159,7 @@ def main() -> dict:
 
     # 11
     md = ["# 11. Parches del Día", f"_Actualizado: {sello}_", "",
-          "Parches generados con `git format-patch --no-binary` (texto y código; los binarios se referencian por hash).",
+          "Parches de código y configuración (`.py`, `.md`, `.ini`, `.yml`, `.sh`, `.gitignore`, `.vscode`) con `git format-patch --no-binary`; se descartan parches mayores a 3 MB. PDFs, imágenes y bases de datos viajan por git, no por parche.",
           "Aplicar en otra copia: `git am <carpeta>/*.patch`.", ""]
     md += [tabla(["Repositorio", "Carpeta", "Parches", "KB"],
                  [[f"`{Path(p['repo']).name.strip()}`", f"`parches/{Path(p['carpeta']).name}`", len(p["parches"]), p["kb"]] for p in parches])] if parches else ["_Sin commits hoy._"]
