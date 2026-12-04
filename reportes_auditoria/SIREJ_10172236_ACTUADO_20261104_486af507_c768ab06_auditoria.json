@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10172236_ACTUADO_20261104_486af507_c768ab06.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50716,
+  "resultado": {
+    "accion_inmediata": "Presentar Memorial de Reposición con alternativa de Apelación contra la exclusión de Marvin Gilmar Medrano Chamoso (defensa de personería societaria SEPREC), junto con solicitud de Explicación, Complementación y Enmienda (Art. 226.III CPC) por el encabezado mutilado (NUREJ 10 / CAUSA en blanco).",
+    "archivo": "SIREJ_10172236_ACTUADO_20261104_486af507_c768ab06.pdf",
+    "fecha_documento": "4 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario. (Chuquisaca)",
+    "normas_bolivianas_aplicables": [
+      "Art. 195 Código de Comercio (Separación del patrimonio societario)",
+      "Art. 341 CPC (Plazo de 3 días para contestar incidentes)",
+      "Art. 84 CPC (Constitución de domicilio procesal / telemático)",
+      "Art. 226.III y IV CPC (Explicación, complementación y enmienda por resoluciones truncadas)"
+    ],
+    "nurej": "10 (Encabezado mutilado; el nombre del archivo indica 10172236)",
+    "plazo_critico": "Plazo previsto por ley para contestar incidente de nulidad (3 días hábiles según Art. 341 CPC).",
+    "resumen_ejecutivo": "Decreto del Juzgado 3º de Trabajo que corre en traslado un incidente de nulidad. El documento presenta mutilación evidente en su encabezado (NUREJ 10, Causa en blanco) y excluye de manera prevaricadora a Marvin Gilmar Medrano Chamoso afirmando que \"no es parte del proceso\", desconociendo la personería jurídica de la sociedad empleadora.",
+    "tipo_documento": "Decreto / Proveído",
+    "vicios_o_contradicciones": [
+      "Encabezado mutilado: NUREJ truncado a 10 y espacio de CAUSA totalmente en blanco.",
+      "Exclusión ilegal de personería: Se declara sin motivación que Marvin Gilmar Medrano Chamoso \"no es parte del proceso\", vulnerando el Art. 195 del C.Com, SCP 0140/2019-S2 y el registro SEPREC.",
+      "Errores ortográficos y de tipeo de despacho: \"Srt.\" en lugar de Sr., y \"resolcuones\" en lugar de resoluciones."
+    ]
+  }
+}

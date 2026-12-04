@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20260929_e6328464_be75688f.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49882,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial solicitando reposición o nulidad por notificación con actuado en blanco (vicio procesal) e impidiendo el cómputo de plazos hasta contar con el documento íntegro y legible. Inspeccionar físicamente el expediente.",
+    "archivo": "SIREJ_10140091_ACTUADO_20260929_e6328464_be75688f.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 106.I Ley N° 439 (CPC) - Nulidad por faltar a requisitos indispensables",
+      "Art. 72 Ley N° 439 (CPC) - Requisitos de los actuados"
+    ],
+    "nurej": "10140091",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. El documento analizado consta de 2 páginas pero carece absolutamente de texto, impidiendo determinar su contenido y alcance procesal.",
+    "tipo_documento": "NO CONSTA EN EL DOCUMENTO (Documento en blanco)",
+    "vicios_o_contradicciones": [
+      "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+      "Falta total de contenido procesal legible y fundamentación, vulnerando el debido proceso y derecho a la defensa."
+    ]
+  }
+}

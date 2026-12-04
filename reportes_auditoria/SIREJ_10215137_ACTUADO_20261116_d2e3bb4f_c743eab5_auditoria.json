@@ -1,0 +1,27 @@
+{
+  "archivo": "SIREJ_10215137_ACTUADO_20261116_d2e3bb4f_c743eab5.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52047,
+  "resultado": {
+    "accion_inmediata": "Interponer de forma inmediata una Nueva Denuncia Disciplinaria debidamente estructurada y subsanada (un hecho, un numeral, un sujeto), aplicando la jurisprudencia constitucional (SCP 0475/2025-S4 y SCP 1840/2013) y exigiendo Control y Fiscalización con Inspección In Situ a la Secretaría del Juzgado 7° Civil, aprovechando la reserva de derechos del Auto o, alternativamente, deducir Recurso de Reposición atacando el vicio de incongruencia extrema (identidad del denunciante).",
+    "archivo": "SIREJ_10215137_ACTUADO_20261116_d2e3bb4f_c743eab5.pdf",
+    "fecha_documento": "16 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juez Disciplinario Nº 2 del Distrito de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Art. 44.I numeral 4 y parte in fine del Acuerdo del Consejo de la Magistratura 020/2018",
+      "Arts. 186, 187, 188 y 195 de la Ley N° 025 (Ley del Órgano Judicial)",
+      "Art. 115.II de la Constitución Política del Estado (CPE)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (Referenciado externamente en el archivo como 10215137)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO un plazo numérico expreso; depende del instante de la notificación para computar plazo de impugnación, aunque se faculta presentar nueva demanda de inmediato.",
+    "resumen_ejecutivo": "El Juez Disciplinario Nº 2 rechaza y tiene por 'NO PRESENTADA' la denuncia disciplinaria iniciada por Ignacio Tapia Vargas contra el personal del Juzgado 7° Civil (Jueza, Secretario y Oficial de Diligencias). Argumenta que la subsanación (13/11/2026) fue genérica, en bloque, y pretendió introducir hechos nuevos, incumpliendo el Art. 44 del Acuerdo 020/2018. Sin embargo, la resolución incurre en un grave vicio material en el POR TANTO, al rechazar la denuncia 'impetrada por Jorge Víctor Toro Rossi', una persona totalmente ajena al proceso, lo que vulnera el principio de congruencia. Salva el derecho de volver a presentar la denuncia cumpliendo los requisitos del Art. 195 de la Ley N° 025.",
+    "tipo_documento": "Auto Interlocutorio / Resolución de Rechazo en Sumario Disciplinario",
+    "vicios_o_contradicciones": [
+      "INCONGRUENCIA SUBJETIVA GRAVE Y PREVARICATORIA: En el acápite VISTOS identifica correctamente la denuncia interpuesta por 'Ignacio Tapia Vargas', pero en el POR TANTO rechaza y archiva la denuncia impetrada por 'Jorge Víctor Toro Rossi', un sujeto ajeno al proceso disciplinario.",
+      "CONTRADICCIÓN LÓGICA: Sanciona al denunciante por pretender 'ampliar su denuncia e incorporar hechos nuevos' mediante la complementación, pero omite pronunciarse sobre los hechos primigenios del 04/11/2026."
+    ]
+  }
+}

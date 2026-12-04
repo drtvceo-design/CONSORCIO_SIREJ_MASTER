@@ -1,0 +1,1 @@
+/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/plugins/agentes-especializados-por-nurej/agents/agente-nurej-10199786-rojas3-pokonas-j8.md

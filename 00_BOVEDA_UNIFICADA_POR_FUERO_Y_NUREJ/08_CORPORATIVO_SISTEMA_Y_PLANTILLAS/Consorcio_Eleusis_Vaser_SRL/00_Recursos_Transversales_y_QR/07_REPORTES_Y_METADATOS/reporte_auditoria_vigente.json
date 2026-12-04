@@ -1,0 +1,937 @@
+[
+  {
+    "nurej": "10171640",
+    "frente": "POKONAS_CIVIL_COACTIVO_J8",
+    "caratula": "Franklin Rojas (+) y Miriam Cabrera c/ Ignacio Tapia Vargas (Casa Pokonas)",
+    "sede": "Juzgado Publico Civil y Comercial 8vo",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "plazo_parte_resumen": "Doble Cerrojo contra Decreto fs. 780 vta. notificado hoy 27/11/2026 (Aclaracion NUREJ unico + Reposicion con Apelacion) -> Vence 2026-12-02 18:30 (75.7h) [EN_PLAZO]",
+    "memoriales": [
+      {
+        "id_mem": "POK-10171640-FS775",
+        "cargo": "18597343",
+        "suma": "Incidente Reduccion Embargo a 1/3 (AI 1069/2026) y Alta SIREJ",
+        "estado": "ACEPTADO_PROVEIDO",
+        "dias_habiles": 3,
+        "diagnostico": "DECRETO_EVASIVO_IMPUGNAR"
+      },
+      {
+        "id_mem": "POK-10171640-DOBLE",
+        "cargo": "CARGO_SIREJ_10171640_12_Juzgado8_10171640_Do",
+        "suma": "Cumple Aclaracion Previa + Reposicion con Apelacion + Exige AI 1/3 y Alta SIREJ",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "QR-CONSORCIO-901A4BUK1U",
+        "tipo": "CERTIFICADO_QR",
+        "monto_bs": 130.0,
+        "digital": true,
+        "fisica": true,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "COMPLETA_DOBLE_VIA"
+      }
+    ],
+    "alertas": [
+      "BLOQUEO SISTEMA (BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999): Exigir alta RPA 5571820JCSG y clave Web-ID.",
+      "PROVEIDO EVASIVO EN CARGO 18597343: 'Decreto evasivo 26/11/2026 fs. 780 vta.: Previamente aclare NUREJ bajo conminatoria de multas' (Viola Arts. 210-211 CPC)."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10171639",
+    "frente": "LA_FLORIDA_CIVIL_COACTIVO_J13",
+    "caratula": "Franklin Rojas (+) y Miriam Cabrera c/ Ignacio Tapia Vargas (Lote La Florida)",
+    "sede": "Juzgado Publico Civil y Comercial 13vo",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "POK-10171639-APER",
+        "cargo": "18611732",
+        "suma": "Apersonamiento Conjunto Poder 186/2026 QR y Resguardo CDJ Bs. 90.454",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 1,
+        "diagnostico": "EN_DESPACHO_1D"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "CDJ-0113670-0113669",
+        "tipo": "DEPOSITO_CDJ",
+        "monto_bs": 90454.0,
+        "digital": true,
+        "fisica": true,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "COMPLETA_DOBLE_VIA"
+      }
+    ],
+    "alertas": [
+      "BLOQUEO SISTEMA (BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "1070782",
+    "frente": "POKONAS_ADJUDICACION_1_3_J8",
+    "caratula": "Juan Felix Conde Angulo (+) c/ Walter Pacheco Zarate (AI 1069/2026 fs. 669-670)",
+    "sede": "Juzgado Publico Civil y Comercial 8vo",
+    "bloqueo_plataforma": "BLOQUEADO_TERCERO_ADJUDICATARIO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "POK-1070782-APER",
+        "cargo": "18611730",
+        "suma": "Apersonamiento Adjudicatario Asiento A-5 y Entrega Fotocopias AI 1069/2026",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 1,
+        "diagnostico": "EN_DESPACHO_1D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (BLOQUEADO_TERCERO_ADJUDICATARIO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10208118",
+    "frente": "POKONAS_ORDINARIO_DESALOJO_J11",
+    "caratula": "Ignacio Tapia Vargas c/ Jaime Eduardo Santiestevez Padilla (Reivindicacion 100% y Desalojo)",
+    "sede": "Juzgado Publico Civil y Comercial 11vo",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "POK-10208118-SKILL06",
+        "cargo": "18615329",
+        "suma": "Apersonamiento 100% Alodial Asiento A-10 + SKILL_06 + Impulso Auto Admision",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "SIREJ-WEB-18615322",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18615329",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      }
+    ],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "PENAL_JL",
+    "frente": "CREDIOFF_PENAL_FISCALIA_JL",
+    "caratula": "Querella Penal Orden Publico c/ CREDIOFF F & M (Art. 363 quater, 337, 346 bis, 199 y 203 CP)",
+    "sede": "Fiscalia Departamental de Chuquisaca - Justicia Libre",
+    "bloqueo_plataforma": "SISTEMA_JUSTICIA_LIBRE_CUD",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "POK-PENAL-JL",
+        "cargo": "PORTAFOLIO_JL",
+        "suma": "Querella Definitiva Banca Clandestina, Estelionato Agravado y Certificacion Art. 400.II CPC",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 1,
+        "diagnostico": "EN_DESPACHO_1D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (SISTEMA_JUSTICIA_LIBRE_CUD): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10147359",
+    "frente": "BANCO_GANADERO_J7_Y_SALA2",
+    "caratula": "Banco Ganadero S.A. c/ Ignacio Tapia Vargas (Sorteado hoy 08:58 Vocal 1 Sala Civil 2da)",
+    "sede": "Juzgado Publico Civil 7mo y Sala Civil Segunda",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "Seguimiento Vocal Relatora Dra. Sandra Medrano (sorteada 27/11 08:58) y subida 6 Cargos post fs. 3611 -> Vence 2026-12-02 18:30 (75.7h) [EN_PLAZO]",
+    "memoriales": [
+      {
+        "id_mem": "GAN-SALA2-TOMOS",
+        "cargo": "18608522",
+        "suma": "Dossier Espejo Tomos I-III y Adulto Mayor Asiento B-2 en Sala Civil 2da",
+        "estado": "ACEPTADO_PROVEIDO",
+        "dias_habiles": 1,
+        "diagnostico": "ACEPTADO_OK"
+      },
+      {
+        "id_mem": "GAN-J7-ESPEJOS",
+        "cargo": "18615298",
+        "suma": "Memoriales Espejo Dr. Tapia, Sra. Lucia Vargas (80a) y Yoselin Rosales (DNA 4301)",
+        "estado": "ACEPTADO_PROVEIDO",
+        "dias_habiles": 0,
+        "diagnostico": "ACEPTADO_OK"
+      },
+      {
+        "id_mem": "SIREJ-EXT-18618093",
+        "cargo": "18618094",
+        "suma": "RECEP.DOC.SIREJ-WEB(INCIDENTE)-Sirej-Web5571820JCSG-18618093",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "REC-GAN-18557439",
+        "tipo": "RECAUDOS_48H",
+        "monto_bs": 50.0,
+        "digital": true,
+        "fisica": true,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "COMPLETA_DOBLE_VIA"
+      },
+      {
+        "serie": "QR-9W29XVMAN6",
+        "tipo": "CERTIFICADO_QR",
+        "monto_bs": 130.0,
+        "digital": true,
+        "fisica": true,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "COMPLETA_DOBLE_VIA"
+      },
+      {
+        "serie": "SIREJ-WEB-18608457",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18608463",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18608472",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18608522",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18615281",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18615286",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18615289",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18615298",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18618093",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18618094",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      }
+    ],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10137920",
+    "frente": "BANCO_BISA_J14_Y_SALA2",
+    "caratula": "Banco BISA S.A. c/ Ignacio Tapia Vargas (AV 674/2.026 y Auto Simple 1261)",
+    "sede": "Juzgado Publico Civil 14vo y Sala Civil Segunda",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "BISA-24H-AV674",
+        "cargo": "18611444",
+        "suma": "Explicacion, Complementacion y Enmienda 24h AV 674/2.026 y Ejecucion Auto 1261",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 1,
+        "diagnostico": "EN_DESPACHO_1D"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "QR-6MN94L5MM5",
+        "tipo": "CERTIFICADO_QR",
+        "monto_bs": 130.0,
+        "digital": true,
+        "fisica": true,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "COMPLETA_DOBLE_VIA"
+      },
+      {
+        "serie": "SIREJ-WEB-18611384",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      },
+      {
+        "serie": "SIREJ-WEB-18611444",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      }
+    ],
+    "alertas": [],
+    "conminar": false,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10137921",
+    "frente": "BANCO_BISA_J11_ACUMULACION",
+    "caratula": "Banco BISA S.A. c/ Ignacio Tapia Vargas (Suspension por Acumulacion Art. 346.IV CPC al J14)",
+    "sede": "Juzgado Publico Civil y Comercial 11vo",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "BISA11-05B",
+        "cargo": "CARGO_SIREJ_10137921_05B_Juzgado11_BISA_SEPR",
+        "suma": "Impersoneria SEPREC 1199706 QR 6MN94L5MM5, AV 674/2.026 y Suspension Acumulacion J14",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "QR-6MN94L5MM5",
+        "tipo": "CERTIFICADO_QR",
+        "monto_bs": 130.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      }
+    ],
+    "alertas": [
+      "BLOQUEO SISTEMA (BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10122780",
+    "frente": "HOFFMANN_TERCERIA_USD90000_J14",
+    "caratula": "Proceso Hoffmann — Terceria Derecho Preferente Asiento B-8 USD 90.000 (QR D0YMRD5UAn07)",
+    "sede": "Juzgado Publico Civil 14vo y Sala Civil",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "HOFF-SALA-TOMOS",
+        "cargo": "CARGO_SIREJ_10122780_03C_Juzgado14_Hoffmann_",
+        "suma": "Tomos I y II Dossier Espejo en Sala Civil + Espejo 03C en Juzgado 14",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 1,
+        "diagnostico": "EN_DESPACHO_1D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10121458",
+    "frente": "FAMILIA_PALACIOS_SUSPENSIVO_FAM3",
+    "caratula": "Incidente Honorarios Orlando Palacios Terrazas (Alzada Suspensiva Auto 169 fs. 1794)",
+    "sede": "Juzgado Publico de Familia 3ro y Sala de Familia",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "PAL-FAM3-14",
+        "cargo": "CARGO_PLATAFORMA_10121458_14_Familia3_101214",
+        "suma": "Efecto Suspensivo Auto 169, Confesiones fs. 1752 y 1793 (20 Casos) y Alta SIREJ",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "REC-FAM3-23NOV",
+        "tipo": "RECAUDOS_48H",
+        "monto_bs": 50.0,
+        "digital": true,
+        "fisica": true,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "COMPLETA_DOBLE_VIA"
+      }
+    ],
+    "alertas": [
+      "BLOQUEO SISTEMA (BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10110331",
+    "frente": "MARCELA_VARGAS_LABORAL_J4_SALA1",
+    "caratula": "Marcela Ivonne Vargas Vargas c/ Vaser Lipo Center S.R.L. (Causa 30/21)",
+    "sede": "Juzgado 4to del Trabajo y Sala Social 1ra",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "MARC-10A-10B",
+        "cargo": "18611748",
+        "suma": "Ejecucion 5 Llaves AV 157/2026 en Espejo con AV 131/2026 y Sobreseimiento Penal",
+        "estado": "ACEPTADO_PROVEIDO",
+        "dias_habiles": 0,
+        "diagnostico": "ACEPTADO_OK"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "TIMBRE-17740213",
+        "tipo": "TIMBRE_DAF",
+        "monto_bs": 25.0,
+        "digital": true,
+        "fisica": true,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "COMPLETA_DOBLE_VIA"
+      },
+      {
+        "serie": "TIMBRE-17935763",
+        "tipo": "RECAUDOS_48H",
+        "monto_bs": 50.0,
+        "digital": true,
+        "fisica": true,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "COMPLETA_DOBLE_VIA"
+      },
+      {
+        "serie": "SIREJ-WEB-18611748",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      }
+    ],
+    "alertas": [],
+    "conminar": false,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10140091",
+    "frente": "CNS_COACTIVO_091_J3_SALA1",
+    "caratula": "Caja Nacional de Salud c/ Vaser Lipo Center S.R.L. (Cosa Juzgada AV Firme 131/2026)",
+    "sede": "Juzgado 3ro del Trabajo y Sala Social 1ra",
+    "bloqueo_plataforma": "HABILITADO_FALTA_SRL_EN_LISTA_PARTES",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "CNS-11A-11B",
+        "cargo": "18611750",
+        "suma": "Cumplimiento Inmodificable Cosa Juzgada AV 131/2026 y Velo Art. 195 C.Com.",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [
+      {
+        "serie": "SIREJ-WEB-18611750",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "digital": true,
+        "fisica": false,
+        "vence_procesal": "NO_APLICA",
+        "estado_boleta": "PENDIENTE_DOBLE_ENTREGA"
+      }
+    ],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO_FALTA_SRL_EN_LISTA_PARTES): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10209417",
+    "frente": "CARLA_LOAYZA_LABORAL_J3_SALA1",
+    "caratula": "Carla Valeria Loayza Reyes Ortiz c/ Vaser Lipo Center S.R.L. (Causa 47/2026)",
+    "sede": "Juzgado 3ro del Trabajo y Sala Social 1ra",
+    "bloqueo_plataforma": "BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "CARLA-QUEJA-07B",
+        "cargo": "18611718",
+        "suma": "Queja Sala Social 1ra (18611718) + Espejo J3 Compulsa y Demolicion Multa Bs. 1.000",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (BLOQUEADO_NO_REGISTRADO_PARTE_ID_MENOS_999): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10169733",
+    "frente": "SARAH_LOAYZA_LABORAL_J3_SALA1",
+    "caratula": "Sarah Irma Loayza Rojas c/ Vaser Lipo Center S.R.L. (Causa 63/2024)",
+    "sede": "Juzgado 3ro del Trabajo y Sala Social 1ra",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SARAH-QUEJA-06B",
+        "cargo": "CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_E",
+        "suma": "Queja Sala Social 1ra (18611679) + Espejo J3 Ejecucion Auto 20/2026 y Velo Art. 195",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      },
+      {
+        "id_mem": "SIREJ-EXT-ce120ed7f8a5b1",
+        "cargo": "ce120ed7f8a5b1d9",
+        "suma": "Documento externo SIREJ ce120ed7f8a5b1d9",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10216301",
+    "frente": "MAGISTRATURA_JD1_OBSERVADO_HOY",
+    "caratula": "Denuncia Disciplinaria Ley 025 c/ Dra. Grenny Bolling (Notificado hoy 27/11 11:09:30)",
+    "sede": "Juzgado Disciplinario 1ro de Chuquisaca",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "Subsanacion 72h AUTO (observacion) notificado hoy 27/11/2026 11:09:30 -> Vence 2026-12-02 18:30 (75.7h) [EN_PLAZO]",
+    "memoriales": [
+      {
+        "id_mem": "MAG-08B-10216301",
+        "cargo": "CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_",
+        "suma": "Subsanacion Tempestiva 72h Informalismo Art. 7.VII Acuerdo 020/2018 + 4 Ejemplares + QR",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      },
+      {
+        "id_mem": "SIREJ-EXT-9476a78d8239f9",
+        "cargo": "9476a78d8239f938",
+        "suma": "Documento externo SIREJ 9476a78d8239f938",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [],
+    "conminar": false,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10216299",
+    "frente": "MAGISTRATURA_JD2_FALTA_GRAVISIMA",
+    "caratula": "Denuncia Disciplinaria Falta Gravisima c/ Dra. Grenny Bolling (PRESENTADO)",
+    "sede": "Juzgado Disciplinario 2do de Chuquisaca",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "MAG-08C-10216299",
+        "cargo": "CARGO_SIREJ_10216299_08C_Magis_JD2_10216299_",
+        "suma": "Complementacion Preventiva 72h Taxatividad 1-a-1 + AV 131/2026 + QR",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      },
+      {
+        "id_mem": "SIREJ-EXT-69d54720f26b43",
+        "cargo": "69d54720f26b4300",
+        "suma": "Documento externo SIREJ 69d54720f26b4300",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [],
+    "conminar": false,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10216352",
+    "frente": "MAGISTRATURA_JD1_RECIBIDO_HOY",
+    "caratula": "Denuncia Disciplinaria Ley 025 c/ Dra. Grenny Bolling (Recibido hoy 27/11 11:54:09)",
+    "sede": "Juzgado Disciplinario 1ro de Chuquisaca",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "MAG-08D-10216352",
+        "cargo": "CARGO_SIREJ_10216352_08D_Magis_JD1_10216352_",
+        "suma": "Complementacion Preventiva Inmediata 72h Taxatividad 1-a-1 + AV 131/2026 + QR",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      },
+      {
+        "id_mem": "SIREJ-EXT-12f51f83207eda",
+        "cargo": "12f51f83207eda6a",
+        "suma": "Documento externo SIREJ 12f51f83207eda6a",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [],
+    "conminar": false,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10215137",
+    "frente": "MAGISTRATURA_JD2_TRAMITE_40_2026",
+    "caratula": "Denuncia Disciplinaria Tramite 40/2026 c/ Juzgado 7mo Civil (Retencion >144h y fs. 3611)",
+    "sede": "Juzgado Disciplinario 2do de Chuquisaca",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "MAG-08A-10215137",
+        "cargo": "CARGO_SIREJ_10215137_08A_Magis_JD2_10215137_",
+        "suma": "Arrime Sobreviniente Retencion >144h, Hora en Blanco fs. 3611 y Sorteo Sala Civil 2da",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      },
+      {
+        "id_mem": "SIREJ-EXT-c4a1a9447834ac",
+        "cargo": "c4a1a9447834aca2",
+        "suma": "Documento externo SIREJ c4a1a9447834aca2",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [],
+    "conminar": false,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10215380",
+    "frente": "SIREJ_10215380",
+    "caratula": "Proceso NUREJ 10215380",
+    "sede": "JUZGADO PUBLICO CIVIL 13",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-0e38b2392a2330",
+        "cargo": "0e38b2392a233020",
+        "suma": "Documento externo SIREJ 0e38b2392a233020",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10169732",
+    "frente": "SIREJ_10169732",
+    "caratula": "Proceso NUREJ 10169732",
+    "sede": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-bb3d249112c589",
+        "cargo": "bb3d249112c589fd",
+        "suma": "Documento externo SIREJ bb3d249112c589fd",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10170309",
+    "frente": "SIREJ_10170309",
+    "caratula": "Proceso NUREJ 10170309",
+    "sede": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-bddda3b43f37b6",
+        "cargo": "bddda3b43f37b63a",
+        "suma": "Documento externo SIREJ bddda3b43f37b63a",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10170498",
+    "frente": "SIREJ_10170498",
+    "caratula": "Proceso NUREJ 10170498",
+    "sede": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-775d9da5b036ad",
+        "cargo": "775d9da5b036ade8",
+        "suma": "Documento externo SIREJ 775d9da5b036ade8",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10172234",
+    "frente": "SIREJ_10172234",
+    "caratula": "Proceso NUREJ 10172234",
+    "sede": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-16ccbfa0d128e2",
+        "cargo": "16ccbfa0d128e21f",
+        "suma": "Documento externo SIREJ 16ccbfa0d128e21f",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10172236",
+    "frente": "SIREJ_10172236",
+    "caratula": "Proceso NUREJ 10172236",
+    "sede": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-85ecbf8a54885d",
+        "cargo": "85ecbf8a54885d0b",
+        "suma": "Documento externo SIREJ 85ecbf8a54885d0b",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10212822",
+    "frente": "SIREJ_10212822",
+    "caratula": "Proceso NUREJ 10212822",
+    "sede": "JUZGADO DISCIPLINARIO 2.",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-bc6c9d95ebcea5",
+        "cargo": "bc6c9d95ebcea597",
+        "suma": "Documento externo SIREJ bc6c9d95ebcea597",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10214583",
+    "frente": "SIREJ_10214583",
+    "caratula": "Proceso NUREJ 10214583",
+    "sede": "JUZGADO DISCIPLINARIO 1.",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-8f3a647789a7fd",
+        "cargo": "8f3a647789a7fd77",
+        "suma": "Documento externo SIREJ 8f3a647789a7fd77",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  },
+  {
+    "nurej": "10215025",
+    "frente": "SIREJ_10215025",
+    "caratula": "Proceso NUREJ 10215025",
+    "sede": "JUZGADO DISCIPLINARIO 2.",
+    "bloqueo_plataforma": "HABILITADO",
+    "plazo_parte_resumen": "SIN_PLAZO_FATAL_CORRIENDO",
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-079b9b5bdc0749",
+        "cargo": "079b9b5bdc074962",
+        "suma": "Documento externo SIREJ 079b9b5bdc074962",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "dias_habiles": 0,
+        "diagnostico": "EN_DESPACHO_0D"
+      }
+    ],
+    "boletas": [],
+    "alertas": [
+      "BLOQUEO SISTEMA (HABILITADO): Exigir alta RPA 5571820JCSG y clave Web-ID."
+    ],
+    "conminar": true,
+    "entregar_total_boletas": true
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "id":  "4a4c61c4-b972-49e2-85ec-d86a29383b6d",
+  "name":  "querella Franklin ",
+  "projectResources":  {
+    "resources":  [
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo%40gmail.com/Otros%20ordenadores/Mi%20MacBook%C2%A0Pro%20%281%29/Desktop/casrpeta%20mixta%20-impresiones-%20capturas-notas%20descargadas%20/escritorio%20antiguo/procesos%20legales%20/%5Cfranklin%20ultimos"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Mi%20unidad/Colab%20Notebooks/04_QUERELLA_FRANKLIN_Y_CASA_POKONAS"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

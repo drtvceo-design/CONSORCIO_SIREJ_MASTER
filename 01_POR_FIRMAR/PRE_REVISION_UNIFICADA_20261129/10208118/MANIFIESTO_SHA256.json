@@ -1,0 +1,157 @@
+{
+  "nurej": "10208118",
+  "fuero": "01_CIVIL_BANCARIO",
+  "caso": "Desalojo_Pokonas_J11",
+  "unidad": "JUZGADO PUBLICO CIVIL 11",
+  "fecha_generacion_bo": "2026-11-29 14:37:05 -0400",
+  "solo_pre_despacho_cero_envios": true,
+  "motivos_inclusion": [],
+  "piezas_individuales": [
+    {
+      "orden": 1,
+      "categoria": "ANEXO_QR_BASE",
+      "archivo": "01_ANEXO_QR_BASE_anexo_civil_qr.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/anexo_civil_qr.pdf",
+      "bytes": 338786,
+      "mb": 0.323,
+      "sha256": "e37192111b11ff2bf082614e408db9a191f6f3bdf70886337c80a040be97ae63"
+    },
+    {
+      "orden": 2,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "02_CARGO_PREVIO_20__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118__COMPROBANTE_01__CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134225_A4_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10208118_Desalojo_Pokonas_J11/20__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118__COMPROBANTE_01__CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134225_A4_1PAG_A4.pdf",
+      "bytes": 192029,
+      "mb": 0.183,
+      "sha256": "54c80ffa519a1d8862626b071402dd906602c3a2ce80711b34328d2c41c99cf0"
+    },
+    {
+      "orden": 3,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "03_CARGO_PREVIO_20__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10208118_Desalojo_Pokonas_J11/20__ENVIAR_A_JUZGADO_11_CIVIL__NUREJ_10208118__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "bytes": 395854,
+      "mb": 0.378,
+      "sha256": "8911cad102876e9863a52352a4640efc5cb54becf4b0801c8f9b23f78b5a488e"
+    },
+    {
+      "orden": 4,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "04_CARGO_PREVIO_CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134138.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10208118_Desalojo_Pokonas_J11/CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134138.pdf",
+      "bytes": 225817,
+      "mb": 0.215,
+      "sha256": "8eab61b82392d8989492376fadba12af60d5083dc078ebc64bf68aa9af011312"
+    },
+    {
+      "orden": 5,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "05_CARGO_PREVIO_CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134138_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10208118_Desalojo_Pokonas_J11/CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134138_A4.pdf",
+      "bytes": 129987,
+      "mb": 0.124,
+      "sha256": "79adfd5eee5a77258a6d3472f3457e5e91d1510d451b5b0b2b7742b206691776"
+    },
+    {
+      "orden": 6,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "06_CARGO_PREVIO_CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134225.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10208118_Desalojo_Pokonas_J11/CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134225.pdf",
+      "bytes": 261711,
+      "mb": 0.25,
+      "sha256": "a180ec7186fd123de6ebb57e6dc3998b46bd9a3054a6b542a57941a58f91bceb"
+    },
+    {
+      "orden": 7,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "07_CARGO_PREVIO_CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134225_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10208118_Desalojo_Pokonas_J11/CARGO_SIREJ_10208118_13_Juzgado11_10208118_Desalojo_Pokonas_Skill06_20261127_134225_A4.pdf",
+      "bytes": 188276,
+      "mb": 0.18,
+      "sha256": "0625d4efe002c05bcdd0725564b93305f07fa633cd8f3685cc28d96828b0d838"
+    },
+    {
+      "orden": 12,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "12_RESOLUCION_INTERNA_SIREJ_SIREJ_10208118_ACTUADO_20260708_a1f19803_33a25897.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260708_a1f19803_33a25897.pdf",
+      "bytes": 33280,
+      "mb": 0.032,
+      "sha256": "33a2589704afe6928d2f8e34ea0f4c7dc255ae15f852e6feb0a1ae4a296addc9"
+    },
+    {
+      "orden": 13,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "13_RESOLUCION_INTERNA_SIREJ_SIREJ_10208118_ACTUADO_20260708_1bf61f25_dcbd90f5.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260708_1bf61f25_dcbd90f5.pdf",
+      "bytes": 33280,
+      "mb": 0.032,
+      "sha256": "dcbd90f5a528706a0fd3a0d39ca0e8c0a85d6119df787135895f481dd4e8ab2e"
+    },
+    {
+      "orden": 14,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "14_RESOLUCION_INTERNA_SIREJ_SIREJ_10208118_ACTUADO_20260707_fcc6568d_d6a51209.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260707_fcc6568d_d6a51209.pdf",
+      "bytes": 45262,
+      "mb": 0.043,
+      "sha256": "d6a51209935148735404a76acb68874592f0cfdc1dacc8b87ee3e5033e34e2af"
+    },
+    {
+      "orden": 15,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "15_RESOLUCION_INTERNA_SIREJ_SIREJ_10208118_ACTUADO_20260630_7758f9f4_d1735cd9.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260630_7758f9f4_d1735cd9.pdf",
+      "bytes": 55607,
+      "mb": 0.053,
+      "sha256": "d1735cd9d6bce5e83650e9ab13c7802191ae6db8641733b68dee526a2f6e40cd"
+    },
+    {
+      "orden": 16,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "16_RESOLUCION_INTERNA_SIREJ_SIREJ_10208118_ACTUADO_20260626_f2bc9391_518c406c.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260626_f2bc9391_518c406c.pdf",
+      "bytes": 2432120,
+      "mb": 2.319,
+      "sha256": "518c406c77eb75db7d5429eb8e38f77bcdaefecad1bc009f64798c7b0faae7d6"
+    },
+    {
+      "orden": 17,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "17_RESOLUCION_INTERNA_SIREJ_SIREJ_10208118_EXTERNO_20261127_83f4e07c_3823d329.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_EXTERNO_20261127_83f4e07c_3823d329.pdf",
+      "bytes": 1676903,
+      "mb": 1.599,
+      "sha256": "3823d3291a266b8904f7bc8be2e91f96b241a45eda9e251def2e0be9f4ddaa21"
+    },
+    {
+      "orden": 19,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "19_CAPTURA_VIVA_SIREJ_02_10208118_ACTUADOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/capturas_vivas_20261129_142306/02_10208118_ACTUADOS.pdf",
+      "bytes": 488873,
+      "mb": 0.466,
+      "sha256": "a5f8f78263030227086abdf0d9be0d4c89c89d5c859cf2fd2d9242cd2c68daf3"
+    },
+    {
+      "orden": 20,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "20_CAPTURA_VIVA_SIREJ_03_10208118_DOCUMENTOS_EXTERNOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/capturas_vivas_20261129_142306/03_10208118_DOCUMENTOS_EXTERNOS.pdf",
+      "bytes": 225319,
+      "mb": 0.215,
+      "sha256": "e0f0961ba0fd715751d9675b3cb4e52bca457b47424f445c50d0f3bd376b1239"
+    }
+  ],
+  "tomos_unificados": [
+    {
+      "tomo": 1,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10208118_TOMO_01.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10208118/ANEXO_PRUEBAS_UNIFICADO_10208118_TOMO_01.pdf",
+      "bytes": 6404735,
+      "mb": 6.108,
+      "menor_9_5_mb": true,
+      "sha256": "10acceb7e9ee922e663d845e70172b56036d96d03d9612c7fc723c968bcb5abc"
+    }
+  ]
+}

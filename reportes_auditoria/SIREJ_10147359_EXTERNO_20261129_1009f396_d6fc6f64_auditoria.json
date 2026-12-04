@@ -1,0 +1,43 @@
+{
+  "archivo": "SIREJ_10147359_EXTERNO_20261129_1009f396_d6fc6f64.pdf",
+  "estado": "SUCCESS",
+  "tokens": 61821,
+  "resultado": {
+    "accion_inmediata": "Solicita a la Sala Civil y Comercial Segunda ejercer el saneamiento procesal de oficio y declarar la nulidad insubsanable de obrados por incapacidad comercial registral, impersonería por mandato revocado y fraude procesal.",
+    "archivo": "SIREJ_10147359_EXTERNO_20261129_1009f396_d6fc6f64.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [
+      "fs. 1 a 25",
+      "fs. 1108–1111",
+      "fs. 1105 a 1106",
+      "fs. 1086 a 1097",
+      "fs. 4–20",
+      "fs. 1140",
+      "fs. 796 a 797",
+      "fs. 1085 vuelta a 1086",
+      "fs. 1034 a 1043"
+    ],
+    "juzgado_o_sala": "SALA CIVIL Y COMERCIAL SEGUNDA DEL TRIBUNAL DEPARTAMENTAL DE JUSTICIA DE CHUQUISACA (Origen: Juzgado Público Civil y Comercial N° 7)",
+    "normas_bolivianas_aplicables": [
+      "CPE: Arts. 24, 115, 119, 180.I",
+      "Ley N° 439 (CPC): Arts. 29.II, 35, 41, 42.I, 44.I num. 1, 105, 106.I, 107, 145.II, 148.I y III, 149.I, 157.III, 259.2",
+      "Ley N° 025: Art. 17.I",
+      "Código de Comercio: Arts. 25 num. 1, 28, 29 num. 5, 31, 33, 73, 76",
+      "Código Civil: Arts. 811.II, 827 nums. 1 y 2, 1287, 1289.I, 1321",
+      "Código Penal: Arts. 173, 199, 203",
+      "Ley N° 1398 (SEPREC) y D.S. N° 4596 (Art. 5.I)",
+      "Ley N° 164 (Art. 78.I)"
+    ],
+    "nurej": "10147359",
+    "plazo_critico": "Vencimiento e inhabilitación de matrícula comercial (31/05/2023 - 01/07/2023) y plazo de 48 horas para provisión de recaudos (Art. 259.2 CPC).",
+    "resumen_ejecutivo": "Memorial de interposición de nulidad insubsanable ante Tribunal de Alzada fundamentada con prueba tasada (Certificado Específico SEPREC N° 1199780/2026). Se demuestra que el Banco Ganadero S.A. litigó sin matrícula de comercio actualizada por 722 días (vulnerando el Art. 33 del C.Com.), presentó demanda sin cumplir la doble firma obligatoria, e impulsó un remate y actos posteriores utilizando el Poder N° 365/2020 el cual había sido expresamente revocado 11 meses antes (20/05/2025).",
+    "tipo_documento": "Memorial (Solicita Saneamiento Procesal de Oficio y Nulidad Insubsanable de Obrados)",
+    "vicios_o_contradicciones": [
+      "Admisión de demanda con Matrícula de Comercio inhabilitada (722 días sin actualizar en el Libro 21 del SEPREC).",
+      "Invocación y convalidación por el Juzgado 7° Civil de un certificado de matrícula fantasma/inexistente (Certificado 80529/2023 de 18/05/2023).",
+      "Demanda inicial (12/07/2023) suscrita por un solo apoderado contraviniendo la cláusula de firma conjunta obligatoria (\"Y\") de su poder.",
+      "Actuación sin representación legal: impulso de subasta (13/04/2026) y demás actos procesales con el Poder N° 365/2020 que el propio Banco Ganadero revocó expresamente el 20/05/2025.",
+      "Pretensión de encubrir la falta de representación alegando 'preclusión' y exigiendo barreras de 48 horas para evitar que la Sala lea el informe de 50 hojas del SEPREC."
+    ]
+  }
+}

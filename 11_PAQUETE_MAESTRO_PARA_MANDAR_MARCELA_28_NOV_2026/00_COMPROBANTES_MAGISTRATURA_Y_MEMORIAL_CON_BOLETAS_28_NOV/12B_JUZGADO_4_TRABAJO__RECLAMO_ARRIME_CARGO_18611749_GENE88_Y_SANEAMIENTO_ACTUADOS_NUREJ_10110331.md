@@ -1,0 +1,32 @@
+# SEÑORA JUEZA DEL JUZGADO CUARTO DE PARTIDO DEL TRABAJO Y SEGURIDAD SOCIAL DE LA CAPITAL (SUCRE)
+**(Unidad SIREJ `18010007` — Causa `N° 30/21`)**
+
+**NUREJ:** `10110331` (`idexpediente: 301042`)  
+**SUMA:** **SOLICITA RESCATE Y ARRIME INMEDIATO DESDE LA BANDEJA `ARCHIVO / GENE-88` (`idexpediente: 242173`) DEL MEMORIAL CON CARGO SIREJ-WEB N° `18611749` (`27/11/2026 06:48:11`), PRONUNCIAMIENTO EXPRESO SOBRE EL CARGO N° `18551905` (`13/11/2026`, `F:12 D:31`) Y SANEAMIENTO PROCESAL DE NOTIFICACIONES SIN RESOLUCIÓN REGISTRADA EN `ACTUADOS`.**
+
+**OTROSÍES.-**
+
+**MARVIN GILMAR MEDRANO CHAMOSO**, mayor de edad, hábil por derecho, en mi condición acreditada de Representante Legal único y vigente de **VASER LIPO CENTER S.R.L.** (`NIT` y `Matrícula SEPREC N° 183728027`, `QR: GX5X12Y891`; `Testimonio de Poder N° 224/2026`, `QR: F37moRvsfJC2`), con domicilio social y procesal real en **Calle Colón N° 526, Oficina 1** de Sucre; e **IGNACIO PASTOR TAPIA VARGAS**, compareciendo únicamente *ad cautelam* bajo estricta reserva del `Art. 195` del Código de Comercio, `SCP 0140/2019-S2` y `Auto de Vista Firme N° 131/2026`, patrocinados por el **Dr. Julio César Saavedra Gonzales** (`RPA N° 5571820JCSG`), dentro del proceso social seguido por Marcela Ivonne Vargas Vargas, ante su autoridad con respeto exponemos y pedimos:
+
+### I. CONSTATACIONES OBJETIVAS EN EL SISTEMA SIREJ AL 28 DE NOVIEMBRE DE 2026
+
+De la verificación técnica practicada sobre los módulos oficiales de seguimiento, casillero, documentos externos y archivo de este Juzgado (`idunidad: 18010007`, `idexpediente: 301042`) al **28 de noviembre de 2026**, emergen cuatro observaciones procesales verificables en el propio sistema informático judicial:
+
+1. **Alojamiento del Cargo SIREJ-Web N° `18611749` (`27/11/2026 06:48:11`) bajo el registro genérico `GENE-88` (`idexpediente: 242173`):** Debido a que la opción de remisión directa a la unidad de origen no se encontraba habilitada en la pestaña de `DOCUMENTOS EXTERNOS`, esta defensa ingresó el día `27 de noviembre de 2026` a horas `06:48:11`, a través del módulo oficial de `ARCHIVO` dirigido a **`JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.` (`idunidad: 18010007`)**, el memorial signado con Ticket Oficial **`*18611749*`** (`RECEP.DOC.SIREJ-WEB(Memorial de Desarchivo)-Sirej-Web5571820JCSG-18611749`, `anulado: false`). En virtud del principio constitucional de informalismo (`SC 0642/2003-R`, `SCP 0450/2012`) y del derecho de petición y defensa (`Arts. 24 y 115.II CPE`), corresponde que Secretaría extraiga dicho memorial del contenedor `GENE-88` (`idexpediente: 242173`) y lo arrime e incorpore formalmente al expediente `NUREJ 10110331` (`idexpediente: 301042`).
+2. **Falta de resolución registrada en `ACTUADOS` respecto al Cargo N° `18551905` (`13/11/2026 11:40:05`, `F:12 D:31`):** Pese a encontrarse cargado en el asiento `#377` del seguimiento (`idseguimientoexpediente: 18551905`, archivo PDF de `14,290,172 bytes`) nuestro memorial de reposición, segunda apelación e incidente autónomo de nulidad con `31` anexos verificables por QR, en el historial de `ACTUADOS` no consta decreto ni auto interlocutorio que lo resuelva. Por el contrario, en fecha `19/11/2026 18:18:57` (`idseguimientoexpediente: 18579871`) se emitieron las cédulas `10110331-129` y `10110331-130` invocando un decreto de `18/11/2026` que no existe en `ACTUADOS`.
+3. **Notificaciones `10110331-133` y `10110331-134` (`27/11/2026 15:44:10`, `MGAR0`) sin resolución ni devolución a Secretaría en `ACTUADOS`:** Con posterioridad al registro de `REMISION A DESPACHO` del `20 de noviembre de 2026` a horas `12:13:49` (`idseguimientoexpediente: 18583220`, `usuario: GAA00`), en el módulo de `ACTUADOS` de este Juzgado **no existe ningún registro de `AUTO (-)`, `DECRETO (-)` ni `DEVOLUCION A SECRETARIA`**, figurando el expediente hoy con `despacho: false`, pese a lo cual el `27/11/2026` a horas `15:44:10` (`idseguimientoexpediente: 18616583`) se practicaron las notificaciones `10110331-133` y `10110331-134` sobre una determinación cuyo texto íntegro no consta cargado en `ACTUADOS`.
+4. **Incorporación asimétrica de memoriales sin firma de la parte actora ni NUREJ correcto (`Cargo 18567312` de `17/11/2026`):** En el asiento `#386` (`idseguimientoexpediente: 18567312`) consta incorporado un PDF de `2,373,849 bytes` presentado sin firma de la demandante Marcela Ivonne Vargas Vargas y consignando en su suma un código distinto (`10110337`), evidenciando un trato procesal desigual frente a los escritos de la defensa y al pedido pendiente de certificación del Libro de Tomas de Razón ordenado en el propio decreto de `13 de noviembre de 2026` (`idseguimientoexpediente: 18553861`).
+
+### II. PETITORIO
+
+En mérito al deber de saneamiento procesal obligatorio (`Art. 17.I` Ley N° 025 y `Arts. 105.II y 106.I` Ley N° 439) y a las garantías constitucionales del debido proceso e igualdad de las partes (`Arts. 115.II y 119.I` CPE), solicitamos a su autoridad:
+
+1. **INSTRUIR POR SECRETARÍA** la inmediata extracción desde la bandeja `ARCHIVO / GENE-88` (`idexpediente: 242173`, `idunidad: 18010007`) del **Memorial con Cargo SIREJ-Web N° `18611749`** (`27/11/2026 06:48:11`), su incorporación formal a `ACTUADOS` del `NUREJ 10110331` (`idexpediente: 301042`) y su ingreso a despacho.
+2. **EMITIR PRONUNCIAMIENTO EXPRESO Y MOTIVADO** sobre el **Memorial con Cargo N° `18551905`** de `13/11/2026` (`F:12 D:31`) y dar cumplimiento efectivo a la certificación por Secretaría ordenada en el Decreto de `13 de noviembre de 2026` (`idseguimientoexpediente: 18553861`).
+3. **DEJAR SIN EFECTO POR SANEAMIENTO PROCESAL** toda medida coercitiva o diligencia emergente de las notificaciones `10110331-129/130` (`19/11/2026`) y `10110331-133/134` (`27/11/2026`), en tanto no consten debidamente registradas, numeradas y accesibles en el módulo oficial `ACTUADOS` las resoluciones correspondientes conforme a los `Arts. 105, 106, 210 y 211` del Código Procesal Civil.
+
+**OTROSÍ 1° (ANEXOS OFICIALES).-** Se acompañan impresiones del Ticket Oficial SIREJ-Web **`*18611749*`** (`GENE-88`, `27/11/2026 06:48:11`) y reporte verificado de `ACTUADOS`, `CASILLERO` y `ARCHIVO` al `28/11/2026`.
+
+**OTROSÍ 2° (COMUNICACIÓN RECÍPROCA).-** Se remite copia informativa del presente reclamo procesal a la Sala Social y Administrativa Primera (`Unidad 18168005`), donde radica la alzada bajo conocimiento del Vocal Relator Dr. Erick Rodrigo Miranda Flores.
+
+Sucre, noviembre de 2026.

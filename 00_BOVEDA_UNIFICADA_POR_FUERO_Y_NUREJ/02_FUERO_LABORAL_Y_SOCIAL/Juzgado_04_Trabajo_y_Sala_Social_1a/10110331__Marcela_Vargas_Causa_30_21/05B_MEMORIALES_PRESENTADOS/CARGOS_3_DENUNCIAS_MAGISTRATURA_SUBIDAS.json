@@ -1,0 +1,73 @@
+[
+  {
+    "clave": "MAGIS_FIRMADO_FINAL_28NOV_01__Secretaria_Carla_Ramirez_Art187_16",
+    "ref_cod": "MAGIS-J4-FINAL-01-SEC",
+    "fecha_hora_bo": "2026-11-28 03:45:43 -0400",
+    "codigo_cargo_sirej": "",
+    "primera_fila_tabla": "",
+    "pdf_enviado": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/00_LISTOS_PARA_MANDAR_MARCELA_10110331_PDF_Y_WORD/01_PDF_FIRMADOS_CON_PRUEBAS_PARA_MANDAR/01_MANDAR_A_MAGISTRATURA__DENUNCIA_01_SECRETARIA_J4_CARLA_RAMIREZ_ART_187_16_FIRMADO_CON_PRUEBAS.pdf",
+    "peso_mb": 4.41,
+    "cargo_raw_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-01-SEC_01_MagisFinal_Secretaria_J4_Art187_16_20261128_034540.pdf",
+    "cargo_png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-01-SEC_01_MagisFinal_Secretaria_J4_Art187_16_20261128_034540.png",
+    "cargo_a4_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-01-SEC_01_MagisFinal_Secretaria_J4_Art187_16_20261128_034540_A4.pdf",
+    "cargo_unica_carpeta": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/00_COMPROBANTES_MAGISTRATURA_Y_MEMORIAL_CON_BOLETAS_28_NOV/01_BOLETA_COMPROBANTE_MAGISTRATURA_01_SECRETARIA_J4_ART_187_16_A4.pdf",
+    "ticket_ws_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/TICKET_WS_PLATAFORMA_MAGIS-J4-FINAL-01-SEC_20261128_034540.pdf",
+    "xhr_responses": [
+      {
+        "url": "https://wssirej.organojudicial.gob.bo/wsSirejWebNacional/webresources/distrito/ac/",
+        "status": 200,
+        "body": 0
+      },
+      {
+        "url": "https://wssirej.organojudicial.gob.bo/wsSirejWebNacional/webresources/distrito/tiketpost/",
+        "status": 200,
+        "body": "JVBERi0xLjQKJeLjz9MKMSAwIG9iago8PC9GaWx0ZXIvRmxhdGVEZWNvZGUvTGVuZ3RoIDI4Pj5zdHJlYW0KeJwr5HIK4TI2UzA3UQhJ4XIN4Qrk4gIALPQD+gplbmRzdHJlYW0KZW5kb2JqCjMgMCBvYmoKPDwvR3JvdXA8PC9TL1RyYW5zcGFyZW5jeS9UeXBlL0dyb3VwL0NTL0RldmljZVJHQj4+L0NvbnRlbnRzIDEgMCBSL1R5cGUvUGFnZS9SZXNvdXJjZXM8PC9Db2xvclNwYWNlPDwvQ1MvRGV2"
+      },
+      {
+        "url": "https://wssirej.organojudicial.gob.bo/wsSirejWebNacional/webresources/distrito/actuadosexternos/",
+        "status": 200,
+        "body": [
+          {
+            "idactuado": 0,
+            "idexpediente": 0,
+            "idseguimiento": 0,
+            "idunidad": 0
+          }
+        ]
+      }
+    ],
+    "extracto_tabla": "Operaciones en Plataforma\n\n\n\n\n\n\nPresentar Causa Nueva\nFecha\tActuado\tUsuario\tOpciones\n\t\t\t\n\n\nPaso 0.- Lista Distritos\nSeleccione el distrito donde desea Remitir\nChuquisaca\n\n\nEl documento externo fue anexado al expediente...\nPaso 1.- Lista Plataformas\nSeleccione la Plataforma\nPLATAFORMA - SUCRE\n\n\nPaso 2 Email personal.-\nEmail\nPaso 3 (*.PDF)(Maximo de 10MB), no olvide incluir la imagen del comprobante de pago por el servicio si corresponde.-\nPaso 4.-\nPRESENTAR DOCUMENTO A PLATAFORMA\nREFRESCAR"
+  },
+  {
+    "clave": "MAGIS_FIRMADO_FINAL_28NOV_02__Jueza_Olga_Valda_Destitucion_Art188_I_12",
+    "ref_cod": "MAGIS-J4-FINAL-02-DEST",
+    "fecha_hora_bo": "2026-11-28 03:46:06 -0400",
+    "codigo_cargo_sirej": "",
+    "primera_fila_tabla": "",
+    "pdf_enviado": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/00_LISTOS_PARA_MANDAR_MARCELA_10110331_PDF_Y_WORD/01_PDF_FIRMADOS_CON_PRUEBAS_PARA_MANDAR/02_MANDAR_A_MAGISTRATURA__DENUNCIA_02_JUEZA_J4_OLGA_VALDA_DESTITUCION_ART_188_I_12_FIRMADO_CON_PRUEBAS.pdf",
+    "peso_mb": 8.88,
+    "cargo_raw_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-02-DEST_02_MagisFinal_Jueza_J4_Destitucion_Art188_I_12_20261128_034604.pdf",
+    "cargo_png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-02-DEST_02_MagisFinal_Jueza_J4_Destitucion_Art188_I_12_20261128_034604.png",
+    "cargo_a4_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-02-DEST_02_MagisFinal_Jueza_J4_Destitucion_Art188_I_12_20261128_034604_A4.pdf",
+    "cargo_unica_carpeta": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/00_COMPROBANTES_MAGISTRATURA_Y_MEMORIAL_CON_BOLETAS_28_NOV/02_BOLETA_COMPROBANTE_MAGISTRATURA_02_JUEZA_J4_DESTITUCION_ART_188_I_12_A4.pdf",
+    "ticket_ws_pdf": "",
+    "xhr_responses": [],
+    "extracto_tabla": "Operaciones en Plataforma\n\n\n\n\n\n\nPresentar Causa Nueva\nFecha\tActuado\tUsuario\tOpciones\n\t\t\t\n\n\nPaso 0.- Lista Distritos\nSeleccione el distrito donde desea Remitir\nChuquisaca\n\n\nEl documento externo fue anexado al expediente...\nPaso 1.- Lista Plataformas\nSeleccione la Plataforma\nPLATAFORMA - SUCRE\n\n\nPaso 2 Email personal.-\nEmail\nPaso 3 (*.PDF)(Maximo de 10MB), no olvide incluir la imagen del comprobante de pago por el servicio si corresponde.-\nPaso 4.-\nPRESENTAR DOCUMENTO A PLATAFORMA\nREFRESCAR"
+  },
+  {
+    "clave": "MAGIS_FIRMADO_FINAL_28NOV_03__Jueza_Olga_Valda_Asimetria_Art187_14",
+    "ref_cod": "MAGIS-J4-FINAL-03-ASIM",
+    "fecha_hora_bo": "2026-11-28 03:46:28 -0400",
+    "codigo_cargo_sirej": "",
+    "primera_fila_tabla": "",
+    "pdf_enviado": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/00_LISTOS_PARA_MANDAR_MARCELA_10110331_PDF_Y_WORD/01_PDF_FIRMADOS_CON_PRUEBAS_PARA_MANDAR/03_MANDAR_A_MAGISTRATURA__DENUNCIA_03_JUEZA_J4_OLGA_VALDA_ASIMETRIA_ART_187_14_FIRMADO_CON_PRUEBAS.pdf",
+    "peso_mb": 5.0,
+    "cargo_raw_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-03-ASIM_03_MagisFinal_Jueza_J4_Asimetria_Art187_14_20261128_034626.pdf",
+    "cargo_png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-03-ASIM_03_MagisFinal_Jueza_J4_Asimetria_Art187_14_20261128_034626.png",
+    "cargo_a4_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_26_NOV_2026/CARGO_PLATAFORMA_MAGIS-J4-FINAL-03-ASIM_03_MagisFinal_Jueza_J4_Asimetria_Art187_14_20261128_034626_A4.pdf",
+    "cargo_unica_carpeta": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/00_COMPROBANTES_MAGISTRATURA_Y_MEMORIAL_CON_BOLETAS_28_NOV/03_BOLETA_COMPROBANTE_MAGISTRATURA_03_JUEZA_J4_ASIMETRIA_ART_187_14_A4.pdf",
+    "ticket_ws_pdf": "",
+    "xhr_responses": [],
+    "extracto_tabla": "Operaciones en Plataforma\n\n\n\n\n\n\nPresentar Causa Nueva\nFecha\tActuado\tUsuario\tOpciones\n\t\t\t\n\n\nPaso 0.- Lista Distritos\nSeleccione el distrito donde desea Remitir\nChuquisaca\n\n\nEl documento externo fue anexado al expediente...\nPaso 1.- Lista Plataformas\nSeleccione la Plataforma\nPLATAFORMA - SUCRE\n\n\nPaso 2 Email personal.-\nEmail\nPaso 3 (*.PDF)(Maximo de 10MB), no olvide incluir la imagen del comprobante de pago por el servicio si corresponde.-\nPaso 4.-\nPRESENTAR DOCUMENTO A PLATAFORMA\nREFRESCAR"
+  }
+]

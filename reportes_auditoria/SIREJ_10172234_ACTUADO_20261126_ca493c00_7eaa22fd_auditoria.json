@@ -1,0 +1,27 @@
+{
+  "archivo": "SIREJ_10172234_ACTUADO_20261126_ca493c00_7eaa22fd.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49877,
+  "resultado": {
+    "accion_inmediata": "Revisar inmediatamente en plataforma SIREJ o expediente físico a qué memorial o documento específico corresponde la orden \"Arrímese a sus antecedentes\" y qué prueba se adjuntó en el \"otrosí\", a fin de evaluar la interposición de un Recurso de Reposición (Art. 253 CPC) si afecta los intereses de VASER LIPO CENTER S.R.L.",
+    "archivo": "SIREJ_10172234_ACTUADO_20261126_ca493c00_7eaa22fd.pdf",
+    "fecha_documento": "26 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "JUZGADO DE PARTIDO 4º DEL TRABAJO Y SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO SUCRE - CHUQUISACA",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II Constitución Política del Estado (Debido Proceso y Derecho a la Defensa)",
+      "Art. 195 Código de Comercio (Separación patrimonial SRL)",
+      "Art. 95 y 253 Ley N° 439 (Código Procesal Civil) - Recurso de Reposición"
+    ],
+    "nurej": "10172234",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Decreto de mero trámite emitido el 26/11/2026 que ordena arrimar antecedentes y admite documentación ('Por adjuntado') presentada por una de las partes, sin identificar claramente el memorial que lo origina.",
+    "tipo_documento": "Decreto / Proveído",
+    "vicios_o_contradicciones": [
+      "Omisión de la personería societaria correcta: El demandado figura como 'CLÍNICA VASER LIPO CENTER', desconociendo la razón social inscrita en SEPREC 'VASER LIPO CENTER S.R.L.', lo que vulnera el Art. 195 del Código de Comercio.",
+      "Falta de precisión e identificación procesal: La providencia es genérica ('Arrímese a sus antecedentes') y no especifica qué memorial, de qué fecha, ni de qué parte se está proveyendo, lo que genera indefensión."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10137920_ACTUADO_20261117_9e2f0fcd_cd4cb9ed.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49809,
+  "resultado": {
+    "accion_inmediata": "Interponer recurso de reposición con alternativa de apelación o solicitar explicación, complementación y enmienda, denunciando la emisión de un AUTO/RESOLUCIÓN EN BLANCO por falta de NUREJ y juzgado, conforme al Art. 226.III y Art. 253 del CPC.",
+    "archivo": "SIREJ_10137920_ACTUADO_20261117_9e2f0fcd_cd4cb9ed.pdf",
+    "fecha_documento": "17 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Derecho al debido proceso)",
+      "Art. 213 CPC (Falta de fundamentación y motivación)",
+      "Art. 226 CPC (Explicación, complementación y enmienda)",
+      "Art. 17 Ley N° 025 (Nulidad de actos procesales)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. El documento únicamente exhibe el membrete del TDJ de Chuquisaca, la fecha (17/11/2026) y el proveído \"CUMPLASE.-\". Carece totalmente de identificación del juzgado, NUREJ, partes procesales y motivación legal.",
+    "tipo_documento": "Decreto o Providencia (Posible AUTO/RESOLUCIÓN EN BLANCO)",
+    "vicios_o_contradicciones": [
+      "Casilla de JUZGADO en blanco.",
+      "Casilla de NUREJ en blanco.",
+      "Falta absoluta de fundamentación, motivación y relación de hechos (Resolución en blanco).",
+      "Incertidumbre sobre qué se está mandando a cumplir."
+    ]
+  }
+}

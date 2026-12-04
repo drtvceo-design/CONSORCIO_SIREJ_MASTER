@@ -1,0 +1,52 @@
+{
+  "duracion_segundos": 1076.9,
+  "duracion_mmss": "17:57",
+  "voz": "Vindemiatrix",
+  "modelo": "gemini-3.8-flash-tts",
+  "ingenieria": "5 bloques largos continuos, CERO atempo, 2-pass EBU R128 (-16 LUFS), micro-respiracion 0.45s",
+  "archivos": {
+    "mp3_hd": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/25_AUDIO_DRA_AVA_SAAVEDRA_CONTINUO_FAMILIA_03DIC2026/AUDIO_DRA_AVA_SAAVEDRA_INFORME_CONTINUO_FAMILIA_03DIC2026.mp3",
+      "mb": 24.65
+    },
+    "m4a_hd": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/25_AUDIO_DRA_AVA_SAAVEDRA_CONTINUO_FAMILIA_03DIC2026/AUDIO_DRA_AVA_SAAVEDRA_INFORME_CONTINUO_FAMILIA_03DIC2026.m4a",
+      "mb": 20.48
+    },
+    "m4a_whatsapp": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/25_AUDIO_DRA_AVA_SAAVEDRA_CONTINUO_FAMILIA_03DIC2026/AUDIO_DRA_AVA_SAAVEDRA_WHATSAPP_FAMILIA_03DIC2026.m4a",
+      "mb": 8.25
+    },
+    "markdown": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/25_AUDIO_DRA_AVA_SAAVEDRA_CONTINUO_FAMILIA_03DIC2026/INFORME_CONTINUO_DRA_AVA_SAAVEDRA_GONZALES_FAMILIA_03DIC2026.md",
+      "kb": 21.9
+    }
+  },
+  "bloques": [
+    {
+      "slug": "01_Saludo_Origen_Agentes_IA_y_Consorcio_Legal",
+      "titulo": "Presentación de la Dra. Ava Saavedra Gonzales — Cómo Nació Esta Lucha, los Agentes de IA y el Consorcio Legal",
+      "duracion_seg": 155.9
+    },
+    {
+      "slug": "02_Banco_BISA_Banco_Ganadero_SEPREC_ASFI_David_contra_Goliat",
+      "titulo": "Victorias ante Banco BISA y Banco Ganadero — Corralito Revertido, SEPREC y ASFI (David contra Goliat), Habitabilidad en Tucsupaya y Nulidad de Obrados",
+      "duracion_seg": 314.6
+    },
+    {
+      "slug": "03_Gran_Victoria_Sala_Social_Marcela_y_Caja_Nacional_Contraloria",
+      "titulo": "La Gran Victoria de Hoy en Sala Social (Socio Cuotista a Cero) y el Cerco Total a la Caja Nacional de Salud con la Contraloría",
+      "duracion_seg": 170.6
+    },
+    {
+      "slug": "04_Lisandro_Palacios_Lalo_Hoffmann_Rojas_Casa_Pokonas_Santiestevez",
+      "titulo": "Lisandro contra las Cuerdas, Bloqueo a Palacios, Posición Segura con Lalo Hoffmann (90.000 USD), Usureros Rojas y Desalojo a Santiestévez",
+      "duracion_seg": 221.2
+    },
+    {
+      "slug": "05_Laborales_Anulacion_a_Cero_Citacion_Sarah_Cecilia_Contraataque_2027_y_Cierre",
+      "titulo": "Laborales en Suspensivo y Anulados hasta Marzo 2025 Rumbo a Cero, Citación Civil a Sarah y Cecilia, Contraataque 2027 y Cierre para la Familia",
+      "duracion_seg": 212.9
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+Sistema Integrado de Registro Judicial SIREJ
+Salir del sistema
+	
+Expediente
+Nurej
+EXPEDIENTE
+CARATULA
+	
+EXPEDIENTE
+ACTUADOS
+DOCUMENTOS EXTERNOS
+CASILLERO
+ARCHIVO
+PLATAFORMA
+CONTRASEÑA
+
+Actos Procesales
+Fecha	Actuado	Usuario	Unidad	Cerrado	Opciones
+26-11-2026 12:54:39	RECEPCION PROCESO	WJRM0	PLATAFORMA - SUCRE	
+	
+
+26-11-2026 12:55:00	REPARTO PLAT.-JUZGADOS DISCIPLINARIOS-I1	WJRM0	PLATAFORMA - SUCRE	
+	
+
+26-11-2026 13:20:09	RECEPCION DE EXPEDIENTE	RMM0	CORREDOR	
+	
+
+27-11-2026 11:54:09	RECEPCION DE EXPEDIENTE	NRP00	JUZGADO DISCIPLINARIO 1.	
+	
+
+
+Sistema Sirej de consulta para partes
+
+©CopyRight: Unidad de Servicios Informáticos y Electrónicos
+Consejo de la Magistratura
+Sucre-Bolivia
+2020

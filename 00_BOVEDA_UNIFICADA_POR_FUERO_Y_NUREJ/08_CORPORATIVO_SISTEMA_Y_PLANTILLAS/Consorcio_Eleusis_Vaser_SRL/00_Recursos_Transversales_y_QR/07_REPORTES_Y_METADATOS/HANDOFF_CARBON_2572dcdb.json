@@ -1,0 +1,34 @@
+{
+  "trace_uuid": "2572dcdb-4f95-42fb-88d4-8bd1e1f76094",
+  "orquestador_activo": "CARBON_CON_FRENO_MECANICO",
+  "relevo_desde": "CLAUDE",
+  "neon_ultra_high_tocado": false,
+  "timestamp_utc": "2026-11-28T03:20:20.613130+00:00",
+  "archivos_listos": [
+    {
+      "archivo": "01_MAGISTRATURA_JUEZA_OLGA_VALDA_10110331.pdf",
+      "peso_mb": 0.007,
+      "sha256": "f727d00b12248d9f79f25f0e810f5bd0da93131fcccd2b6b11e56c1972f4f768"
+    },
+    {
+      "archivo": "02_MAGISTRATURA_SECRETARIA_MARIA_LUZ_10110331.pdf",
+      "peso_mb": 0.005,
+      "sha256": "2ccc6f99a7489ce221826761b0406182f477c01bc0ec3cce0a60cc189ac8ff6b"
+    },
+    {
+      "archivo": "03_JUZGADO4_APELACION_NULIDAD_OPOSICION_10110331.pdf",
+      "peso_mb": 0.006,
+      "sha256": "9887d49f2685b427f3938e4636ddb00c800a1c7be03809ef1acd3a808b2f10de"
+    },
+    {
+      "archivo": "04_SALA_SOCIAL_COMPULSA_ESPEJO_10110331.pdf",
+      "peso_mb": 0.005,
+      "sha256": "294972aac35e186089fa78165f739da704cae36130e67ed3162fb998ab4ed1b3"
+    },
+    {
+      "archivo": "05_ANEXO_QR_TOMO_01_BAJO_10MB.pdf",
+      "peso_mb": 8.808,
+      "sha256": "13e1135c914eec0f25c794a300ce9651f3dcf4aac44cb608acff941a6030c93b"
+    }
+  ]
+}

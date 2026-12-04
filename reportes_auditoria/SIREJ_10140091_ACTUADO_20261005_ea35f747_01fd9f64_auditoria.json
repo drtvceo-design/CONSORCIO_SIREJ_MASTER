@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261005_ea35f747_01fd9f64.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51731,
+  "resultado": {
+    "accion_inmediata": "Interponer Incidente de Nulidad por defecto absoluto de forma (encabezado truncado NUREJ: 10 y Causa en blanco) acumulado con Recurso de Reposición bajo alternativa de Apelación para corregir la legitimación pasiva. Exigir la aplicación de la supremacía del Art. 195 del Código de Comercio y el precedente rector Auto de Vista Firme 131/2026, estableciendo que VASER LIPO CENTER S.R.L. es la única entidad coactivada y apartando al Dr. Ignacio Pastor Tapia Vargas.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261005_ea35f747_01fd9f64.pdf",
+    "fecha_documento": "05 de octubre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario. (Sucre)",
+    "normas_bolivianas_aplicables": [
+      "Art. 259 CPC (Efectos de apelación mencionado en texto)",
+      "Art. 84 CPC (Domicilio telemático mencionado en texto)",
+      "Art. 204 CPT (Mencionado en texto)",
+      "Art. 195 Código de Comercio (Separación patrimonial / Velo societario)",
+      "Auto de Vista Firme 131/2026 (Precedente rector Vaser Lipo Center S.R.L.)",
+      "Arts. 105 y 106 CPC (Nulidad de los actos procesales)"
+    ],
+    "nurej": "10 (Texto truncado/mutilado; corresponde al NUREJ 10140091)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "La providencia del 05 de octubre de 2026 presenta mutilación del encabezado (NUREJ truncado a '10' y Causa en blanco), configurando el modus operandi documentado del Juzgado 3° Laboral. De fondo, incurre en error inexcusable al imputar la calidad de 'parte coactivada' al Sr. Ignacio Pastor Tapia Vargas, quebrando la separación societaria (Art. 195 C.Com.) y desconociendo el precedente rector que recae sobre VASER LIPO CENTER S.R.L.",
+    "tipo_documento": "Providencia / Decreto",
+    "vicios_o_contradicciones": [
+      "Encabezado mutilado: Consigna 'NUREJ: 10' y 'CAUSA:' (en blanco), ocultando la identidad plena del proceso (vicio de nulidad por falta de identificación).",
+      "Vulneración del Art. 195 del Código de Comercio y de la Autoridad de Cosa Juzgada (Auto de Vista Firme 131/2026): El juzgado erróneamente aclara que la 'parte coactivada es el Sr. Ignacio Pastor Tapia Vargas', omitiendo intencionalmente la personería jurídica de VASER LIPO CENTER S.R.L. y la separación del patrimonio societario."
+    ]
+  }
+}

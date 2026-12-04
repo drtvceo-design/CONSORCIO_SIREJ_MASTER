@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10137920_ACTUADO_20261116_f834b35d_e3a350cc.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50759,
+  "resultado": {
+    "accion_inmediata": "Controlar físicamente el cuaderno procesal (o expediente electrónico SIREJ) para verificar la materialización del desglose y acumulación documental ordenados en el punto 2. Si las respuestas evasivas de los puntos 3 y 4 (\"A la resolución a emitirse\", \"Al estado de la causa\") causan agravio o dejan sin respuesta peticiones trascendentales, interponer Recurso de Reposición (Art. 253.I Ley N° 439) dentro de los 3 días hábiles siguientes a la notificación.",
+    "archivo": "SIREJ_10137920_ACTUADO_20261116_f834b35d_e3a350cc.pdf",
+    "fecha_documento": "16 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO (se infiere Tribunal de Alzada por la mención en el punto 1, pero omite su denominación oficial)",
+    "normas_bolivianas_aplicables": [
+      "Ley N° 439 (CPC), Art. 24 (Apersonamiento)",
+      "Ley N° 439 (CPC), Art. 69 (Providencias)",
+      "Ley N° 439 (CPC), Art. 131.I (Desglose de prueba documental)",
+      "Ley N° 439 (CPC), Arts. 253 y 226.III (Reposición y Explicación/Complementación)"
+    ],
+    "nurej": "10137920",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Decreto de 16 de noviembre de 2026 que tiene por legalmente apersonado al demandado Ignacio Pastor Tapia Vargas para los actuados en Alzada. Ordena el desglose y acumulación de documental con noticia contraria y difiere el resto de peticiones al estado de la causa. El actuado presenta vicios formales al omitir la identificación del Tribunal, las fojas y la firma de la autoridad.",
+    "tipo_documento": "Decreto / Proveído",
+    "vicios_o_contradicciones": [
+      "Omisión absoluta de identificación del Juzgado o Sala en el encabezado.",
+      "Ausencia de firma o identificación de la autoridad judicial emisora.",
+      "Ausencia de foliación expresa (fojas no constan).",
+      "Respuestas genéricas y evasivas ('A la resolución a emitirse', 'Al estado de la causa') que podrían vulnerar el derecho a una resolución motivada y congruente (Art. 115.II CPE)."
+    ]
+  }
+}

@@ -1,0 +1,5037 @@
+[
+  {
+    "i": 0,
+    "tds": [
+      "27-07-2021 16:22:02",
+      "RECEP.DOC.EXT.(DEMANDA)-8144010",
+      "JRBA1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 1,
+    "tds": [
+      "03-08-2021 13:48:42",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 2,
+    "tds": [
+      "13-08-2021 13:23:59",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-1",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 3,
+    "tds": [
+      "02-09-2021 13:17:46",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 4,
+    "tds": [
+      "06-09-2021 11:16:28",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-2",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 5,
+    "tds": [
+      "13-09-2021 12:40:57",
+      "RECEP.DOC.EXT.(MEMORIAL)-8341570",
+      "PFRG1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 6,
+    "tds": [
+      "15-09-2021 15:22:54",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 7,
+    "tds": [
+      "17-09-2021 14:02:01",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-3",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 8,
+    "tds": [
+      "17-09-2021 14:02:01",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-4",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 9,
+    "tds": [
+      "21-09-2021 13:27:56",
+      "RECEP.DOC.EXT.(OFICIOS)-8377116",
+      "PFRG1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 10,
+    "tds": [
+      "22-09-2021 13:58:03",
+      "RECEP.DOC.EXT.(OFICIOS)-8383283",
+      "PFRG1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 11,
+    "tds": [
+      "22-09-2021 16:06:52",
+      "RECEP.DOC.EXT.(MEMORIAL)-8384466",
+      "JRBA1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 12,
+    "tds": [
+      "23-09-2021 12:48:02",
+      "RECEP.DOC.EXT.(OFICIOS)-8388795",
+      "PFRG1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 13,
+    "tds": [
+      "23-09-2021 16:19:20",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 14,
+    "tds": [
+      "27-09-2021 12:59:15",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-6",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 15,
+    "tds": [
+      "27-09-2021 12:59:15",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-5",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 16,
+    "tds": [
+      "29-09-2021 11:10:53",
+      "RECEP.DOC.EXT.(OFICIOS)-8414568",
+      "RRS00",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 17,
+    "tds": [
+      "01-10-2021 18:21:46",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 18,
+    "tds": [
+      "05-10-2021 10:03:46",
+      "RECEP.DOC.EXT.(OFICIOS)-8441316",
+      "YMBA1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 19,
+    "tds": [
+      "08-10-2021 11:34:35",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-8",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 20,
+    "tds": [
+      "08-10-2021 11:34:35",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-7",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 21,
+    "tds": [
+      "12-10-2021 14:43:13",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 22,
+    "tds": [
+      "13-10-2021 17:17:23",
+      "RECEP.DOC.EXT.(MEMORIAL)-8480656",
+      "JRBA1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 23,
+    "tds": [
+      "13-10-2021 17:52:56",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-10",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 24,
+    "tds": [
+      "13-10-2021 17:52:56",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-9",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 25,
+    "tds": [
+      "15-10-2021 17:58:17",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 26,
+    "tds": [
+      "18-10-2021 16:06:35",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-12",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 27,
+    "tds": [
+      "18-10-2021 16:06:35",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-11",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 28,
+    "tds": [
+      "21-10-2021 11:53:59",
+      "RECEP.DOC.EXT.(MEMORIAL)-8515250",
+      "YMBA1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 29,
+    "tds": [
+      "26-10-2021 19:12:19",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 30,
+    "tds": [
+      "27-10-2021 11:54:22",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-14",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 31,
+    "tds": [
+      "27-10-2021 11:54:22",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-13",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 32,
+    "tds": [
+      "30-11-2021 17:19:07",
+      "RECEP.DOC.EXT.(MEMORIAL)-8695944",
+      "HSIE1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 33,
+    "tds": [
+      "01-12-2021 17:34:56",
+      "RECEP.DOC.EXT.(MEMORIAL)-8702451",
+      "HSIE1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 34,
+    "tds": [
+      "02-12-2021 14:51:55",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 35,
+    "tds": [
+      "03-12-2021 14:18:24",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-16",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 36,
+    "tds": [
+      "03-12-2021 14:18:24",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-15",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 37,
+    "tds": [
+      "06-12-2021 19:13:47",
+      "AUTO (Relación Procesal)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 38,
+    "tds": [
+      "17-01-2022 10:23:13",
+      "NOTIFICACION A PARTES",
+      "SGL04",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-18",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 39,
+    "tds": [
+      "17-01-2022 10:23:13",
+      "NOTIFICACION A PARTES",
+      "SGL04",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-17",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 40,
+    "tds": [
+      "19-01-2022 15:36:14",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 41,
+    "tds": [
+      "20-01-2022 13:30:28",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-19",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 42,
+    "tds": [
+      "20-01-2022 13:30:28",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-20",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 43,
+    "tds": [
+      "31-01-2022 15:28:47",
+      "RECEP.DOC.EXT.(MEMORIAL)-8855482",
+      "JRBA1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 44,
+    "tds": [
+      "31-01-2022 18:05:12",
+      "RECEP.DOC.EXT.(MEMORIAL)-8856483",
+      "HSIE1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 45,
+    "tds": [
+      "02-02-2022 17:19:29",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 46,
+    "tds": [
+      "07-02-2022 11:14:23",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-21",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 47,
+    "tds": [
+      "07-02-2022 11:14:23",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-22",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 48,
+    "tds": [
+      "09-02-2022 13:58:51",
+      "RECEP.DOC.EXT.(MEMORIAL)-8897092",
+      "PFRG1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 49,
+    "tds": [
+      "10-02-2022 17:46:44",
+      "RECEP.DOC.EXT.(MEMORIAL)-8905062",
+      "HSIE1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 50,
+    "tds": [
+      "11-02-2022 15:43:52",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 51,
+    "tds": [
+      "14-02-2022 17:10:14",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-23",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 52,
+    "tds": [
+      "14-02-2022 17:10:14",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-24",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 53,
+    "tds": [
+      "15-02-2022 17:28:04",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 54,
+    "tds": [
+      "16-02-2022 14:16:11",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-26",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 55,
+    "tds": [
+      "16-02-2022 14:16:11",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-25",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 56,
+    "tds": [
+      "17-02-2022 15:10:14",
+      "RECEP.DOC.EXT.(MEMORIAL)-8933955",
+      "JRBA1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 57,
+    "tds": [
+      "17-02-2022 15:10:52",
+      "RECEP.DOC.EXT.(MEMORIAL)-8933963",
+      "JRBA1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 58,
+    "tds": [
+      "21-02-2022 17:39:03",
+      "RECEP.DOC.EXT.(MEMORIAL)-8948406",
+      "HSIE1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 59,
+    "tds": [
+      "21-02-2022 18:24:13",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 60,
+    "tds": [
+      "23-02-2022 11:14:25",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-27",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 61,
+    "tds": [
+      "23-02-2022 11:14:25",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-28",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 62,
+    "tds": [
+      "03-03-2022 19:30:51",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 63,
+    "tds": [
+      "07-03-2022 11:01:45",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-30",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 64,
+    "tds": [
+      "07-03-2022 11:01:45",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-29",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 65,
+    "tds": [
+      "09-03-2022 11:44:19",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 66,
+    "tds": [
+      "09-03-2022 16:42:54",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-31",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 67,
+    "tds": [
+      "09-03-2022 16:42:54",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-32",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 68,
+    "tds": [
+      "18-03-2022 13:36:42",
+      "RECEP.DOC.EXT.(MEMORIAL)-9055894",
+      "KASRD",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 69,
+    "tds": [
+      "22-03-2022 18:59:20",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 70,
+    "tds": [
+      "23-03-2022 17:16:32",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-33",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 71,
+    "tds": [
+      "23-03-2022 17:16:32",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-34",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 72,
+    "tds": [
+      "21-04-2022 10:20:04",
+      "RECEP.DOC.EXT.(OFICIOS)-9212622",
+      "PFRG1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 73,
+    "tds": [
+      "21-04-2022 14:10:45",
+      "RECEP.DOC.EXT.(MEMORIAL)-9214981",
+      "HSIE1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 74,
+    "tds": [
+      "22-04-2022 13:20:41",
+      "RECEP.DOC.EXT.(OFICIOS)-9221774",
+      "JWVP1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 75,
+    "tds": [
+      "25-04-2022 16:45:07",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 76,
+    "tds": [
+      "26-04-2022 14:34:01",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-35",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 77,
+    "tds": [
+      "26-04-2022 14:34:01",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-36",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 78,
+    "tds": [
+      "28-04-2022 18:58:31",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 79,
+    "tds": [
+      "03-05-2022 11:35:52",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-38",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 80,
+    "tds": [
+      "03-05-2022 11:35:52",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-37",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 81,
+    "tds": [
+      "09-01-2023 09:58:17",
+      "RECEP.DOC.EXT.(MEMORIAL)-10510041",
+      "JWVP1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 82,
+    "tds": [
+      "17-01-2023 10:36:59",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 83,
+    "tds": [
+      "18-01-2023 12:56:14",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-40",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 84,
+    "tds": [
+      "18-01-2023 12:56:14",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-39",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 85,
+    "tds": [
+      "22-02-2023 13:35:59",
+      "RECEP.DOC.EXT.(MEMORIAL)-10724094",
+      "LCDR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 86,
+    "tds": [
+      "22-02-2023 15:59:49",
+      "RECEP.DOC.EXT.(MEMORIAL)-10726110",
+      "PFRG0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 87,
+    "tds": [
+      "24-02-2023 12:24:19",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 88,
+    "tds": [
+      "27-02-2023 11:23:04",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-42",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 89,
+    "tds": [
+      "27-02-2023 11:23:04",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-41",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 90,
+    "tds": [
+      "03-03-2023 11:21:15",
+      "RECEP.DOC.EXT.(MEMORIAL)-10783326",
+      "SRP0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 91,
+    "tds": [
+      "06-03-2023 15:43:02",
+      "RECEP.DOC.EXT.(MEMORIAL)-10795754",
+      "LCDR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 92,
+    "tds": [
+      "07-03-2023 14:42:45",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 93,
+    "tds": [
+      "08-03-2023 12:40:09",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-43",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 94,
+    "tds": [
+      "08-03-2023 12:40:09",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-44",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 95,
+    "tds": [
+      "10-03-2023 14:24:05",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 96,
+    "tds": [
+      "13-03-2023 11:16:26",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-46",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 97,
+    "tds": [
+      "13-03-2023 11:16:26",
+      "NOTIFICACION A PARTES",
+      "RECE0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-45",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 98,
+    "tds": [
+      "05-03-2026 17:22:49",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 99,
+    "tds": [
+      "05-03-2026 18:18:02",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-48",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 100,
+    "tds": [
+      "05-03-2026 18:18:02",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-47",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 101,
+    "tds": [
+      "06-03-2026 15:55:45",
+      "RECEP.DOC.EXT.(MEMORIAL)-Secretaria-LADF0-17319971",
+      "LMTQ1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 102,
+    "tds": [
+      "06-03-2026 17:46:10",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-17321618",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 103,
+    "tds": [
+      "10-03-2026 08:12:13",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 104,
+    "tds": [
+      "10-03-2026 10:38:59",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-49",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 105,
+    "tds": [
+      "10-03-2026 10:38:59",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-50",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 106,
+    "tds": [
+      "13-03-2026 18:50:00",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 107,
+    "tds": [
+      "17-03-2026 16:21:42",
+      "PLANILLA DE LIQUIDACION (-)",
+      "MLAM0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 108,
+    "tds": [
+      "17-03-2026 16:22:19",
+      "PLANILLA DE COSTAS PROCESALES (-)",
+      "MLAM0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 109,
+    "tds": [
+      "17-03-2026 16:43:44",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-51",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 110,
+    "tds": [
+      "17-03-2026 16:43:44",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-52",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 111,
+    "tds": [
+      "20-03-2026 16:47:17",
+      "RECEP.DOC.EXT.(MEMORIAL)-Secretaria-LADF0-17401718",
+      "PFRG1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 112,
+    "tds": [
+      "24-03-2026 14:44:21",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 113,
+    "tds": [
+      "24-03-2026 16:41:42",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-54",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 114,
+    "tds": [
+      "24-03-2026 16:41:42",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-53",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 115,
+    "tds": [
+      "07-04-2026 18:27:40",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 116,
+    "tds": [
+      "08-04-2026 17:52:59",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-55",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 117,
+    "tds": [
+      "08-04-2026 17:52:59",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-56",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 118,
+    "tds": [
+      "13-04-2026 11:40:09",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 119,
+    "tds": [
+      "13-04-2026 11:43:40",
+      "PLANILLA DE LIQUIDACION (-)",
+      "MLAM0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 120,
+    "tds": [
+      "13-04-2026 11:44:19",
+      "PLANILLA DE COSTAS PROCESALES (-)",
+      "MLAM0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 121,
+    "tds": [
+      "13-04-2026 14:48:25",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-60",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 122,
+    "tds": [
+      "13-04-2026 14:48:25",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-59",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 123,
+    "tds": [
+      "13-04-2026 14:48:25",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-58",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 124,
+    "tds": [
+      "13-04-2026 14:48:25",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-57",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 125,
+    "tds": [
+      "14-04-2026 15:40:03",
+      "RECEP.DOC.EXT.(INFORMES)-OGP-MAIR1-17529462",
+      "MAIR1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 126,
+    "tds": [
+      "15-04-2026 10:00:57",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 127,
+    "tds": [
+      "15-04-2026 10:57:49",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-MAIR1-17536161",
+      "MAIR1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 128,
+    "tds": [
+      "15-04-2026 11:04:57",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-61",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 129,
+    "tds": [
+      "15-04-2026 14:53:23",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-62",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 130,
+    "tds": [
+      "17-04-2026 10:56:24",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 131,
+    "tds": [
+      "17-04-2026 15:03:07",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-63",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 132,
+    "tds": [
+      "17-04-2026 15:03:07",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-64",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 133,
+    "tds": [
+      "20-04-2026 16:21:02",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-AFCC0-17564876",
+      "AFCC0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 134,
+    "tds": [
+      "22-04-2026 10:04:32",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 135,
+    "tds": [
+      "22-04-2026 16:27:42",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-65",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 136,
+    "tds": [
+      "22-04-2026 16:27:42",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-66",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 137,
+    "tds": [
+      "27-04-2026 15:22:29",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-17605753",
+      "CMSR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 138,
+    "tds": [
+      "04-05-2026 18:13:33",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 139,
+    "tds": [
+      "05-05-2026 15:55:08",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-67",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 140,
+    "tds": [
+      "05-05-2026 15:55:08",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-69",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 141,
+    "tds": [
+      "05-05-2026 15:55:08",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-68",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 142,
+    "tds": [
+      "07-05-2026 17:36:19",
+      "RECEP.DOC.EXT.(MEMORIAL)-Secretaria-LADF0-17662089",
+      "MES01",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 143,
+    "tds": [
+      "08-05-2026 11:31:16",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-17665892",
+      "CMSR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 144,
+    "tds": [
+      "11-05-2026 10:32:25",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 145,
+    "tds": [
+      "11-05-2026 11:51:17",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-71",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 146,
+    "tds": [
+      "11-05-2026 11:51:17",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-70",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 147,
+    "tds": [
+      "12-05-2026 17:20:35",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-17685480",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 148,
+    "tds": [
+      "12-05-2026 18:21:03",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 149,
+    "tds": [
+      "13-05-2026 11:00:50",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-73",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 150,
+    "tds": [
+      "13-05-2026 11:00:50",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-72",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 151,
+    "tds": [
+      "15-05-2026 11:58:09",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-17706840",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 152,
+    "tds": [
+      "18-05-2026 16:11:16",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-74",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 153,
+    "tds": [
+      "18-05-2026 16:11:16",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-75",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 154,
+    "tds": [
+      "20-05-2026 11:40:07",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-GNCC1-17740213",
+      "GNCC1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 155,
+    "tds": [
+      "22-05-2026 16:44:44",
+      "AUTO (-)",
+      "MFER0",
+      "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 156,
+    "tds": [
+      "26-05-2026 18:13:11",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-76",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 157,
+    "tds": [
+      "26-05-2026 18:13:11",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-77",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 158,
+    "tds": [
+      "28-05-2026 09:49:53",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-17792895",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 159,
+    "tds": [
+      "28-05-2026 18:33:14",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 160,
+    "tds": [
+      "29-05-2026 11:28:31",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-78",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 161,
+    "tds": [
+      "29-05-2026 11:28:31",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-79",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 162,
+    "tds": [
+      "02-06-2026 09:47:35",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-17824199",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 163,
+    "tds": [
+      "02-06-2026 19:00:14",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 164,
+    "tds": [
+      "03-06-2026 09:15:56",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-81",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 165,
+    "tds": [
+      "03-06-2026 09:15:56",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-80",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 166,
+    "tds": [
+      "08-06-2026 11:10:41",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-17845705",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 167,
+    "tds": [
+      "09-06-2026 19:25:04",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 168,
+    "tds": [
+      "10-06-2026 10:51:47",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-17864444",
+      "CMSR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 169,
+    "tds": [
+      "10-06-2026 11:45:29",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-82",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 170,
+    "tds": [
+      "10-06-2026 11:45:29",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-83",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 171,
+    "tds": [
+      "16-06-2026 18:40:22",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 172,
+    "tds": [
+      "17-06-2026 17:59:39",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-85",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 173,
+    "tds": [
+      "17-06-2026 17:59:39",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-84",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 174,
+    "tds": [
+      "23-06-2026 11:16:46",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-17935783",
+      "CMSR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 175,
+    "tds": [
+      "25-06-2026 19:15:44",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 176,
+    "tds": [
+      "26-06-2026 16:43:56",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-86",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 177,
+    "tds": [
+      "26-06-2026 16:43:56",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-87",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 178,
+    "tds": [
+      "01-07-2026 17:40:45",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 179,
+    "tds": [
+      "02-07-2026 17:31:16",
+      "INFORME (-)",
+      "MLAM0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 180,
+    "tds": [
+      "02-07-2026 18:01:53",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-88",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 181,
+    "tds": [
+      "02-07-2026 18:01:53",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-89",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 182,
+    "tds": [
+      "07-07-2026 15:20:58",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18002866",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 183,
+    "tds": [
+      "09-07-2026 16:56:17",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 184,
+    "tds": [
+      "09-07-2026 17:49:59",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-90",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 185,
+    "tds": [
+      "09-07-2026 17:49:59",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-91",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 186,
+    "tds": [
+      "14-07-2026 11:51:25",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-18031545",
+      "CMSR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 187,
+    "tds": [
+      "20-07-2026 10:45:24",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 188,
+    "tds": [
+      "21-07-2026 09:26:11",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-92",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 189,
+    "tds": [
+      "21-07-2026 09:26:11",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-93",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 190,
+    "tds": [
+      "23-07-2026 10:28:18",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18071091",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 191,
+    "tds": [
+      "27-07-2026 09:27:28",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 192,
+    "tds": [
+      "28-07-2026 10:27:57",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-95",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 193,
+    "tds": [
+      "28-07-2026 10:27:57",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-94",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 194,
+    "tds": [
+      "21-08-2026 18:42:29",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 195,
+    "tds": [
+      "24-08-2026 15:53:37",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-97",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 196,
+    "tds": [
+      "24-08-2026 15:53:37",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-96",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 197,
+    "tds": [
+      "28-08-2026 09:11:46",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-18221295",
+      "CMSR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 198,
+    "tds": [
+      "04-09-2026 17:34:01",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-99",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 199,
+    "tds": [
+      "04-09-2026 17:34:01",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-98",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 200,
+    "tds": [
+      "07-09-2026 10:11:55",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18260472",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 201,
+    "tds": [
+      "07-09-2026 10:12:49",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18260488",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 202,
+    "tds": [
+      "09-09-2026 19:46:49",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 203,
+    "tds": [
+      "10-09-2026 17:06:28",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-101",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 204,
+    "tds": [
+      "10-09-2026 17:06:28",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-100",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 205,
+    "tds": [
+      "15-09-2026 11:15:36",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18297941",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 206,
+    "tds": [
+      "15-09-2026 11:50:29",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18298406",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 207,
+    "tds": [
+      "16-09-2026 11:26:28",
+      "RECEP.DOC.EXT.(MEMORIAL)-Secretaria-AICM0-18304673",
+      "MES01",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 208,
+    "tds": [
+      "17-09-2026 11:34:33",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18311141",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 209,
+    "tds": [
+      "18-09-2026 10:52:21",
+      "RECEP.DOC.EXT.(MEMORIAL)-Secretaria-AICM0-18316833",
+      "PFRG1",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 210,
+    "tds": [
+      "18-09-2026 18:09:43",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 211,
+    "tds": [
+      "21-09-2026 11:09:49",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-WJRM0-18324008",
+      "WJRM0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 212,
+    "tds": [
+      "22-09-2026 15:51:30",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-102",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 213,
+    "tds": [
+      "22-09-2026 15:51:30",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-103",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 214,
+    "tds": [
+      "23-09-2026 09:52:37",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-WJRM0-18334605",
+      "WJRM0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 215,
+    "tds": [
+      "24-09-2026 16:40:53",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 216,
+    "tds": [
+      "25-09-2026 15:54:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-108",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 217,
+    "tds": [
+      "25-09-2026 15:54:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-107",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 218,
+    "tds": [
+      "25-09-2026 15:54:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-106",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 219,
+    "tds": [
+      "25-09-2026 15:54:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-104",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 220,
+    "tds": [
+      "25-09-2026 15:54:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-105",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 221,
+    "tds": [
+      "25-09-2026 15:54:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-109",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 222,
+    "tds": [
+      "28-09-2026 11:29:25",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-WJRM0-18353371",
+      "WJRM0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 223,
+    "tds": [
+      "29-09-2026 17:02:31",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 224,
+    "tds": [
+      "30-09-2026 14:20:26",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-110",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 225,
+    "tds": [
+      "30-09-2026 14:20:26",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-111",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 226,
+    "tds": [
+      "02-10-2026 17:38:45",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 227,
+    "tds": [
+      "05-10-2026 11:50:59",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-112",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 228,
+    "tds": [
+      "05-10-2026 11:50:59",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-113",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 229,
+    "tds": [
+      "05-10-2026 12:17:17",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-18383489",
+      "CMSR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 230,
+    "tds": [
+      "06-10-2026 15:10:57",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-18390415",
+      "CMSR0",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 231,
+    "tds": [
+      "07-10-2026 17:25:47",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 232,
+    "tds": [
+      "08-10-2026 15:25:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-115",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 233,
+    "tds": [
+      "08-10-2026 15:25:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-114",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 234,
+    "tds": [
+      "14-10-2026 19:40:03",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 235,
+    "tds": [
+      "19-10-2026 17:47:29",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-116",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 236,
+    "tds": [
+      "19-10-2026 17:47:29",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-117",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 237,
+    "tds": [
+      "20-10-2026 15:40:25",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18449421",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 238,
+    "tds": [
+      "26-10-2026 19:34:44",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 239,
+    "tds": [
+      "27-10-2026 18:29:31",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-119",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 240,
+    "tds": [
+      "27-10-2026 18:29:31",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-120",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 241,
+    "tds": [
+      "27-10-2026 18:29:31",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-118",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 242,
+    "tds": [
+      "27-10-2026 18:29:31",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-121",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 243,
+    "tds": [
+      "29-10-2026 10:08:04",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18489943",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 244,
+    "tds": [
+      "03-11-2026 10:39:03",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 245,
+    "tds": [
+      "03-11-2026 15:19:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-123",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 246,
+    "tds": [
+      "03-11-2026 15:19:45",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-122",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 247,
+    "tds": [
+      "10-11-2026 18:56:21",
+      "AUTO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 248,
+    "tds": [
+      "11-11-2026 16:06:04",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-125",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 249,
+    "tds": [
+      "11-11-2026 16:06:04",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-126",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 250,
+    "tds": [
+      "11-11-2026 16:06:04",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-124",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 251,
+    "tds": [
+      "12-11-2026 11:13:46",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18545685",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 252,
+    "tds": [
+      "13-11-2026 11:40:05",
+      "RECEP.DOC.EXT.(MEMORIAL)-Secretaria-AICM0-18551905",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 253,
+    "tds": [
+      "13-11-2026 16:55:36",
+      "DECRETO (-)",
+      "OVG00",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 254,
+    "tds": [
+      "16-11-2026 11:30:17",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-127",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 255,
+    "tds": [
+      "16-11-2026 11:30:17",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-128",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 256,
+    "tds": [
+      "17-11-2026 18:24:07",
+      "RECEP.DOC.EXT.(MEMORIAL)-OGP-TFM02-18567312",
+      "TFM02",
+      "PLATAFORMA - SUCRE",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 257,
+    "tds": [
+      "18-11-2026 09:20:28",
+      "DECRETO (-)",
+      "MFER0",
+      "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 258,
+    "tds": [
+      "19-11-2026 18:18:57",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-129",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 259,
+    "tds": [
+      "19-11-2026 18:18:57",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-130",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 260,
+    "tds": [
+      "23-11-2026 19:48:48",
+      "DECRETO (-)",
+      "RHMI1",
+      "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "",
+      "",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 261,
+    "tds": [
+      "24-11-2026 17:20:21",
+      "NOTIFICACION A PARTES",
+      "LVC00",
+      "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "",
+      "10110331-131",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 262,
+    "tds": [
+      "24-11-2026 17:20:21",
+      "NOTIFICACION A PARTES",
+      "LVC00",
+      "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "",
+      "10110331-132",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 263,
+    "tds": [
+      "27-11-2026 15:44:10",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-134",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "i": 264,
+    "tds": [
+      "27-11-2026 15:44:10",
+      "NOTIFICACION A PARTES",
+      "MGAR0",
+      "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "",
+      "10110331-133",
+      ""
+    ],
+    "btns": [
+      {
+        "bi": 0,
+        "title": "delete",
+        "disabled": false
+      }
+    ]
+  }
+]

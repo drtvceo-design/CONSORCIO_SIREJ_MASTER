@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "actuado": "AUTO (observación)",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "EVOA0",
+    "fecha": "26-11-2026 12:27:26",
+    "hito": "X",
+    "idactuado": 2003,
+    "idexpediente": 456056,
+    "idnotificacion": -999,
+    "idseguimientoexpediente": 18608377,
+    "idunidad": 18269001,
+    "nronotificacion": "",
+    "recepcionado": false,
+    "unidad": "JUZGADO DISCIPLINARIO 1."
+  },
+  {
+    "actuado": "NOTIFICACION A PARTES",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "NRP00",
+    "fecha": "27-11-2026 11:09:30",
+    "hito": "NOTIFICACION",
+    "idactuado": 60,
+    "idexpediente": 456056,
+    "idnotificacion": 4442542,
+    "idseguimientoexpediente": 18614083,
+    "idunidad": 18269001,
+    "nronotificacion": "10216301-1",
+    "recepcionado": false,
+    "unidad": "JUZGADO DISCIPLINARIO 1."
+  }
+]

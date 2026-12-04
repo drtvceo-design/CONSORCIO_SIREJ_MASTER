@@ -1,0 +1,24 @@
+{
+  "archivo": "SIREJ_10110331_ACTUADO_20261117_8e5dca8d_73f8620f.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49842,
+  "resultado": {
+    "accion_inmediata": "Verificar de inmediato el documento en la plataforma SIREJ y en el expediente físico. Si fue notificado o cargado en este estado, interponer Incidente de Nulidad o solicitar Explicación, Complementación y Enmienda (Art. 226 CPC) denunciando la subida de un documento en blanco o ilegible que vulnera el derecho a la defensa.",
+    "archivo": "SIREJ_10110331_ACTUADO_20261117_8e5dca8d_73f8620f.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "nurej": "10110331 (Extraído del nombre del archivo, NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. El documento consta de 4 páginas que se encuentran completamente vacías o sin texto extraíble, lo que imposibilita conocer su contenido y representa un riesgo procesal severo.",
+    "tipo_documento": "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR: Las 4 páginas procesadas no contienen absolutamente ningún texto legible, lo cual es un vicio de nulidad severo si fue subido como actuado oficial al SIREJ."
+    ]
+  }
+}

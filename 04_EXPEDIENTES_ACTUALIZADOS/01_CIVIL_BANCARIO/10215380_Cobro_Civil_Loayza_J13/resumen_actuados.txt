@@ -1,6 +1,6 @@
 ================================================================================
 EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10215380 (Cobro_Civil_Loayza_J13)
-Verificación (America/La_Paz): 2026-11-26 09:40:55 -0400 | RPA: 5571820JCSG
+Verificación (America/La_Paz): 2026-11-28 08:06:57 -0400 | RPA: 5571820JCSG
 Unidad Jurisdiccional : JUZGADO PUBLICO CIVIL 13
 Estado Actual         : observada | Proceso: RECONOCIMIENTO DE FIRMAS Y RUBRICAS
 Fecha Registro        : 09-11-2026 17:56:00 | Casillero: SI

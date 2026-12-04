@@ -1,0 +1,96 @@
+{
+  "nurej": "10215380",
+  "fuero": "01_CIVIL_BANCARIO",
+  "caso": "Cobro_Civil_Loayza_J13",
+  "unidad": "JUZGADO PUBLICO CIVIL 13",
+  "fecha_generacion_bo": "2026-11-29 14:37:05 -0400",
+  "solo_pre_despacho_cero_envios": true,
+  "motivos_inclusion": [
+    "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10215380__01_J13_Enmienda_ASFI_239514 (2026-11-26 12:39:10 -0400)."
+  ],
+  "piezas_individuales": [
+    {
+      "orden": 1,
+      "categoria": "ANEXO_QR_BASE",
+      "archivo": "01_ANEXO_QR_BASE_anexo_civil_qr.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/anexo_civil_qr.pdf",
+      "bytes": 338786,
+      "mb": 0.323,
+      "sha256": "e37192111b11ff2bf082614e408db9a191f6f3bdf70886337c80a040be97ae63"
+    },
+    {
+      "orden": 2,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "02_CARGO_PREVIO_22__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380__COMPROBANTE_01__CARGO_SIREJ_10215380_01_J13_Enmienda_ASFI_239514_20261126_123910_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10215380_Cobro_Civil_Loayza_J13/22__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380__COMPROBANTE_01__CARGO_SIREJ_10215380_01_J13_Enmienda_ASFI_239514_20261126_123910_1PAG_A4.pdf",
+      "bytes": 136085,
+      "mb": 0.13,
+      "sha256": "b9078d52a6e1e356e4f6c4838fe66655729c3d07a84aa5411b993d63fedf89a0"
+    },
+    {
+      "orden": 3,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "03_CARGO_PREVIO_22__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10215380_Cobro_Civil_Loayza_J13/22__ENVIAR_A_JUZGADO_13_CIVIL__NUREJ_10215380__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "bytes": 372767,
+      "mb": 0.355,
+      "sha256": "b3f1a13991f91ab746d3b94e6fc3b83c45bd95856fc330a39b282d1ec3d8ce79"
+    },
+    {
+      "orden": 4,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "04_CARGO_PREVIO_CARGO_SIREJ_10215380_01_J13_Enmienda_ASFI_239514_20261126_123910.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10215380_Cobro_Civil_Loayza_J13/CARGO_SIREJ_10215380_01_J13_Enmienda_ASFI_239514_20261126_123910.pdf",
+      "bytes": 236427,
+      "mb": 0.225,
+      "sha256": "6c7687d01291ec9e016a953e4ba9772a6d82358b11a56ff3088d64533d238bc1"
+    },
+    {
+      "orden": 6,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "06_RESOLUCION_INTERNA_SIREJ_SIREJ_10215380_ACTUADO_20261119_b5416a6b_faa84cf9.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10215380_Cobro_Civil_Loayza_J13/pdfs_internos/SIREJ_10215380_ACTUADO_20261119_b5416a6b_faa84cf9.pdf",
+      "bytes": 67397,
+      "mb": 0.064,
+      "sha256": "faa84cf90b442659c2457652f8b467606eb8ebb4fe56b4b9cb934ee0d09b2736"
+    },
+    {
+      "orden": 7,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "07_RESOLUCION_INTERNA_SIREJ_SIREJ_10215380_ACTUADO_20261111_9c234e57_24e403d1.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10215380_Cobro_Civil_Loayza_J13/pdfs_internos/SIREJ_10215380_ACTUADO_20261111_9c234e57_24e403d1.pdf",
+      "bytes": 52350,
+      "mb": 0.05,
+      "sha256": "24e403d143b817a394edc1942cf7d9c3cae4bbee81a497b87ab3f7bacbf6a73f"
+    },
+    {
+      "orden": 8,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "08_CAPTURA_VIVA_SIREJ_02_10215380_ACTUADOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10215380_Cobro_Civil_Loayza_J13/capturas_vivas_20261129_142440/02_10215380_ACTUADOS.pdf",
+      "bytes": 215704,
+      "mb": 0.206,
+      "sha256": "df6169e422a6b46de29356dd6868427061e42d8d534cc151b96f40e10f30adca"
+    },
+    {
+      "orden": 9,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "09_CAPTURA_VIVA_SIREJ_03_10215380_DOCUMENTOS_EXTERNOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10215380_Cobro_Civil_Loayza_J13/capturas_vivas_20261129_142440/03_10215380_DOCUMENTOS_EXTERNOS.pdf",
+      "bytes": 204504,
+      "mb": 0.195,
+      "sha256": "e4f71ef8f885d7b0beaed8a1009e92b5c96a876b254220ec499e49c06cd5724b"
+    }
+  ],
+  "tomos_unificados": [
+    {
+      "tomo": 1,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10215380_TOMO_01.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10215380/ANEXO_PRUEBAS_UNIFICADO_10215380_TOMO_01.pdf",
+      "bytes": 1566246,
+      "mb": 1.494,
+      "menor_9_5_mb": true,
+      "sha256": "d22d8bdd5a4ddbb597f8cbcb9703dc21cc92d774ecc9e8eb568c944dcbe3ee87"
+    }
+  ]
+}

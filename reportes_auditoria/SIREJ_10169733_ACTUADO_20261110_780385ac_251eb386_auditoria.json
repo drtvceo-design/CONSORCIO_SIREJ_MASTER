@@ -1,0 +1,32 @@
+{
+  "archivo": "SIREJ_10169733_ACTUADO_20261110_780385ac_251eb386.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52149,
+  "resultado": {
+    "accion_inmediata": "Interponer memorial de Explicación, Complementación y Enmienda (Art. 226 CPC) observando el NUREJ mutilado y Causa en blanco, acumulando Recurso de Reposición bajo alternativa de Apelación (Art. 253 y ss. CPC) contra la restricción inconstitucional de presentar memoriales y el apercibimiento arbitrario, fundamentando supremacía constitucional, Ley 025 y Art. 195 del Código de Comercio.",
+    "archivo": "SIREJ_10169733_ACTUADO_20261110_780385ac_251eb386.pdf",
+    "fecha_documento": "10 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario (Sucre)",
+    "normas_bolivianas_aplicables": [
+      "Constitución Política del Estado (Arts. 24, 115 y 119 - Debido proceso y derecho a la defensa)",
+      "Código de Comercio (Art. 195 - Separación patrimonial SRL)",
+      "Ley N° 164 de Telecomunicaciones y TIC (Art. 78.I - Validez probatoria de firmas digitales y QR)",
+      "Código Procesal Civil (Arts. 95, 106, 226.III, 227 y 253 - Nulidades y Reposición), aplicable por remisión del Art. 252 del CPT",
+      "Ley N° 025 del Órgano Judicial (Arts. 15, 16 y 17)"
+    ],
+    "nurej": "10 (Mutilado. Identificado en sistema externo como 10169733)",
+    "plazo_critico": "3 días ('tercero día') para cancelar multa de compulsa (Bs. 320), bajo condicionamiento ilegal previo a presentación de memoriales.",
+    "resumen_ejecutivo": "Resolución fechada el 10/11/2026 que presenta vicios graves de forma (NUREJ 10 y Causa en blanco) y fondo. Rechaza pretensiones de la parte, resta valor legal a los códigos QR estatales, niega legitimación procesal al socio cuotista y apercibe severamente con remisión al Ministerio Público. Remata imponiendo una conminatoria de pago de Bs. 320 en 3 días que bloquea inconstitucionalmente el acceso a la justicia al establecerlo como requisito 'previo a la presentación de memoriales posteriores'.",
+    "tipo_documento": "Decreto / Auto Interlocutorio Simple (Resolución judicial)",
+    "vicios_o_contradicciones": [
+      "Encabezado mutilado (Falta de identificación): Señala 'NUREJ: 10' y 'CAUSA: [en blanco]', viciando de nulidad el acto por no identificar a las partes ni el expediente real.",
+      "Condicionamiento inconstitucional del derecho a la defensa: Ordena pagar multa de compulsa 'previo a la presentación de memoriales posteriores', configurando restricción ilícita de acceso a la justicia.",
+      "Violación de supremacía normativa: Desconoce la validez probatoria de los códigos QR estatales (contraviniendo la Ley N° 164) y niega legitimidad al socio cuotista (contraviniendo el Art. 195 del Código de Comercio).",
+      "Apercibimiento abusivo: Amenaza con remitir antecedentes al Ministerio Público y sancionar el simple ejercicio del derecho constitucional a la impugnación.",
+      "Falta de firmas: NO CONSTA EN EL DOCUMENTO firma de juez o secretario."
+    ]
+  }
+}

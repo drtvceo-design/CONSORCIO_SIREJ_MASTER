@@ -35,3 +35,185 @@ Traceback (most recent call last):
     return winner.result()
            ^^^^^^^^^^^^^^^
 playwright._impl._errors.TimeoutError: Page.expect_response: Timeout 14000ms exceeded while waiting for event "response"
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.
+Traceback (most recent call last):
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 505, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 501, in main
+    return ejecutar_ciclo_autonomo(forzar=args.forzar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 453, in ejecutar_ciclo_autonomo
+    hab, _ = consultar_nurej_react(page, nurej, xhr_cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/agente_autonomo_sirej.py", line 206, in consultar_nurej_react
+    raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+RuntimeError: BLOQUEO_NUREJ_FIJO activo en 10110331: prohibido cambiar a 10147359.

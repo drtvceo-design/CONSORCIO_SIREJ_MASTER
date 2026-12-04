@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261112_400d0f48_19f2db45.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51462,
+  "resultado": {
+    "accion_inmediata": "Formular Memorial de Explicación, Complementación y Enmienda (Art. 226.III CPC) por el encabezado mutilado (NUREJ 10 y CAUSA en blanco), conjuntamente con Reposición atemporal (Arts. 226.II y 253.II CPC) observando la irregularidad del proveído ante el riesgo procesal documentado de este juzgado.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261112_400d0f48_19f2db45.pdf",
+    "fecha_documento": "13 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario.",
+    "normas_bolivianas_aplicables": [
+      "Art. 226.III y IV CPC (Explicación y Complementación)",
+      "Arts. 5, 95.I, 106.I, 226.II, 227 y 253.II CPC (Anti-preclusión y Reposición)",
+      "Art. 195 C.Com. (Separación patrimonial / Velo societario)",
+      "Art. 180.I CPE (Verdad material y debido proceso)"
+    ],
+    "nurej": "10 (En el texto del actuado) / 10140091 (En el nombre del archivo)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Providencia del 13 de noviembre de 2026 que tiene por apersonada a la administradora interina de la CNS y por respondido el recurso de reposición de la parte demandada. Evidencia el vicio procesal recurrente del Juzgado 3° Laboral consistente en emitir actuados con encabezado mutilado ('NUREJ: 10' y CAUSA en blanco).",
+    "tipo_documento": "Decreto / Providencia",
+    "vicios_o_contradicciones": [
+      "Encabezado mutilado: El NUREJ indica '10' (vicio sistemático del Juzgado 3°) y la CAUSA está en blanco, pese a que el archivo corresponde al NUREJ 10140091.",
+      "Contradicción de fechas: El nombre del archivo extraído de SIREJ señala '20261112' (12 de noviembre), pero la providencia está fechada el '13 de noviembre de 2026'.",
+      "Posible auto en blanco o escaneo incompleto: No se extraen firmas del Juez o Secretario, ni colegiatura."
+    ]
+  }
+}

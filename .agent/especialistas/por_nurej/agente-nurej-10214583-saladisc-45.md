@@ -1,0 +1,1 @@
+/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/plugins/agentes-especializados-por-nurej/agents/agente-nurej-10214583-saladisc-45.md

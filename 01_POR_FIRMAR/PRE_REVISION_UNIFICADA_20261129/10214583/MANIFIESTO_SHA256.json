@@ -1,0 +1,114 @@
+{
+  "nurej": "10214583",
+  "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+  "caso": "SalaDisc_45",
+  "unidad": "JUZGADO DISCIPLINARIO 1.",
+  "fecha_generacion_bo": "2026-11-29 14:49:31 -0400",
+  "solo_pre_despacho_cero_envios": true,
+  "motivos_inclusion": [
+    "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10214583__ARRIME_SOBREVINIENTE_FS179_26NOV (2026-11-26 23:16:45 -0400)."
+  ],
+  "piezas_individuales": [
+    {
+      "orden": 1,
+      "categoria": "ANEXO_QR_BASE",
+      "archivo": "01_ANEXO_QR_BASE_anexo_civil_qr.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/anexo_civil_qr.pdf",
+      "bytes": 338786,
+      "mb": 0.323,
+      "sha256": "e37192111b11ff2bf082614e408db9a191f6f3bdf70886337c80a040be97ae63"
+    },
+    {
+      "orden": 2,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "02_CARGO_PREVIO_17__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583__COMPROBANTE_01__CARGO_SIREJ_APERSONAMIENTO_10214583_Magis_Exp45_Arrime_Fs179_20261126_231645_A4_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10214583_SalaDisc_45/17__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583__COMPROBANTE_01__CARGO_SIREJ_APERSONAMIENTO_10214583_Magis_Exp45_Arrime_Fs179_20261126_231645_A4_1PAG_A4.pdf",
+      "bytes": 172026,
+      "mb": 0.164,
+      "sha256": "58d754c469d3446910834aa72e2c4a7b9e2dbfdd06a49e8d0ff8a5195aba1e94"
+    },
+    {
+      "orden": 3,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "03_CARGO_PREVIO_17__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10214583_SalaDisc_45/17__ENVIAR_A_SALA_Y_JUZGADO_DISCIPLINARIO_1__NUREJ_10214583__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "bytes": 377040,
+      "mb": 0.36,
+      "sha256": "f8436cc114c1dfbf9680ccd1c3fa65efd7ebe4fb67d4860ef1146b07a9157d4f"
+    },
+    {
+      "orden": 4,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "04_CARGO_PREVIO_CARGO_SIREJ_APERSONAMIENTO_10214583_Magis_Exp45_Arrime_Fs179_20261126_231645_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10214583_SalaDisc_45/CARGO_SIREJ_APERSONAMIENTO_10214583_Magis_Exp45_Arrime_Fs179_20261126_231645_A4.pdf",
+      "bytes": 174801,
+      "mb": 0.167,
+      "sha256": "43eb07edf149ba88e18c1fc52d22713946c0c47fc892ade92a807a186d0cb10f"
+    },
+    {
+      "orden": 6,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "06_RESOLUCION_INTERNA_SIREJ_SIREJ_10214583_ACTUADO_20261103_a982fc43_3432bfc6.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/pdfs_internos/SIREJ_10214583_ACTUADO_20261103_a982fc43_3432bfc6.pdf",
+      "bytes": 62798,
+      "mb": 0.06,
+      "sha256": "3432bfc6eb1c61da0db11ff4bb4e5fd3ab7bf3856129b9cfe7eb264d75803d6f"
+    },
+    {
+      "orden": 7,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "07_RESOLUCION_INTERNA_SIREJ_SIREJ_10214583_ACTUADO_20261029_15533026_707b37a7.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/pdfs_internos/SIREJ_10214583_ACTUADO_20261029_15533026_707b37a7.pdf",
+      "bytes": 105895,
+      "mb": 0.101,
+      "sha256": "707b37a7d15c1beaa253233e3afe2e2ba608006141a5b8d2d2dd03eb0965e8fc"
+    },
+    {
+      "orden": 8,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "08_RESOLUCION_INTERNA_SIREJ_SIREJ_10214583_ACTUADO_20261029_6f9b7014_704fec16.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/pdfs_internos/SIREJ_10214583_ACTUADO_20261029_6f9b7014_704fec16.pdf",
+      "bytes": 226468,
+      "mb": 0.216,
+      "sha256": "704fec160d236dc8a510f05eb9d5b05b15936566b1c96f563d2e79bbc3afa7fe"
+    },
+    {
+      "orden": 9,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "09_RESOLUCION_INTERNA_SIREJ_SIREJ_10214583_ACTUADO_20261027_e8a673be_54f68088.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/pdfs_internos/SIREJ_10214583_ACTUADO_20261027_e8a673be_54f68088.pdf",
+      "bytes": 97747,
+      "mb": 0.093,
+      "sha256": "54f68088dc839955ce3043d44de44f56681ed1dc273c5705f84dc497bafced93"
+    },
+    {
+      "orden": 10,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "10_CAPTURA_VIVA_SIREJ_02_10214583_ACTUADOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/capturas_vivas_20261129_144341/02_10214583_ACTUADOS.pdf",
+      "bytes": 223380,
+      "mb": 0.213,
+      "sha256": "a556e85e21ad858cb9490a48bf03410de2df2b9fdc80997f0f5b7d2724942533"
+    },
+    {
+      "orden": 11,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "11_CAPTURA_VIVA_SIREJ_03_10214583_DOCUMENTOS_EXTERNOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/capturas_vivas_20261129_144341/03_10214583_DOCUMENTOS_EXTERNOS.pdf",
+      "bytes": 204715,
+      "mb": 0.195,
+      "sha256": "fdbcf37d6d354ae69781e3bc2d944a30cf2b1be9e8ce85599b0b20702df3b8a9"
+    }
+  ],
+  "tomos_unificados": [
+    {
+      "tomo": 1,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10214583_TOMO_01.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10214583/ANEXO_PRUEBAS_UNIFICADO_10214583_TOMO_01.pdf",
+      "bytes": 1940150,
+      "mb": 1.85,
+      "menor_9_5_mb": true,
+      "sha256": "287edc48940bb256442a207167e2f2ab695c646a1a2990df45c3da4e0ea94146"
+    }
+  ]
+}

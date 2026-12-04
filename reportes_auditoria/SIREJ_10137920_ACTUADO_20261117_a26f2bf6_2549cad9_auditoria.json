@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10137920_ACTUADO_20261117_a26f2bf6_2549cad9.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50402,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial de Explicación, Complementación y Enmienda (Art. 226.III CPC) exigiendo pronunciamiento expreso y motivado sobre los puntos 2, 3 y 4, o interponer directamente Recurso de Reposición con Alternativa de Apelación (Art. 253 y 254 CPC) contra la providencia evasiva.",
+    "archivo": "SIREJ_10137920_ACTUADO_20261117_a26f2bf6_2549cad9.pdf",
+    "fecha_documento": "17 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 226.III CPC (Explicación, Complementación y Enmienda)",
+      "Art. 253 y 254 CPC (Recurso de Reposición)",
+      "Art. 115.II y 180.I CPE (Debido Proceso y Verdad Material)"
+    ],
+    "nurej": "10137920",
+    "plazo_critico": "24 horas para Explicación, Complementación y Enmienda (Art. 226.III CPC) o 3 días para Recurso de Reposición (Art. 254.I CPC), computables a partir de la notificación formal.",
+    "resumen_ejecutivo": "Decreto de mero trámite que dispone la acumulación de antecedentes pero incurre en falta de motivación al responder de forma evasiva ('Estése al estado de la causa') a los puntos 2, 3 y 4 de la petición. El documento no identifica al juzgado ni muestra firmas en el texto extraído.",
+    "tipo_documento": "Decreto / Proveído",
+    "vicios_o_contradicciones": [
+      "Resolución inmotivada y evasiva ('Estése al estado de la causa' para los numerales 2, 3 y 4), lo que vulnera el derecho a obtener una respuesta congruente.",
+      "NO CONSTA EN EL DOCUMENTO la identificación del Juzgado o Sala emisora.",
+      "NO CONSTA EN EL DOCUMENTO firma o sello de la autoridad jurisdiccional ni del secretario.",
+      "Incongruencia textual ('Al otrosí maestro' en lugar de un numeral de otrosí convencional)."
+    ]
+  }
+}

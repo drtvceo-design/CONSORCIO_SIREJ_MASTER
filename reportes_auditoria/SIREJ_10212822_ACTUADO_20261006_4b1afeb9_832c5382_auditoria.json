@@ -1,0 +1,28 @@
+{
+  "archivo": "SIREJ_10212822_ACTUADO_20261006_4b1afeb9_832c5382.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50429,
+  "resultado": {
+    "accion_inmediata": "Verificar físicamente o en el sistema SIREJ el contenido del Auto de 05 de septiembre de 2026 a fs. 149. Si dicho auto no guarda relación directa con lo impetrado o constituye una evasiva de control jurisdiccional, plantear de inmediato Recurso de Reposición con alternativa de Apelación (Arts. 253 y 254 CPC).",
+    "archivo": "SIREJ_10212822_ACTUADO_20261006_4b1afeb9_832c5382.pdf",
+    "fecha_documento": "06 de octubre de 2026",
+    "fojas_identificadas": [
+      "149"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 24 de la Constitución Política del Estado (CPE) - Derecho a una respuesta formal, pronta y oportuna",
+      "Arts. 210 y 211 de la Ley N° 439 (CPC) - Providencias o decretos de mero trámite",
+      "Art. 213.I del CPC - Deber de resolver todo lo litigado (si evadió resolver un memorial sustancial)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (En nombre de archivo figura: 10212822)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Se trata de una providencia de mero trámite (decreto evasivo) que no resuelve la pretensión actual y remite el actuar a un auto previo de fecha 5 de septiembre de 2026. El documento se encuentra gravemente mutilado en su encabezado: no identifica el juzgado o tribunal, ni el NUREJ, constituyendo un acto procesal defectuoso.",
+    "tipo_documento": "Decreto / Providencia",
+    "vicios_o_contradicciones": [
+      "AUTO/RESOLUCIÓN EN BLANCO O CON ENCABEZADO MUTILADO: Ausencia total de identificación de la autoridad jurisdiccional, Juzgado o Sala.",
+      "Falta de NUREJ y número de Causa en el encabezado formal del documento.",
+      "Decreto evasivo (Estese a lo dispuesto...): Riesgo de vulneración al debido proceso y derecho de petición al evitar pronunciamiento fundamentado actual."
+    ]
+  }
+}

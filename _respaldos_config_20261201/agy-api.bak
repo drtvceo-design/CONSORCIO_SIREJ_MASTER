@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -e
+source "$HOME/.config/gemini-api/key.env"
+python3 - <<'PY'
+import json, pathlib
+p = pathlib.Path.home() / ".gemini" / "antigravity-cli" / "settings.json"
+p.parent.mkdir(parents=True, exist_ok=True)
+try:
+    data = json.loads(p.read_text()) if p.exists() else {}
+except Exception:
+    data = {}
+data["modelProvider"] = "gemini"
+data["useG1Credits"] = False
+p.write_text(json.dumps(data, indent=2) + "\n")
+PY
+exec agy "$@"

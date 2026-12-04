@@ -1,0 +1,100 @@
+{
+  "modo": "EJECUTADO_VIVO",
+  "endpoint_cdp": "http://[::1]:9222",
+  "pestana_aislada_cerrada": true,
+  "bloqueo_nurej_fijo_intacto": {
+    "activo": true,
+    "nurej_fijo": "10110331",
+    "caso": "Marcela Ivonne Vargas Vargas — Juzgado 4° del Trabajo (Causa 30/21)",
+    "orden": "ORDEN EXPRESA DEL DR. IGNACIO P. TAPIA VARGAS: PROHIBIDO CAMBIAR EL NUREJ EN SIREJ / CHROME HASTA FINALIZAR CON MARCELA VARGAS (10110331).",
+    "fecha_orden": "2026-11-27T18:49:17-04:00"
+  },
+  "escudo_anti_websi_activo": true,
+  "fecha_barrido": "2026-11-29 11:49:23 -0400",
+  "total_procesados": 1,
+  "total_ok": 1,
+  "total_pdfs_internos_descargados": 0,
+  "total_omitidos_websi": 236,
+  "resultados": [
+    {
+      "nurej": "10140091",
+      "fuero": "02_LABORAL_CNS",
+      "caso": "CNS1_Lab3",
+      "estado_lectura": "OK_HABILITADO",
+      "idexpediente": 346505,
+      "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "estado_proceso": "APELACION DE SENTENCIA",
+      "carpeta_capturas": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/capturas_vivas_20261129_114843",
+      "xhr_verificado": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/capturas_vivas_20261129_114843/xhr_verificado_10140091_id_346505.json",
+      "totales": {
+        "seguimiento": 279,
+        "actuadosexternos": 2,
+        "externos_recepcionados_true": 2,
+        "seguimientonotificacion": 189
+      },
+      "srl_en_lista_partes": false,
+      "partes_verificadas": [],
+      "ultimo_actuado": {
+        "actuado_uid": "12b10a91e6adaa36",
+        "fecha": "2026-11-23 11:47:36",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usuario": "LVC00"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "ff4ca9b385ebe314",
+        "fecha": "2026-11-23 11:47:36",
+        "nronotificacion": "10140091-92",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1."
+      },
+      "cruces": [
+        {
+          "cruce_id": "39e801fc50e26954",
+          "nurej": "10140091",
+          "actuado_uid_externo": "e0684ea1172afa6a",
+          "cargo_externo": "18611750",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(EXHORTO SUPLICATORIO)-Sirej-Web5571820JCSG-18611750",
+          "fecha_envio": "2026-11-27 06:49:36",
+          "recepcionado": true,
+          "recepcionado_origen": "texto:RECEP.DOC",
+          "fecha_recepcion": "2026-11-27 06:49:36",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_EN_PLAZO_SIN_PROVEER",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 11:49:23 -0400"
+        },
+        {
+          "cruce_id": "39e801fc50e26954",
+          "nurej": "10140091",
+          "actuado_uid_externo": "e0684ea1172afa6a",
+          "cargo_externo": "18611750",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(EXHORTO SUPLICATORIO)-Sirej-Web5571820JCSG-18611750",
+          "fecha_envio": "2026-11-27 06:49:36",
+          "recepcionado": true,
+          "recepcionado_origen": "texto:RECEP.DOC",
+          "fecha_recepcion": "2026-11-27 06:49:36",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_EN_PLAZO_SIN_PROVEER",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 11:49:23 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas": [],
+      "pdfs_internos_descargados": [],
+      "omitidos_websi": 236,
+      "bloqueo_matriz": "HABILITADO_FALTA_SRL_EN_LISTA_PARTES"
+    }
+  ]
+}

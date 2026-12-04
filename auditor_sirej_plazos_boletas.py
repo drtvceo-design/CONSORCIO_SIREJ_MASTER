@@ -10,6 +10,7 @@ Ley N° 439 (Arts. 90-94, 105-106, 148.III, 209-212, 259.2, 263.I, 281.II), Ley 
 import argparse
 import io
 import json
+import os
 import sqlite3
 from dataclasses import asdict, dataclass, field
 from datetime import date, datetime, timedelta
@@ -159,6 +160,7 @@ class ExpedienteAuditado:
     plazo_parte: Optional[Dict] = None
     memoriales: List[MemorialItem] = field(default_factory=list)
     boletas: List[BoletaItem] = field(default_factory=list)
+    sincronizacion_sirej_viva: Optional[Dict] = None
 
 
 # ==============================================================================
@@ -789,7 +791,77 @@ def cargar_o_crear_boveda() -> List[ExpedienteAuditado]:
         ),
     ]
 
-    # Enriquecer con cargos verificados de cerebro_sirej.db si existe
+    # Load-and-merge no destructivo: preservar registros existentes en matriz_maestra_procesos.json
+    # (especialmente cruces en vivo SIREJ, boletas recepcionadas y PDFs SHA-256)
+    mapa_existente: Dict[str, ExpedienteAuditado] = {}
+    orden_nurejs: List[str] = []
+    if ARCHIVO_MATRIZ_JSON.is_file():
+        try:
+            raw_prev = json.loads(ARCHIVO_MATRIZ_JSON.read_text(encoding="utf-8"))
+            if isinstance(raw_prev, list):
+                for item in raw_prev:
+                    if not isinstance(item, dict) or not item.get("nurej"):
+                        continue
+                    mems_prev = [
+                        MemorialItem(
+                            id_mem=str(m.get("id_mem", "")),
+                            suma=str(m.get("suma", "")),
+                            fecha_ingreso=str(m.get("fecha_ingreso", "")),
+                            via=str(m.get("via", "")),
+                            cargo=str(m.get("cargo", "")),
+                            estado=str(m.get("estado", "")),
+                            plazo_juez=str(m.get("plazo_juez", "AUTO_5D")),
+                            detalle_estado=str(m.get("detalle_estado", "")),
+                        )
+                        for m in (item.get("memoriales") or [])
+                        if isinstance(m, dict)
+                    ]
+                    bols_prev = [
+                        BoletaItem(
+                            serie=str(b.get("serie", "")),
+                            tipo=str(b.get("tipo", "")),
+                            monto_bs=float(b.get("monto_bs", 0.0)),
+                            fecha_pago=str(b.get("fecha_pago", "")),
+                            fecha_notif_plazo=b.get("fecha_notif_plazo"),
+                            entregada_digital=bool(b.get("entregada_digital", False)),
+                            entregada_fisica=bool(b.get("entregada_fisica", False)),
+                        )
+                        for b in (item.get("boletas") or [])
+                        if isinstance(b, dict)
+                    ]
+                    exp_prev = ExpedienteAuditado(
+                        nurej=str(item["nurej"]),
+                        frente=str(item.get("frente", "")),
+                        caratula=str(item.get("caratula", "")),
+                        sede=str(item.get("sede", "")),
+                        fuero=str(item.get("fuero", "CIVIL")),
+                        bloqueo_plataforma=str(item.get("bloqueo_plataforma", "")),
+                        tiene_web_id=bool(item.get("tiene_web_id", False)),
+                        plazo_parte=item.get("plazo_parte"),
+                        memoriales=mems_prev,
+                        boletas=bols_prev,
+                        sincronizacion_sirej_viva=item.get("sincronizacion_sirej_viva"),
+                    )
+                    mapa_existente[exp_prev.nurej] = exp_prev
+                    orden_nurejs.append(exp_prev.nurej)
+        except Exception:
+            mapa_existente = {}
+            orden_nurejs = []
+
+    combinados: List[ExpedienteAuditado] = []
+    vistos = set()
+    for exp_sem in semilla:
+        if exp_sem.nurej in mapa_existente:
+            combinados.append(mapa_existente[exp_sem.nurej])
+        else:
+            combinados.append(exp_sem)
+        vistos.add(exp_sem.nurej)
+    for n_extra in orden_nurejs:
+        if n_extra not in vistos:
+            combinados.append(mapa_existente[n_extra])
+            vistos.add(n_extra)
+
+    # Enriquecer con cargos verificados de cerebro_sirej.db si existe (sin pisar cruces en vivo ya resueltos)
     if DB_CEREBRO.is_file():
         try:
             conn = sqlite3.connect(str(DB_CEREBRO))
@@ -799,7 +871,7 @@ def cargar_o_crear_boveda() -> List[ExpedienteAuditado]:
             for k, c_pdf, _ in envios_db:
                 nb = k.split("__")[0]
                 mapa_cargos.setdefault(nb, []).append(c_pdf)
-            for exp in semilla:
+            for exp in combinados:
                 if exp.nurej in mapa_cargos and exp.memoriales:
                     ult = mapa_cargos[exp.nurej][-1]
                     for m in exp.memoriales:
@@ -810,11 +882,14 @@ def cargar_o_crear_boveda() -> List[ExpedienteAuditado]:
         except Exception:
             pass
 
-    ARCHIVO_MATRIZ_JSON.write_text(
-        json.dumps([asdict(x) for x in semilla], indent=2, ensure_ascii=False),
+    # Escritura atómica tmp -> os.replace
+    tmp_matriz = ARCHIVO_MATRIZ_JSON.with_suffix(".json.tmp")
+    tmp_matriz.write_text(
+        json.dumps([asdict(x) for x in combinados], indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
-    return semilla
+    os.replace(tmp_matriz, ARCHIVO_MATRIZ_JSON)
+    return combinados
 
 
 # ==============================================================================

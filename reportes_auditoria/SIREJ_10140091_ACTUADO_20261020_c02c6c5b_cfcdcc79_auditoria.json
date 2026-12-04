@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261020_c02c6c5b_cfcdcc79.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51913,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Reposición con Alternativa de Apelación (Arts. 253 y 254 CPC) atacando la falsa premisa restrictiva sobre el Art. 226 CPC, invocando la Supremacía Constitucional (Art. 115.II CPE) y la anti-preclusión procesal en materia laboral y comercial (Arts. 95.I, 106.I, 227 y 253.II CPC por remisión del Art. 252 CPT). Solicitar fundamentación de la remisión a fs. 557 y la revocatoria de multas genéricas.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261020_c02c6c5b_cfcdcc79.pdf",
+    "fecha_documento": "21 de octubre de 2026",
+    "fojas_identificadas": [
+      "fs. 557",
+      "fs. 561"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario.",
+    "normas_bolivianas_aplicables": [
+      "Art. 226.III y IV CPC (Complementación y enmienda para toda resolución)",
+      "Art. 115.II y 180.I CPE (Debido proceso y motivación de las resoluciones)",
+      "Arts. 24, 84 y 400.I CPC",
+      "Art. 253.II, 95.I, 105.II, 106.I, y 227 CPC por remisión del Art. 252 CPT (Anti-preclusión y reposición en cualquier estado)"
+    ],
+    "nurej": "10140091",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Resolución dictada el 21 de octubre de 2026 dentro del NUREJ 10140091 por el Juzgado 3º de Trabajo, que rechaza ilegalmente una solicitud de complementación y enmienda con el argumento restrictivo de que el Art. 226 CPC solo aplica a sentencias o autos de alzada/casación. Despacha de forma mecánica 6 otrosíes sobre nulidad, oficios, multas (Art. 24 CPC), prejudicialidad penal (Art. 400.I CPC) y domicilio procesal (Art. 84 CPC), incurriendo en falta de motivación probatoria y argumentativa al limitarse a remitir a fojas pasadas.",
+    "tipo_documento": "Auto / Decreto (Resolución de complementación y otrosíes)",
+    "vicios_o_contradicciones": [
+      "Falsa fundamentación jurídica restrictiva: La resolución afirma erróneamente que la complementación y enmienda (Art. 226 CPC) 'solo procede contra sentencia, Autos de vista o Auto Supremo', ignorando expresamente los parágrafos III y IV del mismo artículo, que facultan al juez a aclarar y enmendar errores en cualquier providencia o auto interlocutorio dentro de 24 horas.",
+      "Ausencia de fundamentación motivada (Art. 115.II CPE): Resuelve 6 otrosíes remitiendo mecánicamente a resoluciones pasadas ('fs. 557' y 'fs. 561') sin fundamentar por qué rechaza el incidente de nulidad actual.",
+      "Aplicación genérica y sancionatoria del Art. 24 CPC para multas, sin precisar el numeral infringido ni la conducta específica, vulnerando la interdicción de arbitrariedad."
+    ]
+  }
+}

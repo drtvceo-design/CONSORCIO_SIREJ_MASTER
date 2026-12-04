@@ -1,0 +1,31 @@
+{
+  "archivo": "SIREJ_10169733_ACTUADO_20261118_f95b03e6_369ed444.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50973,
+  "resultado": {
+    "accion_inmediata": "Presentar Memorial de Reposición (Art. 253 CPC) en el plazo de 3 días para acreditar la personería requerida (adjuntando/ratificando Matrícula SEPREC actualizada y Poder Notarial bajo el Art. 195 del C.Com.), articulando de manera simultánea una Explicación, Complementación y Enmienda (Art. 226.III CPC) para exigir la corrección formal del encabezado debido al NUREJ y CAUSA mutilados.",
+    "archivo": "SIREJ_10169733_ACTUADO_20261118_f95b03e6_369ed444.pdf",
+    "fecha_documento": "18 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario (Chuquisaca).",
+    "normas_bolivianas_aplicables": [
+      "Art. 195 y ss. Código de Comercio (Separación patrimonial y personería societaria).",
+      "Ley N° 1398 de Registro de Comercio SEPREC.",
+      "Art. 226.III y IV Código Procesal Civil (Explicación, Complementación y Enmienda por resoluciones truncadas).",
+      "Art. 253 y 254 Código Procesal Civil (Recurso de Reposición contra providencias).",
+      "Arts. 187 y 188 Ley N° 025 (Faltas disciplinarias por emisión de actuados con datos clonados o en blanco)."
+    ],
+    "nurej": "10 (Mutilado/Clonado en el texto. El archivo digital indica 10169733).",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO (Por imperio de la ley, 3 días para interponer Recurso de Reposición - Art. 254 CPC).",
+    "resumen_ejecutivo": "Auditoría de providencia del 18/11/2026 emanada del Juzgado 3º Laboral. El actuado ordena acreditar personería con carácter previo, pero adolece de vicios de nulidad formales (patrón de irregularidad del juzgado): NUREJ truncado (10) y Causa en blanco. Requiere subsanación inmediata de la personería (SEPREC/Poder) y reclamación procesal por el encabezado mutilado para evitar convalidación.",
+    "tipo_documento": "Providencia / Decreto",
+    "vicios_o_contradicciones": [
+      "NUREJ Mutilado: El documento indica 'NUREJ: 10', cercenando el número real (10169733).",
+      "CAUSA EN BLANCO: El campo 'CAUSA:' se encuentra completamente vacío.",
+      "Falta de foliatura: No se indica la foja a la que corresponde el actuado.",
+      "Decreto Evasivo: No especifica qué defecto exacto de personería observa (falta de poder, caducidad, matrícula)."
+    ]
+  }
+}

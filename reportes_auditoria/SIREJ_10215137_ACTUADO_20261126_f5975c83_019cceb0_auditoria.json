@@ -1,0 +1,28 @@
+{
+  "archivo": "SIREJ_10215137_ACTUADO_20261126_f5975c83_019cceb0.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50591,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Reposición (con alternativa de apelación/compulsa, según corresponda) contra el proveído de 26 de noviembre de 2026, exigiendo pronunciamiento expreso y motivado sobre los memoriales presentados el 16 y 23 de noviembre, denunciando vulneración al derecho a la defensa, al debido proceso y a la impugnación.",
+    "archivo": "SIREJ_10215137_ACTUADO_20261126_f5975c83_019cceb0.pdf",
+    "fecha_documento": "26 de noviembre de 2026",
+    "fojas_identificadas": [
+      "256",
+      "257"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Acuerdo N° 020/2018 (Arts. 44.I, 53.I, 53.II)",
+      "Constitución Política del Estado (Art. 115.II - Derecho a la defensa, acceso a la justicia y debido proceso)"
+    ],
+    "nurej": "10215137",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Resolución de 26 de noviembre de 2026 que se niega a considerar los memoriales del 16 y 23 de noviembre de 2026 bajo el argumento de que la causa ya se tuvo por no presentada mediante Auto de 16 de noviembre (fs. 256). Ordena notificación sin pronunciarse sobre el fondo de las impugnaciones.",
+    "tipo_documento": "Decreto / Auto Interlocutorio Simple",
+    "vicios_o_contradicciones": [
+      "Denegación de acceso a la justicia (Art. 115.II CPE): Se niega a tramitar y proveer memoriales presentados (posibles recursos) bajo la excusa de que la causa ya no está 'en curso', bloqueando la cadena impugnaticia.",
+      "Error normativo/incongruencia: Cita el 'Acuerdo 020/2028' (año futuro inexistente), para luego citar el 'Acuerdo 020/2018'.",
+      "Ausencia de identificación del juzgado/sala y falta de firma de la autoridad emisora (Juez/Secretario) en el texto extraído."
+    ]
+  }
+}

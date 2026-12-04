@@ -1,0 +1,346 @@
+{
+  "nurej": "10147359",
+  "fuero": "01_CIVIL_BANCARIO",
+  "caso": "Ganadero_J7",
+  "unidad": "JUZGADO PUBLICO CIVIL 7",
+  "fecha_generacion_bo": "2026-11-29 14:37:04 -0400",
+  "solo_pre_despacho_cero_envios": true,
+  "motivos_inclusion": [],
+  "piezas_individuales": [
+    {
+      "orden": 1,
+      "categoria": "ANEXO_QR_BASE",
+      "archivo": "01_ANEXO_QR_BASE_anexo_civil_qr.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/anexo_civil_qr.pdf",
+      "bytes": 338786,
+      "mb": 0.323,
+      "sha256": "e37192111b11ff2bf082614e408db9a191f6f3bdf70886337c80a040be97ae63"
+    },
+    {
+      "orden": 2,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "02_CARGO_PREVIO_02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__COMPROBANTE_02__CARGO_SIREJ_10147359_02B_SalaCivil2_Ganadero_Tomo2_Cargos_DNA_20261126_124126_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__COMPROBANTE_02__CARGO_SIREJ_10147359_02B_SalaCivil2_Ganadero_Tomo2_Cargos_DNA_20261126_124126_1PAG_A4.pdf",
+      "bytes": 160635,
+      "mb": 0.153,
+      "sha256": "b3ea4e5dde2ad76cb2b87ffa6a7f33243dd77025137135aa52381be40ead2724"
+    },
+    {
+      "orden": 3,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "03_CARGO_PREVIO_02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__COMPROBANTE_03__CARGO_SIREJ_10147359_02C_SalaCivil2_Ganadero_Tomo3_Pericia_AV_20261126_124232_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__COMPROBANTE_03__CARGO_SIREJ_10147359_02C_SalaCivil2_Ganadero_Tomo3_Pericia_AV_20261126_124232_1PAG_A4.pdf",
+      "bytes": 235434,
+      "mb": 0.225,
+      "sha256": "7210b29aad2d0c9e2e162078dd8733b81bb9033a3b9beea09415eda8e0a6c92e"
+    },
+    {
+      "orden": 4,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "04_CARGO_PREVIO_02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__COMPROBANTE_04__CARGO_SIREJ_10147359_02D_SalaCivil2_Tercera_AdultaMayor_LuciaVargas_20261126_124725_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__COMPROBANTE_04__CARGO_SIREJ_10147359_02D_SalaCivil2_Tercera_AdultaMayor_LuciaVargas_20261126_124725_1PAG_A4.pdf",
+      "bytes": 161893,
+      "mb": 0.154,
+      "sha256": "e6c0dd4ffc80745b2150422a42155411a53ea0f98cc20c6b9f975990a4a36e63"
+    },
+    {
+      "orden": 5,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "05_CARGO_PREVIO_02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__COMPROBANTE_05__CARGO_SIREJ_10147359_02E_SalaCivil2_Yoselin_Cloe_Alana_20261127_133537_A4_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__COMPROBANTE_05__CARGO_SIREJ_10147359_02E_SalaCivil2_Yoselin_Cloe_Alana_20261127_133537_A4_1PAG_A4.pdf",
+      "bytes": 188324,
+      "mb": 0.18,
+      "sha256": "15bfae8631e82de372969935eac540b40d30b7708cac0fcfe762b49f48fd7d72"
+    },
+    {
+      "orden": 6,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "06_CARGO_PREVIO_02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__PAQUETE_COMPLETO_CONFIRMACION_MAS_5_COMPROBANTE_S_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/02__ENVIAR_A_SALA_CIVIL_SEGUNDA__NUREJ_10147359__PAQUETE_COMPLETO_CONFIRMACION_MAS_5_COMPROBANTE_S_A4.pdf",
+      "bytes": 1130240,
+      "mb": 1.078,
+      "sha256": "15a82563bf8bf23cf5498778322ec31b9516761a1010c57f8f7836ce1e093e0e"
+    },
+    {
+      "orden": 7,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "07_CARGO_PREVIO_29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359__COMPROBANTE_01__CARGO_SIREJ_10147359_02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas_20261127_133640_A4_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359__COMPROBANTE_01__CARGO_SIREJ_10147359_02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas_20261127_133640_A4_1PAG_A4.pdf",
+      "bytes": 184903,
+      "mb": 0.176,
+      "sha256": "88fecbe3f203359e9b169a3d512a75a19bcd58b59fad67f78a44dc4f190f4921"
+    },
+    {
+      "orden": 8,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "08_CARGO_PREVIO_29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359__COMPROBANTE_02__CARGO_SIREJ_10147359_02G_Juzgado7_LuciaVargas_AdultaMayor_Pruebas_20261127_133742_A4_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359__COMPROBANTE_02__CARGO_SIREJ_10147359_02G_Juzgado7_LuciaVargas_AdultaMayor_Pruebas_20261127_133742_A4_1PAG_A4.pdf",
+      "bytes": 194671,
+      "mb": 0.186,
+      "sha256": "4ab229a4cdc47e924a6d6f333e2b2e5a7ff5b4a3607baf29da8539413f35e8f0"
+    },
+    {
+      "orden": 9,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "09_CARGO_PREVIO_29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359__COMPROBANTE_03__CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas_20261127_133845_A4_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359__COMPROBANTE_03__CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas_20261127_133845_A4_1PAG_A4.pdf",
+      "bytes": 205900,
+      "mb": 0.196,
+      "sha256": "b1bdffcc3e3f3a53584526bef8f092c6996aa355611a1291e180e98d7ae02cfc"
+    },
+    {
+      "orden": 10,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "10_CARGO_PREVIO_29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359__PAQUETE_COMPLETO_CONFIRMACION_MAS_3_COMPROBANTE_S_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/29__ENVIAR_A_JUZGADO_7_CIVIL__NUREJ_10147359__PAQUETE_COMPLETO_CONFIRMACION_MAS_3_COMPROBANTE_S_A4.pdf",
+      "bytes": 809374,
+      "mb": 0.772,
+      "sha256": "3af9218e95ed8eb93c32ef9ebd2e06e13aca41b332523c7a5afb5a703cd51c74"
+    },
+    {
+      "orden": 11,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "11_CARGO_PREVIO_CARGO_SIREJ_10147359_02A_SalaCivil2_Ganadero_Tomo1_Memorial_SEPREC50_20261126_124019.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02A_SalaCivil2_Ganadero_Tomo1_Memorial_SEPREC50_20261126_124019.pdf",
+      "bytes": 243583,
+      "mb": 0.232,
+      "sha256": "542a47cb192daf25fedfad4d6ac5d7dd9c3702482622aacbe6473918815f3d0b"
+    },
+    {
+      "orden": 12,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "12_CARGO_PREVIO_CARGO_SIREJ_10147359_02B_SalaCivil2_Ganadero_Tomo2_Cargos_DNA_20261126_124126.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02B_SalaCivil2_Ganadero_Tomo2_Cargos_DNA_20261126_124126.pdf",
+      "bytes": 245337,
+      "mb": 0.234,
+      "sha256": "4aad8bc34d16c219fbb198e11893cd77cf147ed15fd51b93dcc19f63869fa98d"
+    },
+    {
+      "orden": 13,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "13_CARGO_PREVIO_CARGO_SIREJ_10147359_02C_SalaCivil2_Ganadero_Tomo3_Pericia_AV_20261126_124232.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02C_SalaCivil2_Ganadero_Tomo3_Pericia_AV_20261126_124232.pdf",
+      "bytes": 835305,
+      "mb": 0.797,
+      "sha256": "d8c5b48b106886fa6bca0b6f19330eba88f2f26fabb0d9a971fbc6e7be86f2b4"
+    },
+    {
+      "orden": 14,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "14_CARGO_PREVIO_CARGO_SIREJ_10147359_02D_SalaCivil2_Tercera_AdultaMayor_LuciaVargas_20261126_124725.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02D_SalaCivil2_Tercera_AdultaMayor_LuciaVargas_20261126_124725.pdf",
+      "bytes": 230475,
+      "mb": 0.22,
+      "sha256": "77dd5a1449aa2dd2d1e5c80dc0d10a521fa7ba2f74d3fe2bd2a73311b72bec67"
+    },
+    {
+      "orden": 15,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "15_CARGO_PREVIO_CARGO_SIREJ_10147359_02E_SalaCivil2_Yoselin_Cloe_Alana_20261127_133537.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02E_SalaCivil2_Yoselin_Cloe_Alana_20261127_133537.pdf",
+      "bytes": 248775,
+      "mb": 0.237,
+      "sha256": "55aad71426bf1d8121d52418b2b52654fcf71ae3505e3d082e7498e877dbc160"
+    },
+    {
+      "orden": 16,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "16_CARGO_PREVIO_CARGO_SIREJ_10147359_02E_SalaCivil2_Yoselin_Cloe_Alana_20261127_133537_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02E_SalaCivil2_Yoselin_Cloe_Alana_20261127_133537_A4.pdf",
+      "bytes": 191721,
+      "mb": 0.183,
+      "sha256": "aa96b2c4646a831107ff577a2190d079327a2295ccce9ad10d2e0d60d6bafce7"
+    },
+    {
+      "orden": 17,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "17_CARGO_PREVIO_CARGO_SIREJ_10147359_02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas_20261127_133640.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas_20261127_133640.pdf",
+      "bytes": 243477,
+      "mb": 0.232,
+      "sha256": "56ce54279d434d7df7dc409814a4a80c5d728db161362d0f892527dd254865e2"
+    },
+    {
+      "orden": 18,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "18_CARGO_PREVIO_CARGO_SIREJ_10147359_02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas_20261127_133640_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02F_Juzgado7_Tapia_Martirio_Espejo_Pruebas_20261127_133640_A4.pdf",
+      "bytes": 188291,
+      "mb": 0.18,
+      "sha256": "dd694ed10c4c34144cdd638ca6a1326abeb1e80f99fef5f6a9e9f0bd62342199"
+    },
+    {
+      "orden": 19,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "19_CARGO_PREVIO_CARGO_SIREJ_10147359_02G_Juzgado7_LuciaVargas_AdultaMayor_Pruebas_20261127_133742.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02G_Juzgado7_LuciaVargas_AdultaMayor_Pruebas_20261127_133742.pdf",
+      "bytes": 244621,
+      "mb": 0.233,
+      "sha256": "3e3314f837e5106231cea8c0df56335d891e35dc71461fcd298bd856dfae72d1"
+    },
+    {
+      "orden": 20,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "20_CARGO_PREVIO_CARGO_SIREJ_10147359_02G_Juzgado7_LuciaVargas_AdultaMayor_Pruebas_20261127_133742_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02G_Juzgado7_LuciaVargas_AdultaMayor_Pruebas_20261127_133742_A4.pdf",
+      "bytes": 197490,
+      "mb": 0.188,
+      "sha256": "0f58ddcd98f424daa2ff766ec318574bb4621968a1862c86f1ded8a926f188d2"
+    },
+    {
+      "orden": 21,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "21_CARGO_PREVIO_CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas_20261127_133845.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas_20261127_133845.pdf",
+      "bytes": 245747,
+      "mb": 0.234,
+      "sha256": "74d7b2253889c896c7e3e228a030c59596d83e2fa7fc00f55491384fa2c5aaf8"
+    },
+    {
+      "orden": 22,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "22_CARGO_PREVIO_CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas_20261127_133845_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10147359_Ganadero_J7/CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cloe_Alana_Pruebas_20261127_133845_A4.pdf",
+      "bytes": 207396,
+      "mb": 0.198,
+      "sha256": "be6634d18ae4318882e207c370c43f773b551869a1c72649c83950dc3973bf02"
+    },
+    {
+      "orden": 35,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "35_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_ACTUADO_20261127_90af6f33_f17796a5.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261127_90af6f33_f17796a5.pdf",
+      "bytes": 62089,
+      "mb": 0.059,
+      "sha256": "f17796a554c13919b79a35eeacfe52e37ba747823d5ed5e66d05043abb6ed399"
+    },
+    {
+      "orden": 36,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "36_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_ACTUADO_20261126_bafb014b_0356d7ed.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261126_bafb014b_0356d7ed.pdf",
+      "bytes": 3619051,
+      "mb": 3.451,
+      "sha256": "0356d7edd9ef1df5707b0ec545a9c392cc30e5499c53511e4e7c8e821fe343d3"
+    },
+    {
+      "orden": 37,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "37_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_ACTUADO_20261109_b089ba61_1ac9c6d1.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261109_b089ba61_1ac9c6d1.pdf",
+      "bytes": 30960,
+      "mb": 0.03,
+      "sha256": "1ac9c6d10165f2b8e98b2d4c565d288e96269b06b3a39d347dd30a6e98565211"
+    },
+    {
+      "orden": 38,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "38_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_ACTUADO_20261106_90120013_d8bc7ff3.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261106_90120013_d8bc7ff3.pdf",
+      "bytes": 80557,
+      "mb": 0.077,
+      "sha256": "d8bc7ff34693ed3a2d24f17bea6b8a02ad3d70694ef13a82a38069dd686e3131"
+    },
+    {
+      "orden": 39,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "39_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_ACTUADO_20261028_f20d305b_e5eafc9e.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261028_f20d305b_e5eafc9e.pdf",
+      "bytes": 46520,
+      "mb": 0.044,
+      "sha256": "e5eafc9e561bb2b17e4a06f6a2b99707824ff7f6f3f8400f8ecdc88d76c008c2"
+    },
+    {
+      "orden": 40,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "40_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_EXTERNO_20261129_f07b0e16_d2a21e82.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261129_f07b0e16_d2a21e82.pdf",
+      "bytes": 1233474,
+      "mb": 1.176,
+      "sha256": "d2a21e82746b6264aa2f7a17949ffa9b76e8e923b5f411dc5bee5ef2083725f5"
+    },
+    {
+      "orden": 41,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "41_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_EXTERNO_20261129_1009f396_d6fc6f64.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261129_1009f396_d6fc6f64.pdf",
+      "bytes": 813798,
+      "mb": 0.776,
+      "sha256": "d6fc6f64d8d498ab5f6ba4403d8d3442c4ea18f2aebb995b600915aa33b26349"
+    },
+    {
+      "orden": 42,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "42_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_EXTERNO_20261127_48355c1c_eff8f791.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261127_48355c1c_eff8f791.pdf",
+      "bytes": 5519022,
+      "mb": 5.263,
+      "sha256": "eff8f791808877895c96029d40f86c5147c184ecda72fd952050d06dd7a664b4"
+    },
+    {
+      "orden": 43,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "43_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_EXTERNO_20261127_3bac6943_624f72eb.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261127_3bac6943_624f72eb.pdf",
+      "bytes": 1528440,
+      "mb": 1.458,
+      "sha256": "624f72eb7984a998ed9f7db5d7271c1da3ab010f42b1383e64dbb740db446303"
+    },
+    {
+      "orden": 44,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "44_RESOLUCION_INTERNA_SIREJ_SIREJ_10147359_EXTERNO_20261127_2c245c68_b070f352.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261127_2c245c68_b070f352.pdf",
+      "bytes": 6164737,
+      "mb": 5.879,
+      "sha256": "b070f3523133fb793707d8c5b81717057daecbec9164fcfcbb15ccdb396967a6"
+    },
+    {
+      "orden": 45,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "45_CAPTURA_VIVA_SIREJ_02_10147359_ACTUADOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/capturas_vivas_20261129_142124/02_10147359_ACTUADOS.pdf",
+      "bytes": 1037452,
+      "mb": 0.989,
+      "sha256": "ed9df5b601772ad2e4fe187a859fcd8f7511ad1be83599508a2e77aa0c440c46"
+    },
+    {
+      "orden": 46,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "46_CAPTURA_VIVA_SIREJ_03_10147359_DOCUMENTOS_EXTERNOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/capturas_vivas_20261129_142124/03_10147359_DOCUMENTOS_EXTERNOS.pdf",
+      "bytes": 236999,
+      "mb": 0.226,
+      "sha256": "a05c88997246ce8b83bf5d3d80c9afea375e471231b45945bbe24065b78bd726"
+    }
+  ],
+  "tomos_unificados": [
+    {
+      "tomo": 1,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_01.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10147359/ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_01.pdf",
+      "bytes": 9956663,
+      "mb": 9.495,
+      "menor_9_5_mb": true,
+      "sha256": "bef15e704f63fd451664e399706516c10669eec7796ab0c33505405600b6ea9b"
+    },
+    {
+      "tomo": 2,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_02.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10147359/ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_02.pdf",
+      "bytes": 9911253,
+      "mb": 9.452,
+      "menor_9_5_mb": true,
+      "sha256": "ea62493208ddc15e24cdb2d426034d94c251e8864cfff652baeebbf29637b4d8"
+    },
+    {
+      "tomo": 3,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_03.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10147359/ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_03.pdf",
+      "bytes": 5921239,
+      "mb": 5.647,
+      "menor_9_5_mb": true,
+      "sha256": "dd515ae98f98c44846b5b2f65f690867e161ee7cd986b49608d9199ff59533de"
+    }
+  ]
+}

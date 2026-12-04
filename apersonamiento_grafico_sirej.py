@@ -409,6 +409,8 @@ def asegurar_login_sirej(page):
 
 
 def apersonar_procesos_bloqueados():
+    from guardia_acceso_sirej import exigir_acceso_sirej
+    exigir_acceso_sirej("apersonamiento_grafico_sirej")
     DIR_CARGOS.mkdir(parents=True, exist_ok=True)
     DIR_FALLBACK.mkdir(parents=True, exist_ok=True)
 
@@ -2530,6 +2532,533 @@ def imprimir_solo_comprobantes_sirej_4x_canon(impresora: str = "Canon_G2000_seri
     return rep_sc
 
 
+def subir_3_denuncias_j4_magistratura() -> list[dict]:
+    """Sube las 3 Denuncias Disciplinarias Autónomas DEFINITIVAS CON FIRMA NÍTIDA Y PRUEBAS por Plataforma Sucre (18020001)."""
+    import base64
+    import re
+    import shutil
+    import subprocess
+    from orquestador_sirej_total import cdp_pdf_oficio
+    from subir_7_paquetes_autorizados_sirej import (
+        CARGOS_OUT,
+        DRIVE_SYNC,
+        ROJA_CARGOS,
+        conectar_cdp_paciente,
+        now_iso,
+        now_slug,
+        rellenar_inputs_texto_visibles,
+        sha256_bytes,
+        sha256_file,
+    )
+    from subir_3_restantes_sirej import seleccionar_mui_robusto
+
+    DIR_MAG_3 = BASE / "07_PAQUETES_MAGISTRATURA_SEPARADOS_30_21_27_NOV_2026"
+    RED_ROOT = Path("/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS")
+    SEND_PDF_DIR = RED_ROOT / "00_LISTOS_PARA_MANDAR_MARCELA_10110331_PDF_Y_WORD" / "01_PDF_FIRMADOS_CON_PRUEBAS_PARA_MANDAR"
+    UNICA_CARPETA = RED_ROOT / "00_COMPROBANTES_MAGISTRATURA_Y_MEMORIAL_CON_BOLETAS_28_NOV"
+    MANIFEST_OUT = DIR_MAG_3 / "CARGOS_3_DENUNCIAS_MAGISTRATURA_SUBIDAS.json"
+
+    CARGOS_OUT.mkdir(parents=True, exist_ok=True)
+    ROJA_CARGOS.mkdir(parents=True, exist_ok=True)
+    DRIVE_SYNC.mkdir(parents=True, exist_ok=True)
+    UNICA_CARPETA.mkdir(parents=True, exist_ok=True)
+
+    lote = [
+        (
+            "MAGIS_FIRMADO_FINAL_28NOV_01__Secretaria_Carla_Ramirez_Art187_16",
+            "MAGIS-J4-FINAL-01-SEC",
+            SEND_PDF_DIR / "01_MANDAR_A_MAGISTRATURA__DENUNCIA_01_SECRETARIA_J4_CARLA_RAMIREZ_ART_187_16_FIRMADO_CON_PRUEBAS.pdf",
+            "DEMANDA DISCIPLINARIA AUTONOMA FIRMADA CON 10 PRUEBAS CONTRA SECRETARIA JUZGADO 4 TRABAJO CARLA RAMIREZ ART 187 NUM 16 LEY 025 E INFORMALISMO",
+            "01_MagisFinal_Secretaria_J4_Art187_16",
+            "01_BOLETA_COMPROBANTE_MAGISTRATURA_01_SECRETARIA_J4_ART_187_16_A4.pdf",
+        ),
+        (
+            "MAGIS_FIRMADO_FINAL_28NOV_02__Jueza_Olga_Valda_Destitucion_Art188_I_12",
+            "MAGIS-J4-FINAL-02-DEST",
+            SEND_PDF_DIR / "02_MANDAR_A_MAGISTRATURA__DENUNCIA_02_JUEZA_J4_OLGA_VALDA_DESTITUCION_ART_188_I_12_FIRMADO_CON_PRUEBAS.pdf",
+            "DEMANDA DISCIPLINARIA AUTONOMA FIRMADA CON 7 PRUEBAS CONTRA JUEZA 4 TRABAJO DRA OLGA VALDA DESTITUCION ART 188 I 12 LEY 025 E INFORMALISMO",
+            "02_MagisFinal_Jueza_J4_Destitucion_Art188_I_12",
+            "02_BOLETA_COMPROBANTE_MAGISTRATURA_02_JUEZA_J4_DESTITUCION_ART_188_I_12_A4.pdf",
+        ),
+        (
+            "MAGIS_FIRMADO_FINAL_28NOV_03__Jueza_Olga_Valda_Asimetria_Art187_14",
+            "MAGIS-J4-FINAL-03-ASIM",
+            SEND_PDF_DIR / "03_MANDAR_A_MAGISTRATURA__DENUNCIA_03_JUEZA_J4_OLGA_VALDA_ASIMETRIA_ART_187_14_FIRMADO_CON_PRUEBAS.pdf",
+            "DEMANDA DISCIPLINARIA AUTONOMA FIRMADA CON 7 PRUEBAS CONTRA JUEZA 4 TRABAJO DRA OLGA VALDA ASIMETRIA DOS CUADERNOS ART 187 NUM 14 LEY 025",
+            "03_MagisFinal_Jueza_J4_Asimetria_Art187_14",
+            "03_BOLETA_COMPROBANTE_MAGISTRATURA_03_JUEZA_J4_ASIMETRIA_ART_187_14_A4.pdf",
+        ),
+    ]
+
+    conn = sqlite3.connect(DB_PATH)
+    resultados: list[dict] = []
+    existentes_prev = json.loads(MANIFEST_OUT.read_text(encoding="utf-8")) if MANIFEST_OUT.is_file() else []
+    por_clave = {x["clave"]: x for x in existentes_prev if "clave" in x}
+
+    pendientes = []
+    for item in lote:
+        clave, ref_cod, pdf_p, desc, etiq, boleta_name = item
+        if not pdf_p.is_file():
+            raise FileNotFoundError(f"No existe paquete Magistratura firmado: {pdf_p}")
+        ya = conn.execute("SELECT fecha_envio, cargo_pdf FROM envios_unicos WHERE nurej = ?", (clave,)).fetchone()
+        if ya and clave in por_clave:
+            logging.info(f"[YA ENVIADO PROTEGIDO] {clave} -> {ya[1]}")
+            resultados.append(por_clave[clave])
+        else:
+            pendientes.append(item)
+
+    if pendientes:
+        with sync_playwright() as pw:
+            subprocess.run(["osascript", "-e", 'tell application "Google Chrome" to activate'], check=False)
+            browser = conectar_cdp_paciente(pw, timeout_ms=90000)
+            tabs = [pg for ctx in browser.contexts for pg in ctx.pages if "sirej.organojudicial.gob.bo/admin" in pg.url]
+            if not tabs:
+                raise RuntimeError("No hay pestaña autenticada en https://sirej.organojudicial.gob.bo/admin")
+            page = tabs[-1]
+            page.bring_to_front()
+            cdp = page.context.new_cdp_session(page)
+            cdp.send("Page.enable")
+
+            for idx, (clave, ref_cod, pdf_p, desc, etiq, boleta_name) in enumerate(pendientes, start=1):
+                logging.info(f"\n>>> [{idx}/{len(pendientes)}] SUBIENDO DENUNCIA MAGISTRATURA FIRMADA: {pdf_p.name} ({pdf_p.stat().st_size/1024/1024:.2f} MB)")
+                page.locator("#full-width-tab-5").first.click(force=True)
+                time.sleep(1.5)
+
+                page.evaluate("""() => {
+                    const p = document.getElementById('full-width-tabpanel-5');
+                    const chk = p?.querySelector("input[type='checkbox']");
+                    if (chk && !chk.checked) chk.click();
+                }""")
+                time.sleep(0.8)
+
+                ok_dist = seleccionar_mui_robusto(page, "#full-width-tabpanel-5 #comboDistrito", "ojsirejch.oj.gob.bo")
+                logging.info(f"    • Distrito Chuquisaca: ok={ok_dist}")
+                time.sleep(1.3)
+
+                ok_plat = seleccionar_mui_robusto(page, "#full-width-tabpanel-5 #combotd", "18020001")
+                logging.info(f"    • Destino Plataforma Sucre (18020001): ok={ok_plat}")
+                time.sleep(0.7)
+
+                rellenar_inputs_texto_visibles(page, "full-width-tabpanel-5", desc, "drtvceo@gmail.com")
+                email_inp = page.locator("#full-width-tabpanel-5 #email")
+                if email_inp.count() > 0:
+                    email_inp.first.fill("drtvceo@gmail.com")
+                    page.evaluate("""() => {
+                        const el = document.querySelector('#full-width-tabpanel-5 #email');
+                        if (el) {
+                            el.dispatchEvent(new Event('input', { bubbles: true }));
+                            el.dispatchEvent(new Event('change', { bubbles: true }));
+                        }
+                    }""")
+                time.sleep(0.5)
+
+                fc = page.locator("#full-width-tabpanel-5 #filechooser")
+                fc.first.set_input_files(str(pdf_p))
+                time.sleep(1.4)
+
+                bt1 = page.locator("#full-width-tabpanel-5 #bt1")
+                bt1.first.scroll_into_view_if_needed()
+                if bt1.first.is_disabled():
+                    diag = page.evaluate("""() => document.getElementById('full-width-tabpanel-5')?.innerText || ''""")
+                    raise RuntimeError(f"#bt1 deshabilitado en PLATAFORMA ({clave}): {diag[:600]}")
+
+                prev_rows = page.locator("#full-width-tabpanel-5 table tbody tr").count()
+                post_responses = []
+                ticket_b64_full = ""
+
+                def cap_post(resp):
+                    nonlocal ticket_b64_full
+                    if resp.request.method in ("POST", "PUT") and ("sirej" in resp.url.lower() or "oj.gob.bo" in resp.url.lower()):
+                        try:
+                            raw_txt = resp.text()
+                        except Exception:
+                            raw_txt = ""
+                        if "tiketpost" in resp.url.lower() and raw_txt.strip().strip('"').startswith("JVBER"):
+                            ticket_b64_full = raw_txt.strip().strip('"')
+                        try:
+                            body = json.loads(raw_txt) if raw_txt else "<empty>"
+                            if isinstance(body, str) and len(body) > 300:
+                                body = body[:300]
+                        except Exception:
+                            body = raw_txt[:300] if raw_txt else "<non-json>"
+                        post_responses.append({"url": resp.url, "status": resp.status, "body": body})
+
+                page.on("response", cap_post)
+                try:
+                    bt1.first.click()
+                    t0 = time.time()
+                    while (time.time() - t0) < 75.0:
+                        al_ok = page.evaluate("""() => {
+                            const p = document.getElementById('full-width-tabpanel-5');
+                            if (!p) return false;
+                            const t = p.innerText.toLowerCase();
+                            return t.includes('enviado') || t.includes('anexado') || t.includes('registrado') || t.includes('correctamente');
+                        }""")
+                        cur_rows = page.locator("#full-width-tabpanel-5 table tbody tr").count()
+                        if ticket_b64_full or al_ok or cur_rows > prev_rows or len(post_responses) >= 2:
+                            time.sleep(2.5)
+                            break
+                        time.sleep(0.7)
+                finally:
+                    page.remove_listener("response", cap_post)
+
+                # Capturar con el banner verde visible y refrescar
+                page.mouse.move(5, 5)
+                time.sleep(0.8)
+
+                panel_txt = page.evaluate("""() => document.getElementById('full-width-tabpanel-5')?.innerText || ''""")
+                first_row_txt = page.evaluate("""() => {
+                    const tr = document.querySelector('#full-width-tabpanel-5 table tbody tr');
+                    return tr ? tr.innerText.trim() : '';
+                }""")
+
+                cod_cargo = ""
+                for pr in post_responses:
+                    b_str = json.dumps(pr["body"], ensure_ascii=False)
+                    m = re.search(r"\b(18[56]\d{5})\b", b_str)
+                    if m:
+                        cod_cargo = m.group(1)
+                        break
+                if not cod_cargo:
+                    m2 = re.search(r"\b(18[56]\d{5})\b", first_row_txt + "\n" + panel_txt)
+                    if m2:
+                        cod_cargo = m2.group(1)
+
+                ts = now_slug()
+                suf = f"_{cod_cargo}" if cod_cargo else ""
+                raw_pdf = CARGOS_OUT / f"CARGO_PLATAFORMA_{ref_cod}_{etiq}{suf}_{ts}.pdf"
+                raw_png = CARGOS_OUT / f"CARGO_PLATAFORMA_{ref_cod}_{etiq}{suf}_{ts}.png"
+                a4_pdf = CARGOS_OUT / f"CARGO_PLATAFORMA_{ref_cod}_{etiq}{suf}_{ts}_A4.pdf"
+                ticket_pdf_str = ""
+
+                raw_bytes = cdp_pdf_oficio(cdp)
+                raw_pdf.write_bytes(raw_bytes)
+                page.screenshot(path=str(raw_png), full_page=True)
+                a4_bytes = pdf_primera_pagina_a4_gris_limpio(raw_bytes, a4_pdf)
+
+                if ticket_b64_full:
+                    try:
+                        tb = base64.b64decode(ticket_b64_full)
+                        tp = CARGOS_OUT / f"TICKET_WS_PLATAFORMA_{ref_cod}_{ts}.pdf"
+                        tp.write_bytes(tb)
+                        ticket_pdf_str = str(tp)
+                        (UNICA_CARPETA / f"0{idx}_TICKET_SERVIDOR_MAGISTRATURA_0{idx}.pdf").write_bytes(tb)
+                    except Exception:
+                        pass
+
+                for dst in (ROJA_CARGOS, DRIVE_SYNC):
+                    dst.mkdir(parents=True, exist_ok=True)
+                    (dst / a4_pdf.name).write_bytes(a4_bytes)
+
+                boleta_unica = UNICA_CARPETA / boleta_name
+                boleta_unica.write_bytes(a4_bytes)
+                (RED_ROOT / boleta_name).write_bytes(a4_bytes)
+
+                # Refrescar después de capturar el comprobante limpio
+                bt2 = page.locator("#full-width-tabpanel-5 #bt2")
+                if bt2.count() > 0 and not bt2.first.is_disabled():
+                    bt2.first.click()
+                    time.sleep(1.8)
+
+                ahora = now_iso()
+                conn.execute(
+                    "INSERT OR REPLACE INTO envios_unicos (nurej, pdf_enviado, sha256_pdf, fecha_envio, cargo_pdf, sha256_cargo) VALUES (?, ?, ?, ?, ?, ?)",
+                    (clave, pdf_p.name, sha256_file(pdf_p), ahora, a4_pdf.name, sha256_bytes(a4_bytes)),
+                )
+                conn.commit()
+
+                item_res = {
+                    "clave": clave,
+                    "ref_cod": ref_cod,
+                    "fecha_hora_bo": ahora,
+                    "codigo_cargo_sirej": cod_cargo,
+                    "primera_fila_tabla": first_row_txt,
+                    "pdf_enviado": str(pdf_p),
+                    "peso_mb": round(pdf_p.stat().st_size / (1024 * 1024), 2),
+                    "cargo_raw_pdf": str(raw_pdf),
+                    "cargo_png": str(raw_png),
+                    "cargo_a4_pdf": str(a4_pdf),
+                    "cargo_unica_carpeta": str(boleta_unica),
+                    "ticket_ws_pdf": ticket_pdf_str,
+                    "xhr_responses": post_responses,
+                    "extracto_tabla": panel_txt[:1500],
+                }
+                resultados.append(item_res)
+                MANIFEST_OUT.write_text(json.dumps(resultados, indent=2, ensure_ascii=False), encoding="utf-8")
+                logging.info(f"    ✓ DENUNCIA FIRMADA SUBIDA OK -> {boleta_unica.name}")
+                time.sleep(4.5)
+
+    MANIFEST_OUT.write_text(json.dumps(resultados, indent=2, ensure_ascii=False), encoding="utf-8")
+    conn.close()
+    print(json.dumps(resultados, indent=2, ensure_ascii=False))
+    return resultados
+
+
+def subir_2_incidentes_dos_cuadernos_10110331() -> list[dict]:
+    """Sube en NUREJ 10110331 los 2 Incidentes Gemelos por los Dos Cuadernos: (1) Sala Social 1ª (18168005) y (2) Juzgado 4° Laboral (18010004)."""
+    import base64
+    import re
+    import subprocess
+    from orquestador_sirej_total import cdp_pdf_oficio
+    from subir_7_paquetes_autorizados_sirej import (
+        CARGOS_OUT,
+        DRIVE_SYNC,
+        ROJA_CARGOS,
+        cargar_expediente_en_tab0,
+        conectar_cdp_paciente,
+        now_iso,
+        now_slug,
+        rellenar_inputs_texto_visibles,
+        sha256_bytes,
+        sha256_file,
+    )
+
+    INC_DIR = DIR_FIRMADOS / "INCIDENTES_DOS_CUADERNOS_10110331_28_NOV_2026"
+    RED_ROOT = Path("/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS")
+    MANIFEST_OUT = INC_DIR / "CARGOS_2_INCIDENTES_10110331_SUBIDOS.json"
+
+    plan_inc = [
+        (
+            "SALA_SEC",
+            "10110331__PrimerIncidente_DosCuadernos_SalaSocial1ra_28Nov2026",
+            INC_DIR / "ENVIAR_A_LA_SALA_SOCIAL_PRIMERA_CHUQUISACA__NUREJ_10110331__PRIMER_INCIDENTE_DOS_CUADERNOS_UNILATERALIDAD_ASIMETRIA_SIREJ_INFORMALISMO_Y_3_DENUNCIAS_MAGISTRATURA_FIRMADO_A4.pdf",
+            "18168005",
+            r"SALA\s+SOCIAL.*1",
+            "PRIMER INCIDENTE NULIDAD Y SANEAMIENTO POR DOS CUADERNOS ASIMETRIA 0 BYTES INFORMALISMO Y 3 DENUNCIAS MAGISTRATURA LEY 025",
+            "PrimerIncidente_SalaSocial1_DosCuadernos",
+            "COMPROBANTE_SIREJ_SALA_SOCIAL_1RA__NUREJ_10110331__PRIMER_INCIDENTE_DOS_CUADERNOS_A4.pdf",
+        ),
+        (
+            "JUZG_ORI",
+            "10110331__PrimerIncidente_DosCuadernos_Juzgado4Trabajo_28Nov2026",
+            INC_DIR / "ENVIAR_AL_JUZGADO_4_TRABAJO_SUCRE__NUREJ_10110331__PRIMER_INCIDENTE_DOS_CUADERNOS_UNILATERALIDAD_ASIMETRIA_SIREJ_INFORMALISMO_Y_3_DENUNCIAS_MAGISTRATURA_FIRMADO_A4.pdf",
+            "18010004",
+            r"TRAB\.\s*Y\s*SEG\.\s*SOCIAL\s+4(?:\.|\b)",
+            "PRIMER INCIDENTE AUTONOMO NULIDAD Y SANEAMIENTO DOS CUADERNOS 0 BYTES SIN FIRMA ACTORA INFORMALISMO Y 3 DENUNCIAS MAGISTRATURA LEY 025",
+            "PrimerIncidente_Juzgado4Lab_DosCuadernos",
+            "COMPROBANTE_SIREJ_JUZGADO_4_TRABAJO__NUREJ_10110331__PRIMER_INCIDENTE_DOS_CUADERNOS_A4.pdf",
+        ),
+    ]
+
+    conn = sqlite3.connect(DB_PATH)
+    resultados: list[dict] = []
+    prev_list = json.loads(MANIFEST_OUT.read_text(encoding="utf-8")) if MANIFEST_OUT.is_file() else []
+    por_clave = {x["clave"]: x for x in prev_list if "clave" in x}
+
+    pendientes = []
+    for item in plan_inc:
+        modo, clave, pdf_p, fb_id, fb_kw, desc, etiq, roja_name = item
+        if not pdf_p.is_file():
+            raise FileNotFoundError(f"No existe memorial gemelo: {pdf_p}")
+        ya = conn.execute("SELECT fecha_envio, cargo_pdf FROM envios_unicos WHERE nurej = ?", (clave,)).fetchone()
+        if ya and clave in por_clave:
+            logging.info(f"[YA ENVIADO PROTEGIDO] {clave} -> {ya[1]}")
+            resultados.append(por_clave[clave])
+        else:
+            pendientes.append(item)
+
+    if pendientes:
+        with sync_playwright() as pw:
+            subprocess.run(["osascript", "-e", 'tell application "Google Chrome" to activate'], check=False)
+            browser = conectar_cdp_paciente(pw, timeout_ms=90000)
+            tabs = [pg for ctx in browser.contexts for pg in ctx.pages if "sirej.organojudicial.gob.bo/admin" in pg.url]
+            if not tabs:
+                raise RuntimeError("No hay pestaña autenticada en https://sirej.organojudicial.gob.bo/admin")
+            page = tabs[-1]
+            page.bring_to_front()
+            cdp = page.context.new_cdp_session(page)
+            cdp.send("Page.enable")
+
+            for idx, (modo, clave, pdf_p, fb_id, fb_kw, desc, etiq, roja_name) in enumerate(pendientes, start=1):
+                logging.info(f"\n>>> [{idx}/{len(pendientes)}] SUBIENDO INCIDENTE NUREJ 10110331 ({modo}): {pdf_p.name} ({pdf_p.stat().st_size/1024/1024:.2f} MB)")
+                cod_cargo = ""
+                ticket_pdf_path = ""
+                raw_pdf: Path | None = None
+                a4_pdf: Path | None = None
+                a4_bytes: bytes = b""
+                post_responses = []
+
+                try:
+                    cargar_expediente_en_tab0(page, "10110331")
+                    page.locator("#full-width-tab-2").first.click(force=True)
+                    time.sleep(1.5)
+
+                    chk = page.locator("#full-width-tabpanel-2 input[type='checkbox']")
+                    if chk.count() > 0:
+                        chk.first.scroll_into_view_if_needed()
+                        time.sleep(0.2)
+                        if modo == "SALA_SEC" and not chk.first.is_checked():
+                            chk.first.click(force=True)
+                            time.sleep(0.8)
+                        elif modo == "JUZG_ORI" and chk.first.is_checked():
+                            chk.first.click(force=True)
+                            time.sleep(0.8)
+
+                    if modo == "SALA_SEC":
+                        # Seleccionar SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1. (18168005 o por texto)
+                        combo_sec = page.locator("#full-width-tabpanel-2 #comboLugarSecundario")
+                        combo_sec.first.scroll_into_view_if_needed()
+                        combo_sec.first.dispatch_event("mousedown")
+                        time.sleep(0.6)
+                        ok_sec = page.evaluate("""() => {
+                            const items = Array.from(document.querySelectorAll("ul[role='listbox'] li"));
+                            let target = items.find(li => (li.getAttribute('data-value') || '') === '18168005')
+                                      || items.find(li => /SALA\\s+SOCIAL.*1/i.test(li.innerText || ''))
+                                      || items[0];
+                            if (target) { target.click(); return (target.innerText || '').trim(); }
+                            return '';
+                        }""")
+                        logging.info(f"    • Lugar Secundario seleccionado: '{ok_sec}'")
+                        time.sleep(0.6)
+
+                    # Seleccionar Tipo Documento Externo (preferir INCIDENTE o MEMORIAL; fallback '1')
+                    combo_td = page.locator("#full-width-tabpanel-2 #combotd")
+                    combo_td.first.scroll_into_view_if_needed()
+                    combo_td.first.dispatch_event("mousedown")
+                    time.sleep(0.6)
+                    sel_td = page.evaluate("""() => {
+                        const items = Array.from(document.querySelectorAll("ul[role='listbox'] li"));
+                        let target = items.find(li => /INCIDENTE/i.test(li.innerText || ''))
+                                  || items.find(li => /MEMORIAL/i.test(li.innerText || ''))
+                                  || items.find(li => (li.getAttribute('data-value') || '') === '1')
+                                  || items[0];
+                        if (target) { target.click(); return (target.innerText || '').trim(); }
+                        return '';
+                    }""")
+                    logging.info(f"    • Tipo Documento seleccionado: '{sel_td}'")
+                    time.sleep(0.6)
+
+                    rellenar_inputs_texto_visibles(page, "full-width-tabpanel-2", desc, "drtvceo@gmail.com")
+                    fc = page.locator("#full-width-tabpanel-2 #filechooser")
+                    fc.first.set_input_files(str(pdf_p))
+                    time.sleep(1.4)
+
+                    bt1 = page.locator("#full-width-tabpanel-2 #bt1")
+                    bt1.first.scroll_into_view_if_needed()
+                    if bt1.first.is_disabled():
+                        raise RuntimeError(f"#bt1 deshabilitado en DOCUMENTOS EXTERNOS ({modo})")
+
+                    prev_rows = page.locator("#full-width-tabpanel-2 table tbody tr").count()
+
+                    def cap_post(resp):
+                        if resp.request.method in ("POST", "PUT") and ("sirej" in resp.url.lower() or "oj.gob.bo" in resp.url.lower()):
+                            try:
+                                body = resp.json()
+                            except Exception:
+                                try:
+                                    body = resp.text()[:500]
+                                except Exception:
+                                    body = "<non-json>"
+                            post_responses.append({"url": resp.url, "status": resp.status, "body": body})
+
+                    page.on("response", cap_post)
+                    try:
+                        bt1.first.click()
+                        t0 = time.time()
+                        while (time.time() - t0) < 60.0:
+                            al_ok = page.evaluate("""() => {
+                                const p = document.getElementById('full-width-tabpanel-2');
+                                return p && p.innerText.includes('fue anexado al expediente');
+                            }""")
+                            cur_rows = page.locator("#full-width-tabpanel-2 table tbody tr").count()
+                            has_ac = any("/ac/" in r["url"] and r["status"] == 200 for r in post_responses)
+                            if has_ac or al_ok or cur_rows > prev_rows:
+                                time.sleep(2.5)
+                                break
+                            time.sleep(0.7)
+                    finally:
+                        page.remove_listener("response", cap_post)
+
+                    bt2 = page.locator("#full-width-tabpanel-2 #bt2")
+                    if bt2.count() > 0 and not bt2.first.is_disabled():
+                        bt2.first.click()
+                        time.sleep(2.5)
+
+                    page.locator("#full-width-tab-2").first.click(force=True)
+                    time.sleep(1.0)
+                    page.mouse.move(5, 5)
+
+                    panel_txt = page.evaluate("""() => document.getElementById('full-width-tabpanel-2')?.innerText || ''""")
+                    first_row = page.evaluate("""() => {
+                        const tr = document.querySelector('#full-width-tabpanel-2 table tbody tr');
+                        return tr ? tr.innerText.trim() : '';
+                    }""")
+
+                    for pr in post_responses:
+                        if "/ac/" in pr["url"] and pr["status"] == 200 and str(pr["body"]).strip().isdigit() and int(str(pr["body"]).strip()) > 0:
+                            cod_cargo = str(pr["body"]).strip()
+                        if "tiketpost" in pr["url"] and pr["status"] == 200 and isinstance(pr["body"], str) and pr["body"].startswith("JVBER"):
+                            try:
+                                tb = base64.b64decode(pr["body"])
+                                tp = CARGOS_OUT / f"TICKET_OFICIAL_10110331_{etiq}_{cod_cargo or now_slug()}.pdf"
+                                tp.write_bytes(tb)
+                                ticket_pdf_path = str(tp)
+                            except Exception:
+                                pass
+
+                    if not cod_cargo:
+                        m = re.search(r"\b(18[56]\d{5})\b", first_row + "\n" + panel_txt)
+                        if m:
+                            cod_cargo = m.group(1)
+
+                    ts = now_slug()
+                    suf = f"_{cod_cargo}" if cod_cargo else ""
+                    raw_pdf = CARGOS_OUT / f"CARGO_SIREJ_10110331_{etiq}{suf}_{ts}.pdf"
+                    raw_png = CARGOS_OUT / f"CARGO_SIREJ_10110331_{etiq}{suf}_{ts}.png"
+                    a4_pdf = CARGOS_OUT / f"CARGO_SIREJ_10110331_{etiq}{suf}_{ts}_A4.pdf"
+
+                    raw_bytes = cdp_pdf_oficio(cdp)
+                    raw_pdf.write_bytes(raw_bytes)
+                    page.screenshot(path=str(raw_png), full_page=True)
+                    a4_bytes = pdf_primera_pagina_a4_gris_limpio(raw_bytes, a4_pdf)
+                except Exception as e_doc:
+                    logging.warning(f"    [FALLBACK ARCHIVO en {clave}] {e_doc}")
+                    cod_cargo, a4_pdf, a4_bytes = subir_archivo_directo_unidad(
+                        page, cdp, "10110331", pdf_p, etiq, fb_id=fb_id, fb_kw=fb_kw, forzar_unidad_regex=True
+                    )
+                    raw_pdf = a4_pdf
+
+                assert a4_pdf is not None and len(a4_bytes) > 0
+                for dst in (ROJA_CARGOS, DRIVE_SYNC):
+                    dst.mkdir(parents=True, exist_ok=True)
+                    (dst / a4_pdf.name).write_bytes(a4_bytes)
+                roja_directa = RED_ROOT / roja_name
+                roja_directa.write_bytes(a4_bytes)
+
+                ahora = now_iso()
+                conn.execute(
+                    "INSERT OR REPLACE INTO envios_unicos (nurej, pdf_enviado, sha256_pdf, fecha_envio, cargo_pdf, sha256_cargo) VALUES (?, ?, ?, ?, ?, ?)",
+                    (clave, pdf_p.name, sha256_file(pdf_p), ahora, a4_pdf.name, sha256_bytes(a4_bytes)),
+                )
+                conn.execute(
+                    "UPDATE procesos SET cargo_archivo=?, cargo_enviado=?, ultima_revision=? WHERE nurej='10110331'",
+                    (a4_pdf.name, a4_pdf.name, ahora),
+                )
+                conn.commit()
+
+                item_res = {
+                    "clave": clave,
+                    "modo": modo,
+                    "fecha_hora_bo": ahora,
+                    "codigo_cargo_sirej": cod_cargo,
+                    "pdf_enviado": str(pdf_p),
+                    "peso_mb": round(pdf_p.stat().st_size / (1024 * 1024), 2),
+                    "cargo_raw_pdf": str(raw_pdf),
+                    "cargo_a4_pdf": str(a4_pdf),
+                    "cargo_roja_pdf": str(roja_directa),
+                    "ticket_pdf": ticket_pdf_path,
+                }
+                resultados.append(item_res)
+                MANIFEST_OUT.write_text(json.dumps(resultados, indent=2, ensure_ascii=False), encoding="utf-8")
+                logging.info(f"    ✓ INCIDENTE SUBIDO OK -> codigo={cod_cargo or 'REGISTRADO'} | {a4_pdf.name}")
+                time.sleep(4.5)
+
+    MANIFEST_OUT.write_text(json.dumps(resultados, indent=2, ensure_ascii=False), encoding="utf-8")
+    conn.close()
+    print(json.dumps(resultados, indent=2, ensure_ascii=False))
+    return resultados
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--preparar-firmas", action="store_true", help="Limpia cuadricula de firmas en 00_FIRMAS_GRAFICAS")
@@ -2542,6 +3071,8 @@ if __name__ == "__main__":
     ap.add_argument("--completar-tres-puntuales", action="store_true", help="Sube e imprime 10122780, memorial 10170328 y Sarah 10169733 Juzgado 3")
     ap.add_argument("--imprimir-4x-real", action="store_true", help="Imprime de inmediato en Canon paquetes [Comprobante + 4 copias reales en PDF]")
     ap.add_argument("--solo-comprobantes-4x", action="store_true", help="Imprime SOLO 4 copias reales de cada comprobante SIREJ (cero memoriales)")
+    ap.add_argument("--subir-3-denuncias-j4-magis", action="store_true", help="Sube las 3 denuncias disciplinarias autónomas contra Juzgado 4 Laboral por Plataforma Sucre")
+    ap.add_argument("--subir-2-incidentes-10110331", action="store_true", help="Sube en NUREJ 10110331 los 2 Incidentes Gemelos (Sala Social 1ª y Juzgado 4 Laboral)")
     ap.add_argument("--todo", action="store_true", help="Ejecuta el flujo completo de principio a fin")
     args = ap.parse_args()
 
@@ -2565,3 +3096,7 @@ if __name__ == "__main__":
         imprimir_lote_4x_real_ordenado_canon("Canon_G2000_series")
     if args.solo_comprobantes_4x:
         imprimir_solo_comprobantes_sirej_4x_canon("Canon_G2000_series")
+    if args.subir_3_denuncias_j4_magis:
+        subir_3_denuncias_j4_magistratura()
+    if args.subir_2_incidentes_10110331:
+        subir_2_incidentes_dos_cuadernos_10110331()

@@ -1,6 +1,6 @@
 ================================================================================
 EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10137920 (BISA_J14)
-Verificación (America/La_Paz): 2026-11-26 09:40:55 -0400 | RPA: 5571820JCSG
+Verificación (America/La_Paz): 2026-11-28 08:06:57 -0400 | RPA: 5571820JCSG
 Unidad Jurisdiccional : JUZGADO PUBLICO CIVIL 14 / SALA CIVIL 2
 Estado Actual         : CON SENTENCIA | Proceso: EJECUTIVOS
 Fecha Registro        : 26-01-2023 15:17:18 | Casillero: SI

@@ -1,0 +1,23 @@
+{
+  "modo": "EJECUTADO_VIVO",
+  "endpoint_cdp": "ws://127.0.0.1:9222/devtools/browser/48f63b59-1453-4b08-baad-e3634cd986dd",
+  "pestana_aislada_cerrada": true,
+  "bloqueo_nurej_fijo_intacto": {
+    "activo": false,
+    "nurej_fijo": ""
+  },
+  "escudo_anti_websi_activo": true,
+  "fecha_barrido": "2026-12-01 17:29:41 -0400",
+  "total_procesados": 1,
+  "total_ok": 0,
+  "total_pdfs_internos_descargados": 0,
+  "total_omitidos_websi": 0,
+  "resultados": [
+    {
+      "nurej": "10170321",
+      "estado_lectura": "BLOQUEADO_O_NO_HABILITADO",
+      "idexpediente": null,
+      "alerta": "Usted no esta registrado como (Patrocinante/Parte) del expediente, consulte con secretaria de juzgado."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+================================================================================
+EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10216301 (Magis_Nuevo_10216301)
+Verificación (America/La_Paz): 2026-11-28 08:06:58 -0400 | RPA: 5571820JCSG
+Unidad Jurisdiccional : JUZGADO DISCIPLINARIO 1.
+Estado Actual         : PRESENTADO | Proceso: FALTA GRAVISIMA
+Fecha Registro        : 25-11-2026 13:21:09 | Casillero: SI
+Total Actuados        : 3
+Última Actuación      : 26-11-2026 08:02:35 -> RECEPCION DE EXPEDIENTE HOY 26-11-2026 08:02:35 en JUZGADO DISCIPLINARIO 1 (c/ Jueza 3° Laboral)
+================================================================================

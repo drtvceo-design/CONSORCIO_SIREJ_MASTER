@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10147359_EXTERNO_20261127_48355c1c_eff8f791.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52963,
+  "resultado": {
+    "accion_inmediata": "Vincular apersonamiento en Lista de Partes de SIREJ React (RPA 5571820JCSG); emitir Auto Interlocutorio motivado declarando la nulidad del decreto de fs. 3614 y suspendiendo toda diligencia de desalojo que afecte a las menores; dar intervención formal a la DNA Sucre (Cargo 4301) y a la Defensoría del Pueblo; y remitir de inmediato los memoriales retenidos (Cargos 18557391 y 18563137) a la Sala Civil Segunda.",
+    "archivo": "SIREJ_10147359_EXTERNO_20261127_48355c1c_eff8f791.pdf",
+    "fecha_documento": "27 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 1930–1945",
+      "fs. 2190–2191",
+      "fs. 3614"
+    ],
+    "juzgado_o_sala": "Juzgado Público Civil y Comercial N° 7 de Sucre (Sala Civil Segunda referenciada por sorteo)",
+    "normas_bolivianas_aplicables": [
+      "Art. 60 CPE",
+      "Arts. 12, 124 y 188 de la Ley N° 548 (Código Niña, Niño y Adolescente)",
+      "Art. 427 Parágrafo II de la Ley N° 439 (CPC)"
+    ],
+    "nurej": "10147359",
+    "plazo_critico": "Plazo de desapoderamiento en estricto cero (0) por inobservancia de la notificación personal in situ obligatoria (Art. 427.II CPC).",
+    "resumen_ejecutivo": "Memorial de apersonamiento y oposición tutelar presentado por la madre en defensa de dos hijas menores de edad (16 y 5 años) que habitan el inmueble rematado desde el 05/08/2026. Denuncia la vulneración al debido proceso por dictarse el decreto de fs. 3614 sin su previa notificación personal y sin dar parte a la Defensoría de la Niñez y Adolescencia. Informa del sorteo de Vocal Relatora en Sala Civil Segunda (27/11/2026) y exige el cese de retención de actuados.",
+    "tipo_documento": "Memorial de apersonamiento directo y oposición tutelar materna",
+    "vicios_o_contradicciones": [
+      "Orden de intervención física / descripción de 'rasgos fisonómicos' dispuesta en el decreto de fs. 3614 sin cumplir la notificación personal obligatoria del Art. 427.II CPC, dejando en indefensión a terceros ocupantes.",
+      "Omisión de intervención y citación institucional previa a la Defensoría de la Niñez y Adolescencia (DNA Sucre) y Defensoría del Pueblo existiendo menores de edad viviendo en el inmueble, vulnerando el Art. 60 CPE.",
+      "Retención ilícita de memoriales previos con Cargos SIREJ 18557391 y 18563137 que mutilan el expediente en su fase de alzada ante la Sala Civil Segunda."
+    ]
+  }
+}

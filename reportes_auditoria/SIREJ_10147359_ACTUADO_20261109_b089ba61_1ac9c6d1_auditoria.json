@@ -1,0 +1,28 @@
+{
+  "archivo": "SIREJ_10147359_ACTUADO_20261109_b089ba61_1ac9c6d1.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50878,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Reposición Atemporal e Incidente de Nulidad Preventiva contra el decreto de 10/11/2026 que ordena notificación con 'rasgos fisonómicos', dando intervención inmediata a la Defensoría de la Niñez y Adolescencia (DNA) y Unidad del Adulto Mayor para resguardar a las ocupantes reales (niñas y adulta mayor) frente a vías de hecho o indefensión absoluta.",
+    "archivo": "SIREJ_10147359_ACTUADO_20261109_b089ba61_1ac9c6d1.pdf",
+    "fecha_documento": "10 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 1535 vlta."
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO (Inferido por contexto NUREJ: Juzgado Público Civil y Comercial N° 7 de Sucre)",
+    "normas_bolivianas_aplicables": [
+      "Arts. 115.II y 119 CPE (Debido Proceso e Inviolabilidad a la Defensa)",
+      "Arts. 73, 74 y 226.II Ley N° 439 (CPC)",
+      "Art. 188 Ley N° 548 (Código Niña, Niño y Adolescente)",
+      "Leyes N° 369 y 223 (Protección al Adulto Mayor y Discapacidad)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (Inferido del archivo: 10147359)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Providencia judicial de 10/11/2026 que atiende solicitud de la 'nueva propietaria' y ordena notificar a presuntos 'nuevos ocupantes' del inmueble adjudicado (Bajo Tucsupaya Lote A-4). Autoriza subsidiariamente que, en caso de negativa de identidad, la notificación se realice mediante simple 'descripción de rasgos fisonómicos', remitiendo a un Auto previo de 24/07/2026 (fs. 1535 vlta.).",
+    "tipo_documento": "Decreto / Proveído",
+    "vicios_o_contradicciones": [
+      "Vicio absoluto de indefensión (Art. 115 CPE): Ordena notificar a personas indeterminadas mediante una genérica 'descripción de rasgos fisonómicos', impidiendo la individualización y el ejercicio material del derecho a la defensa de los ocupantes.",
+      "Riesgo inminente sobre grupos de atención prioritaria (niñas y adulta mayor de 80 años con discapacidad habitando el inmueble, Asiento B-2), al habilitar actos perturbatorios sin la intervención preceptiva de la DNA ni la Unidad del Adulto Mayor."
+    ]
+  }
+}

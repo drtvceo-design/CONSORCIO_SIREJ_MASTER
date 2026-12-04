@@ -67,6 +67,8 @@ def sha256_bytes(b: bytes) -> str:
 
 
 def conectar_cdp_paciente(pw, timeout_ms: int = 120000):
+    from guardia_acceso_sirej import exigir_acceso_sirej
+    exigir_acceso_sirej("conectar_cdp_paciente")
     try:
         return pw.chromium.connect_over_cdp("http://127.0.0.1:9222", timeout=4000)
     except Exception:

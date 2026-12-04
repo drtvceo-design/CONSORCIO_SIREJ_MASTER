@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10215137_ACTUADO_20261106_8c5c55b1_41a0c377.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52990,
+  "resultado": {
+    "accion_inmediata": "Subsanar la denuncia en el plazo fatal de 3 días hábiles, individualizando de manera independiente la conducta, acción u omisión de cada funcionario denunciado (Jueza, Secretario y Oficial de Diligencias del Juzgado 7° Civil, NUREJ 10147359) y vinculando el nexo de causalidad congruente con las faltas de los Arts. 186, 187 y 188 de la Ley 025, en aplicación de la SCP 0475/2025-S4 o jurisprudencia pertinente.",
+    "archivo": "SIREJ_10215137_ACTUADO_20261106_8c5c55b1_41a0c377.pdf",
+    "fecha_documento": "06 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado Disciplinario 2º del Distrito Judicial de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II de la Constitución Política del Estado (Debido Proceso)",
+      "Arts. 8 y 184 de la Ley N° 025 (Responsabilidad disciplinaria intuitu personae)",
+      "Arts. 186, 187 y 188 de la Ley N° 025 (Faltas disciplinarias)",
+      "Art. 7.VII, Art. 7.VIII y Art. 44.I numeral 4 del Acuerdo N° 020/2018 (Reglamento de Procesos Disciplinarios)"
+    ],
+    "nurej": "10215137 (según contexto y título del archivo). En el texto menciona antecedentes del NUREJ 10214585 y NUREJ 10147359.",
+    "plazo_critico": "3 días hábiles (bajo apercibimiento de considerar como no presentada la denuncia)",
+    "resumen_ejecutivo": "El Juzgado Disciplinario 2° emite auto observando la denuncia disciplinaria interpuesta contra el personal del Juzgado 7° Civil. Exige que, en 3 días hábiles, se subsane la relación fáctica de manera individualizada para cada funcionario y se establezca el nexo de causalidad con las faltas de la Ley 025, bajo apercibimiento de tenerse por no presentada.",
+    "tipo_documento": "Auto Interlocutorio / Resolución de Observación a Denuncia Disciplinaria",
+    "vicios_o_contradicciones": [
+      "Autocontradicción sobre el informalismo: La autoridad invoca el principio de informalismo (Art. 7-VII Acuerdo 020/2018) para asumir competencia sobre un memorial ajeno, pero acto seguido impone exigencias ultra formalistas 'sine qua non' para observar la denuncia.",
+      "Desconocimiento confeso de antecedentes: La Jueza admite de manera expresa que 'desconoce en su totalidad' el contenido, alcance y resolución de origen del Juzgado Disciplinario 1°, evidenciando falta de compulsa antes de emitir un fallo sobre el fondo.",
+      "Error en mención de NUREJ: Refiere NUREJ 10214585 del Juzgado Disciplinario 1° cuando los antecedentes principales podrían corresponder al NUREJ 10214583."
+    ]
+  }
+}

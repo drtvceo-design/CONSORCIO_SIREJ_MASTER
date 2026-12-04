@@ -1,0 +1,30 @@
+[
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615322",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "27-11-2026 13:40:53",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 446282,
+    "idseguimiento": 18615322,
+    "idunidad": 18266011,
+    "recepcionado": true,
+    "unidad": "JUZGADO PUBLICO CIVIL 11"
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615329",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "27-11-2026 13:41:43",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 446282,
+    "idseguimiento": 18615329,
+    "idunidad": 18266011,
+    "recepcionado": true,
+    "unidad": "JUZGADO PUBLICO CIVIL 11"
+  }
+]

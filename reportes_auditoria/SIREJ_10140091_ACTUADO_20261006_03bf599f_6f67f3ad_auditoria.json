@@ -1,0 +1,35 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261006_03bf599f_6f67f3ad.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52739,
+  "resultado": {
+    "accion_inmediata": "Formular Explicación, Complementación y Enmienda (dentro de 24 hrs. de la notificación) para exigir el número de Auto y la debida fundamentación de los Otrosíes 3 y 4. Simultáneamente o en plazo legal, interponer Recurso de Reposición con Alternativa de Apelación en el efecto devolutivo, denunciando el rechazo in límine de un \"hecho nuevo y prueba sobreviniente\" bajo pretexto de cosa juzgada, y reivindicando la aplicación prevalente del Art. 195 del C.Com. y Ley 025 por encima del CPT.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261006_03bf599f_6f67f3ad.pdf",
+    "fecha_documento": "6 de octubre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario del Tribunal Departamental de Justicia de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Art. 145 CPT (citado en la resolución)",
+      "Art. 400 CPC (citado en la resolución)",
+      "Art. 204 CPT (citado en la resolución)",
+      "Art. 84 CPC (citado en la resolución)",
+      "Art. 410 CPE (citado en la resolución)",
+      "Art. 195 del Código de Comercio (Aplicable: separación patrimonial frente a VASER LIPO CENTER S.R.L. e Ignacio Pastor Tapia Vargas)",
+      "Arts. 95, 106, 226.III-IV, 253 y 254 del Código Procesal Civil (Aplicable: anti-preclusión, reposición en cualquier estado y fundamentación)",
+      "Art. 115 CPE (Aplicable: debido proceso, motivación y fundamentación congruente)",
+      "Ley N° 025 (Aplicable: prelación jerárquica)"
+    ],
+    "nurej": "10140091",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El Juzgado 3° de Partido del Trabajo emitió el 6 de octubre de 2026 un Auto Interlocutorio sin numeración que rechaza de plano un incidente de nulidad absoluta por hecho nuevo y prueba sobreviniente interpuesto por VASER LIPO CENTER S.R.L. y el Dr. Ignacio Pastor Tapia Vargas. La jueza deniega el análisis de fondo argumentando que los aspectos (representación legal, falta de legitimación pasiva) ya fueron resueltos en un Auto anterior de 16 de septiembre de 2026 (actualmente apelado). La resolución evidencia vicios severos como la carencia del número de Auto, la negación genérica de prueba sobreviniente alegando preclusión, y el rechazo carente de toda motivación jurídica a los Otrosíes 3 y 4.",
+    "tipo_documento": "Auto Interlocutorio (Auto N° en blanco)",
+    "vicios_o_contradicciones": [
+      "Encabezado truncado: Falta el número correlativo de la resolución (se lee expresamente 'Auto N° ' seguido de vacío), constituyendo un Auto en blanco u omisivo.",
+      "Contradicción intrínseca: Rechaza de plano una 'prueba sobreviniente y hecho nuevo' alegando que esos hechos ya fueron juzgados el 16 de septiembre, ignorando por completo la naturaleza posterior o de reciente descubrimiento que define a los hechos nuevos.",
+      "Falta de fundamentación (violación Art. 115 CPE y Art. 213 CPC): Respuestas evasivas y sin fundamento jurídico en los decretos secundarios, como 'La parte debe cumplir procedimiento' (Otrosí 3) y 'Se rechaza por no ajustarse a procedimiento' (Otrosí 4).",
+      "Violación a la jerarquía normativa: Sostiene mediante el Otrosí 5 la aplicación del Art. 204 del CPT, bloqueando de facto la aplicación especial del Art. 195 del Código de Comercio (separación del patrimonio societario de VASER LIPO CENTER S.R.L.)."
+    ]
+  }
+}

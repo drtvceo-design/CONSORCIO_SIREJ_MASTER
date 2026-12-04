@@ -1,0 +1,33 @@
+{
+  "id":  "aa0a2e3b-f15e-4678-a21c-5f0b3d1f6759",
+  "name":  "CONSORCIO_SIREJ_MASTER",
+  "projectResources":  {
+    "resources":  [
+      {
+        "gitFolder":  {
+          "folderUri":  "file:///Users/kuchimac/CONSORCIO_SIREJ_MASTER"
+        }
+      }
+    ]
+  },
+  "environments":  {
+    "environments":  [
+      {
+        "id":  "d52e72f6-6101-4eff-b51d-cdc4b5a413b3",
+        "name":  "sd_integration",
+        "resources":  {
+          "resources":  [
+            {
+              "folderUri":  "file:///Users/kuchimac/.gemini/antigravity/worktrees/CONSORCIO_SIREJ_MASTER/sd_integration"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

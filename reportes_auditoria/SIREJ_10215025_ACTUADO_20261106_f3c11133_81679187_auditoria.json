@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10215025_ACTUADO_20261106_f3c11133_81679187.pdf",
+  "estado": "SUCCESS",
+  "tokens": 53101,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial de subsanación de denuncia disciplinaria dentro del plazo fatal de 3 días hábiles. El memorial debe estructurarse aislando cada NUREJ, atribuyendo un hecho específico (tiempo, lugar y modo) a la Juez y otro al Secretario por separado, y subsumiendo cada conducta a un único numeral taxativo de los Arts. 186, 187 o 188 de la Ley N° 025, eliminando referencias a tipos penales en esta vía. Alternativamente, interponer incidente de nulidad por falta de encabezado.",
+    "archivo": "SIREJ_10215025_ACTUADO_20261106_f3c11133_81679187.pdf",
+    "fecha_documento": "06 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado Disciplinario 2º del Distrito Judicial de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Art. 195, 186, 187, 188, 8 y 184 de la Ley N° 025",
+      "Art. 43 y 44.I núm. 4 y Art. 7 VIII del Acuerdo N° 020/2018 (Reglamento de Procesos Disciplinarios)",
+      "Resolución N° 02/2013 de 11 de enero (Consejo de la Magistratura)",
+      "Art. 115.II de la Constitución Política del Estado"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (En el encabezado solo figura \"Sistema de Registro Judicial SIREJ\"). NOTA: Posible AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. En el cuerpo del texto se mencionan los NUREJ 10209417, 10172236, 10169733, 10140091, 10170321 y 102200842.",
+    "plazo_critico": "Tres (3) días hábiles para subsanar la denuncia, bajo apercibimiento de tenerla por no presentada.",
+    "resumen_ejecutivo": "Auto de observación emitido por el Juzgado Disciplinario 2º de Chuquisaca respecto a la denuncia contra la Juez Grenny Bolling Viruez y el Secretario Jesús Javin Gamboa del Juzgado 3° Laboral. Concede un plazo fatal de 3 días hábiles para subsanar la denuncia, exigiendo que se individualice la participación de cada funcionario, se precise el hecho, fecha y expediente, y se subsuma la conducta estrictamente a las faltas disciplinarias de la Ley N° 025 (sin invocar tipos penales). Presenta un claro vicio de auto en blanco al carecer de encabezado (NUREJ, partes, causa).",
+    "tipo_documento": "Auto Interlocutorio de Observación a Denuncia Disciplinaria",
+    "vicios_o_contradicciones": [
+      "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR: Ausencia total de NUREJ, identificación de partes y tipo de proceso en el encabezado.",
+      "Contradicción fáctica: La resolución exige precisar \"en qué expediente exacto (lugar) habría cometido la Juez\", pese a que en el párrafo anterior la misma Juez Disciplinaria lista 5 expedientes concretos con sus NUREJ (10209417, 10172236, etc.) aportados por el denunciante.",
+      "Valoración restrictiva de tipos penales: Censura la inclusión de tipos penales argumentando desnaturalización, ignorando que en derecho administrativo sancionador y disciplinario judicial existen conductas (ej. prevaricato, consorcio) que constituyen simultáneamente delitos y faltas disciplinarias gravísimas (Art. 188 Ley 025)."
+    ]
+  }
+}

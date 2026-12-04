@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261105_faef717d_3475630a.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51013,
+  "resultado": {
+    "accion_inmediata": "Computar plazo legal de traslado (3 días) e interponer recurso de reposición con alternativa de apelación contra la amenaza infundada de sanción (apercibimiento) y la denegatoria de canales de notificación telemáticos. Denunciar formalmente el vicio del NUREJ truncado (\"10\") y CAUSA en blanco.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261105_faef717d_3475630a.pdf",
+    "fecha_documento": "5 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario del Tribunal Departamental de Justicia de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Arts. 82, 83 y 84 del Código Procesal Civil (Notificaciones)",
+      "Art. 252 del Código Procesal del Trabajo (Supletoriedad)",
+      "Art. 24 numeral 7 del Código Procesal Civil (Poderes disciplinarios de la autoridad judicial)",
+      "Art. 254.II del Código Procesal Civil (Plazo de traslado para reposición)"
+    ],
+    "nurej": "10 (Truncado / Mutilado. Según el nombre del archivo pertenece al NUREJ 10140091)",
+    "plazo_critico": "Plazo previsto por ley para contestar el traslado del recurso de reposición (3 días según el Art. 254.II del Código Procesal Civil).",
+    "resumen_ejecutivo": "Providencia de 5 de noviembre de 2026 que corre en traslado un recurso de reposición con alternativa de apelación. Evidencia un encabezado viciado con NUREJ truncado (\"10\") y campo CAUSA en blanco. En el fondo, la autoridad judicial rechaza la exigencia de la parte sobre canales exclusivos de notificación y lanza una amenaza disciplinaria (apercibimiento bajo el art. 24 num. 7 CPC) por la sola formulación de otrosíes, constituyendo un amedrentamiento al libre ejercicio de la defensa.",
+    "tipo_documento": "Decreto / Providencia",
+    "vicios_o_contradicciones": [
+      "NUREJ truncado: El documento indica \"NUREJ: 10\", mutilando el número real de expediente (10140091).",
+      "Casilla CAUSA completamente en blanco.",
+      "Contradicción y amedrentamiento: La autoridad reconoce que no corresponde sanción por presentar otrosíes, pero inmediatamente amenaza a la parte y a su defensa con apercibimiento disciplinario, coartando el derecho a la defensa y al debido proceso.",
+      "Rechazo arbitrario de medio telemático: Deniega el domicilio telemático específico alegando que restringe facultades jurisdiccionales, ignorando que el Art. 82.I del CPC permite expresamente a las partes señalar domicilio telemático."
+    ]
+  }
+}

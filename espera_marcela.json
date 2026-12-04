@@ -1,0 +1,9 @@
+{
+  "nurej": "10110331",
+  "caso_frente": "Marcela Vargas",
+  "tipo_registro": "SOLICITUD_INSTRUCCION",
+  "titulo": "Espera de Instrucciones - Acción Correctiva NUREJ 10110331",
+  "resumen_corto": "Solicitud de instrucción al usuario para accionar contra el expediente paralelo (cercenamiento de fojas y desvío de cargo a GENE-88).",
+  "contenido_completo": "**ESPERA DE INSTRUCCIONES - NUREJ 10110331**\n\nEl sistema se encuentra posicionado sobre el caso Marcela Vargas tras auditar la línea de tiempo y constatar el expediente paralelo.\n\n**Vectores accionables inmediatos:**\n1. **Incidente de Nulidad / Reclamo:** Por el cercenamiento del testimonio de apelación (falta de >285 fojas).\n2. **Queja Disciplinaria:** Por el desvío informático del Cargo de Defensa `18611749` (Resguardo Doble Alzada) al expediente ajeno `ARCHIVO GENE-88`.\n\nA la espera de autorización para redactar memoriales en formato A4 (Carpeta Roja).",
+  "cargos_sirej": ""
+}

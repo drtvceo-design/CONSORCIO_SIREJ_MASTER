@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20260930_5810621c_62e39bf0.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50392,
+  "resultado": {
+    "accion_inmediata": "Interponer Explicación, Complementación y Enmienda (Art. 226.III CPC) por el encabezado truncado (NUREJ 10) y falta de fundamentación, integrada con Recurso de Reposición bajo Alternativa de Apelación exigiendo la emisión de un Auto Interlocutorio motivado.",
+    "archivo": "SIREJ_10140091_ACTUADO_20260930_5810621c_62e39bf0.pdf",
+    "fecha_documento": "30 de septiembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "CPE Arts. 115.II (Debido Proceso y Motivación) y 180.I (Verdad Material)",
+      "CPC Arts. 226.III-IV (Explicación, Complementación y Enmienda)",
+      "CPC Arts. 253 y 254.I-V (Reposición con Alternativa de Apelación)",
+      "CPT Art. 252 (Aplicación supletoria del CPC)"
+    ],
+    "nurej": "10 (Mutilado/Truncado, corresponde al archivo de 10140091)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Providencia judicial inmotivada del 30/09/2026 que rechaza una solicitud por supuesta 'falta de legitimación pasiva' en una sola línea. Presenta vicios procesales graves consistentes en encabezado truncado (NUREJ: 10 y CAUSA: [en blanco]), careciendo en absoluto de la fundamentación jurídica exigida por la CPE.",
+    "tipo_documento": "Decreto / Providencia inmotivada (Mutilada)",
+    "vicios_o_contradicciones": [
+      "Encabezado truncado: El NUREJ indica '10' en lugar del NUREJ completo.",
+      "Número de CAUSA en blanco.",
+      "Ausencia absoluta de fundamentación y motivación (resolución de una sola línea).",
+      "Vulneración directa al Derecho al Debido Proceso (Art. 115.II CPE) por falta de motivación para rechazar la legitimación pasiva."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "archivo": "SIREJ_10137920_ACTUADO_20261116_ed282c95_efff223a.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50772,
+  "resultado": {
+    "accion_inmediata": "Hacer seguimiento físico/SIREJ al sorteo de Vocal Relator por orden de prelación y revisar en el expediente la foja 358 para verificar qué actuados posteriores fueron eliminados con la nulidad.",
+    "archivo": "SIREJ_10137920_ACTUADO_20261116_ed282c95_efff223a.pdf",
+    "fecha_documento": "16 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 347 vta-348 vta",
+      "fs. 358",
+      "fs. 293-299",
+      "fs. 289 vta"
+    ],
+    "juzgado_o_sala": "Sala del Tribunal (Menciona \"Secretaría de Sala\", NO CONSTA SALA ESPECÍFICA EN EL DOCUMENTO)",
+    "normas_bolivianas_aplicables": [
+      "Arts. 82.I y 84.I del Código Procesal Civil (CPC) - Domicilio procesal en estrados.",
+      "Art. 106.I del CPC - Saneamiento y nulidad de oficio (aplicado implícitamente).",
+      "Art. 260 del CPC - Apelación en efecto devolutivo."
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (Por el nombre del archivo se identifica el NUREJ 10137920)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO (Sorteo por orden de prelación sujeto a carga procesal de la Sala)",
+    "resumen_ejecutivo": "La resolución de Sala del 16 de noviembre de 2026 anula de oficio obrados hasta la foja 358 tras advertir un error material en la radicatoria previa. Emite un nuevo decreto de radicatoria de la apelación en efecto devolutivo contra la providencia de 17 de junio de 2026 (fs. 289 vta), constata que no hubo respuesta a la apelación y ordena que el expediente pase a sorteo de vocal relator por orden de prelación.",
+    "tipo_documento": "Auto/Decreto de Saneamiento y Radicatoria de Alzada",
+    "vicios_o_contradicciones": [
+      "Error material admitido por el Tribunal en la radicatoria inicial: se confundió el Auto concesorio y se radicó erróneamente una apelación contra el Auto N° 1077/2026 del 17 de septiembre en lugar del Auto de 17 de junio de 2026.",
+      "Corte abrupto de fojas: Anulación retroactiva de obrados hasta la fs. 358, invalidando todos los actuados que se hayan cursado en Sala a partir de esa foja.",
+      "No se especifica qué Sala concreta asume competencia (solo señala 'Secretaría de Sala')."
+    ]
+  }
+}

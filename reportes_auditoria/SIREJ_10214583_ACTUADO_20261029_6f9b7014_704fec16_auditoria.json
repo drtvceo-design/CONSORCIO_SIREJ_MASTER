@@ -1,0 +1,40 @@
+{
+  "archivo": "SIREJ_10214583_ACTUADO_20261029_6f9b7014_704fec16.pdf",
+  "estado": "SUCCESS",
+  "tokens": 60937,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Apelación contra la Resolución Definitiva de Rechazo EOA Nº 07/2026 dentro del plazo de ley (generalmente 3 días) para su remisión a la Sala Disciplinaria, denunciando la falta de motivación o prevaricato institucional si se pretende encubrir las faltas gravísimas documentadas (ocultamiento, mutilación y retractación ilegal de efecto suspensivo).",
+    "archivo": "SIREJ_10214583_ACTUADO_20261029_6f9b7014_704fec16.pdf",
+    "fecha_documento": "29 de octubre de 2026",
+    "fojas_identificadas": [
+      "fs. 85 a 104",
+      "fs. 1034 a 1043",
+      "fs. 1954 a 1955",
+      "fs. 1799",
+      "fs. 1801 a 1804",
+      "fs. 1807 a 1811",
+      "fs. 126 y 130"
+    ],
+    "juzgado_o_sala": "Juzgado Disciplinario de Chuquisaca (Juez Edgar V. Ordoñez Arancibia). Originado en el Juzgado Público Civil y Comercial Nº 7 de la Capital.",
+    "normas_bolivianas_aplicables": [
+      "Ley N° 025 (Arts. 187 nums. 3, 5, 8 y 14; Art. 188 nums. 7 y 9)",
+      "CPE (Arts. 24, 60, 67, 68, 115, 117, 120, 122, 178 y 180)",
+      "Ley N° 439 - CPC (Arts. 72.II, 82.I, 83.II, 105, 106, 113.I, 128.I.2, 134, 147, 148, 212, 261.I-II, 427.II)",
+      "Código Penal (Arts. 153, 154, 163, 173, 177, 199, 202)",
+      "Código de Comercio (Arts. 28 al 31)",
+      "Ley N° 393 de Servicios Financieros (Arts. 82.II, 85, 86, 487)",
+      "Ley N° 548 (Arts. 12, 124, 185) y Ley N° 369 (Arts. 5, 7)"
+    ],
+    "nurej": "10214583",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO (En la transcripción de la denuncia se relatan 3 días concedidos para especificar providencias de forma dilatoria y 18 días de ocultamiento físico de actuados en secretaría).",
+    "resumen_ejecutivo": "El documento contiene la transcripción textual de la denuncia disciplinaria interpuesta contra la Jueza Betty Nogales Bohórquez y personal del Juzgado 7° Civil. La denuncia acusa Faltas Gravísimas y Delitos Penales vinculados al desacato de dos Autos de Vista superiores, ocultamiento y mutilación de las fs. 1034 a 1043, retractación ilegal de apelación en efecto suspensivo y encubrimiento de impersonería del Banco Ganadero S.A. El Juzgado Disciplinario emitió una 'Resolución Definitiva de Rechazo'.",
+    "tipo_documento": "Resolución Definitiva de Rechazo Disciplinario (EOA Nº 07/2026)",
+    "vicios_o_contradicciones": [
+      "Retractación ilegal de la propia Jueza del efecto suspensivo ya concedido en Auto de 8 de septiembre de 2026 (Art. 261.I CPC).",
+      "Ocultamiento de Auto de 21 de agosto de 2026 por 18 días y mutilación de las fs. 1034 a 1043 al elevar a Sala.",
+      "Práctica de notificaciones ficticias en estrados pese a constar domicilio telemático válido (WhatsApp 69674560) y pleno conocimiento de reclusión.",
+      "Desacato sistemático a dos Autos de Vista superiores vinculantes de la Sala Civil y Comercial Segunda.",
+      "Convalidación de remate a precio vil y desapoderamiento omitiendo la notificación in situ (Art. 427.II CPC) a adultos mayores y menores de edad."
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261001_58625ca7_115aafd3.pdf",
+  "estado": "SUCCESS",
+  "tokens": 54191,
+  "resultado": {
+    "accion_inmediata": "Verificar en plataforma SIREJ y ventanilla del Juzgado 3° del Trabajo la conformación, foliatura, costura y remisión efectiva del cuaderno de compulsa a la Sala Superior. En caso de mora superior a 24 horas por parte de Secretaría, activar queja o Triple Pinza por retención indebida.",
+    "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261001_58625ca7_115aafd3.pdf",
+    "fecha_documento": "01/10/2026 (Cargo SIREJ: 01/10/2026 a hrs. 16:13:03)",
+    "fojas_identificadas": [
+      "1"
+    ],
+    "juzgado_o_sala": "JUZGADO DE PARTIDO TERCERO DE TRABAJO, SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO DE LA CAPITAL (Sucre)",
+    "normas_bolivianas_aplicables": [
+      "Artículo 281.I del Código Procesal Civil (Ley N° 439) aplicable por supletoriedad"
+    ],
+    "nurej": "10140091",
+    "plazo_critico": "Plazo fatal de dos (2) días hábiles (Art. 281.I CPC) cumplido por la parte. Se exige remisión inmediata al Tribunal Superior.",
+    "resumen_ejecutivo": "Memorial presentado por VASER LIPO CENTER S.R.L., actuando a través del socio cuotista Ignacio Pastor Tapia Vargas y la socia Claudia Daniela Drew Hurtado, ingresado bajo Cargo SIREJ N° 18373902. El documento acredita la provisión oportuna de recaudos de ley (hojas, valores y aranceles) dentro del plazo fatal de 2 días hábiles para el Recurso de Compulsa interpuesto, exigiendo al personal subalterno del Juzgado la inmediata conformación del cuaderno y su remisión al Tribunal Departamental de Justicia. Patrocinio del Dr. Julio Cesar Saavedra Gonzales.",
+    "tipo_documento": "Memorial (Cumple Recaudos de Ley para Recurso de Compulsa)",
+    "vicios_o_contradicciones": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ]
+  }
+}

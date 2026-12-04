@@ -45,7 +45,8 @@
         "entregada_digital": true,
         "entregada_fisica": true
       }
-    ]
+    ],
+    "sincronizacion_sirej_viva": null
   },
   {
     "nurej": "10171639",
@@ -78,7 +79,8 @@
         "entregada_digital": true,
         "entregada_fisica": true
       }
-    ]
+    ],
+    "sincronizacion_sirej_viva": null
   },
   {
     "nurej": "1070782",
@@ -101,7 +103,8 @@
         "detalle_estado": "Enviado por modulo Archivo SIREJ"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": null
   },
   {
     "nurej": "10208118",
@@ -109,7 +112,7 @@
     "caratula": "Ignacio Tapia Vargas c/ Jaime Eduardo Santiestevez Padilla (Reivindicacion 100% y Desalojo)",
     "sede": "Juzgado Publico Civil y Comercial 11vo",
     "fuero": "CIVIL",
-    "bloqueo_plataforma": "HABILITADO_ROTULO_ERRONEO_DENUNCIANTE",
+    "bloqueo_plataforma": "HABILITADO",
     "tiene_web_id": false,
     "plazo_parte": null,
     "memoriales": [
@@ -118,13 +121,169 @@
         "suma": "Apersonamiento 100% Alodial Asiento A-10 + SKILL_06 + Impulso Auto Admision",
         "fecha_ingreso": "2026-11-27 13:20",
         "via": "SIREJ_WEB",
-        "cargo": "CARGO_SIREJ_10208118_13_Juzgado11_10208118_D",
+        "cargo": "18615329",
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
-        "detalle_estado": "Notificado SIREJ-Web 26/11/2026 07:30:18 Seg. 18605645"
+        "detalle_estado": "[SIREJ recepcionado=true] Dictamen: RECEPCIONADO_EN_DESPACHO_SIN_PROVEIDO | Actuado match: DEVOLUCION A SECRETARIA (2026-11-27 14:23:48)"
       }
     ],
-    "boletas": []
+    "boletas": [
+      {
+        "serie": "SIREJ-WEB-18615322",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-27 13:40",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18615329",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-27 13:41",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      }
+    ],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:24:31 -0400",
+      "idexpediente": 446282,
+      "unidad_detectada": "JUZGADO PUBLICO CIVIL 11",
+      "estado_proceso_sirej": "PRESENTADO",
+      "totales": {
+        "seguimiento": 25,
+        "actuadosexternos": 2,
+        "externos_recepcionados_true": 2,
+        "seguimientonotificacion": 15
+      },
+      "partes_verificadas": [
+        "{\"id\": 2140427, \"nombre\": \"JAIME EDUARDO SANTIESTEVEZ PADILLA\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2140426, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "56ad061672b413bc",
+        "fecha": "2026-11-27 14:23:48",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO PUBLICO CIVIL 11",
+        "usuario": "QPC01"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "ae4b6a93416f9d03",
+        "fecha": "2026-10-28 16:23:48",
+        "nronotificacion": "10208118-7",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO PUBLICO CIVIL 11"
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "020f5a7ae6b41127",
+          "nurej": "10208118",
+          "actuado_uid_externo": "e07dc81924336657",
+          "cargo_externo": "18615322",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615322",
+          "fecha_envio": "2026-11-27 13:40:53",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 13:40:53",
+          "actuado_uid_match": "56ad061672b413bc",
+          "fecha_actuado_match": "2026-11-27 14:23:48",
+          "glosa_actuado_match": "DEVOLUCION A SECRETARIA",
+          "unidad_actuado_match": "JUZGADO PUBLICO CIVIL 11",
+          "tipo_match": "TEMPORAL_SOLO_DESPACHO",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_EN_DESPACHO_SIN_PROVEIDO",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:24:31 -0400"
+        },
+        {
+          "cruce_id": "44403fffde26b45e",
+          "nurej": "10208118",
+          "actuado_uid_externo": "f19717ea1ad69fb8",
+          "cargo_externo": "18615329",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615329",
+          "fecha_envio": "2026-11-27 13:41:43",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 13:41:43",
+          "actuado_uid_match": "56ad061672b413bc",
+          "fecha_actuado_match": "2026-11-27 14:23:48",
+          "glosa_actuado_match": "DEVOLUCION A SECRETARIA",
+          "unidad_actuado_match": "JUZGADO PUBLICO CIVIL 11",
+          "tipo_match": "TEMPORAL_SOLO_DESPACHO",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_EN_DESPACHO_SIN_PROVEIDO",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:24:31 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "a1f1980342c4bd08",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10208118_ACTUADO_20260708_a1f19803_33a25897.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10208118_ACTUADO_20260708_a1f19803_33a25897.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260708_a1f19803_33a25897.pdf",
+          "sha256": "33a2589704afe6928d2f8e34ea0f4c7dc255ae15f852e6feb0a1ae4a296addc9",
+          "bytes": 33280,
+          "fecha_descarga": "2026-11-29 14:23:53 -0400"
+        },
+        {
+          "actuado_uid": "1bf61f25d4cfc313",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10208118_ACTUADO_20260708_1bf61f25_dcbd90f5.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10208118_ACTUADO_20260708_1bf61f25_dcbd90f5.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260708_1bf61f25_dcbd90f5.pdf",
+          "sha256": "dcbd90f5a528706a0fd3a0d39ca0e8c0a85d6119df787135895f481dd4e8ab2e",
+          "bytes": 33280,
+          "fecha_descarga": "2026-11-29 14:23:54 -0400"
+        },
+        {
+          "actuado_uid": "fcc6568dd93aa449",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10208118_ACTUADO_20260707_fcc6568d_d6a51209.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10208118_ACTUADO_20260707_fcc6568d_d6a51209.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260707_fcc6568d_d6a51209.pdf",
+          "sha256": "d6a51209935148735404a76acb68874592f0cfdc1dacc8b87ee3e5033e34e2af",
+          "bytes": 45262,
+          "fecha_descarga": "2026-11-29 14:23:55 -0400"
+        },
+        {
+          "actuado_uid": "7758f9f4ac47a5a0",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10208118_ACTUADO_20260630_7758f9f4_d1735cd9.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10208118_ACTUADO_20260630_7758f9f4_d1735cd9.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260630_7758f9f4_d1735cd9.pdf",
+          "sha256": "d1735cd9d6bce5e83650e9ab13c7802191ae6db8641733b68dee526a2f6e40cd",
+          "bytes": 55607,
+          "fecha_descarga": "2026-11-29 14:23:56 -0400"
+        },
+        {
+          "actuado_uid": "f2bc9391e37b05b5",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10208118_ACTUADO_20260626_f2bc9391_518c406c.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10208118_ACTUADO_20260626_f2bc9391_518c406c.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_ACTUADO_20260626_f2bc9391_518c406c.pdf",
+          "sha256": "518c406c77eb75db7d5429eb8e38f77bcdaefecad1bc009f64798c7b0faae7d6",
+          "bytes": 2432120,
+          "fecha_descarga": "2026-11-29 14:24:04 -0400"
+        },
+        {
+          "actuado_uid": "da36d8e548578010",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10208118_EXTERNO_20261127_da36d8e5_3823d329.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10208118_EXTERNO_20261127_da36d8e5_3823d329.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10208118_Desalojo_Pokonas_J11/pdfs_internos/SIREJ_10208118_EXTERNO_20261127_da36d8e5_3823d329.pdf",
+          "sha256": "3823d3291a266b8904f7bc8be2e91f96b241a45eda9e251def2e0be9f4ddaa21",
+          "bytes": 1676903,
+          "fecha_descarga": "2026-11-29 14:24:19 -0400"
+        }
+      ]
+    }
   },
   {
     "nurej": "PENAL_JL",
@@ -147,7 +306,8 @@
         "detalle_estado": "Exigir requerimiento y certificacion Art. 400.II CPC"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": null
   },
   {
     "nurej": "10147359",
@@ -155,7 +315,7 @@
     "caratula": "Banco Ganadero S.A. c/ Ignacio Tapia Vargas (Sorteado hoy 08:58 Vocal 1 Sala Civil 2da)",
     "sede": "Juzgado Publico Civil 7mo y Sala Civil Segunda",
     "fuero": "CIVIL",
-    "bloqueo_plataforma": "HABILITADO_SIN_WEB_ID_COMPLETO",
+    "bloqueo_plataforma": "HABILITADO",
     "tiene_web_id": false,
     "plazo_parte": {
       "acto": "Seguimiento Vocal Relatora Dra. Sandra Medrano (sorteada 27/11 08:58) y subida 6 Cargos post fs. 3611",
@@ -169,20 +329,30 @@
         "suma": "Dossier Espejo Tomos I-III y Adulto Mayor Asiento B-2 en Sala Civil 2da",
         "fecha_ingreso": "2026-11-26 12:35",
         "via": "SIREJ_WEB",
-        "cargo": "18608457-18608522",
-        "estado": "INGRESADO_SIN_PROVEER",
+        "cargo": "18608522",
+        "estado": "ACEPTADO_PROVEIDO",
         "plazo_juez": "AUTO_5D",
-        "detalle_estado": "Hoy 27/11 08:58:41 sorteada Dra. Sandra Medrano Bautista"
+        "detalle_estado": "[SIREJ recepcionado=true] Dictamen: RECEPCIONADO_Y_PROVEIDO_OK | Actuado match: DECRETO (-) (2026-11-27 12:48:02)"
       },
       {
         "id_mem": "GAN-J7-ESPEJOS",
         "suma": "Memoriales Espejo Dr. Tapia, Sra. Lucia Vargas (80a) y Yoselin Rosales (DNA 4301)",
         "fecha_ingreso": "2026-11-27 13:20",
         "via": "SIREJ_WEB",
-        "cargo": "CARGO_SIREJ_10147359_02H_Juzgado7_Yoselin_Cl",
+        "cargo": "18615298",
+        "estado": "ACEPTADO_PROVEIDO",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=true] Dictamen: RECEPCIONADO_Y_PROVEIDO_OK | Actuado match: NOTIFICACION A PARTES (2026-11-27 13:49:33)"
+      },
+      {
+        "id_mem": "SIREJ-EXT-18618093",
+        "suma": "RECEP.DOC.SIREJ-WEB(INCIDENTE)-Sirej-Web5571820JCSG-18618093",
+        "fecha_ingreso": "2026-11-29 09:43",
+        "via": "SIREJ_WEB",
+        "cargo": "18618094",
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
-        "detalle_estado": "SEPREC QR 9W29XVMAN6 + VIS 10025 + Art. 427.II-IV CPC"
+        "detalle_estado": "[SIREJ recepcionado=true] Dictamen: RECEPCIONADO_EN_PLAZO_SIN_PROVEER | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
       }
     ],
     "boletas": [
@@ -203,8 +373,446 @@
         "fecha_notif_plazo": null,
         "entregada_digital": true,
         "entregada_fisica": true
+      },
+      {
+        "serie": "SIREJ-WEB-18608457",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-26 12:39",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18608463",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-26 12:40",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18608472",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-26 12:41",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18608522",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-26 12:47",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18615281",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-27 13:35",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18615286",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-27 13:35",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18615289",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-27 13:36",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18615298",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-27 13:37",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18618093",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-29 09:43",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18618094",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-29 09:45",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
       }
-    ]
+    ],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:22:56 -0400",
+      "idexpediente": 357571,
+      "unidad_detectada": "JUZGADO PUBLICO CIVIL 7",
+      "estado_proceso_sirej": "con sentencia inicial",
+      "totales": {
+        "seguimiento": 434,
+        "actuadosexternos": 10,
+        "externos_recepcionados_true": 10,
+        "seguimientonotificacion": 418
+      },
+      "partes_verificadas": [
+        "{\"id\": 1630943, \"nombre\": \"CLAUDIA DANIELA DREW HURTADO\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1630942, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1630939, \"nombre\": \"BANCO GANDERO S,A  \", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 2062765, \"nombre\": \"LUCIA VARGAS SANDOVAL\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1630941, \"nombre\": \"DEVADIP TITO AVENDAÑO ARCIENEGA\", \"tipo\": \"DTE. REPRESENTANTE\"}",
+        "{\"id\": 1630940, \"nombre\": \"RICARDO RIVERO VACA\", \"tipo\": \"DTE. REPRESENTANTE\"}",
+        "{\"id\": 2018019, \"nombre\": \"ARQ LAURA NEREA FERRUFINO ORTEGA PERITO\", \"tipo\": \"TERCERO\"}",
+        "{\"id\": 2082809, \"nombre\": \"BANCO BISA S.A.  \", \"tipo\": \"TERCERO\"}",
+        "{\"id\": 2086244, \"nombre\": \"JAIME PEDRO TORRES MIRANDA MARTILLERO\", \"tipo\": \"TERCERO\"}",
+        "{\"id\": 2174657, \"nombre\": \"JHOSSELINE REMEDIOS MIRANDA CANAVIRI \", \"tipo\": \"TERCERO\"}",
+        "{\"id\": 2120964, \"nombre\": \"MARIA PATRICIA PINTO CUETO ADJUDICATARIA\", \"tipo\": \"TERCERO\"}",
+        "{\"id\": 2135709, \"nombre\": \"MARVIN GILMAR MEDRANO CHAMOSO\", \"tipo\": \"TERCERO\"}",
+        "{\"id\": 2174648, \"nombre\": \"YOSELIN ROSALES BALCAZAR \", \"tipo\": \"TERCERO\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "03f3fca9909cf8a1",
+        "fecha": "2026-11-28 15:24:31",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO PUBLICO CIVIL 7",
+        "usuario": "WEBSI"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "f212ff7e1f5d1750",
+        "fecha": "2026-11-27 13:49:33",
+        "nronotificacion": "10147359-239",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "71942502ef9865e4",
+          "nurej": "10147359",
+          "actuado_uid_externo": "3dc0c2da779e3d01",
+          "cargo_externo": "18608457",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18608457",
+          "fecha_envio": "2026-11-26 12:39:31",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-26 12:39:31",
+          "actuado_uid_match": "066493d9bbb1793b",
+          "fecha_actuado_match": "2026-11-27 12:48:02",
+          "glosa_actuado_match": "DECRETO (-)",
+          "unidad_actuado_match": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 1,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "6204be2a58945345",
+          "nurej": "10147359",
+          "actuado_uid_externo": "0ef6a2cfc98274ac",
+          "cargo_externo": "18608463",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18608463",
+          "fecha_envio": "2026-11-26 12:40:39",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-26 12:40:39",
+          "actuado_uid_match": "066493d9bbb1793b",
+          "fecha_actuado_match": "2026-11-27 12:48:02",
+          "glosa_actuado_match": "DECRETO (-)",
+          "unidad_actuado_match": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 1,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "bff9f7a4edcc60de",
+          "nurej": "10147359",
+          "actuado_uid_externo": "9853e64af8206fbf",
+          "cargo_externo": "18608472",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18608472",
+          "fecha_envio": "2026-11-26 12:41:47",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-26 12:41:47",
+          "actuado_uid_match": "066493d9bbb1793b",
+          "fecha_actuado_match": "2026-11-27 12:48:02",
+          "glosa_actuado_match": "DECRETO (-)",
+          "unidad_actuado_match": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 1,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "d3756a12a48d05fa",
+          "nurej": "10147359",
+          "actuado_uid_externo": "7deab3121e5c81cf",
+          "cargo_externo": "18608522",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18608522",
+          "fecha_envio": "2026-11-26 12:47:18",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-26 12:47:18",
+          "actuado_uid_match": "066493d9bbb1793b",
+          "fecha_actuado_match": "2026-11-27 12:48:02",
+          "glosa_actuado_match": "DECRETO (-)",
+          "unidad_actuado_match": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 1,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "fd0813bd61f00428",
+          "nurej": "10147359",
+          "actuado_uid_externo": "e2abf8742c020359",
+          "cargo_externo": "18615281",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615281",
+          "fecha_envio": "2026-11-27 13:35:33",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 13:35:33",
+          "actuado_uid_match": "3a004316c20a202f",
+          "fecha_actuado_match": "2026-11-27 13:49:33",
+          "glosa_actuado_match": "NOTIFICACION A PARTES",
+          "unidad_actuado_match": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "f1fe6e06eb874944",
+          "nurej": "10147359",
+          "actuado_uid_externo": "bb6ae8d8a46d5cf3",
+          "cargo_externo": "18615286",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615286",
+          "fecha_envio": "2026-11-27 13:35:55",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 13:35:55",
+          "actuado_uid_match": "3a004316c20a202f",
+          "fecha_actuado_match": "2026-11-27 13:49:33",
+          "glosa_actuado_match": "NOTIFICACION A PARTES",
+          "unidad_actuado_match": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "8a41f8ec6029cc15",
+          "nurej": "10147359",
+          "actuado_uid_externo": "9354d1309e3f44c9",
+          "cargo_externo": "18615289",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615289",
+          "fecha_envio": "2026-11-27 13:36:56",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 13:36:56",
+          "actuado_uid_match": "3a004316c20a202f",
+          "fecha_actuado_match": "2026-11-27 13:49:33",
+          "glosa_actuado_match": "NOTIFICACION A PARTES",
+          "unidad_actuado_match": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "be57893567db3684",
+          "nurej": "10147359",
+          "actuado_uid_externo": "25f15f95c88512a8",
+          "cargo_externo": "18615298",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615298",
+          "fecha_envio": "2026-11-27 13:37:59",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 13:37:59",
+          "actuado_uid_match": "3a004316c20a202f",
+          "fecha_actuado_match": "2026-11-27 13:49:33",
+          "glosa_actuado_match": "NOTIFICACION A PARTES",
+          "unidad_actuado_match": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "1647414cdf8ffb73",
+          "nurej": "10147359",
+          "actuado_uid_externo": "e29f5e9de8945035",
+          "cargo_externo": "18618093",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(INCIDENTE)-Sirej-Web5571820JCSG-18618093",
+          "fecha_envio": "2026-11-29 09:43:51",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-29 09:43:51",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_EN_PLAZO_SIN_PROVEER",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        },
+        {
+          "cruce_id": "c948734bd4dbeaac",
+          "nurej": "10147359",
+          "actuado_uid_externo": "d8c249ab031f9f63",
+          "cargo_externo": "18618094",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(INFORMES)-Sirej-Web5571820JCSG-18618094",
+          "fecha_envio": "2026-11-29 09:45:06",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-29 09:45:06",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_EN_PLAZO_SIN_PROVEER",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:22:56 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "90af6f3336036850",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10147359_ACTUADO_20261127_90af6f33_f17796a5.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_ACTUADO_20261127_90af6f33_f17796a5.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261127_90af6f33_f17796a5.pdf",
+          "sha256": "f17796a554c13919b79a35eeacfe52e37ba747823d5ed5e66d05043abb6ed399",
+          "bytes": 62089,
+          "fecha_descarga": "2026-11-29 14:21:51 -0400"
+        },
+        {
+          "actuado_uid": "bafb014b48d21f51",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10147359_ACTUADO_20261126_bafb014b_0356d7ed.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_ACTUADO_20261126_bafb014b_0356d7ed.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261126_bafb014b_0356d7ed.pdf",
+          "sha256": "0356d7edd9ef1df5707b0ec545a9c392cc30e5499c53511e4e7c8e821fe343d3",
+          "bytes": 3619051,
+          "fecha_descarga": "2026-11-29 14:21:54 -0400"
+        },
+        {
+          "actuado_uid": "b089ba612cb835f4",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10147359_ACTUADO_20261109_b089ba61_1ac9c6d1.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_ACTUADO_20261109_b089ba61_1ac9c6d1.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261109_b089ba61_1ac9c6d1.pdf",
+          "sha256": "1ac9c6d10165f2b8e98b2d4c565d288e96269b06b3a39d347dd30a6e98565211",
+          "bytes": 30960,
+          "fecha_descarga": "2026-11-29 14:21:55 -0400"
+        },
+        {
+          "actuado_uid": "9012001358f644ff",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10147359_ACTUADO_20261106_90120013_d8bc7ff3.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_ACTUADO_20261106_90120013_d8bc7ff3.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261106_90120013_d8bc7ff3.pdf",
+          "sha256": "d8bc7ff34693ed3a2d24f17bea6b8a02ad3d70694ef13a82a38069dd686e3131",
+          "bytes": 80557,
+          "fecha_descarga": "2026-11-29 14:21:57 -0400"
+        },
+        {
+          "actuado_uid": "f20d305bbd63ce59",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10147359_ACTUADO_20261028_f20d305b_e5eafc9e.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_ACTUADO_20261028_f20d305b_e5eafc9e.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_ACTUADO_20261028_f20d305b_e5eafc9e.pdf",
+          "sha256": "e5eafc9e561bb2b17e4a06f6a2b99707824ff7f6f3f8400f8ecdc88d76c008c2",
+          "bytes": 46520,
+          "fecha_descarga": "2026-11-29 14:22:18 -0400"
+        },
+        {
+          "actuado_uid": "f07b0e167992685f",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10147359_EXTERNO_20261129_f07b0e16_d2a21e82.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_EXTERNO_20261129_f07b0e16_d2a21e82.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261129_f07b0e16_d2a21e82.pdf",
+          "sha256": "d2a21e82746b6264aa2f7a17949ffa9b76e8e923b5f411dc5bee5ef2083725f5",
+          "bytes": 1233474,
+          "fecha_descarga": "2026-11-29 14:22:32 -0400"
+        },
+        {
+          "actuado_uid": "1009f396898ac814",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10147359_EXTERNO_20261129_1009f396_d6fc6f64.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_EXTERNO_20261129_1009f396_d6fc6f64.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261129_1009f396_d6fc6f64.pdf",
+          "sha256": "d6fc6f64d8d498ab5f6ba4403d8d3442c4ea18f2aebb995b600915aa33b26349",
+          "bytes": 813798,
+          "fecha_descarga": "2026-11-29 14:22:33 -0400"
+        },
+        {
+          "actuado_uid": "48355c1c9a647873",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10147359_EXTERNO_20261127_48355c1c_eff8f791.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_EXTERNO_20261127_48355c1c_eff8f791.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261127_48355c1c_eff8f791.pdf",
+          "sha256": "eff8f791808877895c96029d40f86c5147c184ecda72fd952050d06dd7a664b4",
+          "bytes": 5519022,
+          "fecha_descarga": "2026-11-29 14:22:36 -0400"
+        },
+        {
+          "actuado_uid": "3bac6943231c7845",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10147359_EXTERNO_20261127_3bac6943_624f72eb.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_EXTERNO_20261127_3bac6943_624f72eb.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261127_3bac6943_624f72eb.pdf",
+          "sha256": "624f72eb7984a998ed9f7db5d7271c1da3ab010f42b1383e64dbb740db446303",
+          "bytes": 1528440,
+          "fecha_descarga": "2026-11-29 14:22:38 -0400"
+        },
+        {
+          "actuado_uid": "2c245c688a8a6169",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10147359_EXTERNO_20261127_2c245c68_b070f352.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10147359_EXTERNO_20261127_2c245c68_b070f352.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10147359_Ganadero_J7/pdfs_internos/SIREJ_10147359_EXTERNO_20261127_2c245c68_b070f352.pdf",
+          "sha256": "b070f3523133fb793707d8c5b81717057daecbec9164fcfcbb15ccdb396967a6",
+          "bytes": 6164737,
+          "fecha_descarga": "2026-11-29 14:22:42 -0400"
+        }
+      ]
+    }
   },
   {
     "nurej": "10137920",
@@ -221,10 +829,10 @@
         "suma": "Explicacion, Complementacion y Enmienda 24h AV 674/2.026 y Ejecucion Auto 1261",
         "fecha_ingreso": "2026-11-26 18:11",
         "via": "SIREJ_WEB",
-        "cargo": "18611384",
+        "cargo": "18611444",
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
-        "detalle_estado": "Radicado tempestivamente en Sala Civil 2da y J14"
+        "detalle_estado": "[SIREJ recepcionado=true] Dictamen: RECEPCIONADO_EN_PLAZO_SIN_PROVEER | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
       }
     ],
     "boletas": [
@@ -236,8 +844,177 @@
         "fecha_notif_plazo": null,
         "entregada_digital": true,
         "entregada_fisica": true
+      },
+      {
+        "serie": "SIREJ-WEB-18611384",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-26 18:11",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      },
+      {
+        "serie": "SIREJ-WEB-18611444",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-26 18:25",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
       }
-    ]
+    ],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:21:14 -0400",
+      "idexpediente": 343201,
+      "unidad_detectada": "JUZGADO PUBLICO CIVIL 14",
+      "estado_proceso_sirej": "CON SENTENCIA",
+      "totales": {
+        "seguimiento": 321,
+        "actuadosexternos": 2,
+        "externos_recepcionados_true": 2,
+        "seguimientonotificacion": 302
+      },
+      "partes_verificadas": [
+        "{\"id\": 1547632, \"nombre\": \"CLAUDIA DANIELA DREW HURTADO\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1547631, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1547629, \"nombre\": \"BANCO BISA S. A.  \", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1769313, \"nombre\": \"LUCIA VARGAS SANDOVAL\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1547630, \"nombre\": \"MARTHA LILIANA PRADEL CABALLERO\", \"tipo\": \"DTE. REPRESENTANTE\"}",
+        "{\"id\": 1818291, \"nombre\": \"BANCO GANADERO  \", \"tipo\": \"TERCERO\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "2a3ac98629e9d4d5",
+        "fecha": "2026-11-26 15:50:07",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "usuario": "CDCC1"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "1c7530fb161bb605",
+        "fecha": "2026-11-26 15:50:07",
+        "nronotificacion": "10137920-186",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "afe1351b9eedcd28",
+          "nurej": "10137920",
+          "actuado_uid_externo": "5efc6b1d60913b0f",
+          "cargo_externo": "18611384",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18611384",
+          "fecha_envio": "2026-11-26 18:11:10",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-26 18:11:10",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 1,
+          "dictamen_cruce": "RECEPCIONADO_EN_PLAZO_SIN_PROVEER",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:21:14 -0400"
+        },
+        {
+          "cruce_id": "b8cc8ae886582748",
+          "nurej": "10137920",
+          "actuado_uid_externo": "77fbc558ecf8199d",
+          "cargo_externo": "18611444",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18611444",
+          "fecha_envio": "2026-11-26 18:25:30",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-26 18:25:30",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 1,
+          "dictamen_cruce": "RECEPCIONADO_EN_PLAZO_SIN_PROVEER",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:21:14 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "c8a0d2d6684ad5a7",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10137920_ACTUADO_20261126_c8a0d2d6_51eb08bd.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10137920_ACTUADO_20261126_c8a0d2d6_51eb08bd.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10137920_BISA_J14/pdfs_internos/SIREJ_10137920_ACTUADO_20261126_c8a0d2d6_51eb08bd.pdf",
+          "sha256": "51eb08bd3059562b515eb626b34edc591013a5332597833b3b2b2a05b7c9027b",
+          "bytes": 93140,
+          "fecha_descarga": "2026-11-29 14:20:37 -0400"
+        },
+        {
+          "actuado_uid": "9e2f0fcd5fe74ef3",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10137920_ACTUADO_20261117_9e2f0fcd_cd4cb9ed.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10137920_ACTUADO_20261117_9e2f0fcd_cd4cb9ed.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10137920_BISA_J14/pdfs_internos/SIREJ_10137920_ACTUADO_20261117_9e2f0fcd_cd4cb9ed.pdf",
+          "sha256": "cd4cb9ed63465e81038a1cdabab43cc41ee47afd65cb7dde569422c22efeb617",
+          "bytes": 240469,
+          "fecha_descarga": "2026-11-29 14:20:39 -0400"
+        },
+        {
+          "actuado_uid": "a26f2bf693dcad1e",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10137920_ACTUADO_20261117_a26f2bf6_2549cad9.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10137920_ACTUADO_20261117_a26f2bf6_2549cad9.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10137920_BISA_J14/pdfs_internos/SIREJ_10137920_ACTUADO_20261117_a26f2bf6_2549cad9.pdf",
+          "sha256": "2549cad9362f28c5212bfcf8a016e99a3e5968a983c255725e7f0b0f4e36d173",
+          "bytes": 33388,
+          "fecha_descarga": "2026-11-29 14:20:41 -0400"
+        },
+        {
+          "actuado_uid": "f834b35d0fc364f3",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10137920_ACTUADO_20261116_f834b35d_e3a350cc.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10137920_ACTUADO_20261116_f834b35d_e3a350cc.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10137920_BISA_J14/pdfs_internos/SIREJ_10137920_ACTUADO_20261116_f834b35d_e3a350cc.pdf",
+          "sha256": "e3a350ccef62bf4ef81ee08feec77d20db64bf6ccac1cbb8beaec20429c821a9",
+          "bytes": 35008,
+          "fecha_descarga": "2026-11-29 14:20:42 -0400"
+        },
+        {
+          "actuado_uid": "ed282c951fac3382",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10137920_ACTUADO_20261116_ed282c95_efff223a.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10137920_ACTUADO_20261116_ed282c95_efff223a.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10137920_BISA_J14/pdfs_internos/SIREJ_10137920_ACTUADO_20261116_ed282c95_efff223a.pdf",
+          "sha256": "efff223a6397e1448feaf935f8952008efb45b8346fcd042539435c629daf618",
+          "bytes": 56945,
+          "fecha_descarga": "2026-11-29 14:20:44 -0400"
+        },
+        {
+          "actuado_uid": "6f16315bc5730bfe",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10137920_EXTERNO_20261126_6f16315b_03416a62.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10137920_EXTERNO_20261126_6f16315b_03416a62.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10137920_BISA_J14/pdfs_internos/SIREJ_10137920_EXTERNO_20261126_6f16315b_03416a62.pdf",
+          "sha256": "03416a623c2457b13e1d9bb5095c1add83398143961c71e6d77154224045fd75",
+          "bytes": 3508977,
+          "fecha_descarga": "2026-11-29 14:20:58 -0400"
+        },
+        {
+          "actuado_uid": "79494eafd9a9ce8a",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10137920_EXTERNO_20261126_79494eaf_9f85522d.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10137920_EXTERNO_20261126_79494eaf_9f85522d.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10137920_BISA_J14/pdfs_internos/SIREJ_10137920_EXTERNO_20261126_79494eaf_9f85522d.pdf",
+          "sha256": "9f85522d5adff71d9b038d986562489322c0c7b20c6abba5830d346ea580b0dd",
+          "bytes": 3278201,
+          "fecha_descarga": "2026-11-29 14:21:01 -0400"
+        }
+      ]
+    }
   },
   {
     "nurej": "10137921",
@@ -270,7 +1047,8 @@
         "entregada_digital": true,
         "entregada_fisica": false
       }
-    ]
+    ],
+    "sincronizacion_sirej_viva": null
   },
   {
     "nurej": "10122780",
@@ -293,7 +1071,8 @@
         "detalle_estado": "Congelamiento Bs. 205.000 y rechazo planilla Bs. 392.088"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": null
   },
   {
     "nurej": "10121458",
@@ -326,7 +1105,8 @@
         "entregada_digital": true,
         "entregada_fisica": true
       }
-    ]
+    ],
+    "sincronizacion_sirej_viva": null
   },
   {
     "nurej": "10110331",
@@ -343,10 +1123,10 @@
         "suma": "Ejecucion 5 Llaves AV 157/2026 en Espejo con AV 131/2026 y Sobreseimiento Penal",
         "fecha_ingreso": "2026-11-27 06:47",
         "via": "SIREJ_WEB",
-        "cargo": "CARGO_SIREJ_10110331_10B_Juzgado4Lab_Marcela",
-        "estado": "INGRESADO_SIN_PROVEER",
+        "cargo": "18611748",
+        "estado": "ACEPTADO_PROVEIDO",
         "plazo_juez": "AUTO_5D",
-        "detalle_estado": "Radicado hoy en Sala Social 1ra y Juzgado 4to Laboral"
+        "detalle_estado": "[SIREJ recepcionado=true] Dictamen: RECEPCIONADO_Y_PROVEIDO_OK | Actuado match: NOTIFICACION A PARTES (2026-11-27 15:44:10)"
       }
     ],
     "boletas": [
@@ -367,8 +1147,136 @@
         "fecha_notif_plazo": "2026-11-11 16:00",
         "entregada_digital": true,
         "entregada_fisica": true
+      },
+      {
+        "serie": "SIREJ-WEB-18611748",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-27 06:47",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
       }
-    ]
+    ],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 18:35:13 -0400",
+      "idexpediente": 301042,
+      "unidad_detectada": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "estado_proceso_sirej": "CON SENTENCIA",
+      "totales": {
+        "seguimiento": 545,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 1,
+        "seguimientonotificacion": 265
+      },
+      "partes_verificadas": [
+        "{\"id\": 2116352, \"nombre\": \"CLINICA VASER LIPO CENTER  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1324848, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1324846, \"nombre\": \"MARCELA IVONNE VARGAS VARGAS\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1324847, \"nombre\": \"EDWIN TARRAGA GUTIERRES\", \"tipo\": \"DTE. REPRESENTANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "9a05ac9176a270a9",
+        "fecha": "2026-11-28 01:06:58",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usuario": "WEBSI"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "b47f21ceb64bb7e5",
+        "fecha": "2026-11-27 15:44:10",
+        "nronotificacion": "10110331-134",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "7298e8ed99899b30",
+          "nurej": "10110331",
+          "actuado_uid_externo": "74d2e38257ee0931",
+          "cargo_externo": "18611748",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(DEMANDA)-Sirej-Web5571820JCSG-18611748",
+          "fecha_envio": "2026-11-27 06:47:10",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 06:47:10",
+          "actuado_uid_match": "7aedcbbdb45c07ef",
+          "fecha_actuado_match": "2026-11-27 15:44:10",
+          "glosa_actuado_match": "NOTIFICACION A PARTES",
+          "unidad_actuado_match": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 18:35:13 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "e8897ff20d50f96f",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10110331_ACTUADO_20261123_e8897ff2_6eb794a1.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10110331_ACTUADO_20261123_e8897ff2_6eb794a1.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/pdfs_internos/SIREJ_10110331_ACTUADO_20261123_e8897ff2_6eb794a1.pdf",
+          "sha256": "6eb794a1b5f981037ac67e4d1a1d86272804e1390a760b833c5ff10d89e68812",
+          "bytes": 64257,
+          "fecha_descarga": "2026-11-29 14:19:17 -0400"
+        },
+        {
+          "actuado_uid": "f26586356b0e4d85",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10110331_ACTUADO_20261118_f2658635_bc817920.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10110331_ACTUADO_20261118_f2658635_bc817920.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/pdfs_internos/SIREJ_10110331_ACTUADO_20261118_f2658635_bc817920.pdf",
+          "sha256": "bc817920a7da0eb40ba89dcbee58621789311eccd0f27744beb9d41614d3f079",
+          "bytes": 78118,
+          "fecha_descarga": "2026-11-29 14:19:19 -0400"
+        },
+        {
+          "actuado_uid": "8e5dca8d0a2565c2",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10110331_ACTUADO_20261117_8e5dca8d_73f8620f.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10110331_ACTUADO_20261117_8e5dca8d_73f8620f.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/pdfs_internos/SIREJ_10110331_ACTUADO_20261117_8e5dca8d_73f8620f.pdf",
+          "sha256": "73f8620fee1f8646718adf2f73bfe36d8504f4b0a14dc3ed9b43a28dde76db4c",
+          "bytes": 2373849,
+          "fecha_descarga": "2026-11-29 14:19:26 -0400"
+        },
+        {
+          "actuado_uid": "6423fb4585f8e205",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10110331_ACTUADO_20261113_6423fb45_d0bb86b8.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10110331_ACTUADO_20261113_6423fb45_d0bb86b8.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/pdfs_internos/SIREJ_10110331_ACTUADO_20261113_6423fb45_d0bb86b8.pdf",
+          "sha256": "d0bb86b8358ba64b190918ec0e38a7fcd37c0fb1dc2e4818d3366485246709e3",
+          "bytes": 56040,
+          "fecha_descarga": "2026-11-29 14:19:27 -0400"
+        },
+        {
+          "actuado_uid": "5ffdffae9df30674",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10110331_ACTUADO_20261112_5ffdffae_7d61cf0a.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10110331_ACTUADO_20261112_5ffdffae_7d61cf0a.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/pdfs_internos/SIREJ_10110331_ACTUADO_20261112_5ffdffae_7d61cf0a.pdf",
+          "sha256": "7d61cf0a6f8d9530cda9f2398e963fcad3e80eaea4c4c6e9f582327ffe0d3284",
+          "bytes": 1883379,
+          "fecha_descarga": "2026-11-29 14:19:35 -0400"
+        },
+        {
+          "actuado_uid": "3c134baa5f37599d",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10110331_EXTERNO_20261127_3c134baa_b4ecd9ed.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10110331_EXTERNO_20261127_3c134baa_b4ecd9ed.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/pdfs_internos/SIREJ_10110331_EXTERNO_20261127_3c134baa_b4ecd9ed.pdf",
+          "sha256": "b4ecd9ed2abc372c16aa2a4c24e47273bb8dff2dcd65c7f317e80bb10e7cc4d7",
+          "bytes": 3114763,
+          "fecha_descarga": "2026-11-29 14:19:49 -0400"
+        }
+      ]
+    }
   },
   {
     "nurej": "10140091",
@@ -385,13 +1293,393 @@
         "suma": "Cumplimiento Inmodificable Cosa Juzgada AV 131/2026 y Velo Art. 195 C.Com.",
         "fecha_ingreso": "2026-11-27 06:49",
         "via": "SIREJ_WEB",
-        "cargo": "CARGO_SIREJ_10140091_11B_Juzgado3Lab_CNS_091",
+        "cargo": "18611750",
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
-        "detalle_estado": "Radicado hoy en Sala Social 1ra y Juzgado 3ro Laboral"
+        "detalle_estado": "[SIREJ recepcionado=true] Dictamen: RECEPCIONADO_EN_PLAZO_SIN_PROVEER | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
       }
     ],
-    "boletas": []
+    "boletas": [
+      {
+        "serie": "SIREJ-WEB-18611750",
+        "tipo": "BOLETA_SIREJ_RECEPCIONADA",
+        "monto_bs": 0.0,
+        "fecha_pago": "2026-11-27 06:49",
+        "fecha_notif_plazo": null,
+        "entregada_digital": true,
+        "entregada_fisica": false
+      }
+    ],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:18:42 -0400",
+      "idexpediente": 346505,
+      "unidad_detectada": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "estado_proceso_sirej": "APELACION DE SENTENCIA",
+      "totales": {
+        "seguimiento": 279,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 1,
+        "seguimientonotificacion": 189
+      },
+      "partes_verificadas": [
+        "{\"id\": 1567552, \"nombre\": \"IGNACIO TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1567550, \"nombre\": \"CAJA NACIONAL DE SALUD REGIONAL CHUQUISACA  \", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1567551, \"nombre\": \"IVETH SILES ARIAS\", \"tipo\": \"DTE. REPRESENTANTE\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "24bf193e48701a5e",
+        "fecha": "2026-11-23 11:47:36",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usuario": "LVC00"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "27bd691fb8fe9292",
+        "fecha": "2026-11-23 11:47:36",
+        "nronotificacion": "10140091-92",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "f265e955cb7e3af8",
+          "nurej": "10140091",
+          "actuado_uid_externo": "b6bd785c083fcdb0",
+          "cargo_externo": "18611750",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(EXHORTO SUPLICATORIO)-Sirej-Web5571820JCSG-18611750",
+          "fecha_envio": "2026-11-27 06:49:36",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 06:49:36",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_EN_PLAZO_SIN_PROVEER",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:18:42 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [
+        "VELO SOCIETARIO 10140091: VASER LIPO CENTER S.R.L. y Marvin Medrano NO figuran en Lista de Partes (Art. 195 C.Com., SCP 0140/2019-S2 y Cosa Juzgada AV Firme 131/2026)."
+      ],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "9ced48560fff8fb2",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261120_9ced4856_065325a3.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261120_9ced4856_065325a3.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261120_9ced4856_065325a3.pdf",
+          "sha256": "065325a3348c0f86f423160ef2fc5d14dc2b0c09d79fdbe9b0793f8d37e06b85",
+          "bytes": 78480,
+          "fecha_descarga": "2026-11-29 14:09:44 -0400"
+        },
+        {
+          "actuado_uid": "d0f2f9fa72e75a96",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261112_d0f2f9fa_9671f9a3.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261112_d0f2f9fa_9671f9a3.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261112_d0f2f9fa_9671f9a3.pdf",
+          "sha256": "9671f9a3215ffbcce4e3af4e3d659041c6286cef97f2095d87d1abd9d283e6be",
+          "bytes": 83537,
+          "fecha_descarga": "2026-11-29 14:10:05 -0400"
+        },
+        {
+          "actuado_uid": "400d0f481c23ebe5",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261112_400d0f48_19f2db45.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261112_400d0f48_19f2db45.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261112_400d0f48_19f2db45.pdf",
+          "sha256": "19f2db452ddc36350a778676b17b8f8eba7541d13847aea22ec2277bf144b5b3",
+          "bytes": 62759,
+          "fecha_descarga": "2026-11-29 14:10:07 -0400"
+        },
+        {
+          "actuado_uid": "d338a49311013353",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261111_d338a493_6a57a7e5.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261111_d338a493_6a57a7e5.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261111_d338a493_6a57a7e5.pdf",
+          "sha256": "6a57a7e5402101e0b3b6322f180ca09a2cebe99f46413558952854a45b10af9c",
+          "bytes": 1199691,
+          "fecha_descarga": "2026-11-29 14:10:11 -0400"
+        },
+        {
+          "actuado_uid": "faef717d29d19a57",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261105_faef717d_3475630a.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261105_faef717d_3475630a.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261105_faef717d_3475630a.pdf",
+          "sha256": "3475630a346e66e53aa4f1aa2e84e10723dd0d18840bd74a88a10016fbfdb171",
+          "bytes": 85001,
+          "fecha_descarga": "2026-11-29 14:10:18 -0400"
+        },
+        {
+          "actuado_uid": "03f62b4b8274b6eb",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261104_03f62b4b_59eade56.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261104_03f62b4b_59eade56.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261104_03f62b4b_59eade56.pdf",
+          "sha256": "59eade565cb39aa5293f678ec0a06761fcec1e860cfaa962134a4b86075f111a",
+          "bytes": 1553059,
+          "fecha_descarga": "2026-11-29 14:10:20 -0400"
+        },
+        {
+          "actuado_uid": "c5e3e77c070799e5",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261104_c5e3e77c_8edac016.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261104_c5e3e77c_8edac016.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261104_c5e3e77c_8edac016.pdf",
+          "sha256": "8edac0163f28290f18a10d1d5bdc245eeaadd4fd7b1fd71f7a671357b6b36107",
+          "bytes": 56824,
+          "fecha_descarga": "2026-11-29 14:10:22 -0400"
+        },
+        {
+          "actuado_uid": "4b8cfd059fbc28e7",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261103_4b8cfd05_3a3a7fb8.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261103_4b8cfd05_3a3a7fb8.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261103_4b8cfd05_3a3a7fb8.pdf",
+          "sha256": "3a3a7fb809b9ecb654e31f17e68038059b6e16fc04d606d9a3a9e07b84db7e98",
+          "bytes": 1314263,
+          "fecha_descarga": "2026-11-29 14:10:28 -0400"
+        },
+        {
+          "actuado_uid": "e2078eac04630784",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261103_e2078eac_e40064f2.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261103_e2078eac_e40064f2.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261103_e2078eac_e40064f2.pdf",
+          "sha256": "e40064f2e71edb766e404257f666dbf9366dbed9bd45769a6fcdebb76c685b71",
+          "bytes": 59178,
+          "fecha_descarga": "2026-11-29 14:10:30 -0400"
+        },
+        {
+          "actuado_uid": "42b7ada661d0fc8b",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261023_42b7ada6_6f8468f6.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261023_42b7ada6_6f8468f6.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261023_42b7ada6_6f8468f6.pdf",
+          "sha256": "6f8468f6e9236ae46a7f68f727f0a4864820cbb767dfaf17e0e04751d0cb9374",
+          "bytes": 90768,
+          "fecha_descarga": "2026-11-29 14:10:31 -0400"
+        },
+        {
+          "actuado_uid": "c02c6c5b88f2574e",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261020_c02c6c5b_cfcdcc79.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261020_c02c6c5b_cfcdcc79.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261020_c02c6c5b_cfcdcc79.pdf",
+          "sha256": "cfcdcc794bedbc97923bd671bf17c97238af7a2f12242974fd450f043b78c5ff",
+          "bytes": 67354,
+          "fecha_descarga": "2026-11-29 14:10:32 -0400"
+        },
+        {
+          "actuado_uid": "03bf599ff2665684",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261006_03bf599f_6f67f3ad.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261006_03bf599f_6f67f3ad.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261006_03bf599f_6f67f3ad.pdf",
+          "sha256": "6f67f3ad380784e0ec40fa7eb11786b8898c9dcd7f6e75f16db9d9ebfa42fbed",
+          "bytes": 85298,
+          "fecha_descarga": "2026-11-29 14:10:44 -0400"
+        },
+        {
+          "actuado_uid": "ea35f747971586c9",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261005_ea35f747_01fd9f64.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261005_ea35f747_01fd9f64.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261005_ea35f747_01fd9f64.pdf",
+          "sha256": "01fd9f644ea0dbc020d93b196550f711efe15e98b3c0101046650e2006d8d7fb",
+          "bytes": 64806,
+          "fecha_descarga": "2026-11-29 14:10:53 -0400"
+        },
+        {
+          "actuado_uid": "58625ca78dc6da0a",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20261001_58625ca7_115aafd3.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20261001_58625ca7_115aafd3.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20261001_58625ca7_115aafd3.pdf",
+          "sha256": "115aafd36c144dfcbed967486a1745d68c01cfacc4fba3dee1daef7e51ea1ab8",
+          "bytes": 858777,
+          "fecha_descarga": "2026-11-29 14:10:55 -0400"
+        },
+        {
+          "actuado_uid": "33b0a1af761acaf5",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260930_33b0a1af_2f149195.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260930_33b0a1af_2f149195.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260930_33b0a1af_2f149195.pdf",
+          "sha256": "2f149195abcf4aa7e65e7e172ba5baa3bb69cee4c5854d58a8de5130f6e9f12c",
+          "bytes": 67211,
+          "fecha_descarga": "2026-11-29 14:10:56 -0400"
+        },
+        {
+          "actuado_uid": "5810621cc3a1f8b2",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260930_5810621c_62e39bf0.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260930_5810621c_62e39bf0.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260930_5810621c_62e39bf0.pdf",
+          "sha256": "62e39bf09e0667e6a044cc06ee384364ed1071f7d2e06bc7409ba576fa944b49",
+          "bytes": 58959,
+          "fecha_descarga": "2026-11-29 14:10:58 -0400"
+        },
+        {
+          "actuado_uid": "e6328464bb400e3b",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260929_e6328464_be75688f.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260929_e6328464_be75688f.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260929_e6328464_be75688f.pdf",
+          "sha256": "be75688f8f986328739dc56673befdc4c733a715a582fb868ddac3ff4b766fe8",
+          "bytes": 1914672,
+          "fecha_descarga": "2026-11-29 14:11:04 -0400"
+        },
+        {
+          "actuado_uid": "0814ad725e272575",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260928_0814ad72_15bac05a.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260928_0814ad72_15bac05a.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260928_0814ad72_15bac05a.pdf",
+          "sha256": "15bac05a2764d4a42a616fcedaaaae63fc138cd6c46f718c59f882e90d4ac399",
+          "bytes": 4175995,
+          "fecha_descarga": "2026-11-29 14:11:07 -0400"
+        },
+        {
+          "actuado_uid": "34e6830209b455b3",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260925_34e68302_d1c50649.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260925_34e68302_d1c50649.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260925_34e68302_d1c50649.pdf",
+          "sha256": "d1c50649a349800e487f6445556e51dce23b2322f702f512875b854f4207330f",
+          "bytes": 67850,
+          "fecha_descarga": "2026-11-29 14:11:09 -0400"
+        },
+        {
+          "actuado_uid": "e011865f47212c4e",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260923_e011865f_2f7106ef.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260923_e011865f_2f7106ef.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260923_e011865f_2f7106ef.pdf",
+          "sha256": "2f7106ef0ed98e4c794f9c9d91a6678684e10ef47dea782e906a8d7eacbf14c6",
+          "bytes": 65432,
+          "fecha_descarga": "2026-11-29 14:11:15 -0400"
+        },
+        {
+          "actuado_uid": "9618ed15c7dce5d4",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260922_9618ed15_cda89660.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260922_9618ed15_cda89660.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260922_9618ed15_cda89660.pdf",
+          "sha256": "cda89660cdfd7aa3df95f234743a22e08a532dd675244eca3c87f070b15196e2",
+          "bytes": 2060827,
+          "fecha_descarga": "2026-11-29 14:11:17 -0400"
+        },
+        {
+          "actuado_uid": "2837c91338606473",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260922_2837c913_cd636a5d.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260922_2837c913_cd636a5d.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260922_2837c913_cd636a5d.pdf",
+          "sha256": "cd636a5d4d1ee8f9035aa98c92ebf8c2c703f47198d5a994d74e6427ae55cd65",
+          "bytes": 69442,
+          "fecha_descarga": "2026-11-29 14:11:19 -0400"
+        },
+        {
+          "actuado_uid": "4541c83749cb9ecd",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260921_4541c837_91ffeeec.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260921_4541c837_91ffeeec.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260921_4541c837_91ffeeec.pdf",
+          "sha256": "91ffeeec17edf8f8f095fdc446249a996b6ec475ea3faac78c06dd00abde8b26",
+          "bytes": 1357538,
+          "fecha_descarga": "2026-11-29 14:11:30 -0400"
+        },
+        {
+          "actuado_uid": "08bcc8d5bba76613",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260921_08bcc8d5_ecdea83e.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260921_08bcc8d5_ecdea83e.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260921_08bcc8d5_ecdea83e.pdf",
+          "sha256": "ecdea83e524c054e645d496f72819e3cd80dfc3b2cce1aaf1fbe323b48882740",
+          "bytes": 67246,
+          "fecha_descarga": "2026-11-29 14:11:32 -0400"
+        },
+        {
+          "actuado_uid": "a5db99d6b10fbe04",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260918_a5db99d6_53a1581f.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260918_a5db99d6_53a1581f.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260918_a5db99d6_53a1581f.pdf",
+          "sha256": "53a1581fd56f49ad99b5ae7d2e48910e10a7a8be7c43f706dc67f18b957a3a3e",
+          "bytes": 1938329,
+          "fecha_descarga": "2026-11-29 14:11:33 -0400"
+        },
+        {
+          "actuado_uid": "af79606fb5f99fa1",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260916_af79606f_a3fc4954.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260916_af79606f_a3fc4954.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260916_af79606f_a3fc4954.pdf",
+          "sha256": "a3fc49543d453ed5d42b4b6dde2b0059d391c813a10a39d06fcf896b190471e3",
+          "bytes": 94822,
+          "fecha_descarga": "2026-11-29 14:18:06 -0400"
+        },
+        {
+          "actuado_uid": "0a71c658d97c4729",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260915_0a71c658_c07b6889.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260915_0a71c658_c07b6889.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260915_0a71c658_c07b6889.pdf",
+          "sha256": "c07b6889008ead8b3f0bc54251d3716e90ad88c4c88e42162d6d3133fa09aa87",
+          "bytes": 3741910,
+          "fecha_descarga": "2026-11-29 14:18:09 -0400"
+        },
+        {
+          "actuado_uid": "7b36378acfe8a50f",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260910_7b36378a_ab83c472.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260910_7b36378a_ab83c472.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260910_7b36378a_ab83c472.pdf",
+          "sha256": "ab83c47223c40a6d66ba61831a959abe2d2bea5470656976bbe7f87681c6c81c",
+          "bytes": 61216,
+          "fecha_descarga": "2026-11-29 14:18:10 -0400"
+        },
+        {
+          "actuado_uid": "ab1028c8ecaa30e1",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260909_ab1028c8_0f5f2217.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260909_ab1028c8_0f5f2217.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260909_ab1028c8_0f5f2217.pdf",
+          "sha256": "0f5f22178bfa5646a991dcb4ef7a5e1b7583369cbdc101f9e78804d0d120ab24",
+          "bytes": 8681231,
+          "fecha_descarga": "2026-11-29 14:18:14 -0400"
+        },
+        {
+          "actuado_uid": "a6c528cabdf986e2",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10140091_ACTUADO_20260907_a6c528ca_fab2f59b.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_ACTUADO_20260907_a6c528ca_fab2f59b.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_ACTUADO_20260907_a6c528ca_fab2f59b.pdf",
+          "sha256": "fab2f59b8af15d44e535877b403f5e674e65b265f398c1334b7573739ff5111c",
+          "bytes": 62125,
+          "fecha_descarga": "2026-11-29 14:18:15 -0400"
+        },
+        {
+          "actuado_uid": "e0684ea1172afa6a",
+          "fuente": "actuadosexternos",
+          "nombre_archivo": "SIREJ_10140091_EXTERNO_20261127_e0684ea1_32957711.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10140091_EXTERNO_20261127_e0684ea1_32957711.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10140091_CNS1_Lab3/pdfs_internos/SIREJ_10140091_EXTERNO_20261127_e0684ea1_32957711.pdf",
+          "sha256": "329577111f1f5493c5479fc0dd3456333e8c868725e905a887dae15f4aa4cb79",
+          "bytes": 3114427,
+          "fecha_descarga": "2026-11-29 14:18:29 -0400"
+        }
+      ]
+    }
   },
   {
     "nurej": "10209417",
@@ -414,7 +1702,8 @@
         "detalle_estado": "Multa suspendida por falta de ejecutoria Arts. 216 y 398 CPC"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": null
   },
   {
     "nurej": "10169733",
@@ -422,7 +1711,7 @@
     "caratula": "Sarah Irma Loayza Rojas c/ Vaser Lipo Center S.R.L. (Causa 63/2024)",
     "sede": "Juzgado 3ro del Trabajo y Sala Social 1ra",
     "fuero": "LABORAL",
-    "bloqueo_plataforma": "HABILITADO_FALTA_SRL_EN_LISTA_PARTES",
+    "bloqueo_plataforma": "HABILITADO",
     "tiene_web_id": false,
     "plazo_parte": null,
     "memoriales": [
@@ -435,9 +1724,144 @@
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
         "detalle_estado": "Queja ya en Sala Social 1ra; subiendo espejo 06B a J3"
+      },
+      {
+        "id_mem": "SIREJ-EXT-ce120ed7f8a5b1",
+        "suma": "Documento externo SIREJ ce120ed7f8a5b1d9",
+        "fecha_ingreso": "2026-11-29 11:54",
+        "via": "SIREJ_WEB",
+        "cargo": "ce120ed7f8a5b1d9",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:28:39 -0400",
+      "idexpediente": 391955,
+      "unidad_detectada": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "estado_proceso_sirej": "APELACION DE SENTENCIA",
+      "totales": {
+        "seguimiento": 203,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 125
+      },
+      "partes_verificadas": [
+        "{\"id\": 1826929, \"nombre\": \"CLINICA VASER LIPO CENTER  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1826930, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1826928, \"nombre\": \"JHIMY MAMANI CALLAPA\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1826927, \"nombre\": \"SARAH IRMA LOAYZA ROJAS\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "67765a94fa95759d",
+        "fecha": "2026-11-20 09:36:02",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usuario": "RFA00"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "2415005dcc7a15cf",
+        "fecha": "2026-11-20 09:36:02",
+        "nronotificacion": "10169733-62",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "a57b2f5e6c2465eb",
+          "nurej": "10169733",
+          "actuado_uid_externo": "ce120ed7f8a5b1d9",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:28:39 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10169733__06_ArchivoDirecto_SalaSocial1_18168005_Sarah_Queja_9Anexos",
+          "pdf_enviado": "06_SALA_SOCIAL_1RA_LUGAR_SEC_18168005__NUREJ_10169733__SARAH_LOAYZA_QUEJA_ART281_EJECUCION_AUTO20_APERSONAMIENTO_MARVIN_AUTOS_FRAGUADOS_AV131_Y_7_PRUEBAS_FIRMADO_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_SALA_SOCIAL_1RA_18168005_10169733_20261126_210901.pdf",
+          "fecha_envio": "2026-11-26 21:09:01 -0400"
+        },
+        {
+          "clave_envio": "10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas",
+          "pdf_enviado": "06B_JUZGADO_3_TRABAJO__NUREJ_10169733__SARAH_LOAYZA_MARTIRIO_ESPEJO_QUEJA_SALA_SOCIAL_18611679_VELO_ART195_Y_PRUEBAS_QR_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135709_A4.pdf",
+          "fecha_envio": "2026-11-27 13:57:10 -0400"
+        }
+      ],
+      "alertas_cruce": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10169733__06_ArchivoDirecto_SalaSocial1_18168005_Sarah_Queja_9Anexos (2026-11-26 21:09:01 -0400).",
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas (2026-11-27 13:57:10 -0400)."
+      ],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "0db3b09526c0895d",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169733_ACTUADO_20261119_0db3b095_887f8e90.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169733_ACTUADO_20261119_0db3b095_887f8e90.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261119_0db3b095_887f8e90.pdf",
+          "sha256": "887f8e9064016448980f336709ae5a1493adaf74e9e6be503370e82ee9327c2f",
+          "bytes": 81423,
+          "fecha_descarga": "2026-11-29 14:27:31 -0400"
+        },
+        {
+          "actuado_uid": "f95b03e60867a9ad",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169733_ACTUADO_20261118_f95b03e6_369ed444.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169733_ACTUADO_20261118_f95b03e6_369ed444.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261118_f95b03e6_369ed444.pdf",
+          "sha256": "369ed444c9d4bada9056296c42be1f9775ae7a82c8cdb543eb88cba31ccf6bab",
+          "bytes": 58459,
+          "fecha_descarga": "2026-11-29 14:27:53 -0400"
+        },
+        {
+          "actuado_uid": "d04c2ff1c4e356d6",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169733_ACTUADO_20261117_d04c2ff1_e2c74aae.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169733_ACTUADO_20261117_d04c2ff1_e2c74aae.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261117_d04c2ff1_e2c74aae.pdf",
+          "sha256": "e2c74aaee0fa2814c0b8446dcbe273573a32e7cc1e6485ed850f38f7af590214",
+          "bytes": 8767530,
+          "fecha_descarga": "2026-11-29 14:28:12 -0400"
+        },
+        {
+          "actuado_uid": "16f812cde9f0ef35",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169733_ACTUADO_20261112_16f812cd_58ad19eb.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169733_ACTUADO_20261112_16f812cd_58ad19eb.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261112_16f812cd_58ad19eb.pdf",
+          "sha256": "58ad19eb19c6c95fb97d1880f95bb61a1f096bb0e7ec4b1a5674967320c5e370",
+          "bytes": 63177,
+          "fecha_descarga": "2026-11-29 14:28:13 -0400"
+        },
+        {
+          "actuado_uid": "780385ac7c7f7f91",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169733_ACTUADO_20261110_780385ac_251eb386.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169733_ACTUADO_20261110_780385ac_251eb386.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261110_780385ac_251eb386.pdf",
+          "sha256": "251eb3862ea9298d8817d15f016a026f0235b7e143c8af1b454b25ac43a4619f",
+          "bytes": 87027,
+          "fecha_descarga": "2026-11-29 14:28:15 -0400"
+        }
+      ]
+    }
   },
   {
     "nurej": "10216301",
@@ -463,9 +1887,96 @@
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
         "detalle_estado": "Vence miercoles 02/12/2026; se sube hoy mismo"
+      },
+      {
+        "id_mem": "SIREJ-EXT-9476a78d8239f9",
+        "suma": "Documento externo SIREJ 9476a78d8239f938",
+        "fecha_ingreso": "2026-11-29 12:02",
+        "via": "SIREJ_WEB",
+        "cargo": "9476a78d8239f938",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:48:34 -0400",
+      "idexpediente": 456056,
+      "unidad_detectada": "JUZGADO DISCIPLINARIO 1.",
+      "estado_proceso_sirej": "CON OBSERVACION",
+      "totales": {
+        "seguimiento": 11,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 2
+      },
+      "partes_verificadas": [
+        "{\"id\": 2187754, \"nombre\": \"GRENN BOLLING VIRUEZ\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2187753, \"nombre\": \"JUEZA DE JUZGADO DE PARTIDO TERCERO DEL TRABAJO Y SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO DE LA CAPITAL  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2187752, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "b8e3d72372b07531",
+        "fecha": "2026-11-27 13:45:19",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO DISCIPLINARIO 1.",
+        "usuario": "WEBSI"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "4adf1cbe40ffb2f1",
+        "fecha": "2026-11-27 11:09:30",
+        "nronotificacion": "10216301-1",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "f1c04af8f4490ba0",
+          "nurej": "10216301",
+          "actuado_uid_externo": "9476a78d8239f938",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:48:34 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h",
+          "pdf_enviado": "08B_MAGIS_JD1__NUREJ_10216301__SUBSANACION_Y_COMPLEMENTACION_PREVENTIVA_72H_INFORMALISMO_ART7_ACUERDO_020_2018_Y_PRUEBAS_QR_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134746_A4.pdf",
+          "fecha_envio": "2026-11-27 13:47:47 -0400"
+        }
+      ],
+      "alertas_cruce": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h (2026-11-27 13:47:47 -0400)."
+      ],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "d269d147ae38dea4",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10216301_ACTUADO_20261126_d269d147_483baba5.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10216301_ACTUADO_20261126_d269d147_483baba5.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/pdfs_internos/SIREJ_10216301_ACTUADO_20261126_d269d147_483baba5.pdf",
+          "sha256": "483baba5abed928b343707453aa24238b0191e4d4fcd9b31b46ba92fb3a4f5d9",
+          "bytes": 96151,
+          "fecha_descarga": "2026-11-29 14:48:11 -0400"
+        }
+      ]
+    }
   },
   {
     "nurej": "10216299",
@@ -486,9 +1997,90 @@
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
         "detalle_estado": "Estado PRESENTADO 25/11/2026 13:10:14"
+      },
+      {
+        "id_mem": "SIREJ-EXT-69d54720f26b43",
+        "suma": "Documento externo SIREJ 69d54720f26b4300",
+        "fecha_ingreso": "2026-11-29 12:01",
+        "via": "SIREJ_WEB",
+        "cargo": "69d54720f26b4300",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:47:37 -0400",
+      "idexpediente": 456053,
+      "unidad_detectada": "JUZGADO DISCIPLINARIO 2.",
+      "estado_proceso_sirej": "PARA RESOLUCION",
+      "totales": {
+        "seguimiento": 7,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 0
+      },
+      "partes_verificadas": [
+        "{\"id\": 2187742, \"nombre\": \"GRENNY BOLLING VIRUEZ\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2187743, \"nombre\": \"JUEZA DEL JUZGADO DE PARTIDO TERCERO DEL TRABAJO Y SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO DE LA CAPITAL  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2187744, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "3738379bd5879645",
+        "fecha": "2026-11-27 16:43:51",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO DISCIPLINARIO 2.",
+        "usuario": "RMN00"
+      },
+      "ultima_notificacion_casillero": null,
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "3c46529384ad4c80",
+          "nurej": "10216299",
+          "actuado_uid_externo": "69d54720f26b4300",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:47:37 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10216299__08C_Magis_JD2_Complementacion_Preventiva_72h",
+          "pdf_enviado": "08C_MAGIS_JD2__NUREJ_10216299__SUBSANACION_Y_COMPLEMENTACION_PREVENTIVA_72H_INFORMALISMO_ART7_ACUERDO_020_2018_Y_PRUEBAS_QR_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_10216299_08C_Magis_JD2_10216299_Complementacion_72h_20261127_134946_A4.pdf",
+          "fecha_envio": "2026-11-27 13:49:46 -0400"
+        }
+      ],
+      "alertas_cruce": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10216299__08C_Magis_JD2_Complementacion_Preventiva_72h (2026-11-27 13:49:46 -0400)."
+      ],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "a482c137928e5782",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10216299_ACTUADO_20261127_a482c137_d79c8602.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10216299_ACTUADO_20261127_a482c137_d79c8602.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216299_Magis_Nuevo_10216299/pdfs_internos/SIREJ_10216299_ACTUADO_20261127_a482c137_d79c8602.pdf",
+          "sha256": "d79c8602cf30c0960592e9280b58a86d5283d96f2a885ced7dd4663f58b1a610",
+          "bytes": 9690,
+          "fecha_descarga": "2026-11-29 14:47:13 -0400"
+        }
+      ]
+    }
   },
   {
     "nurej": "10216352",
@@ -509,9 +2101,79 @@
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
         "detalle_estado": "Recepcionado hoy 27/11/2026 11:54:09 en JD 1ro"
+      },
+      {
+        "id_mem": "SIREJ-EXT-12f51f83207eda",
+        "suma": "Documento externo SIREJ 12f51f83207eda6a",
+        "fecha_ingreso": "2026-11-29 12:03",
+        "via": "SIREJ_WEB",
+        "cargo": "12f51f83207eda6a",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:49:31 -0400",
+      "idexpediente": 456118,
+      "unidad_detectada": "JUZGADO DISCIPLINARIO 1.",
+      "estado_proceso_sirej": "PRESENTADO",
+      "totales": {
+        "seguimiento": 4,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 0
+      },
+      "partes_verificadas": [
+        "{\"id\": 2188093, \"nombre\": \"GRENNY BOLLING VIRUEZ\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2188092, \"nombre\": \"JUEZ TITULAR DE JUZGADO DE PARTIDO DEL TRABAJO Y SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO DE LA CAPITAL  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2188091, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "92d760d2c5f77de3",
+        "fecha": "2026-11-27 11:54:09",
+        "actuado": "RECEPCION DE EXPEDIENTE",
+        "unidad": "JUZGADO DISCIPLINARIO 1.",
+        "usuario": "NRP00"
+      },
+      "ultima_notificacion_casillero": null,
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "a381ea520c7410db",
+          "nurej": "10216352",
+          "actuado_uid_externo": "12f51f83207eda6a",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:49:31 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10216352__08D_Magis_JD1_Complementacion_Preventiva_72h",
+          "pdf_enviado": "08D_MAGIS_JD1__NUREJ_10216352__SUBSANACION_Y_COMPLEMENTACION_PREVENTIVA_72H_INFORMALISMO_ART7_ACUERDO_020_2018_Y_PRUEBAS_QR_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_10216352_08D_Magis_JD1_10216352_Complementacion_72h_20261127_135143_A4.pdf",
+          "fecha_envio": "2026-11-27 13:51:44 -0400"
+        }
+      ],
+      "alertas_cruce": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10216352__08D_Magis_JD1_Complementacion_Preventiva_72h (2026-11-27 13:51:44 -0400)."
+      ],
+      "pdfs_descargados_sha256": []
+    }
   },
   {
     "nurej": "10215137",
@@ -532,8 +2194,1287 @@
         "estado": "INGRESADO_SIN_PROVEER",
         "plazo_juez": "AUTO_5D",
         "detalle_estado": "Medida precautoria verificacion libros Art. 197 Ley 025"
+      },
+      {
+        "id_mem": "SIREJ-EXT-c4a1a9447834ac",
+        "suma": "Documento externo SIREJ c4a1a9447834aca2",
+        "fecha_ingreso": "2026-11-29 12:00",
+        "via": "SIREJ_WEB",
+        "cargo": "c4a1a9447834aca2",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
       }
     ],
-    "boletas": []
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:46:38 -0400",
+      "idexpediente": 454663,
+      "unidad_detectada": "JUZGADO DISCIPLINARIO 2.",
+      "estado_proceso_sirej": "CONCLUIDO",
+      "totales": {
+        "seguimiento": 32,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 16
+      },
+      "partes_verificadas": [
+        "{\"id\": 2180808, \"nombre\": \"BETTY NOGALES BOHORQUEZ\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2180807, \"nombre\": \"JUEZA TITULAR DEL JUZGADO PUBLICO CIVIL Y COMERCIAL N°7 DE LA CAPITAL  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2180812, \"nombre\": \"KAREN ENILSE JAHEN QUISPE\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2180811, \"nombre\": \"OFICIAL DE DILIGENCIAS DEL JUZGADO PUBLICO DE CIVIL Y COMERCIAL N°7 DE LA CAPITAL  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2180810, \"nombre\": \"RODRIGO VACA GUZMAN \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2180809, \"nombre\": \"SECRETARIO ABOGADO DEL JUZGADO PUBLICO DE CIVIL Y COMERCIAL N°7 DE LA CAPITAL  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2180806, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "65e1643d1114876e",
+        "fecha": "2026-11-27 15:31:50",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 2.",
+        "usuario": "GRR02"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "37097f90da75f35d",
+        "fecha": "2026-11-27 15:31:50",
+        "nronotificacion": "10215137-5",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 2."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "9fcce7c2353a823c",
+          "nurej": "10215137",
+          "actuado_uid_externo": "c4a1a9447834aca2",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:46:38 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7",
+          "pdf_enviado": "08A_MAGIS_JD2__NUREJ_10215137__ARRIME_SOBREVINIENTE_RETENCION_144H_HOJAS_SUELTAS_HORA_EN_BLANCO_Y_CARGOS_SALA_CON_PRUEBAS_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_10215137_08A_Magis_JD2_10215137_Arrime_J7_20261127_134547_A4.pdf",
+          "fecha_envio": "2026-11-27 13:45:47 -0400"
+        }
+      ],
+      "alertas_cruce": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10215137__08A_Magis_JD2_Arrime_Sobreviniente_J7 (2026-11-27 13:45:47 -0400)."
+      ],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "f5975c83ee4f5858",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215137_ACTUADO_20261126_f5975c83_019cceb0.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215137_ACTUADO_20261126_f5975c83_019cceb0.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10215137_Magis_J7_TD40/pdfs_internos/SIREJ_10215137_ACTUADO_20261126_f5975c83_019cceb0.pdf",
+          "sha256": "019cceb03cf06d769bd58f3b4ec29465ace97cc02e7b7bd1da4b970bcc64988f",
+          "bytes": 47743,
+          "fecha_descarga": "2026-11-29 14:46:09 -0400"
+        },
+        {
+          "actuado_uid": "f63a32748ca52b1c",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215137_ACTUADO_20261124_f63a3274_cc2ccc28.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215137_ACTUADO_20261124_f63a3274_cc2ccc28.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10215137_Magis_J7_TD40/pdfs_internos/SIREJ_10215137_ACTUADO_20261124_f63a3274_cc2ccc28.pdf",
+          "sha256": "cc2ccc285777044005db54de3c07a849e4d2e036364ac8fa014aa5ddac647a7b",
+          "bytes": 60636,
+          "fecha_descarga": "2026-11-29 14:46:10 -0400"
+        },
+        {
+          "actuado_uid": "9d9eb8442ce0d8b0",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215137_ACTUADO_20261118_9d9eb844_a3952936.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215137_ACTUADO_20261118_9d9eb844_a3952936.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10215137_Magis_J7_TD40/pdfs_internos/SIREJ_10215137_ACTUADO_20261118_9d9eb844_a3952936.pdf",
+          "sha256": "a3952936f23572dd12584423b6569aed207f92c3a88db2b891d6b5e0305063b0",
+          "bytes": 41586,
+          "fecha_descarga": "2026-11-29 14:46:12 -0400"
+        },
+        {
+          "actuado_uid": "d2e3bb4f0c1e1878",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215137_ACTUADO_20261116_d2e3bb4f_c743eab5.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215137_ACTUADO_20261116_d2e3bb4f_c743eab5.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10215137_Magis_J7_TD40/pdfs_internos/SIREJ_10215137_ACTUADO_20261116_d2e3bb4f_c743eab5.pdf",
+          "sha256": "c743eab520c4c901369dc50629712db1850ecfb673a3179bd862943d800eaccb",
+          "bytes": 101575,
+          "fecha_descarga": "2026-11-29 14:46:13 -0400"
+        },
+        {
+          "actuado_uid": "8c5c55b1eea096f0",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215137_ACTUADO_20261106_8c5c55b1_41a0c377.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215137_ACTUADO_20261106_8c5c55b1_41a0c377.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10215137_Magis_J7_TD40/pdfs_internos/SIREJ_10215137_ACTUADO_20261106_8c5c55b1_41a0c377.pdf",
+          "sha256": "41a0c3770d8aaded1ad8d47239ff2450d401ace3fab8e9ef497ec434679558f5",
+          "bytes": 91707,
+          "fecha_descarga": "2026-11-29 14:46:14 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10215380",
+    "frente": "SIREJ_10215380",
+    "caratula": "Proceso NUREJ 10215380",
+    "sede": "JUZGADO PUBLICO CIVIL 13",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-0e38b2392a2330",
+        "suma": "Documento externo SIREJ 0e38b2392a233020",
+        "fecha_ingreso": "2026-11-29 11:52",
+        "via": "SIREJ_WEB",
+        "cargo": "0e38b2392a233020",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:25:30 -0400",
+      "idexpediente": 454954,
+      "unidad_detectada": "JUZGADO PUBLICO CIVIL 13",
+      "estado_proceso_sirej": "observada",
+      "totales": {
+        "seguimiento": 15,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 4
+      },
+      "partes_verificadas": [
+        "{\"id\": 2182373, \"nombre\": \"MARIA CECILIA GARCIA LOAYZA\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2182374, \"nombre\": \"SARAH IRMA LOAYZA ROJAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2182372, \"nombre\": \"MARVIN GILMAR MEDRANO CHAMOSO\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 2182371, \"nombre\": \"VASER LIPO CENTER S.R.L.  \", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "2ca347feec2792d4",
+        "fecha": "2026-11-26 10:39:18",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO PUBLICO CIVIL 13",
+        "usuario": "WEBSI"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "44d1182d0a0be33d",
+        "fecha": "2026-11-23 14:49:19",
+        "nronotificacion": "10215380-2",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO PUBLICO CIVIL 13"
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "1d4a7e3d35d54a49",
+          "nurej": "10215380",
+          "actuado_uid_externo": "0e38b2392a233020",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:25:30 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10215380__01_J13_Enmienda_ASFI_239514",
+          "pdf_enviado": "01_JUZGADO_13_CIVIL__NUREJ_10215380__MEMORIAL_FIRMADO_ENMIENDA_NOMBRES_ASFI_239514_Y_ANEXOS_QR.pdf",
+          "cargo_pdf": "CARGO_SIREJ_10215380_01_J13_Enmienda_ASFI_239514_20261126_123910.pdf",
+          "fecha_envio": "2026-11-26 12:39:10 -0400"
+        }
+      ],
+      "alertas_cruce": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10215380__01_J13_Enmienda_ASFI_239514 (2026-11-26 12:39:10 -0400)."
+      ],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "b5416a6b5433e965",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215380_ACTUADO_20261119_b5416a6b_faa84cf9.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215380_ACTUADO_20261119_b5416a6b_faa84cf9.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10215380_Cobro_Civil_Loayza_J13/pdfs_internos/SIREJ_10215380_ACTUADO_20261119_b5416a6b_faa84cf9.pdf",
+          "sha256": "faa84cf90b442659c2457652f8b467606eb8ebb4fe56b4b9cb934ee0d09b2736",
+          "bytes": 67397,
+          "fecha_descarga": "2026-11-29 14:25:05 -0400"
+        },
+        {
+          "actuado_uid": "9c234e570973a915",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215380_ACTUADO_20261111_9c234e57_24e403d1.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215380_ACTUADO_20261111_9c234e57_24e403d1.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10215380_Cobro_Civil_Loayza_J13/pdfs_internos/SIREJ_10215380_ACTUADO_20261111_9c234e57_24e403d1.pdf",
+          "sha256": "24e403d143b817a394edc1942cf7d9c3cae4bbee81a497b87ab3f7bacbf6a73f",
+          "bytes": 52350,
+          "fecha_descarga": "2026-11-29 14:25:06 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10169732",
+    "frente": "SIREJ_10169732",
+    "caratula": "Proceso NUREJ 10169732",
+    "sede": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-bb3d249112c589",
+        "suma": "Documento externo SIREJ bb3d249112c589fd",
+        "fecha_ingreso": "2026-11-29 11:53",
+        "via": "SIREJ_WEB",
+        "cargo": "bb3d249112c589fd",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:26:55 -0400",
+      "idexpediente": 391954,
+      "unidad_detectada": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "estado_proceso_sirej": "APELACION DE SENTENCIA",
+      "totales": {
+        "seguimiento": 125,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 56
+      },
+      "partes_verificadas": [
+        "{\"id\": 1826925, \"nombre\": \"CLINICA VASER LIPO CENTER  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1826926, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1826924, \"nombre\": \"JHIMY MAMANI CALLAPA\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1826923, \"nombre\": \"MARIA CECILIA GARCIA LOAYZA\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "c936e8ac4de6c780",
+        "fecha": "2026-10-16 10:03:36",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usuario": "RHMI1"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "c09e11ff48d4d671",
+        "fecha": "2026-08-20 10:48:11",
+        "nronotificacion": "10169732-30",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "4674046f1786fdb7",
+          "nurej": "10169732",
+          "actuado_uid_externo": "bb3d249112c589fd",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:26:55 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "2d50e74dca2a2497",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169732_ACTUADO_20260819_2d50e74d_a575465f.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169732_ACTUADO_20260819_2d50e74d_a575465f.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169732_Cecilia_Garcia_Lab3/pdfs_internos/SIREJ_10169732_ACTUADO_20260819_2d50e74d_a575465f.pdf",
+          "sha256": "a575465f78e7780fb94eeac900b54524cdba76b151773593261f2f2d291f1625",
+          "bytes": 69162,
+          "fecha_descarga": "2026-11-29 14:26:05 -0400"
+        },
+        {
+          "actuado_uid": "ef3cf2c10bf4e6c3",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169732_ACTUADO_20260817_ef3cf2c1_a4c4cbab.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169732_ACTUADO_20260817_ef3cf2c1_a4c4cbab.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169732_Cecilia_Garcia_Lab3/pdfs_internos/SIREJ_10169732_ACTUADO_20260817_ef3cf2c1_a4c4cbab.pdf",
+          "sha256": "a4c4cbabd0dfd7d720847e3f4c14c937b6b64949e26e475e6f5a59d5075522b1",
+          "bytes": 19988,
+          "fecha_descarga": "2026-11-29 14:26:06 -0400"
+        },
+        {
+          "actuado_uid": "2e9e7bb0d6058d29",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169732_ACTUADO_20250421_2e9e7bb0_9f0a4e25.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169732_ACTUADO_20250421_2e9e7bb0_9f0a4e25.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169732_Cecilia_Garcia_Lab3/pdfs_internos/SIREJ_10169732_ACTUADO_20250421_2e9e7bb0_9f0a4e25.pdf",
+          "sha256": "9f0a4e25390092d128c7295a670059439691f12bf3f3e1e12d6e5d90b947d6e7",
+          "bytes": 57469,
+          "fecha_descarga": "2026-11-29 14:26:08 -0400"
+        },
+        {
+          "actuado_uid": "c1b7744eafed1d4d",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169732_ACTUADO_20250407_c1b7744e_f4af5811.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169732_ACTUADO_20250407_c1b7744e_f4af5811.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169732_Cecilia_Garcia_Lab3/pdfs_internos/SIREJ_10169732_ACTUADO_20250407_c1b7744e_f4af5811.pdf",
+          "sha256": "f4af5811c65f8b1cd743b3a864954630b5a072062929f3d2b7ab553900b18e4a",
+          "bytes": 37733,
+          "fecha_descarga": "2026-11-29 14:26:09 -0400"
+        },
+        {
+          "actuado_uid": "80bd11f5624333f9",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10169732_ACTUADO_20250326_80bd11f5_64aca7bf.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10169732_ACTUADO_20250326_80bd11f5_64aca7bf.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169732_Cecilia_Garcia_Lab3/pdfs_internos/SIREJ_10169732_ACTUADO_20250326_80bd11f5_64aca7bf.pdf",
+          "sha256": "64aca7bf31206d856340a81b60fb10d3dc2b7065c7d730be740daa046a847e9c",
+          "bytes": 46214,
+          "fecha_descarga": "2026-11-29 14:26:30 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10170309",
+    "frente": "SIREJ_10170309",
+    "caratula": "Proceso NUREJ 10170309",
+    "sede": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-bddda3b43f37b6",
+        "suma": "Documento externo SIREJ bddda3b43f37b63a",
+        "fecha_ingreso": "2026-11-29 11:55",
+        "via": "SIREJ_WEB",
+        "cargo": "bddda3b43f37b63a",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:29:57 -0400",
+      "idexpediente": 392884,
+      "unidad_detectada": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "estado_proceso_sirej": "CON ADMISIÓN",
+      "totales": {
+        "seguimiento": 138,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 88
+      },
+      "partes_verificadas": [
+        "{\"id\": 1832657, \"nombre\": \"CLINICA VASER LIPO CENTER  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1832658, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1832655, \"nombre\": \"JHIMY MAMANI CALLAPA\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1832654, \"nombre\": \"KAREN DANIELA PANIAGUA ECHALAR\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "9e68d896dedff4bc",
+        "fecha": "2026-10-15 10:16:18",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usuario": "RHMI1"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "cb7222141663495f",
+        "fecha": "2026-07-01 14:40:43",
+        "nronotificacion": "10170309-39",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 1."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "fcea9be898a16a59",
+          "nurej": "10170309",
+          "actuado_uid_externo": "bddda3b43f37b63a",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:29:57 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "400b8b22a8a5ac05",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170309_ACTUADO_20260630_400b8b22_0c63fbcd.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170309_ACTUADO_20260630_400b8b22_0c63fbcd.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260630_400b8b22_0c63fbcd.pdf",
+          "sha256": "0c63fbcdbbd464189ca5ad7a71c8c7aa7e10c6291dbcfca2dfbcc9c377bd7fc2",
+          "bytes": 56115,
+          "fecha_descarga": "2026-11-29 14:29:13 -0400"
+        },
+        {
+          "actuado_uid": "eb8737d8dcf8be0a",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170309_ACTUADO_20260612_eb8737d8_9793194f.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170309_ACTUADO_20260612_eb8737d8_9793194f.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260612_eb8737d8_9793194f.pdf",
+          "sha256": "9793194f62d93b38cfac94f62a206610ed062d87583afa77e64b1cccf3b8f2e0",
+          "bytes": 32960,
+          "fecha_descarga": "2026-11-29 14:29:14 -0400"
+        },
+        {
+          "actuado_uid": "42524c4651c2c0bc",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170309_ACTUADO_20260612_42524c46_5904a9ae.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170309_ACTUADO_20260612_42524c46_5904a9ae.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260612_42524c46_5904a9ae.pdf",
+          "sha256": "5904a9aead30cdaa4db41417010bfd4b18379bca13918b96617aaa0aba37f648",
+          "bytes": 65043,
+          "fecha_descarga": "2026-11-29 14:29:16 -0400"
+        },
+        {
+          "actuado_uid": "7284e122c54619ff",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170309_ACTUADO_20260612_7284e122_7e7e8e7b.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170309_ACTUADO_20260612_7284e122_7e7e8e7b.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260612_7284e122_7e7e8e7b.pdf",
+          "sha256": "7e7e8e7bc2796f2de837331972e9468e1e6880fd447f3a22896d7bd86136a6ff",
+          "bytes": 33922,
+          "fecha_descarga": "2026-11-29 14:29:17 -0400"
+        },
+        {
+          "actuado_uid": "ddb214fe892f37d7",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170309_ACTUADO_20260611_ddb214fe_0814b450.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170309_ACTUADO_20260611_ddb214fe_0814b450.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260611_ddb214fe_0814b450.pdf",
+          "sha256": "0814b450afad55b79cf0709e6a3a2eee1a57d06f3d777ac50ec6a7249db5cb36",
+          "bytes": 6685366,
+          "fecha_descarga": "2026-11-29 14:29:33 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10170498",
+    "frente": "SIREJ_10170498",
+    "caratula": "Proceso NUREJ 10170498",
+    "sede": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "fuero": "CIVIL",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-775d9da5b036ad",
+        "suma": "Documento externo SIREJ 775d9da5b036ade8",
+        "fecha_ingreso": "2026-11-29 11:56",
+        "via": "SIREJ_WEB",
+        "cargo": "775d9da5b036ade8",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:31:23 -0400",
+      "idexpediente": 393158,
+      "unidad_detectada": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "estado_proceso_sirej": "APELACION DE SENTENCIA",
+      "totales": {
+        "seguimiento": 123,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 59
+      },
+      "partes_verificadas": [
+        "{\"id\": 1834209, \"nombre\": \"CLINICA VASER LIPO CENTER  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1834210, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1834208, \"nombre\": \"JHIMY MAMANI CALLAPA\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1834207, \"nombre\": \"NOELIA SARINA NUÑEZ SARABIA\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "ab13ad9ec42eb5da",
+        "fecha": "2026-10-15 09:58:41",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usuario": "RHMI1"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "5827e6a7fd4eef1a",
+        "fecha": "2026-09-02 14:56:07",
+        "nronotificacion": "10170498-27",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "892d4e74e2d777b1",
+          "nurej": "10170498",
+          "actuado_uid_externo": "775d9da5b036ade8",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:31:23 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "558e85303e8f0e54",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170498_ACTUADO_20260901_558e8530_accf1ba4.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170498_ACTUADO_20260901_558e8530_accf1ba4.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170498_Nohelia_Nunez_Lab3/pdfs_internos/SIREJ_10170498_ACTUADO_20260901_558e8530_accf1ba4.pdf",
+          "sha256": "accf1ba44b7c302f985c415be4202ec6057ba3e6ba680701cde288a5f70d8b43",
+          "bytes": 66222,
+          "fecha_descarga": "2026-11-29 14:30:32 -0400"
+        },
+        {
+          "actuado_uid": "f0b692e394ec82bb",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170498_ACTUADO_20260831_f0b692e3_aa20f36a.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170498_ACTUADO_20260831_f0b692e3_aa20f36a.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170498_Nohelia_Nunez_Lab3/pdfs_internos/SIREJ_10170498_ACTUADO_20260831_f0b692e3_aa20f36a.pdf",
+          "sha256": "aa20f36a9d37487b241b8fd48c4fa5d0eb0a41bfbe1798d7cf8cf7cdcb3faacf",
+          "bytes": 20061,
+          "fecha_descarga": "2026-11-29 14:30:34 -0400"
+        },
+        {
+          "actuado_uid": "14335f37bc8af0f7",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170498_ACTUADO_20250326_14335f37_b06fbe92.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170498_ACTUADO_20250326_14335f37_b06fbe92.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170498_Nohelia_Nunez_Lab3/pdfs_internos/SIREJ_10170498_ACTUADO_20250326_14335f37_b06fbe92.pdf",
+          "sha256": "b06fbe92b7405f2c7c0dfa86864e2d2b1c334c028bf7225389e32905b5e4d3cc",
+          "bytes": 57292,
+          "fecha_descarga": "2026-11-29 14:30:35 -0400"
+        },
+        {
+          "actuado_uid": "582f227d0f4c5e8a",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170498_ACTUADO_20250312_582f227d_e78d11f0.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170498_ACTUADO_20250312_582f227d_e78d11f0.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170498_Nohelia_Nunez_Lab3/pdfs_internos/SIREJ_10170498_ACTUADO_20250312_582f227d_e78d11f0.pdf",
+          "sha256": "e78d11f0682ec31e4b77cf45c4d790f7e32352df2daea23a6549c85d85baf94a",
+          "bytes": 48276,
+          "fecha_descarga": "2026-11-29 14:30:37 -0400"
+        },
+        {
+          "actuado_uid": "48dca3715f9cc3fe",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10170498_ACTUADO_20250227_48dca371_edfe32fb.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10170498_ACTUADO_20250227_48dca371_edfe32fb.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170498_Nohelia_Nunez_Lab3/pdfs_internos/SIREJ_10170498_ACTUADO_20250227_48dca371_edfe32fb.pdf",
+          "sha256": "edfe32fbbadc39790e2e4d8304c5f9c49c7e5cdd5f779b46f7bcef713210b03b",
+          "bytes": 47794,
+          "fecha_descarga": "2026-11-29 14:30:59 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10172234",
+    "frente": "SIREJ_10172234",
+    "caratula": "Proceso NUREJ 10172234",
+    "sede": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+    "fuero": "LABORAL",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-16ccbfa0d128e2",
+        "suma": "Documento externo SIREJ 16ccbfa0d128e21f",
+        "fecha_ingreso": "2026-11-29 11:56",
+        "via": "SIREJ_WEB",
+        "cargo": "16ccbfa0d128e21f",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:33:02 -0400",
+      "idexpediente": 395855,
+      "unidad_detectada": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "estado_proceso_sirej": "PRESENTADO",
+      "totales": {
+        "seguimiento": 104,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 68
+      },
+      "partes_verificadas": [
+        "{\"id\": 1850194, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DDO. REPRESENTANTE\"}",
+        "{\"id\": 1850193, \"nombre\": \"CLINICA VASER LIPO CENTER  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1850191, \"nombre\": \"MILTON CHAVEZ ROMERO\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1850192, \"nombre\": \"JHIMY MAMANI CALLAPA\", \"tipo\": \"DTE. REPRESENTANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "2e6a5030da50575e",
+        "fecha": "2026-11-27 15:14:47",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usuario": "MGAR0"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "98d6d6e91c0c3ac9",
+        "fecha": "2026-11-27 15:14:47",
+        "nronotificacion": "10172234-32",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "f368af94f116e30c",
+          "nurej": "10172234",
+          "actuado_uid_externo": "16ccbfa0d128e21f",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:33:02 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "ca493c002e468024",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172234_ACTUADO_20261126_ca493c00_7eaa22fd.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172234_ACTUADO_20261126_ca493c00_7eaa22fd.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172234_Milton_Chavez_Lab4/pdfs_internos/SIREJ_10172234_ACTUADO_20261126_ca493c00_7eaa22fd.pdf",
+          "sha256": "7eaa22fd6941cfdcfcbb9640b913bc4a694274b9287b52aacd76702384d32f55",
+          "bytes": 45939,
+          "fecha_descarga": "2026-11-29 14:31:58 -0400"
+        },
+        {
+          "actuado_uid": "f6fcaa7d5e4edc78",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172234_ACTUADO_20261123_f6fcaa7d_13bb5896.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172234_ACTUADO_20261123_f6fcaa7d_13bb5896.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172234_Milton_Chavez_Lab4/pdfs_internos/SIREJ_10172234_ACTUADO_20261123_f6fcaa7d_13bb5896.pdf",
+          "sha256": "13bb5896a9a0b9aa3cbaa8546ffb24ebbe2b96961a47ebef71797c152d41312c",
+          "bytes": 46090,
+          "fecha_descarga": "2026-11-29 14:32:00 -0400"
+        },
+        {
+          "actuado_uid": "8ef0d163f04a0557",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172234_ACTUADO_20260702_8ef0d163_c6d6d86b.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172234_ACTUADO_20260702_8ef0d163_c6d6d86b.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172234_Milton_Chavez_Lab4/pdfs_internos/SIREJ_10172234_ACTUADO_20260702_8ef0d163_c6d6d86b.pdf",
+          "sha256": "c6d6d86bbcc34653682c1a8ad17bf635eea3ba91e134e89d13c4de96bb77a9f0",
+          "bytes": 28251,
+          "fecha_descarga": "2026-11-29 14:32:34 -0400"
+        },
+        {
+          "actuado_uid": "22d6f8e90f0a6dab",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172234_ACTUADO_20260630_22d6f8e9_0e83933f.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172234_ACTUADO_20260630_22d6f8e9_0e83933f.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172234_Milton_Chavez_Lab4/pdfs_internos/SIREJ_10172234_ACTUADO_20260630_22d6f8e9_0e83933f.pdf",
+          "sha256": "0e83933f858d1ab119b838e023bef3c5c07d8309ccebd5fd7499ec913a88afff",
+          "bytes": 582175,
+          "fecha_descarga": "2026-11-29 14:32:36 -0400"
+        },
+        {
+          "actuado_uid": "963e49a0670354f1",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172234_ACTUADO_20260626_963e49a0_15017821.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172234_ACTUADO_20260626_963e49a0_15017821.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172234_Milton_Chavez_Lab4/pdfs_internos/SIREJ_10172234_ACTUADO_20260626_963e49a0_15017821.pdf",
+          "sha256": "150178214b96ee6868380a93e47862ca244d5469c153ea2247fdedf024c8177e",
+          "bytes": 74422,
+          "fecha_descarga": "2026-11-29 14:32:37 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10172236",
+    "frente": "SIREJ_10172236",
+    "caratula": "Proceso NUREJ 10172236",
+    "sede": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+    "fuero": "LABORAL",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-85ecbf8a54885d",
+        "suma": "Documento externo SIREJ 85ecbf8a54885d0b",
+        "fecha_ingreso": "2026-11-29 11:57",
+        "via": "SIREJ_WEB",
+        "cargo": "85ecbf8a54885d0b",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:34:24 -0400",
+      "idexpediente": 395860,
+      "unidad_detectada": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "estado_proceso_sirej": "APELACION DE SENTENCIA",
+      "totales": {
+        "seguimiento": 191,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 114
+      },
+      "partes_verificadas": [
+        "{\"id\": 1850229, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DDO. REPRESENTANTE\"}",
+        "{\"id\": 1850228, \"nombre\": \"CLINICA VASER LIPO  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1850226, \"nombre\": \"PEDRO LUIS CHAVEZ ROMERO\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1850227, \"nombre\": \"JHIMY MAMANI CALLAPA\", \"tipo\": \"DTE. REPRESENTANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "265cef75583eb8eb",
+        "fecha": "2026-11-25 11:24:02",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usuario": "MFER0"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "cb482b203467a6ec",
+        "fecha": "2026-11-20 09:32:13",
+        "nronotificacion": "10172236-55",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "a74d114074ce8beb",
+          "nurej": "10172236",
+          "actuado_uid_externo": "85ecbf8a54885d0b",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:34:24 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "956674dd7bc1436b",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172236_ACTUADO_20261119_956674dd_83d679f2.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172236_ACTUADO_20261119_956674dd_83d679f2.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261119_956674dd_83d679f2.pdf",
+          "sha256": "83d679f264c9838f2dcc4fe29ecf7a2e973241ed5df7dce534a690df4ddda54d",
+          "bytes": 87122,
+          "fecha_descarga": "2026-11-29 14:33:36 -0400"
+        },
+        {
+          "actuado_uid": "f0988fabd59691a7",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172236_ACTUADO_20261113_f0988fab_b0d02751.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172236_ACTUADO_20261113_f0988fab_b0d02751.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261113_f0988fab_b0d02751.pdf",
+          "sha256": "b0d027512dd3e0703e987dbe6fba93801eee5bd655c1078e3ebae570c7e8ddb0",
+          "bytes": 95630,
+          "fecha_descarga": "2026-11-29 14:33:53 -0400"
+        },
+        {
+          "actuado_uid": "258ab732d96d1841",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172236_ACTUADO_20261109_258ab732_f7041fa5.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172236_ACTUADO_20261109_258ab732_f7041fa5.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261109_258ab732_f7041fa5.pdf",
+          "sha256": "f7041fa5927087fb51323d46551d3f013ffa33a4b14b57fe03d39db51ba0bad2",
+          "bytes": 21094,
+          "fecha_descarga": "2026-11-29 14:33:55 -0400"
+        },
+        {
+          "actuado_uid": "486af5079e5bd46a",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172236_ACTUADO_20261104_486af507_c768ab06.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172236_ACTUADO_20261104_486af507_c768ab06.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261104_486af507_c768ab06.pdf",
+          "sha256": "c768ab062934c39ca6955767f4feaa382bc5163f88f0cf32588b0eee0d08d1ce",
+          "bytes": 64973,
+          "fecha_descarga": "2026-11-29 14:33:56 -0400"
+        },
+        {
+          "actuado_uid": "8a49dbaadc3937df",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10172236_ACTUADO_20261103_8a49dbaa_60face1d.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10172236_ACTUADO_20261103_8a49dbaa_60face1d.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261103_8a49dbaa_60face1d.pdf",
+          "sha256": "60face1dc7afca53f3e353576008df07a2432044875c6c5faa1a5a53978eedd8",
+          "bytes": 7726321,
+          "fecha_descarga": "2026-11-29 14:34:00 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10212822",
+    "frente": "SIREJ_10212822",
+    "caratula": "Proceso NUREJ 10212822",
+    "sede": "JUZGADO DISCIPLINARIO 2.",
+    "fuero": "DISCIPLINARIO",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-bc6c9d95ebcea5",
+        "suma": "Documento externo SIREJ bc6c9d95ebcea597",
+        "fecha_ingreso": "2026-11-29 14:43",
+        "via": "SIREJ_WEB",
+        "cargo": "bc6c9d95ebcea597",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:43:30 -0400",
+      "idexpediente": 451896,
+      "unidad_detectada": "JUZGADO DISCIPLINARIO 2.",
+      "estado_proceso_sirej": "CONCLUIDO",
+      "totales": {
+        "seguimiento": 28,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 14
+      },
+      "partes_verificadas": [
+        "{\"id\": 2167782, \"nombre\": \"GRANNY BOLLING VIRUEZ\", \"tipo\": \"DDO. REPRESENTANTE\"}",
+        "{\"id\": 2167781, \"nombre\": \"JUZGADO DE PARTIDO TERCERO DE TRABAJO Y SEGURIDAD SOCIAL DE SUCRE  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2167783, \"nombre\": \"PERSONAL SUBALTERNO A CARGO DE LOS PROCESOS  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2167777, \"nombre\": \"VASER LIPO S.R.L.  \", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 2167780, \"nombre\": \"CLAUDIA DANIELA DREW HURTADO\", \"tipo\": \"DTE. REPRESENTANTE\"}",
+        "{\"id\": 2167779, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DTE. REPRESENTANTE\"}",
+        "{\"id\": 2167778, \"nombre\": \"ROLANDO GERMAN TAPIA VARGAS\", \"tipo\": \"DTE. REPRESENTANTE\"}"
+      ],
+      "srl_en_lista_partes": true,
+      "ultimo_actuado": {
+        "actuado_uid": "e48c7e369be97b32",
+        "fecha": "2026-10-21 11:51:31",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 2.",
+        "usuario": "GRR02"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "7fa865a3678cd794",
+        "fecha": "2026-10-21 11:51:31",
+        "nronotificacion": "10212822-4",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 2."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "cfcd7c5f43f9fc0b",
+          "nurej": "10212822",
+          "actuado_uid_externo": "bc6c9d95ebcea597",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:43:30 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas_cruce": [],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "32ad63e69d6f0ed9",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10212822_ACTUADO_20261021_32ad63e6_cfc58ee0.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10212822_ACTUADO_20261021_32ad63e6_cfc58ee0.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20261021_32ad63e6_cfc58ee0.pdf",
+          "sha256": "cfc58ee00a08196844f6b7f98b451e84042470d1ecfc5e3209914e57a527590f",
+          "bytes": 39361,
+          "fecha_descarga": "2026-11-29 14:43:00 -0400"
+        },
+        {
+          "actuado_uid": "334d46107b0c0cd7",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10212822_ACTUADO_20261021_334d4610_b3e1fcf6.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10212822_ACTUADO_20261021_334d4610_b3e1fcf6.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20261021_334d4610_b3e1fcf6.pdf",
+          "sha256": "b3e1fcf6a8a69fa14c59b075b5da35d3c939a824d349b26784afb40b125b2edc",
+          "bytes": 40662,
+          "fecha_descarga": "2026-11-29 14:43:01 -0400"
+        },
+        {
+          "actuado_uid": "4b1afeb904dbb0ea",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10212822_ACTUADO_20261006_4b1afeb9_832c5382.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10212822_ACTUADO_20261006_4b1afeb9_832c5382.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20261006_4b1afeb9_832c5382.pdf",
+          "sha256": "832c53826829eff15cb034294502187524ca8dc5338f1823a2c94f20754d4aae",
+          "bytes": 39205,
+          "fecha_descarga": "2026-11-29 14:43:03 -0400"
+        },
+        {
+          "actuado_uid": "372677ff4f00858d",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10212822_ACTUADO_20261005_372677ff_fc612450.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10212822_ACTUADO_20261005_372677ff_fc612450.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20261005_372677ff_fc612450.pdf",
+          "sha256": "fc612450bdd62084db0cfe5f79103630e63524c61372519f026fccfe5f84dfd4",
+          "bytes": 57675,
+          "fecha_descarga": "2026-11-29 14:43:04 -0400"
+        },
+        {
+          "actuado_uid": "34015fd346ed4dcf",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10212822_ACTUADO_20260924_34015fd3_15e5204a.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10212822_ACTUADO_20260924_34015fd3_15e5204a.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20260924_34015fd3_15e5204a.pdf",
+          "sha256": "15e5204a32472e843555ed7ca060860010d00dec4987d912266b9ce44dbe4a62",
+          "bytes": 103316,
+          "fecha_descarga": "2026-11-29 14:43:06 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10214583",
+    "frente": "SIREJ_10214583",
+    "caratula": "Proceso NUREJ 10214583",
+    "sede": "JUZGADO DISCIPLINARIO 1.",
+    "fuero": "DISCIPLINARIO",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-8f3a647789a7fd",
+        "suma": "Documento externo SIREJ 8f3a647789a7fd77",
+        "fecha_ingreso": "2026-11-29 11:59",
+        "via": "SIREJ_WEB",
+        "cargo": "8f3a647789a7fd77",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:44:35 -0400",
+      "idexpediente": 454010,
+      "unidad_detectada": "JUZGADO DISCIPLINARIO 1.",
+      "estado_proceso_sirej": "CONCLUIDO",
+      "totales": {
+        "seguimiento": 18,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 7
+      },
+      "partes_verificadas": [
+        "{\"id\": 2177712, \"nombre\": \"BETTY NOGALES BOHORQUEZ (JUEZA)\", \"tipo\": \"DDO. REPRESENTANTE\"}",
+        "{\"id\": 2177714, \"nombre\": \"OFICIAL DE DILIGECIAS  \", \"tipo\": \"DDO. REPRESENTANTE\"}",
+        "{\"id\": 2177713, \"nombre\": \"RODRIGO VACA GUZMAN (SECREATARIO)  \", \"tipo\": \"DDO. REPRESENTANTE\"}",
+        "{\"id\": 2177711, \"nombre\": \"JUZGADO PUBLICO CIVIL Y COMERCIAL N° 7 DE LA CAPITAL  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2177710, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "74c03ba4e07bae42",
+        "fecha": "2026-11-04 08:08:36",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 1.",
+        "usuario": "NRP00"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "86e03f34702e19bf",
+        "fecha": "2026-11-04 08:08:36",
+        "nronotificacion": "10214583-3",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "d8065b93a3b3130b",
+          "nurej": "10214583",
+          "actuado_uid_externo": "8f3a647789a7fd77",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:44:35 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10214583__ARRIME_SOBREVINIENTE_FS179_26NOV",
+          "pdf_enviado": "FIRMADO_ENVIAR_A_LA_SALA_DISCIPLINARIA_CONSEJO_DE_LA_MAGISTRATURA__NUREJ_10214583_EXP_45_2026__ARRIME_SOBREVINIENTE_DESDE_FOJA_179_26_NOV_2026_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_APERSONAMIENTO_10214583_Magis_Exp45_Arrime_Fs179_20261126_231645_A4.pdf (SIREJ-WEB 18611744)",
+          "fecha_envio": "2026-11-26 23:16:45 -0400"
+        }
+      ],
+      "alertas_cruce": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10214583__ARRIME_SOBREVINIENTE_FS179_26NOV (2026-11-26 23:16:45 -0400)."
+      ],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "a982fc433b433533",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10214583_ACTUADO_20261103_a982fc43_3432bfc6.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10214583_ACTUADO_20261103_a982fc43_3432bfc6.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/pdfs_internos/SIREJ_10214583_ACTUADO_20261103_a982fc43_3432bfc6.pdf",
+          "sha256": "3432bfc6eb1c61da0db11ff4bb4e5fd3ab7bf3856129b9cfe7eb264d75803d6f",
+          "bytes": 62798,
+          "fecha_descarga": "2026-11-29 14:44:06 -0400"
+        },
+        {
+          "actuado_uid": "1553302633dafd2c",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10214583_ACTUADO_20261029_15533026_707b37a7.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10214583_ACTUADO_20261029_15533026_707b37a7.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/pdfs_internos/SIREJ_10214583_ACTUADO_20261029_15533026_707b37a7.pdf",
+          "sha256": "707b37a7d15c1beaa253233e3afe2e2ba608006141a5b8d2d2dd03eb0965e8fc",
+          "bytes": 105895,
+          "fecha_descarga": "2026-11-29 14:44:07 -0400"
+        },
+        {
+          "actuado_uid": "6f9b7014955a719c",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10214583_ACTUADO_20261029_6f9b7014_704fec16.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10214583_ACTUADO_20261029_6f9b7014_704fec16.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/pdfs_internos/SIREJ_10214583_ACTUADO_20261029_6f9b7014_704fec16.pdf",
+          "sha256": "704fec160d236dc8a510f05eb9d5b05b15936566b1c96f563d2e79bbc3afa7fe",
+          "bytes": 226468,
+          "fecha_descarga": "2026-11-29 14:44:10 -0400"
+        },
+        {
+          "actuado_uid": "e8a673be15311674",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10214583_ACTUADO_20261027_e8a673be_54f68088.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10214583_ACTUADO_20261027_e8a673be_54f68088.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10214583_SalaDisc_45/pdfs_internos/SIREJ_10214583_ACTUADO_20261027_e8a673be_54f68088.pdf",
+          "sha256": "54f68088dc839955ce3043d44de44f56681ed1dc273c5705f84dc497bafced93",
+          "bytes": 97747,
+          "fecha_descarga": "2026-11-29 14:44:11 -0400"
+        }
+      ]
+    }
+  },
+  {
+    "nurej": "10215025",
+    "frente": "SIREJ_10215025",
+    "caratula": "Proceso NUREJ 10215025",
+    "sede": "JUZGADO DISCIPLINARIO 2.",
+    "fuero": "DISCIPLINARIO",
+    "bloqueo_plataforma": "HABILITADO",
+    "tiene_web_id": false,
+    "plazo_parte": null,
+    "memoriales": [
+      {
+        "id_mem": "SIREJ-EXT-079b9b5bdc0749",
+        "suma": "Documento externo SIREJ 079b9b5bdc074962",
+        "fecha_ingreso": "2026-11-29 12:00",
+        "via": "SIREJ_WEB",
+        "cargo": "079b9b5bdc074962",
+        "estado": "INGRESADO_SIN_PROVEER",
+        "plazo_juez": "AUTO_5D",
+        "detalle_estado": "[SIREJ recepcionado=false] Dictamen: RECEPCION_NO_DETERMINADA | Actuado match: SIN PROVEIDO EN SEGUIMIENTO (N/A)"
+      }
+    ],
+    "boletas": [],
+    "sincronizacion_sirej_viva": {
+      "fecha_corte": "2026-11-29 14:45:34 -0400",
+      "idexpediente": 454525,
+      "unidad_detectada": "JUZGADO DISCIPLINARIO 2.",
+      "estado_proceso_sirej": "CON OBSERVACION",
+      "totales": {
+        "seguimiento": 16,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 7
+      },
+      "partes_verificadas": [
+        "{\"id\": 2179986, \"nombre\": \"GRENNY BOLLING VIRUEZ\", \"tipo\": \"DDO. REPRESENTANTE\"}",
+        "{\"id\": 2179985, \"nombre\": \"JUZGADO DE PARTIDO TERCERO DEL TRABAJO Y SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO DE LA CAPITAL  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 2179984, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIANTE\"}"
+      ],
+      "srl_en_lista_partes": false,
+      "ultimo_actuado": {
+        "actuado_uid": "138226589aabfce8",
+        "fecha": "2026-11-16 18:12:20",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 2.",
+        "usuario": "GRR02"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "34854fcc0edc89f3",
+        "fecha": "2026-11-16 18:12:20",
+        "nronotificacion": "10215025-2",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 2."
+      },
+      "cruces_recepcion_vs_actuados": [
+        {
+          "cruce_id": "91db66a002d83136",
+          "nurej": "10215025",
+          "actuado_uid_externo": "079b9b5bdc074962",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 14:45:34 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10215025__ARRIME_SOBREVINIENTE_J3_26NOV",
+          "pdf_enviado": "FIRMADO_ENVIAR_AL_JUZGADO_DISCIPLINARIO_2_CHUQUISACA__NUREJ_10215025_TD_39_2026__ARRIME_SOBREVINIENTE_ULTIMOS_ACTUADOS_JUZGADO_3_26_NOV_2026_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_APERSONAMIENTO_10215025_Magis_TD39_Arrime_J3_20261126_231524_A4.pdf (SIREJ-WEB 18611743)",
+          "fecha_envio": "2026-11-26 23:15:25 -0400"
+        }
+      ],
+      "alertas_cruce": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10215025__ARRIME_SOBREVINIENTE_J3_26NOV (2026-11-26 23:15:25 -0400)."
+      ],
+      "pdfs_descargados_sha256": [
+        {
+          "actuado_uid": "ddaad73d94cbb172",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215025_ACTUADO_20261113_ddaad73d_4ccc1cd7.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215025_ACTUADO_20261113_ddaad73d_4ccc1cd7.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10215025_Magis_J3_TD39/pdfs_internos/SIREJ_10215025_ACTUADO_20261113_ddaad73d_4ccc1cd7.pdf",
+          "sha256": "4ccc1cd71bf4145648ef6e906c39ad853c0ac8fbdb05e865b8a9c4e683c0e01e",
+          "bytes": 9690,
+          "fecha_descarga": "2026-11-29 14:45:09 -0400"
+        },
+        {
+          "actuado_uid": "f3c1113341f04bda",
+          "fuente": "seguimiento",
+          "nombre_archivo": "SIREJ_10215025_ACTUADO_20261106_f3c11133_81679187.pdf",
+          "ruta_entrada": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/documentos_entrada/SIREJ_10215025_ACTUADO_20261106_f3c11133_81679187.pdf",
+          "ruta_boveda": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10215025_Magis_J3_TD39/pdfs_internos/SIREJ_10215025_ACTUADO_20261106_f3c11133_81679187.pdf",
+          "sha256": "81679187fd65b2ba432d233810b5e213c3cb9f9e9c1b5d6f9b0d6f536e7d90da",
+          "bytes": 92004,
+          "fecha_descarga": "2026-11-29 14:45:10 -0400"
+        }
+      ]
+    }
   }
 ]

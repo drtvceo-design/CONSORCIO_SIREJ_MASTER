@@ -1,0 +1,32 @@
+{
+  "archivo": "SIREJ_10169733_ACTUADO_20261119_0db3b095_887f8e90.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51059,
+  "resultado": {
+    "accion_inmediata": "Presentar Memorial de Explicación, Complementación y Enmienda (para corregir el encabezado mutilado con NUREJ 10 y causa en blanco) junto con Recurso de Reposición (con alternativa de apelación), impugnando la exclusión arbitraria del Sr. Marvin Gilmar Medrano Chamoso como representante legal y exigiendo el pronunciamiento de fondo sobre los incidentes planteados sin evasivas ni exigencias burocráticas injustificadas.",
+    "archivo": "SIREJ_10169733_ACTUADO_20261119_0db3b095_887f8e90.pdf",
+    "fecha_documento": "19 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario (TRIBUNAL DEPARTAMENTAL DE JUSTICIA DE CHUQUISACA)",
+    "normas_bolivianas_aplicables": [
+      "Art. 84 del Código Procesal Civil (citado en el auto, referente a la forma de la demanda/memorial)",
+      "Art. 400.I del Código Procesal Civil (citado en el auto, sobre el estado del proceso en ejecución)",
+      "Art. 195 del Código de Comercio (vulnerado al desconocer la separación societaria y excluir al representante legal Marvin Gilmar Medrano Chamoso)",
+      "Arts. 226.III y IV del Código Procesal Civil (facultad de pedir explicación, complementación y enmienda de oficio o a parte)",
+      "Arts. 253 y 254 del Código Procesal Civil (Recurso de Reposición)",
+      "Arts. 115.II y 119.II de la Constitución Política del Estado (Derecho a la defensa y debido proceso)"
+    ],
+    "nurej": "10 (Encabezado mutilado, difiere del NUREJ real 10169733 indicado en el nombre del archivo)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO (A tomar en cuenta: 24 horas para Explicación/Complementación y 3 días para el Recurso de Reposición computables desde la notificación formal).",
+    "resumen_ejecutivo": "El documento es una providencia/decreto con encabezado mutilado (indica NUREJ: 10 y Causa en blanco), propio de los vicios del Juzgado 3° del Trabajo. La resolución elude pronunciarse sobre el fondo de un memorial argumentando su \"extensión\" e instruyendo su adecuación al Art. 84 CPC. Arbitrariamente excluye como parte al Sr. Marvin Gilmar Medrano Chamoso, vulnerando la personería societaria, y emite una conminatoria y exhortación disciplinaria al abogado patrocinante limitando el derecho a la defensa.",
+    "tipo_documento": "Decreto / Providencia (Observación de memorial y exclusión de parte)",
+    "vicios_o_contradicciones": [
+      "Encabezado Mutilado: Consigna 'NUREJ: 10' y 'CAUSA: [en blanco]', evidenciando una presunta manipulación del sistema SIREJ o clonación de plantilla.",
+      "Falta de motivación procesal (Evasiva): Se ampara vagamente en la 'extensión y diversidad de planteamientos' para no resolver el memorial, exigiendo un formalismo no idóneo al remitir al Art. 84 CPC.",
+      "Violación a la personería societaria (Art. 195 C.Com.): Excluye arbitrariamente afirmando 'Respecto del Sr. Marvin Gilmar Medrano Chamos[o], hágase constar que no es parte del proceso', desconociendo su calidad de Representante Legal de la empresa.",
+      "Conminatoria inhibitoria: Se amenaza al abogado con deberes de lealtad y probidad procesal, limitando materialmente el libre ejercicio de la defensa."
+    ]
+  }
+}

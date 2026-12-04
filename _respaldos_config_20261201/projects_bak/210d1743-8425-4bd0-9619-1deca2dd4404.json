@@ -1,0 +1,16 @@
+{
+  "id":  "210d1743-8425-4bd0-9619-1deca2dd4404",
+  "name":  "OTROS PROCESOS LABORALES",
+  "projectResources":  {
+    "resources":  [
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/procesos%20laborales%20/fernansda"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

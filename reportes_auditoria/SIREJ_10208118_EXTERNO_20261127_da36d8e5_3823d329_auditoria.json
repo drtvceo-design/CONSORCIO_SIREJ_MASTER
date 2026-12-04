@@ -1,0 +1,33 @@
+{
+  "archivo": "SIREJ_10208118_EXTERNO_20261127_da36d8e5_3823d329.pdf",
+  "estado": "SUCCESS",
+  "tokens": 61795,
+  "resultado": {
+    "accion_inmediata": "Exigir la emisión inmediata del Auto de Admisión y Auto Interlocutorio motivado, disponiendo la admisión definitiva de la demanda ordinaria, medidas cautelares (Anotación Preventiva y Prohibición de Innovar) y citación con habilitación de días y horas inhábiles, además de exigir la rectificación en 24 horas del rótulo en la Lista de Partes de SIREJ.",
+    "archivo": "SIREJ_10208118_EXTERNO_20261127_da36d8e5_3823d329.pdf",
+    "fecha_documento": "27 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 669-670 (NUREJ 1070782)",
+      "fs. 1767-1768 vlta. (NUREJ 10121458)",
+      "fs. 1794 (NUREJ 10121458)"
+    ],
+    "juzgado_o_sala": "JUZGADO PÚBLICO CIVIL Y COMERCIAL N° 11 DE LA CAPITAL (SUCRE - CHUQUISACA)",
+    "normas_bolivianas_aplicables": [
+      "CPE (Arts. 24, 56, 115.I-II, 117.I-III, 122, 180.I)",
+      "Código Civil (Arts. 105, 325, 363, 395, 491.3, 493.I, 549.1, 1287, 1289, 1319, 1429.II, 1430, 1453, 1455, 1479.I, 1538)",
+      "Código Procesal Civil (Arts. 62, 112, 121, 148.I-III, 149, 150, 157, 210, 211, 227, 253.II, 254.I, 292, 293.6, 296.VII, 310, 326, 363, 400.II)",
+      "Ley N° 164 (Art. 78.I)",
+      "Ley N° 025 (Arts. 94, 95)"
+    ],
+    "nurej": "10208118",
+    "plazo_critico": "24 horas para rectificar rótulo en Lista de Partes SIREJ React; 'en el día' para emisión de Auto de Admisión y medidas cautelares.",
+    "resumen_ejecutivo": "Memorial presentado por Dr. Ignacio P. Tapia Vargas y Lic. Marvin G. Medrano Chamoso exigiendo el Auto de Admisión definitivo para demanda ordinaria de reivindicación y desalojo contra Jaime Eduardo Santiestévez Padilla. Fundamenta la inexistencia de prejudicialidad penal frente al proceso penal NUREJ 101102012300275, solicita medidas cautelares urgentes, rectificación de rótulos erróneos en SIREJ a 'DEMANDANTE / DEMANDADO' y formula reserva de recursos procesales (reposición y apelación).",
+    "tipo_documento": "Memorial (Impulso Técnico de Admisión, Antiprejudicialidad y Neutralización)",
+    "vicios_o_contradicciones": [
+      "Rótulo erróneo en Lista de Partes SIREJ ('DENUNCIANTE / DENUNCIADO' en vez de 'DEMANDANTE / DEMANDADO')",
+      "Inexistencia absoluta de prejudicialidad penal (proceso NUREJ 101102012300275 es res inter alios acta)",
+      "Nulidad absoluta de documento privado PDWP2 por falta de Escritura Pública e inscripción en DD.RR. (Arts. 491.3 y 1429.II CC)",
+      "Contradicción en obiter dicta de la Sentencia Penal 42/2026 sobre el papel privado PDWP7, cuya firma fue desconocida bajo juramento"
+    ]
+  }
+}

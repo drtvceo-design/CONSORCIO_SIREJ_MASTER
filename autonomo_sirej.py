@@ -62,6 +62,12 @@ def auditar_alertas_72h() -> list:
 
 
 def main() -> int:
+    from guardia_acceso_sirej import acceso_sirej_autorizado
+
+    if not acceso_sirej_autorizado():
+        logging.info("[AUTOBLOQUEO SIREJ ACTIVO] Vigilancia automática en pausa: acceso permitido solo cuando el titular lo indique.")
+        return 0
+
     logging.info("Iniciando ciclo de vigilancia forense SIREJ (Horario hábil Sucre=%s)", es_horario_habil_judicial_sucre())
     py = str(BASE / ".venv" / "bin" / "python")
     orq = str(BASE / "orquestador_sirej_total.py")

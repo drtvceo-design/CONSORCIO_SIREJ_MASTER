@@ -1,0 +1,19 @@
+{
+  "id":  "d061d6fa-98ee-4eea-8326-cb4584d18aa0",
+  "name":  "CNS compulsa+caja nacional actualizado 23 noviembre",
+  "projectResources":  {
+    "resources":  [
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/procesos%20laborales%20/CNS%20compulsa"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/casos%20actualizados%20al%2020%20de%20noviembre/caja%20nacional%20actualizado%2023%20noviembre"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

@@ -1,0 +1,28 @@
+{
+  "archivo": "SIREJ_10110331_ACTUADO_20261123_e8897ff2_6eb794a1.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51114,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Reposición en el plazo de 3 días contra la providencia de 23 de noviembre de 2026, fundamentando el retardo manifiesto y la denegación de justicia (incongruencia omisiva), exigiendo pronunciamiento expreso sobre el fondo del memorial de fs. 208-219 vlta. Simultáneamente, formular queja/denuncia ante el Juzgado Disciplinario del Consejo de la Magistratura por el retardo injustificado de más de 2 meses para el pase a despacho (21 de septiembre a 23 de noviembre).",
+    "archivo": "SIREJ_10110331_ACTUADO_20261123_e8897ff2_6eb794a1.pdf",
+    "fecha_documento": "23 de noviembre de 2026 (Providencia). Recepción en Secretaría: 21 de septiembre de 2026. Pase a despacho: 23 de noviembre de 2026.",
+    "fojas_identificadas": [
+      "Fs. 208 – 219 vlta."
+    ],
+    "juzgado_o_sala": "Sala Social, Administrativa, Contenciosa y Contenciosa Administrativa",
+    "normas_bolivianas_aplicables": [
+      "CPE Art. 115.II (debido proceso, sin dilaciones y justicia oportuna)",
+      "CPE Art. 180.I (principio de celeridad)",
+      "Ley N° 025 (Régimen disciplinario por retardo de justicia y demoras en el pase a despacho)",
+      "Ley N° 439 (CPC) Art. 253 (Recurso de Reposición) y plazos para providenciar de 24 horas."
+    ],
+    "nurej": "10110331 (Extraído del nombre del archivo; NO CONSTA EN EL TEXTO DEL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Providencia de 23 de noviembre de 2026 emitida por la Sala Social, mediante la cual se rechaza de plano ('No ha lugar') las solicitudes formuladas en el memorial de fs. 208-219 vlta. argumentando que la apelación ya fue resuelta mediante Auto de Vista. Se advierte una irregularidad crítica de retardo de justicia, toda vez que el memorial ingresó el 21 de septiembre de 2026 y permaneció retenido sin pasar a despacho más de dos meses (hasta el 23 de noviembre).",
+    "tipo_documento": "Decreto / Providencia de pase a despacho y respuesta a memorial",
+    "vicios_o_contradicciones": [
+      "Retardo de justicia manifiesto: El memorial ingresó el 21 de septiembre de 2026, pero el pase a despacho recién se verificó el 23 de noviembre de 2026 (más de dos meses retenido en Secretaría, vulnerando el plazo legal de 24 horas para providenciar).",
+      "Denegación de justicia e incongruencia omisiva: La Sala despacha el memorial de más de 11 fojas con un simple 'No ha lugar' y 'a lo resuelto', evadiendo fundamentar en derecho el rechazo de las pretensiones específicas, amparándose en un Auto de Vista preexistente."
+    ]
+  }
+}

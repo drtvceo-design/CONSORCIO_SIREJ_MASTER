@@ -192,6 +192,22 @@
     "unidad": "JUZGADO DISCIPLINARIO 2."
   },
   {
+    "actuado": "RECEP.DOC.EXT.(MEMORIAL)-OGP-WJRM0-18603410",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "WJRM0",
+    "fecha": "25-11-2026 14:17:22",
+    "hito": "U",
+    "idactuado": -101,
+    "idexpediente": 454663,
+    "idnotificacion": -999,
+    "idseguimientoexpediente": 18603410,
+    "idunidad": 18020001,
+    "nronotificacion": "",
+    "recepcionado": false,
+    "unidad": "PLATAFORMA - SUCRE"
+  },
+  {
     "actuado": "NOTIFICACION A PARTES",
     "anulado": false,
     "cerrado": true,
@@ -204,6 +220,38 @@
     "idseguimientoexpediente": 18604190,
     "idunidad": 18269002,
     "nronotificacion": "10215137-4",
+    "recepcionado": false,
+    "unidad": "JUZGADO DISCIPLINARIO 2."
+  },
+  {
+    "actuado": "AUTO (-)",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "RMN00",
+    "fecha": "26-11-2026 16:43:17",
+    "hito": "X",
+    "idactuado": 2003,
+    "idexpediente": 454663,
+    "idnotificacion": -999,
+    "idseguimientoexpediente": 18610985,
+    "idunidad": 18269002,
+    "nronotificacion": "",
+    "recepcionado": false,
+    "unidad": "JUZGADO DISCIPLINARIO 2."
+  },
+  {
+    "actuado": "NOTIFICACION A PARTES",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "GRR02",
+    "fecha": "27-11-2026 15:31:50",
+    "hito": "NOTIFICACION",
+    "idactuado": 60,
+    "idexpediente": 454663,
+    "idnotificacion": 4443448,
+    "idseguimientoexpediente": 18616437,
+    "idunidad": 18269002,
+    "nronotificacion": "10215137-5",
     "recepcionado": false,
     "unidad": "JUZGADO DISCIPLINARIO 2."
   }

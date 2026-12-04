@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261104_c5e3e77c_8edac016.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50207,
+  "resultado": {
+    "accion_inmediata": "Presentar Recurso de Reposición atemporal y/o Explicación, Complementación y Enmienda (Art. 226.III CPC) denunciando el vicio del NUREJ truncado (10 en lugar de 10140091) y CAUSA en blanco. Adjuntar el Poder 224/2026 de Marvin Gilmar Medrano Chamoso en representación de VASER LIPO CENTER S.R.L. invocando el Art. 195 C.Com. y precedente rector AV Firme N° 131/2026.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261104_c5e3e77c_8edac016.pdf",
+    "fecha_documento": "4 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario (Chuquisaca)",
+    "normas_bolivianas_aplicables": [
+      "Art. 195 del Código de Comercio (Separación societaria)",
+      "Arts. 5, 95.I, 105.II, 106.I, 226.II y 227 del CPC (Anti-preclusión y Nulidades)",
+      "Arts. 15-17 de la Ley N° 025",
+      "Auto de Vista Firme N° 131/2026 de 02/09/2026"
+    ],
+    "nurej": "10 (Truncado / Mutilado. El archivo corresponde al NUREJ 10140091)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El documento es una providencia/decreto del 4 de noviembre de 2026 con vicios evidentes de mutilación (NUREJ 10 y Causa en blanco). Ordena con carácter previo adjuntar poder. Se enmarca en el patrón de anomalías del Juzgado 3° Laboral sobre resoluciones truncadas.",
+    "tipo_documento": "Decreto / Providencia (Mutilado)",
+    "vicios_o_contradicciones": [
+      "Encabezado mutilado: Indica NUREJ '10' en lugar del NUREJ correcto '10140091'.",
+      "Casilla de CAUSA completamente en blanco.",
+      "Posible resolución en blanco o con recorte intencional de datos de identificación procesal, patrón anómalo de Secretaría."
+    ]
+  }
+}

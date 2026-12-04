@@ -1,0 +1,27 @@
+{
+  "archivo": "SIREJ_10215025_ACTUADO_20261113_ddaad73d_4ccc1cd7.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50349,
+  "resultado": {
+    "accion_inmediata": "Acudir a ventanilla del juzgado para verificación física y costura del expediente. Presentar memorial de incidente de nulidad por indefensión procesal (Art. 106.I CPC) o reposición atemporal, denunciando la notificación con un documento vacío.",
+    "archivo": "SIREJ_10215025_ACTUADO_20261113_ddaad73d_4ccc1cd7.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Derecho a la defensa y al debido proceso)",
+      "Art. 106.I y 107.II de la Ley N° 439 CPC (Nulidad por indefensión)",
+      "Art. 226.I Ley N° 439 CPC (Falta de motivación en resoluciones)"
+    ],
+    "nurej": "10215025",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El documento examinado consta únicamente del texto 'Sistema de Registro Judicial SIREJ .', careciendo de partes, fundamentación, parte resolutiva o firmas. Constituye un evidente caso de AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR, lo que genera nulidad absoluta por provocar indefensión material a las partes.",
+    "tipo_documento": "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR: Ausencia total de contenido jurídico, resolutivo o de fundamentación.",
+      "Falta de identificación de autoridades, juzgado, fecha y fojas, imposibilitando el ejercicio del derecho a la impugnación."
+    ]
+  }
+}

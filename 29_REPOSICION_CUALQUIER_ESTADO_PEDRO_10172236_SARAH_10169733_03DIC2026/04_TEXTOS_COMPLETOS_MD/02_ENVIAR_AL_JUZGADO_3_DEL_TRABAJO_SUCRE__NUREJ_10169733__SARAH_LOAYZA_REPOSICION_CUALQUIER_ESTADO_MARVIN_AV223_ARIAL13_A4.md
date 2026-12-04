@@ -1,0 +1,27 @@
+# SEÑORA JUEZ DEL JUZGADO TERCERO DE PARTIDO DEL TRABAJO Y SEGURIDAD SOCIAL DE SUCRE
+**NUREJ:** `10169733` (Causa N° 63/2024 — Proceso Social) — **Actor:** SARAH IRMA LOAYZA ROJAS
+
+**SUMA: 1) INTERPONE RECURSO DE REPOSICIÓN ATEMPORAL EN CUALQUIER ESTADO DEL PROCESO (ARTS. 95, 106.I, 226.II, 227 Y 253.II CPC; ANTI-PRECLUSIÓN Y COSA JUZGADA APARENTE SCP 0450/2012) BAJO ALTERNATIVA DE APELACIÓN EN EFECTO DEVOLUTIVO/SUSPENSIVO (ART. 260.I CPC); 2) HECHO NUEVO VINCULANTE: AUTO DE VISTA N° 223/2026 DE 27/11/2026 (RECONOCIMIENTO DE MARVIN MEDRANO Y NO APREMIO SOCIO CUOTISTA); 3) SANEAMIENTO DE ORDEN PÚBLICO, INEJECUTABILIDAD DE LA «NADA JURÍDICA» Y VERIFICACIÓN / HABILITACIÓN SIREJ-WEB.- OTROSÍES.**
+
+1. VASER LIPO CENTER S.R.L. (NIT/SEPREC N° 183728027), representada por su Gerente vigente inscrito en SEPREC, LIC. MARVIN GILMAR MEDRANO CHAMOSO (C.I. 12740296, Poder N° 224/2026 QR: F37moRvsfJC2, Cert. SEPREC N° 1176350/2026 QR: GX5X12Y891, Art. 120 in fine CPT); y 2. DR. IGNACIO PASTOR TAPIA VARGAS (C.I. 1115682 CH.), solo ad cautelam bajo reserva del velo societario (Art. 195 C.Com., SCP 0140/2019-S2, AV N° 131/2026 y AV N° 223/2026); patrocinados por el DR. JULIO CÉSAR SAAVEDRA GONZALES (RPA 5571820JCSG), dentro del NUREJ 10169733 (Causa N° 63/2024 — Proceso Social) seguido por SARAH IRMA LOAYZA ROJAS, ante Su Autoridad con el debido respeto exponemos y pedimos:
+
+## I. PROCEDENCIA DE LA REPOSICIÓN EN CUALQUIER ESTADO DEL PROCESO (ANTI-PRECLUSIÓN Y COSA JUZGADA APARENTE)
+Por supremacía normativa (Art. 410.II CPE, Art. 17.I Ley N° 025 y Arts. 5, 95.I, 105.II, 106.I, 107.II–III a contrario sensu, 226.II, 227 y 253.II del CPC por remisión del Art. 252 CPT), los vicios de orden público, impersonería pasiva e indefensión material NO precluyen, NO se convalidan y son revisables y reponibles en cualquier estado del proceso —incluso en fase de ejecución—, al configurar cosa juzgada meramente aparente (SC 0731/2010-R, SCP 0450/2012, SCP 0807/2017-S2 y SCP 0684/2023-S4). En tal virtud, interponemos REPOSICIÓN ATEMPORAL EN CUALQUIER ESTADO contra el proveído sin número de 01/12/2026 («NUREJ: 10», notificado el 02/12/2026 hrs. 08:24) y toda determinación anterior que desconozca la personería del Lic. Marvin Gilmar Medrano Chamoso por VASER LIPO CENTER S.R.L..
+
+## II. HECHO NUEVO VINCULANTE: AUTO DE VISTA N° 223/2026 DE 27/11/2026 (MARVIN MEDRANO Y NO APREMIO SOCIO CUOTISTA)
+Invocamos como hecho nuevo judicial sobreviniente (Arts. 128.III y 148.I CPC) el Auto de Vista N° 223/2026 de 27/11/2026 (Sala Social 1ª de Chuquisaca, Tomo XXXI, fs. 133–136, NUREJ 10110331 — Caso Marcela Vargas), ratificando el Auto de Vista Firme N° 131/2026, que verifica el SEPREC N° 1176350/2026 y el Poder N° 224/2026 y DISPONE: (a) EXCLUIR definitivamente al socio cuotista no administrador Dr. Ignacio Pastor Tapia Vargas (cesó en 2019) de toda ejecución y apremio corporal (Art. 195 C.Com., SCP 0140/2019-S2); y (b) reconocer a VASER LIPO CENTER S.R.L. únicamente a través de su representante legal vigente Lic. Marvin Gilmar Medrano Chamoso.
+
+## III. INEJECUTABILIDAD DE LA «NADA JURÍDICA», ENMIENDA DE «NUREJ: 10» Y VERIFICACIÓN / HABILITACIÓN SIREJ-WEB
+Mantener el proceso contra el rótulo inexistente «CLINICA VASER LIPO CENTER» sin sigla S.R.L. ni NIT es legal y contablemente INEJECUTABLE (Arts. 36–52, 125, 127 y 195 C.Com.), imponiéndose enmendar encabezados incompletos («NUREJ: 10»), verificar firmas e incorporar los comprobantes SIREJ-WEB (18611679 (26/11/2026), 18636655 y 18637563 (02/12/2026)) y mantener habilitado el registro y acceso SIREJ-WEB / SIREJ-React del patrocinante Dr. Julio César Saavedra G. (RPA 5571820JCSG) y VASER LIPO CENTER S.R.L.
+
+## IV. PETITORIO CONCRETO
+- 1. ADMITIR Y DECLARAR PROBADA la presente REPOSICIÓN EN CUALQUIER ESTADO DEL PROCESO (Arts. 95, 106.I, 226.II, 227 y 253.II CPC; SCP 0450/2012), dejando sin efecto el desconocimiento del Lic. Marvin Gilmar Medrano Chamoso y corrigiendo encabezados incompletos («NUREJ: 10»).
+- 2. ACATAR el Auto de Vista N° 223/2026 (27/11/2026) y el AV N° 131/2026, disponiendo el NO APREMIO Y EXCLUSIÓN INMEDIATA del socio cuotista Dr. Ignacio Pastor Tapia Vargas y el saneamiento hasta primera citación legal válida a VASER LIPO CENTER S.R.L. (inejecutabilidad de «CLINICA VASER LIPO CENTER»).
+- 3. En caso de negativa, CONCEDER LA APELACIÓN ALTERNATIVA EN EFECTO DEVOLUTIVO INMEDIATO O SUSPENSIVO (Art. 260.I CPC — jamás diferido) ante la Sala Social Primera, remitiendo testimonio en 24 horas.
+- 4. Verificar firmas e incorporar los comprobantes SIREJ-WEB (18611679 (26/11/2026), 18636655 y 18637563 (02/12/2026)) y mantener habilitado o habilitar de inmediato el acceso SIREJ-WEB / SIREJ-React del patrocinio y de VASER LIPO CENTER S.R.L.
+
+**Otrosí 1° (Prueba QR y Domicilio Telemático):** Se adjunta/ratifica con fe QR (Art. 78 Ley 164): AV N° 223/2026, AV N° 131/2026, SEPREC 1176350/2026 (QR: GX5X12Y891) y Poder 224/2026 (QR: F37moRvsfJC2). Domicilio: Calle Colón N° 526, Of. 1; WhatsApp +591 69674560 / +591 76123237; Ciudadanía Digital C.I. 1115682; SIREJ-React RPA 5571820JCSG.
+
+**Otrosí 2° (Reserva de Clonación y Libertad):** Solo NUREJ real 10169733 (SIN apersonar código clonado 1010169733); reserva de Acción de Libertad preventiva ante cualquier apremio.
+
+**Será justicia. — Sucre, 03 de diciembre de 2026.**

@@ -1,0 +1,15 @@
+{
+  "fecha_hora_bo": "2026-12-01 23:07:00 -0400",
+  "canal": "PLATAFORMA_SUCRE_18020001",
+  "nurej": "10151264",
+  "etiqueta": "Incidente_Triple_Nulidad_Ganadero_J14",
+  "archivo_subido": "incidente triple de nulidad ganadero 14.pdf",
+  "peso_mb": 0.58,
+  "sha256_pdf_subido": "63fd11fe15124a92f7210a38780b19ae018b718b761f789080052e40a2cc5fde",
+  "comprobante_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_01_DIC_2026/CARGO_PLATAFORMA_10151264_Incidente_Triple_Nulidad_Ganadero_J14_20261201_230700.pdf",
+  "comprobante_png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_01_DIC_2026/CARGO_PLATAFORMA_10151264_Incidente_Triple_Nulidad_Ganadero_J14_20261201_230700.png",
+  "sha256_comprobante": "b97712a9c4a6e4a77618f538a641bb6b73de085d632222cc4c0e6263271ee056",
+  "alerta_ui": "",
+  "extracto_tabla": "",
+  "xhr_responses": []
+}

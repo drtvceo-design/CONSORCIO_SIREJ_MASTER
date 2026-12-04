@@ -1,0 +1,41 @@
+{
+  "archivo": "SIREJ_10147359_ACTUADO_20261106_90120013_d8bc7ff3.pdf",
+  "estado": "SUCCESS",
+  "tokens": 57297,
+  "resultado": {
+    "accion_inmediata": "Provisión de recaudos en 48 horas (Art. 259.2 CPC) y control de remisión del testimonio de apelación en el plazo fatal de 24 horas (Art. 263.I CPC). Ante la retención, presentar Queja Directa ante la Sala Civil Segunda (Art. 281.II CPC).",
+    "archivo": "SIREJ_10147359_ACTUADO_20261106_90120013_d8bc7ff3.pdf",
+    "fecha_documento": "10 de noviembre de 2026",
+    "fojas_identificadas": [
+      "1085 vlta. -1086 vlta.",
+      "297-303 vlta.",
+      "416-418",
+      "788-798 vlta.",
+      "1799 vlta.",
+      "1807 y vlta.",
+      "1816-1817",
+      "1945 vlta.-1946",
+      "2074 vlta.",
+      "3587",
+      "3403-3406"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 1514 Código Civil",
+      "Art. 5 Ley 439 (CPC)",
+      "Art. 253-I Ley 439 (CPC)",
+      "Art. 254-I Ley 439 (CPC)",
+      "Art. 259.2 Ley 439 (CPC)",
+      "Art. 82-I y 84-I Ley 439 (CPC)",
+      "Art. 180.II Constitución Política del Estado"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO",
+    "plazo_critico": "48 horas para proveer recaudos de fotocopias legalizadas; 24 horas para que el secretario remita el testimonio de apelación. 3 días para responder traslados de incidentes.",
+    "resumen_ejecutivo": "El documento es un Auto que rechaza por caducidad (extemporaneidad) nueve recursos de reposición interpuestos por Ignacio Pastor Tapia Vargas el 28/10/2026 contra providencias dictadas meses atrás. Consecuentemente, concede apelación alternativa en efecto devolutivo ante el superior en grado, disponiendo plazo de 48 horas para proveer recaudos y 24 horas para remisión del testimonio.",
+    "tipo_documento": "Auto Interlocutorio / Resolución",
+    "vicios_o_contradicciones": [
+      "Inexistencia de identificación de Juzgado y NUREJ en el texto (sólo dice 'Sistema de Registro Judicial SIREJ').",
+      "Incongruencia entre la fecha del auto (10 de noviembre de 2026) y el nombre de archivo (20261106)."
+    ]
+  }
+}

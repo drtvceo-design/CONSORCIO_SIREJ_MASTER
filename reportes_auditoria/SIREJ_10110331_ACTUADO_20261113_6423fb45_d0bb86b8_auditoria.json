@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10110331_ACTUADO_20261113_6423fb45_d0bb86b8.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50955,
+  "resultado": {
+    "accion_inmediata": "Auditar el reporte del cargo SIREJ de presentación del memorial que originó este decreto para constatar si el sistema registró anexos u hojas adicionales en el Otrosí 1. De ser así, formular Recurso de Reposición demostrando la falla de visualización del juzgado adjuntando el comprobante digital. Paralelamente, coordinar con Secretaría la extensión inmediata de la certificación ya ordenada.",
+    "archivo": "SIREJ_10110331_ACTUADO_20261113_6423fb45_d0bb86b8.pdf",
+    "fecha_documento": "13 de noviembre de 2026",
+    "fojas_identificadas": [
+      "1407"
+    ],
+    "juzgado_o_sala": "Juzgado Cuarto de Partido de Trabajo, Seguridad Social, Administrativo, Coactivo Fiscal y Tributario Sucre-Bolivia",
+    "normas_bolivianas_aplicables": [
+      "Ley N° 439 (Código Procesal Civil), Arts. 82 y 84 (Domicilio procesal y telemático)",
+      "Código de Comercio, Art. 195 (Velo societario, aplicable ante omisión de 'S.R.L.')"
+    ],
+    "nurej": "10110331",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Proveído de 13/11/2026 dentro del NUREJ 10110331. Tiene por provistos los recaudos de ley según consta a fs. 1407 y ordena emitir certificación por Secretaría. En el Otrosí 1, observa y extraña la falta de documentación adjunta en el timbre electrónico. En el Otrosí 2, advierte sujeción a los Arts. 82 y 84 de la Ley N.º 439 respecto al señalamiento de domicilio.",
+    "tipo_documento": "Decreto / Proveído",
+    "vicios_o_contradicciones": [
+      "Omisión de la denominación jurídica exacta: cita 'CLINICA VASER LIPO CENTER' omitiendo el tipo societario 'S.R.L.', lo cual inobserva la separación patrimonial obligatoria dispuesta en el Art. 195 del Código de Comercio.",
+      "Extravío digital aparente: El tribunal afirma en el Otrosí 1 que 'de la revisión del timbre electrónico, no se evidencia la adjunción de documentación alguna', lo que sugiere una posible falla de migración de anexos en SIREJ que amerita contrastación urgente con el cargo de envío."
+    ]
+  }
+}

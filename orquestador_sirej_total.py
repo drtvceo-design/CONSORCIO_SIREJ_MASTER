@@ -409,6 +409,8 @@ def ejecutar_modo_generar(solo_bloqueados: bool = False) -> int:
 # CONEXIÓN CDP Y MODO 2 (--modo actualizar CON ESPERA XHR EXACTA)
 # ==============================================================================
 def conectar_chrome_cdp(playwright):
+    from guardia_acceso_sirej import exigir_acceso_sirej
+    exigir_acceso_sirej("orquestador_sirej_total")
     try:
         return playwright.chromium.connect_over_cdp("http://localhost:9222", timeout=4500)
     except Exception:
@@ -956,6 +958,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Orquestador Forense SIREJ React — Consorcio Eleusis & Despacho Sucre")
     ap.add_argument("--modo", required=True, choices=["generar", "actualizar", "apersonar", "conminatorias"])
     ap.add_argument("--solo-bloqueados", action="store_true")
+    ap.add_argument("--autorizado", action="store_true", help="Autoriza expresamente el acceso a SIREJ")
     args = ap.parse_args()
 
     if args.modo == "generar":

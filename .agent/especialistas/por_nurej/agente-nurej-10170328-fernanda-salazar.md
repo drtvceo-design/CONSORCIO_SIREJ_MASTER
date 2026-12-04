@@ -1,0 +1,1 @@
+/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/plugins/agentes-especializados-por-nurej/agents/agente-nurej-10170328-fernanda-salazar.md

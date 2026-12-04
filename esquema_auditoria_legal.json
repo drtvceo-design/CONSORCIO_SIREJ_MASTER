@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "archivo": { "type": "string" },
+    "nurej": { "type": "string" },
+    "juzgado_o_sala": { "type": "string" },
+    "tipo_documento": { "type": "string" },
+    "fecha_documento": { "type": "string" },
+    "fojas_identificadas": { "type": "array", "items": { "type": "string" } },
+    "vicios_o_contradicciones": { "type": "array", "items": { "type": "string" } },
+    "normas_bolivianas_aplicables": { "type": "array", "items": { "type": "string" } },
+    "plazo_critico": { "type": "string" },
+    "accion_inmediata": { "type": "string" },
+    "resumen_ejecutivo": { "type": "string" }
+  },
+  "required": [
+    "archivo", "nurej", "juzgado_o_sala", "tipo_documento",
+    "vicios_o_contradicciones", "normas_bolivianas_aplicables",
+    "accion_inmediata", "resumen_ejecutivo"
+  ]
+}

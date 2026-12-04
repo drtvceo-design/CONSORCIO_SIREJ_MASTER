@@ -1,0 +1,34 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261023_42b7ada6_6f8468f6.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51891,
+  "resultado": {
+    "accion_inmediata": "Interponer memorial de Explicación, Complementación y Enmienda (Art. 226.III CPC) para exponer el error material sobre las fechas contradictorias y la afirmación falsa de la petición, con Recurso de Reposición (Art. 253 CPC) contra la imposición de la multa, solicitando su revocatoria por los vicios de nulidad advertidos, como paso previo a una Acción de Amparo Constitucional por vulneración del debido proceso, congruencia y motivación.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261023_42b7ada6_6f8468f6.pdf",
+    "fecha_documento": "09 de octubre de 2026",
+    "fojas_identificadas": [
+      "Fs. 465",
+      "Fs. 456 – 457",
+      "Fs. 454",
+      "Fs. 436",
+      "Fs. 436 – 447"
+    ],
+    "juzgado_o_sala": "Sala Social, Administrativa, Contenciosa y Contenciosa Administrativa del Tribunal Departamental de Justicia de Chuquisaca / Juez de Partido N° 3 de Trabajo y Seguridad Social",
+    "normas_bolivianas_aplicables": [
+      "Art. 279 Código Procesal Civil",
+      "Art. 260 Núm. 1 y 2 Ley N° 439",
+      "Art. 59 num. 4 Ley del Órgano Judicial (Ley N° 025)",
+      "Art. 282 Código Procesal Civil",
+      "Art. 223-VIII Ley N° 439"
+    ],
+    "nurej": "10140091",
+    "plazo_critico": "Ejecución de multa procesal equivalente a tres días de haber básico. Plazo de interposición de Explicación/Enmienda de 24 horas y Reposición de 3 días desde la notificación.",
+    "resumen_ejecutivo": "Auto de 09 de octubre de 2026 emitido por la Sala Social que declara ILEGAL el recurso de compulsa interpuesto contra el Auto N° 526 de 28 de septiembre de 2026 (que concedió apelación en efecto devolutivo). Se evidencian contradicciones flagrantes en la relación de fechas (notificación antes de la emisión del auto apelado) y en la congruencia (se afirma que el apelante pidió el efecto devolutivo, pese a que la compulsa se fundó en la procedencia del efecto suspensivo). Se impone multa al compulsante.",
+    "tipo_documento": "Auto de Resolución de Recurso de Compulsa",
+    "vicios_o_contradicciones": [
+      "Contradicción temporal insalvable: El Considerando III, numeral 1, afirma que el Auto fue emitido el 16 de septiembre de 2026, pero notificado al compulsante en fecha 08 de septiembre de 2026 (ocho días antes de existir).",
+      "Falta de congruencia en la fundamentación: En el Considerando I se reconoce que el agravio de la compulsa es que debió concederse apelación en efecto suspensivo, pero en el Considerando III se fundamenta el rechazo afirmando que 'es el mismo compulsante quien plantea el recurso en efecto devolutivo como consta a Fs. 436 – 447'.",
+      "Error material en el año de emisión: Señala 'Auto N° 526 de 28 de septiembre de 226' (omite el 0)."
+    ]
+  }
+}

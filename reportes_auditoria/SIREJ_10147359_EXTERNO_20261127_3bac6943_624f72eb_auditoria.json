@@ -1,0 +1,35 @@
+{
+  "archivo": "SIREJ_10147359_EXTERNO_20261127_3bac6943_624f72eb.pdf",
+  "estado": "SUCCESS",
+  "tokens": 57419,
+  "resultado": {
+    "accion_inmediata": "Tramitar la Oposición Incidental de Terceros, vincular en SIREJ React al abogado patrocinante, notificar a DNA Sucre / Adulto Mayor y suspender todo desapoderamiento y entrega de fondos al banco.",
+    "archivo": "SIREJ_10147359_EXTERNO_20261127_3bac6943_624f72eb.pdf",
+    "fecha_documento": "27/11/2026 (y anexos de 23/11/2026)",
+    "fojas_identificadas": [
+      "fs. 1801–1804",
+      "fs. 1930–1945",
+      "fs. 2190–2191",
+      "fs. 3610 vlta.",
+      "fs. 3614"
+    ],
+    "juzgado_o_sala": "JUZGADO PÚBLICO CIVIL Y COMERCIAL N° 7 DE LA CAPITAL (SUCRE - CHUQUISACA) / SALA CIVIL SEGUNDA",
+    "normas_bolivianas_aplicables": [
+      "CPE: Arts. 24, 60, 67, 68, 70, 71, 115.II",
+      "CPC: Arts. 46, 105, 106, 254.V, 263.I, 279-283, 281.II, 424, 427.II, 427.III, 427.IV",
+      "Ley N° 369 (Adultas Mayores)",
+      "Ley N° 223 (Discapacidad)",
+      "Ley N° 548: Art. 188 (DNA)"
+    ],
+    "nurej": "10147359",
+    "plazo_critico": "10 días para deducir oposición por vía incidental de terceros (Art. 427.III CPC).",
+    "resumen_ejecutivo": "Memorial de Apersonamiento y Oposición Incidental Autónoma de Terceros (Art. 427.III-IV CPC) promovido por Lucía Vargas (adulta mayor, asiento B-2) y Yoselin Rosales (madre de menores), para frenar el desapoderamiento y entrega de fondos al banco, denunciando notificaciones clandestinas y omisión de tutela institucional (DNA y Adulto Mayor).",
+    "tipo_documento": "Memoriales de Apersonamiento, Oposición Incidental de Terceros, Solicitud Tutelar y Comprobantes SIREJ",
+    "vicios_o_contradicciones": [
+      "Notificaciones clandestinas en tablero judicial a adulta mayor de 80 años postrada (fs. 1801–1804) sin trato preferente.",
+      "Exclusión intencional de las papeletas de fs. 1801-1804 del Testimonio de alzada (fs. 3610 vlta.).",
+      "Decreto paralelo de fs. 3614 (10/11/2026) dispone notificación por 'rasgos fisonómicos' con Libro de Tomas de Razón en blanco, omitiendo la intervención de DNA Sucre.",
+      "Reconocimiento previo de necesidad de tutela institucional por la misma adjudicataria en fs. 2190-2191 (Cargo 18448821), ignorado por el juzgado en fs. 3614."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "archivo": "SIREJ_10147359_ACTUADO_20261126_bafb014b_0356d7ed.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49143,
+  "resultado": {
+    "accion_inmediata": "Solicitar nuevo escaneo con OCR o denunciar el ocultamiento del texto/resolución en blanco (posible vulneración al derecho a la defensa y al debido proceso).",
+    "archivo": "SIREJ_10147359_ACTUADO_20261126_bafb014b_0356d7ed.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO (Atribuible al Juzgado Público Civil y Comercial N° 7 de Sucre o Sala Civil Segunda por el NUREJ 10147359)",
+    "normas_bolivianas_aplicables": [],
+    "nurej": "10147359 (Extraído del nombre del archivo)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El documento extraído consta de 8 páginas pero no contiene texto alguno, tratándose expresamente de un posible AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. No es posible realizar un análisis de fondo debido a la carencia absoluta de información textual.",
+    "tipo_documento": "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "Las 8 páginas del documento no contienen texto legible (posible escaneo como imagen sin OCR o archivo generado en blanco), impidiendo el conocimiento del actuado."
+    ]
+  }
+}

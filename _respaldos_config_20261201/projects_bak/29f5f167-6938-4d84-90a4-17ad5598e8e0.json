@@ -1,0 +1,30 @@
+{
+  "id":  "29f5f167-6938-4d84-90a4-17ad5598e8e0",
+  "name":  "LABORALES",
+  "projectResources":  {
+    "resources":  [
+      {
+        "gitFolder":  {
+          "folderUri":  "file:///Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL"
+        }
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/casos%20penales%20y%20magistratura/magistratura%20juzgado%207"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/procesos%20laborales%20/judith%20fiscalia"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/procesos%20laborales%20/carla%20loayza%20"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/procesos%20laborales%20/reposicion%20atemporal%20sarah%20"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

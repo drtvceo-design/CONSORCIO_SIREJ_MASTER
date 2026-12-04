@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10214583_ACTUADO_20261029_15533026_707b37a7.pdf",
+  "estado": "SUCCESS",
+  "tokens": 9138,
+  "resultado": {
+    "accion_inmediata": "Interponer de inmediato Incidente de Nulidad Absoluta por emitir una resolución \"Frankenstein\" (mezcla de dos casos distintos) que vulnera la congruencia y el debido proceso, o subsidiariamente presentar Recurso de Apelación en Efecto Suspensivo (conforme a la regla del NUREJ 10214583 en el Juzgado Disciplinario 1°).",
+    "archivo": "SIREJ_10214583_ACTUADO_20261029_15533026_707b37a7.pdf",
+    "fecha_documento": "29 de octubre de 2026 (Parte inicial) / 13 de agosto de 2026 (Parte media interpolada)",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO (Foliación propia del actuado)",
+      "fs. 270 (Mencionada como prueba en el texto)"
+    ],
+    "juzgado_o_sala": "Juez Disciplinario Nº 1 del Distrito de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Ley 025 (Arts. 186 a 188, 187 num. 19, y 195)",
+      "Acuerdo 020/2018 (Arts. 7.VIII y 44)",
+      "Acuerdo 155/2017 (RICPA)",
+      "Ley 1670 (Art. 2)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (Se asume 10214583 por el nombre del archivo)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO (La resolución indica genéricamente que \"ya no se puede otorgar mayor plazo de subsanación\")",
+    "resumen_ejecutivo": "El documento es un Auto Interlocutorio del Juez Disciplinario Nº 1 que declara 'POR NO PRESENTADA' la denuncia disciplinaria contra las autoridades del Juzgado 7º Civil. Posee un vicio de nulidad absoluto y evidente: es una resolución 'Frankenstein'. Inicia resolviendo el caso de Ignacio Tapia Vargas (29 de octubre de 2026), en la página 4 intercala sorpresivamente otro Auto de 13 de agosto de 2026 sobre un denunciante distinto (Jorge Víctor Toro Rossi), y finaliza en la página 7 utilizando los considerandos de Toro Rossi para fallar en el Por Tanto contra Ignacio Tapia Vargas.",
+    "tipo_documento": "Auto Interlocutorio / Resolución de Rechazo",
+    "vicios_o_contradicciones": [
+      "Resolución 'Frankenstein' (Mezcla de procesos): El documento une dos resoluciones diferentes. Empieza fallando el caso de Ignacio Tapia Vargas, luego en la Pág. 4 inserta la fecha '13 de agosto de 2026' con los Vistos de 'Jorge Víctor Toro Rossi contra María José Zarate Hurtado'.",
+      "Incongruencia Absoluta en el POR TANTO (Pág. 7): Cierra el análisis de los hechos de Jorge Víctor Toro Rossi fallando 'POR NO PRESENTADA LA DENUNCIA... que impetró Ignacio Tapia Vargas contra Betty Nogales Bohórquez', destruyendo la motivación y vinculación fáctica.",
+      "Confusión de fechas de emisión: 29 de octubre de 2026 vs 13 de agosto de 2026 dentro de un mismo auto."
+    ]
+  }
+}

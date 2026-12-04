@@ -1,0 +1,25 @@
+{
+  "archivo": "SIREJ_10169733_ACTUADO_20261117_d04c2ff1_e2c74aae.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49546,
+  "resultado": {
+    "accion_inmediata": "Verificar el archivo original (requerir OCR si es imagen plana). Si en plataforma SIREJ el documento efectivamente está en blanco o ilegible, presentar memorial de Representación y/o Reposición exigiendo la notificación con el actuado íntegro y legible por constituir defecto absoluto procesal y vulneración al derecho a la defensa.",
+    "archivo": "SIREJ_10169733_ACTUADO_20261117_d04c2ff1_e2c74aae.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Debido proceso y derecho a la defensa)",
+      "Art. 105 y 106 CPC (Nulidad de actuados por indefensión)"
+    ],
+    "nurej": "10169733 (Según nombre de archivo) / NO CONSTA EN EL DOCUMENTO (En texto)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Se auditaron las 9 páginas del documento y no se encontró texto extraíble. Se reporta expresamente como un posible AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR, lo cual genera indefensión absoluta al no conocerse el contenido de la actuación judicial.",
+    "tipo_documento": "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "Las 9 páginas del documento están completamente en blanco o carecen de texto extraíble, lo que constituye un vicio procesal absoluto por impedir conocer el contenido y alcance de la resolución judicial."
+    ]
+  }
+}

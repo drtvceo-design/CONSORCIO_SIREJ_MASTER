@@ -1,0 +1,16 @@
+{
+  "id":  "447c2a93-b997-4315-8224-8d0fa8093f01",
+  "name":  "sd_integration",
+  "projectResources":  {
+    "resources":  [
+      {
+        "folderUri":  "file:///Users/kuchimac/.gemini/antigravity/worktrees/CONSORCIO_SIREJ_MASTER/sd_integration"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

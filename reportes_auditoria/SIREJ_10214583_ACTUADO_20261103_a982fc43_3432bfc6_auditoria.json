@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10214583_ACTUADO_20261103_a982fc43_3432bfc6.pdf",
+  "estado": "SUCCESS",
+  "tokens": 4479,
+  "resultado": {
+    "accion_inmediata": "Control y seguimiento de radicatoria del expediente original en el Tribunal de Segunda Instancia (Sala Disciplinaria) para apersonamiento y sorteo.",
+    "archivo": "SIREJ_10214583_ACTUADO_20261103_a982fc43_3432bfc6.pdf",
+    "fecha_documento": "03 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado Disciplinario 1º",
+    "normas_bolivianas_aplicables": [
+      "Artículos 14, 15, 110 y 112 del Reglamento de Procesos Disciplinarios (Acuerdo Nº 020/2018)",
+      "Artículo 10-II del Reglamento de Procesos Disciplinarios (Acuerdo Nº 020/2018)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO",
+    "plazo_critico": "48 horas para remitir el expediente original con todos sus antecedentes al Tribunal de Segunda Instancia.",
+    "resumen_ejecutivo": "Auto de 03 de noviembre de 2026 emitido por el Juzgado Disciplinario 1º que concede en EFECTO SUSPENSIVO el recurso de apelación interpuesto por Ignacio Tapia Vargas contra la Resolución Definitiva de Rechazo EOA Nº 07/2026, ordenando la remisión del expediente original en un plazo máximo de 48 horas.",
+    "tipo_documento": "Auto de concesión de recurso de apelación",
+    "vicios_o_contradicciones": [
+      "NO CONSTA EN EL DOCUMENTO el número de NUREJ en el encabezado.",
+      "NO CONSTA EN EL DOCUMENTO la numeración de fojas del actuado."
+    ]
+  }
+}

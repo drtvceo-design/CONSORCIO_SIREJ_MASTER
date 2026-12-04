@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261103_e2078eac_e40064f2.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50514,
+  "resultado": {
+    "accion_inmediata": "Presentar Explicación, Complementación y Enmienda (Art. 226.III CPC) por el encabezado mutilado (NUREJ 10 y CAUSA en blanco) e interponer Recurso de Reposición bajo alternativa de apelación (Arts. 253 y 254 CPC) para objetar o suspender la intimación de pago de la multa, solicitando se dicte un Auto Interlocutorio fundamentado.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261103_e2078eac_e40064f2.pdf",
+    "fecha_documento": "3 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario. (Chuquisaca)",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Derecho al debido proceso y defensa)",
+      "Ley N° 439 (CPC) Art. 226.III (Explicación, complementación y enmienda)",
+      "Ley N° 439 (CPC) Art. 253 (Reposición)",
+      "Ley N° 025 Art. 17 (Nulidad de actos procesales)"
+    ],
+    "nurej": "10 (Mutilado; por nombre de archivo corresponde al NUREJ 10140091)",
+    "plazo_critico": "3 días (para cumplir multa impuesta en Auto de Vista)",
+    "resumen_ejecutivo": "El documento es una providencia/decreto de 3 de noviembre de 2026 que intima el pago de una multa en 3 días. Presenta graves vicios formales de mutilación en su encabezado, registrando NUREJ '10', CAUSA en blanco y ausencia total de fojas o individualización de partes.",
+    "tipo_documento": "Decreto / Providencia (Manda 'Cúmplase')",
+    "vicios_o_contradicciones": [
+      "Encabezado mutilado: El NUREJ indica '10' en lugar del NUREJ real (10140091).",
+      "CAUSA en blanco.",
+      "Ausencia de individualización de fojas, sujetos procesales o número de resolución."
+    ]
+  }
+}

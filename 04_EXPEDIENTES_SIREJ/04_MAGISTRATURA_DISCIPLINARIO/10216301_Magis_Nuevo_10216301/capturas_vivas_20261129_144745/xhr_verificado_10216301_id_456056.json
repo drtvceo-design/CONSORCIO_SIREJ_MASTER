@@ -1,0 +1,428 @@
+{
+  "nurej": "10216301",
+  "idexpediente": 456056,
+  "fecha_captura_bo": "2026-11-29 14:48:34 -0400",
+  "metadatos": {
+    "idexpediente": 456056,
+    "unidad": "JUZGADO DISCIPLINARIO 1.",
+    "estado_proceso": "CON OBSERVACION",
+    "proceso": "FALTA GRAVISIMA",
+    "habilitado": true,
+    "solo_auditoria": false
+  },
+  "escudo_anti_websi_activo": true,
+  "omitidos_websi": 4,
+  "xhr_raw": {
+    "partes": [
+      {
+        "id": 2187754,
+        "nombre": "GRENN BOLLING VIRUEZ",
+        "tipo": "DENUNCIADO"
+      },
+      {
+        "id": 2187753,
+        "nombre": "JUEZA DE JUZGADO DE PARTIDO TERCERO DEL TRABAJO Y SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO DE LA CAPITAL  ",
+        "tipo": "DENUNCIADO"
+      },
+      {
+        "id": 2187752,
+        "nombre": "IGNACIO PASTOR TAPIA VARGAS",
+        "tipo": "DENUNCIANTE"
+      }
+    ],
+    "expedientematricula": {
+      "ciudad": "Sucre-Gestora",
+      "id": 456056,
+      "idunidad": 18269001,
+      "matricula": "5571820JCSG",
+      "nurej": "10216301",
+      "tokenx": "6243a1beab811181f19f97f3fb8f27a3eef8ed21",
+      "webservice": "ojsirejch.oj.gob.bo:8012"
+    },
+    "expedientehilo": {
+      "casillero": true,
+      "cerrado": false,
+      "codigousuario": "WJRM0",
+      "despacho": false,
+      "estado": "CON OBSERVACION ",
+      "fechahoraregistro": "25-11-2026 13:21:09",
+      "id": 456056,
+      "idlugarsecundario": -999,
+      "idmateria": 12,
+      "idtipoproceso": 922,
+      "idunidad": 18269001,
+      "idunidadseg": 0,
+      "nurej": "10216301",
+      "secundario": false,
+      "tipopro": 0,
+      "tipoproceso": "FALTA GRAVISIMA",
+      "tipounidad": "DISCIPLINARIO                                                                                       ",
+      "unidad": "JUZGADO DISCIPLINARIO 1."
+    },
+    "seguimiento": [
+      {
+        "actuado": "RECEPCION PROCESO",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "WJRM0",
+        "fecha": "25-11-2026 13:21:09",
+        "hito": "N",
+        "idactuado": 1,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18602902,
+        "idunidad": 18020001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "PLATAFORMA - SUCRE"
+      },
+      {
+        "actuado": "REPARTO PLAT.-JUZGADOS DISCIPLINARIOS-I1",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "WJRM0",
+        "fecha": "25-11-2026 13:21:36",
+        "hito": "R",
+        "idactuado": 885,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18602906,
+        "idunidad": 18020001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "PLATAFORMA - SUCRE"
+      },
+      {
+        "actuado": "RECEPCION DE EXPEDIENTE",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "RMM0",
+        "fecha": "25-11-2026 13:58:35",
+        "hito": "F",
+        "idactuado": -100,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18603206,
+        "idunidad": 18020002,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "CORREDOR"
+      },
+      {
+        "actuado": "RECEPCION DE EXPEDIENTE",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "RJZF0",
+        "fecha": "26-11-2026 08:02:35",
+        "hito": "F",
+        "idactuado": -100,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18605780,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      {
+        "actuado": "REMISION A DESPACHO",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "RJZF0",
+        "fecha": "26-11-2026 08:50:29",
+        "hito": "A",
+        "idactuado": -30,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18606224,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      {
+        "actuado": "RECEPCION DE EXPEDIENTE",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "NRP00",
+        "fecha": "26-11-2026 09:38:34",
+        "hito": "F",
+        "idactuado": -100,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18606742,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      {
+        "actuado": "AUTO (observación)",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "EVOA0",
+        "fecha": "26-11-2026 12:27:26",
+        "hito": "X",
+        "idactuado": 2003,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18608377,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      {
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "EVOA0",
+        "fecha": "26-11-2026 12:27:43",
+        "hito": "A",
+        "idactuado": -31,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18608381,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      {
+        "actuado": "NOTIFICACION A PARTES",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "NRP00",
+        "fecha": "27-11-2026 11:09:30",
+        "hito": "NOTIFICACION",
+        "idactuado": 60,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18614083,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      {
+        "actuado": "EDITAR DIRECCIONES",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "NRP00",
+        "fecha": "27-11-2026 11:10:42",
+        "hito": "EDIRECCION",
+        "idactuado": 108,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18614094,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      {
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "WEBSI",
+        "fecha": "27-11-2026 13:45:19",
+        "hito": "NOTSWEB",
+        "idactuado": -1301,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18615355,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      }
+    ],
+    "actuadosexternos": [
+      {
+        "idactuado": 0,
+        "idexpediente": 0,
+        "idseguimiento": 0,
+        "idunidad": 0
+      }
+    ],
+    "listatipotramite": [
+      {
+        "descripcion": "Resolución 2da instancia",
+        "id": 1372,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "PERITAJES",
+        "id": 270,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "INFORMES",
+        "id": 271,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "OTROS",
+        "id": 272,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "PLANILLA DE LIQUIDACION",
+        "id": 273,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "MEMORIAL DE CONTESTACION",
+        "id": 274,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "MEMORIAL DE RATIFICACION",
+        "id": 275,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "EXHORTO SUPLICATORIO",
+        "id": 276,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "COMISION INSTRUIDA",
+        "id": 277,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "DEMANDA EN LA VIA INCIDENTAL",
+        "id": 278,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "DEMANDA",
+        "id": 279,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "INCIDENTE",
+        "id": 280,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "APELACION",
+        "id": 281,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "LIQUIDACION",
+        "id": 282,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "RECURSO DE REPOSICIÓN",
+        "id": 283,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "CERTIFICACION",
+        "id": 284,
+        "idmaterialreal": 6,
+        "orden": 100
+      },
+      {
+        "descripcion": "MEMORIAL",
+        "id": 268,
+        "idmaterialreal": 6,
+        "orden": 1
+      },
+      {
+        "descripcion": "OFICIOS",
+        "id": 269,
+        "idmaterialreal": 6,
+        "orden": 100
+      }
+    ],
+    "listalugaressecundarios": [],
+    "seguimientonotificacion": [
+      {
+        "actuado": "AUTO (observación)",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "EVOA0",
+        "fecha": "26-11-2026 12:27:26",
+        "hito": "X",
+        "idactuado": 2003,
+        "idexpediente": 456056,
+        "idnotificacion": -999,
+        "idseguimientoexpediente": 18608377,
+        "idunidad": 18269001,
+        "nronotificacion": "",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      {
+        "actuado": "NOTIFICACION A PARTES",
+        "anulado": false,
+        "cerrado": true,
+        "codigousuario": "NRP00",
+        "fecha": "27-11-2026 11:09:30",
+        "hito": "NOTIFICACION",
+        "idactuado": 60,
+        "idexpediente": 456056,
+        "idnotificacion": 4442542,
+        "idseguimientoexpediente": 18614083,
+        "idunidad": 18269001,
+        "nronotificacion": "10216301-1",
+        "recepcionado": false,
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      }
+    ]
+  },
+  "capturas_visuales": {
+    "EXPEDIENTE": {
+      "pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/01_10216301_EXPEDIENTE.pdf",
+      "sha256_pdf": "13e5e75bbe8277b516cb85726b0c275e14e8eb9819ca23269219f959ac898aa0",
+      "bytes_pdf": 195268,
+      "png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/01_10216301_EXPEDIENTE.png",
+      "sha256_png": "7f8b5a52ff00acef23cee64e596621524e9299fb35851fc24088d6613dd99bce",
+      "bytes_png": 141094
+    },
+    "ACTUADOS": {
+      "pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/02_10216301_ACTUADOS.pdf",
+      "sha256_pdf": "32b2882f113a2f7b8beabe385c76af09a3e4562cad3aa2c253d5eb8a4fa40fda",
+      "bytes_pdf": 209197,
+      "png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/02_10216301_ACTUADOS.png",
+      "sha256_png": "896fa1521b7c5ad9824791d16c1f1cfb6567bc9df152e92b51cdb6307740d337",
+      "bytes_png": 201134
+    },
+    "DOCUMENTOS_EXTERNOS": {
+      "pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/03_10216301_DOCUMENTOS_EXTERNOS.pdf",
+      "sha256_pdf": "0a7739257439d0dfa14a1204427989b87f501b395a38d75aeb482662962e89c7",
+      "bytes_pdf": 203759,
+      "png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/03_10216301_DOCUMENTOS_EXTERNOS.png",
+      "sha256_png": "f9975e8f5b41b8f984efce3c9c9032411f2eea4a50275f5ca8b34d6e05ca687d",
+      "bytes_png": 135984
+    },
+    "CASILLERO_PIZARRA": {
+      "pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/04_10216301_CASILLERO_PIZARRA.pdf",
+      "sha256_pdf": "34f1f60cdaa05b904b5987c024bbb1cf762d2893a0151bfee25213d8a6365c22",
+      "bytes_pdf": 188661,
+      "png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/04_10216301_CASILLERO_PIZARRA.png",
+      "sha256_png": "bcd9d85042f8a1e958c38a13a8e4588b81ec6904ecc03916eb136c5f570ca3de",
+      "bytes_png": 123473
+    }
+  }
+}

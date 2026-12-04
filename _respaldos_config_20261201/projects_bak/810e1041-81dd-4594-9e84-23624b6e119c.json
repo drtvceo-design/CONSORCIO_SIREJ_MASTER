@@ -1,0 +1,22 @@
+{
+  "id":  "810e1041-81dd-4594-9e84-23624b6e119c",
+  "name":  "BANCO GANADERO",
+  "projectResources":  {
+    "resources":  [
+      {
+        "folderUri":  "file:///Users/kuchimac/Mi%20unidad/.1Banco%20ganadero/02_BANCO_GANADERO_Y_ASFI_10147359"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/LISTO_URGENTE_PRESENTAR_LUNES_16_NOV_2026/01_BANCO_GANADERO_Y_MAGISTRATURA_NUREJ_10147359"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Mi%20unidad/Colab%20Notebooks"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

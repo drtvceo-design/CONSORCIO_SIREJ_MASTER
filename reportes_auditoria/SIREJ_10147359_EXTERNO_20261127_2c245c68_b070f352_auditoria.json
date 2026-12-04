@@ -1,0 +1,36 @@
+{
+  "archivo": "SIREJ_10147359_EXTERNO_20261127_2c245c68_b070f352.pdf",
+  "estado": "SUCCESS",
+  "tokens": 65874,
+  "resultado": {
+    "accion_inmediata": "Exigir pronunciamiento de Auto Interlocutorio motivado sobre la impersonería (nulidad por poder revocado y matrícula vencida) y conminar a Secretaría del Juzgado 7° Civil a la remisión íntegra e inmediata a la Sala Civil Segunda de los 6 Cargos SIREJ retenidos post fs. 3611, suspendiendo cualquier desembolso bajo el Art. 427.II-IV CPC.",
+    "archivo": "SIREJ_10147359_EXTERNO_20261127_2c245c68_b070f352.pdf",
+    "fecha_documento": "27/11/2026",
+    "fojas_identificadas": [
+      "Reg. Sala fs. 3346–3352",
+      "fs. 3611 (Cargos retenidos posteriores)",
+      "fs. 3614 (Diligencia impugnada)",
+      "fs. 3608–3611 (Auto Simple N° 1126/26)"
+    ],
+    "juzgado_o_sala": "Juzgado Público Civil y Comercial N° 7 de Sucre / Sala Civil y Comercial Segunda",
+    "normas_bolivianas_aplicables": [
+      "Art. 263.I y 281.II CPC (Plazo de remisión y queja)",
+      "Art. 427.II-IV CPC (Suspensión de entrega de fondos por terceros)",
+      "Art. 400.II CPC (Prejudicialidad penal suspensiva)",
+      "Arts. 29.5, 31, 165 y 1309 Código de Comercio",
+      "Art. 78.I Ley N° 164 (Fuerza probatoria de certificados digitales QR)",
+      "Ley N° 393 (Servicios Financieros) y Art. 412 Código Civil (Anatocismo)"
+    ],
+    "nurej": "10147359",
+    "plazo_critico": "Plazo fatal de 24 horas del Art. 263.I CPC para elevar el cuaderno a Sala (vencido, acumulando más de 144 horas de retención ilegal).",
+    "resumen_ejecutivo": "Memorial de queja y solicitud de Auto Interlocutorio dirigido al Juzgado 7° Civil. Denuncia la retención superior a 144 horas de 6 Cargos SIREJ y acredita fehacientemente mediante SEPREC (QR) graves vicios de impersonería de Banco Ganadero S.A. (demanda con matrícula caduca, poder revocado once meses antes del remate y ausencia de firma conjunta). Asimismo, prueba incongruencia en saldos mediante Reporte ASFI.",
+    "tipo_documento": "Memorial de Queja, Puesta a Conocimiento y Solicitud de Auto Interlocutorio (con prueba documental)",
+    "vicios_o_contradicciones": [
+      "Retención procesal ilegal de testimonio por más de 144 horas, vulnerando el Art. 263.I CPC.",
+      "Impersonería registral comprobada: Matrícula de comercio 1028421024 vencida 42 días antes de la demanda (12/07/2023) y 722 días sin actualización.",
+      "Actuación con mandato revocado: Poder N° 365/2020 revocado expresamente el 20/05/2025 (11 meses antes del remate).",
+      "Falta de legitimación por omisión de firma conjunta copulativa 'Y' requerida en el certificado SEPREC.",
+      "Contradicción de saldos (cobro indebido): Reporte CIC-ASFI refleja saldo inalterado de Bs. 450.223,53 post-adjudicación de Bs. 994.028,31."
+    ]
+  }
+}

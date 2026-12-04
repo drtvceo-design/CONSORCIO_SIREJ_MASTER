@@ -1,0 +1,94 @@
+{
+  "nurej": "10170309",
+  "fuero": "02_LABORAL_CNS",
+  "caso": "Daniela_Paniagua_Lab1",
+  "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+  "fecha_generacion_bo": "2026-11-29 14:37:07 -0400",
+  "solo_pre_despacho_cero_envios": true,
+  "motivos_inclusion": [],
+  "piezas_individuales": [
+    {
+      "orden": 1,
+      "categoria": "ANEXO_QR_BASE",
+      "archivo": "01_ANEXO_QR_BASE_anexo_laboral_srl_qr.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/anexo_laboral_srl_qr.pdf",
+      "bytes": 1477545,
+      "mb": 1.409,
+      "sha256": "e517ae1ca89e8c9e94e8549a2ee129e82bac5e4c31be7b11bb38067a4e477fd0"
+    },
+    {
+      "orden": 2,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "02_RESOLUCION_INTERNA_SIREJ_SIREJ_10170309_ACTUADO_20260630_400b8b22_0c63fbcd.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260630_400b8b22_0c63fbcd.pdf",
+      "bytes": 56115,
+      "mb": 0.054,
+      "sha256": "0c63fbcdbbd464189ca5ad7a71c8c7aa7e10c6291dbcfca2dfbcc9c377bd7fc2"
+    },
+    {
+      "orden": 3,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "03_RESOLUCION_INTERNA_SIREJ_SIREJ_10170309_ACTUADO_20260612_eb8737d8_9793194f.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260612_eb8737d8_9793194f.pdf",
+      "bytes": 32960,
+      "mb": 0.031,
+      "sha256": "9793194f62d93b38cfac94f62a206610ed062d87583afa77e64b1cccf3b8f2e0"
+    },
+    {
+      "orden": 4,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "04_RESOLUCION_INTERNA_SIREJ_SIREJ_10170309_ACTUADO_20260612_42524c46_5904a9ae.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260612_42524c46_5904a9ae.pdf",
+      "bytes": 65043,
+      "mb": 0.062,
+      "sha256": "5904a9aead30cdaa4db41417010bfd4b18379bca13918b96617aaa0aba37f648"
+    },
+    {
+      "orden": 5,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "05_RESOLUCION_INTERNA_SIREJ_SIREJ_10170309_ACTUADO_20260612_7284e122_7e7e8e7b.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260612_7284e122_7e7e8e7b.pdf",
+      "bytes": 33922,
+      "mb": 0.032,
+      "sha256": "7e7e8e7bc2796f2de837331972e9468e1e6880fd447f3a22896d7bd86136a6ff"
+    },
+    {
+      "orden": 6,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "06_RESOLUCION_INTERNA_SIREJ_SIREJ_10170309_ACTUADO_20260611_ddb214fe_0814b450.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/pdfs_internos/SIREJ_10170309_ACTUADO_20260611_ddb214fe_0814b450.pdf",
+      "bytes": 6685366,
+      "mb": 6.376,
+      "sha256": "0814b450afad55b79cf0709e6a3a2eee1a57d06f3d777ac50ec6a7249db5cb36"
+    },
+    {
+      "orden": 7,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "07_CAPTURA_VIVA_SIREJ_02_10170309_ACTUADOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/capturas_vivas_20261129_142847/02_10170309_ACTUADOS.pdf",
+      "bytes": 445892,
+      "mb": 0.425,
+      "sha256": "9bcc9e5aa71e32c59842c9368cba529359ec1e3c1f8990a5db29e96f3a04f415"
+    },
+    {
+      "orden": 8,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "08_CAPTURA_VIVA_SIREJ_03_10170309_DOCUMENTOS_EXTERNOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170309_Daniela_Paniagua_Lab1/capturas_vivas_20261129_142847/03_10170309_DOCUMENTOS_EXTERNOS.pdf",
+      "bytes": 203459,
+      "mb": 0.194,
+      "sha256": "4f58017bb21068e186b7a21036a80a9816fb0ef4363823daed329bb72ff99c69"
+    }
+  ],
+  "tomos_unificados": [
+    {
+      "tomo": 1,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10170309_TOMO_01.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10170309/ANEXO_PRUEBAS_UNIFICADO_10170309_TOMO_01.pdf",
+      "bytes": 8760075,
+      "mb": 8.354,
+      "menor_9_5_mb": true,
+      "sha256": "be16c362bfa3c51ebe7785f5f165984f9fa956b1009e98578a9c5958926f1838"
+    }
+  ]
+}

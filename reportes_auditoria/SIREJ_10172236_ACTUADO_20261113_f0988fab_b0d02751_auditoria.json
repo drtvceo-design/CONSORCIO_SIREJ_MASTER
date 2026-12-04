@@ -1,0 +1,30 @@
+{
+  "archivo": "SIREJ_10172236_ACTUADO_20261113_f0988fab_b0d02751.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52720,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Reposición bajo alternativa de Apelación (Arts. 253.II y 254 CPC) contra el Auto N° 636, impugnando la multa inconstitucional de Bs. 1.000 (sanción al derecho a la defensa), y solicitar Explicación, Complementación y Enmienda (Art. 226.III CPC) sobre la denegatoria de concesión de alzada.",
+    "archivo": "SIREJ_10172236_ACTUADO_20261113_f0988fab_b0d02751.pdf",
+    "fecha_documento": "13 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 383-392"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, Seguridad Social, Administrativo, Coactivo Fiscal y Tributario de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Art. 252 CPT",
+      "Arts. 24 num. 7, 105, 106, 226, 253.II, 254, 400.II CPC",
+      "Arts. 115.II, 180.I CPE",
+      "Art. 195 Código de Comercio"
+    ],
+    "nurej": "10172236",
+    "plazo_critico": "24 horas para Explicación/Enmienda (Art. 226.III CPC) y 3 días para Reposición con Apelación (Art. 254.I CPC), computables desde la fecha de notificación.",
+    "resumen_ejecutivo": "El Auto N° 636 rechaza el incidente de nulidad de obrados, la excepción de compensación y la denuncia de falsedad presentados por VASER LIPO CENTER S.R.L. Deniega el trámite de apelación en subsidio alegando inexistencia de resolución nueva e impone una multa punitiva de Bs. 1.000 a la parte incidentista por supuesta conducta dilatoria en ejecución de sentencia.",
+    "tipo_documento": "Auto Interlocutorio (AUTO N° 636)",
+    "vicios_o_contradicciones": [
+      "Vulneración del Art. 253.II CPC al negar el trámite de recursos en ejecución de sentencia con el pretexto de no ser 'resoluciones nuevas'.",
+      "Aplicación indebida y arbitraria del Art. 24 num. 7 CPC al imponer una multa de Bs. 1.000 por ejercer recursos legalmente permitidos (penalización del derecho a la defensa).",
+      "Contradicción fáctica-jurídica al citar el Art. 400.II CPC (prejudicialidad penal/falsedad) pero negar la suspensión del proceso sin justificación probatoria.",
+      "Omisión de fundamentación sobre la separación patrimonial societaria (Art. 195 C.Com.), escudándose genéricamente en la autoridad de cosa juzgada."
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "i": 13,
+  "nurej": "10169733",
+  "status": "HABILITADO",
+  "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+  "estado": "APELACION DE SENTENCIA  ",
+  "fecha": "15-08-2024 18:33:47",
+  "proceso": "Derechos y Beneficios Sociales",
+  "casillero": true,
+  "despacho": false,
+  "partes": [
+    "CLINICA VASER LIPO CENTER (DENUNCIADO)",
+    "IGNACIO PASTOR TAPIA VARGAS (DENUNCIADO)",
+    "JHIMY MAMANI CALLAPA (DENUNCIANTE)",
+    "SARAH IRMA LOAYZA ROJAS (DENUNCIANTE)"
+  ],
+  "totalAct": 203,
+  "ultimos": [
+    {
+      "f": "18-11-2026 11:28:44",
+      "a": "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-18570637",
+      "u": "PLATAFORMA - SUCRE",
+      "usr": "CMSR0"
+    },
+    {
+      "f": "18-11-2026 15:54:35",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "RFA00"
+    },
+    {
+      "f": "19-11-2026 07:53:24",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "GGJJ0"
+    },
+    {
+      "f": "19-11-2026 15:10:37",
+      "a": "DECRETO, (-)",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "BVG00"
+    },
+    {
+      "f": "19-11-2026 15:20:36",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "BVG00"
+    },
+    {
+      "f": "20-11-2026 09:36:02",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+      "usr": "RFA00"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/plugins/agentes-especializados-por-nurej/agents/agente-nurej-11010150187335-penal-conexo-marcela.md

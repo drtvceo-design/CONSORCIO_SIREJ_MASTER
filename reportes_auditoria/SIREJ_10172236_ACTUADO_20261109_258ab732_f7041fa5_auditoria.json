@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10172236_ACTUADO_20261109_258ab732_f7041fa5.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50657,
+  "resultado": {
+    "accion_inmediata": "Interponer de inmediato Recurso de Reposición (bajo alternativa de apelación) solicitando Explicación, Complementación y Enmienda (Art. 226 CPC) debido a la absoluta falta de fundamentación y motivación procesal, exigiendo que se identifique con precisión cuál es la supuesta \"sanción impuesta\" y el plazo, advirtiendo vulneración al debido proceso (indefensión).",
+    "archivo": "SIREJ_10172236_ACTUADO_20261109_258ab732_f7041fa5.pdf",
+    "fecha_documento": "09 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Constitución Política del Estado, Art. 115.II (Derecho al debido proceso, a la defensa y a una resolución motivada)",
+      "Ley N° 439 (Código Procesal Civil), Art. 226 y 227 (Explicación, complementación y enmienda; Reposición)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El documento transcrito es un decreto o providencia extremadamente escueto (\"Cúmplase. – Debiendo la parte demandada cumplir con la sanción impuesta...\") de fecha 09/11/2026. Es un actuado gravemente defectuoso por constituir un posible documento mutilado o resolución en blanco sin OCR completo: no identifica el Juzgado, NUREJ, fojas, firmas ni especifica materialmente cuál es la sanción a cumplir, generando estado de indefensión.",
+    "tipo_documento": "Decreto / Providencia (Posible documento mutilado o resolución en blanco)",
+    "vicios_o_contradicciones": [
+      "Falta absoluta de identificación de la autoridad judicial (Juzgado o Sala).",
+      "Falta de NUREJ y número de causa en el texto del documento.",
+      "Inexistencia de número de fojas (fs.).",
+      "Resolución carente de fundamentación (Art. 115.II CPE): ordena cumplir una 'sanción impuesta' genérica sin identificar cuál es ni otorgar un plazo exacto para el apercibimiento.",
+      "Posible fragmento mutilado o escaneo defectuoso sin OCR (no constan firmas, sellos ni identificación de partes procesales)."
+    ]
+  }
+}

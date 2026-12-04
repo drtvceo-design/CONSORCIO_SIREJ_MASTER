@@ -1,0 +1,19 @@
+{
+  "id":  "d7cb6855-9e62-43dc-afe9-d6d2c793a643",
+  "name":  "LABORAL marcela+PENAL MARCELA",
+  "projectResources":  {
+    "resources":  [
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/procesos%20laborales%20/marcela"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/casos%20penales%20y%20magistratura/PENAL%20MARCELA"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

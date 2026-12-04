@@ -1,0 +1,381 @@
+{
+  "fecha_escaneo": "2026-11-27 15:00:05",
+  "nurej_10171640_detalle": {
+    "bloqueado_por_secretaria": true,
+    "expediente_mostrado_en_tabla": "10216352",
+    "extracto_expediente": "Sistema Integrado de Registro Judicial SIREJ\nSalir del sistema\n\t\nExpediente\nNurej\nUsted no esta registrado como (Patrocinante/Parte) del expediente, consulte con secretaria de juzgado.\nEXPEDIENTE\nCARATULA\n\t\nEXPEDIENTE\nACTUADOS\nDOCUMENTOS EXTERNOS\nCASILLERO\nARCHIVO\nPLATAFORMA\nCONTRASEÑA\n\nDatos Expediente\n\t\nLista Partes\n\n\nDescripción\tItem\nExpediente\t10216352\nFecha\t26-11-2026 12:54:39\nUnidad\tJUZGADO DISCIPLINARIO 1.\nEstado\tPRESENTADO\nProceso\tFALTA GRAVISIMA\n\t\nDescripcion\tItem\nGRENNY BOLLING VIRUEZ\tDENUNCIADO\nJUEZ TITULAR DE JUZGADO DE PARTIDO DEL TRABAJO Y SEGURIDAD SOCIAL, ADMINISTRATIVO, COACTIVO FISCAL Y TRIBUTARIO DE LA CAPITAL\tDENUNCIADO\nIGNACIO PASTOR TAPIA VARGAS\tDENUNCIANTE\n\nSistema Sirej de consulta para partes\n\n©CopyRight: Unidad de Servicios Informáticos y Electrónicos\nConsejo de la Magistratura\nSucre-Bolivia\n2020",
+    "extracto_caratula": ""
+  },
+  "habilitados": [
+    {
+      "nurej": "10137920",
+      "caso": "BISA_J14",
+      "fechas_recientes": [
+        "24-11-2026 08:49:47\tREMISION A DESPACHO\tSCCH0\tJUZGADO PUBLICO CIVIL 14",
+        "26-11-2026 15:36:24\tAUTO DE VISTA (-)\tSMB00\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "26-11-2026 15:36:42\tDEVOLUCION A SECRETARIA\tSMB00\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "26-11-2026 15:50:07\tNOTIFICACION A PARTES\tCDCC1\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+      ]
+    },
+    {
+      "nurej": "10147359",
+      "caso": "Ganadero_J7",
+      "fechas_recientes": [
+        "27-11-2026 08:59:06\tREMISION A DESPACHO\tCLJJ0\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "27-11-2026 12:48:02\tDECRETO (-)\tCEHB0\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "27-11-2026 12:48:13\tDEVOLUCION A SECRETARIA\tCEHB0\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "27-11-2026 13:49:33\tNOTIFICACION A PARTES\tCDCC1\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+      ]
+    },
+    {
+      "nurej": "10208118",
+      "caso": "Desalojo_Pokonas_J11",
+      "fechas_recientes": [
+        "26-11-2026 07:30:18\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO PUBLICO CIVIL 11",
+        "26-11-2026 07:30:18\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO PUBLICO CIVIL 11",
+        "26-11-2026 11:51:48\tREMISION A DESPACHO\tMPM00\tJUZGADO PUBLICO CIVIL 11",
+        "27-11-2026 14:23:48\tDEVOLUCION A SECRETARIA\tQPC01\tJUZGADO PUBLICO CIVIL 11"
+      ]
+    },
+    {
+      "nurej": "10215380",
+      "caso": "Cobro_Civil_Loayza_J13",
+      "fechas_recientes": [
+        "23-11-2026 14:49:19\tNOTIFICACION A PARTES\tLSYP0\tJUZGADO PUBLICO CIVIL 13",
+        "26-11-2026 10:39:18\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO PUBLICO CIVIL 13",
+        "26-11-2026 10:39:18\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO PUBLICO CIVIL 13",
+        "26-11-2026 10:39:18\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO PUBLICO CIVIL 13"
+      ]
+    },
+    {
+      "nurej": "10110331",
+      "caso": "Marcela_Lab4",
+      "fechas_recientes": [
+        "26-11-2026 12:09:57\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "26-11-2026 12:09:57\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "26-11-2026 12:10:00\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "26-11-2026 12:10:00\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 4."
+      ]
+    },
+    {
+      "nurej": "10140091",
+      "caso": "CNS1_Lab3",
+      "fechas_recientes": [
+        "20-11-2026 18:14:46\tDECRETO (-)\tMFER0\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "20-11-2026 18:17:25\tDEVOLUCION A SECRETARIA\tMFER0\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "23-11-2026 09:30:27\tNOTIFICACION A PARTES\tRFA00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "23-11-2026 11:47:36\tNOTIFICACION A PARTES\tLVC00\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1."
+      ]
+    },
+    {
+      "nurej": "10169732",
+      "caso": "Cecilia_Garcia_Lab3",
+      "fechas_recientes": [
+        "22-09-2026 12:17:35\tREMISION A DESPACHO\tLVC00\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "12-10-2026 11:55:44\tDEVOLUCION A SECRETARIA\tMFER0\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "12-10-2026 11:56:26\tREMISION A DESPACHO\tLVC00\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "16-10-2026 10:03:36\tDEVOLUCION A SECRETARIA\tRHMI1\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1."
+      ]
+    },
+    {
+      "nurej": "10169733",
+      "caso": "Sarah_Lab3",
+      "fechas_recientes": [
+        "19-11-2026 07:53:24\tREMISION A DESPACHO\tGGJJ0\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "19-11-2026 15:10:37\tDECRETO, (-)\tBVG00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "19-11-2026 15:20:36\tDEVOLUCION A SECRETARIA\tBVG00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "20-11-2026 09:36:02\tNOTIFICACION A PARTES\tRFA00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 3."
+      ]
+    },
+    {
+      "nurej": "10170309",
+      "caso": "Daniela_Paniagua_Lab1",
+      "fechas_recientes": [
+        "22-09-2026 12:17:56\tREMISION A DESPACHO\tLVC00\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "13-10-2026 14:33:18\tDEVOLUCION A SECRETARIA\tMFER0\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "13-10-2026 14:33:24\tREMISION A DESPACHO\tLVC00\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "15-10-2026 10:16:18\tDEVOLUCION A SECRETARIA\tRHMI1\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1."
+      ]
+    },
+    {
+      "nurej": "10170498",
+      "caso": "Nohelia_Nunez_Lab3",
+      "fechas_recientes": [
+        "22-09-2026 12:17:42\tREMISION A DESPACHO\tLVC00\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "13-10-2026 14:33:39\tDEVOLUCION A SECRETARIA\tMFER0\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "13-10-2026 14:33:48\tREMISION A DESPACHO\tLVC00\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "15-10-2026 09:58:41\tDEVOLUCION A SECRETARIA\tRHMI1\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1."
+      ]
+    },
+    {
+      "nurej": "10172234",
+      "caso": "Milton_Chavez_Lab4",
+      "fechas_recientes": [
+        "25-11-2026 09:42:46\tREMISION A DESPACHO\tGAA00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "26-11-2026 08:56:32\tDEVOLUCION A JUZGADO DE ORIGEN\tEDM00\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "26-11-2026 16:18:11\tRECEPCION DE EXPEDIENTE\tRCC00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "26-11-2026 16:31:20\tDEVOLUCION A SECRETARIA\tOVG00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 4."
+      ]
+    },
+    {
+      "nurej": "10172236",
+      "caso": "Pedro_Lab3",
+      "fechas_recientes": [
+        "19-11-2026 14:44:01\tDECRETO, (-)\tBVG00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "19-11-2026 14:54:03\tDEVOLUCION A SECRETARIA\tBVG00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "20-11-2026 09:32:13\tNOTIFICACION A PARTES\tRFA00\tJUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "25-11-2026 11:24:02\tDEVOLUCION A SECRETARIA\tMFER0\tSECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1."
+      ]
+    },
+    {
+      "nurej": "10212822",
+      "caso": "Magis_J3_Conexo",
+      "fechas_recientes": [
+        "21-10-2026 09:55:01\tDEVOLUCION A SECRETARIA\tRMN00\tJUZGADO DISCIPLINARIO 2.",
+        "21-10-2026 09:55:23\tDECRETO (-)\tRMN00\tJUZGADO DISCIPLINARIO 2.",
+        "21-10-2026 09:55:40\tDEVOLUCION A SECRETARIA\tRMN00\tJUZGADO DISCIPLINARIO 2.",
+        "21-10-2026 11:51:31\tNOTIFICACION A PARTES\tGRR02\tJUZGADO DISCIPLINARIO 2."
+      ]
+    },
+    {
+      "nurej": "10214583",
+      "caso": "SalaDisc_45",
+      "fechas_recientes": [
+        "03-11-2026 16:47:51\tREMISION A DESPACHO\tRJZF0\tJUZGADO DISCIPLINARIO 1.",
+        "03-11-2026 18:00:49\tAUTO (concesión de recurso de apelación)\tEVOA0\tJUZGADO DISCIPLINARIO 1.",
+        "03-11-2026 18:01:05\tDEVOLUCION A SECRETARIA\tEVOA0\tJUZGADO DISCIPLINARIO 1.",
+        "04-11-2026 08:08:36\tNOTIFICACION A PARTES\tNRP00\tJUZGADO DISCIPLINARIO 1."
+      ]
+    },
+    {
+      "nurej": "10215025",
+      "caso": "Magis_J3_TD39",
+      "fechas_recientes": [
+        "12-11-2026 17:02:41\tREMISION A DESPACHO\tGRR02\tJUZGADO DISCIPLINARIO 2.",
+        "13-11-2026 17:58:30\tAUTO (por no presentada)\tRMN00\tJUZGADO DISCIPLINARIO 2.",
+        "13-11-2026 17:58:44\tDEVOLUCION A SECRETARIA\tRMN00\tJUZGADO DISCIPLINARIO 2.",
+        "16-11-2026 18:12:20\tNOTIFICACION A PARTES\tGRR02\tJUZGADO DISCIPLINARIO 2."
+      ]
+    },
+    {
+      "nurej": "10215137",
+      "caso": "Magis_J7_TD40",
+      "fechas_recientes": [
+        "25-11-2026 15:23:06\tNOTIFICACION A PARTES\tPCJD0\tJUZGADO DISCIPLINARIO 2.",
+        "26-11-2026 15:39:49\tREMISION A DESPACHO\tPCJD0\tJUZGADO DISCIPLINARIO 2.",
+        "26-11-2026 16:43:38\tDEVOLUCION A SECRETARIA\tRMN00\tJUZGADO DISCIPLINARIO 2.",
+        "27-11-2026 13:43:24\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO DISCIPLINARIO 2."
+      ]
+    },
+    {
+      "nurej": "10216299",
+      "caso": "Magis_Nuevo_10216299",
+      "fechas_recientes": [
+        "25-11-2026 13:10:14\tRECEPCION PROCESO\tWJRM0\tPLATAFORMA - SUCRE",
+        "25-11-2026 13:11:14\tREPARTO PLAT.-JUZGADOS DISCIPLINARIOS-I1\tWJRM0\tPLATAFORMA - SUCRE",
+        "25-11-2026 13:43:45\tRECEPCION DE EXPEDIENTE\tRMM0\tCORREDOR",
+        "26-11-2026 09:57:43\tRECEPCION DE EXPEDIENTE\tGRR02\tJUZGADO DISCIPLINARIO 2."
+      ]
+    },
+    {
+      "nurej": "10216301",
+      "caso": "Magis_Nuevo_10216301",
+      "fechas_recientes": [
+        "26-11-2026 12:27:43\tDEVOLUCION A SECRETARIA\tEVOA0\tJUZGADO DISCIPLINARIO 1.",
+        "27-11-2026 11:09:30\tNOTIFICACION A PARTES\tNRP00\tJUZGADO DISCIPLINARIO 1.",
+        "27-11-2026 11:10:42\tEDITAR DIRECCIONES\tNRP00\tJUZGADO DISCIPLINARIO 1.",
+        "27-11-2026 13:45:19\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO DISCIPLINARIO 1."
+      ]
+    },
+    {
+      "nurej": "10216352",
+      "caso": "Magis_Nuevo_Sarah_JD1",
+      "fechas_recientes": [
+        "26-11-2026 12:54:39\tRECEPCION PROCESO\tWJRM0\tPLATAFORMA - SUCRE",
+        "26-11-2026 12:55:00\tREPARTO PLAT.-JUZGADOS DISCIPLINARIOS-I1\tWJRM0\tPLATAFORMA - SUCRE",
+        "26-11-2026 13:20:09\tRECEPCION DE EXPEDIENTE\tRMM0\tCORREDOR",
+        "27-11-2026 11:54:09\tRECEPCION DE EXPEDIENTE\tNRP00\tJUZGADO DISCIPLINARIO 1."
+      ]
+    }
+  ],
+  "con_novedades_hoy": [
+    {
+      "nurej": "10147359",
+      "caso": "Ganadero_J7",
+      "fechas_detectadas": [
+        "27-11-2026 08:58:41\tREPARTO VOCALES SEC. SALA CIVIL 2\tCLJJ0\tDra. SANDRA MEDRANO BAUTISTA Vocal 1 - SALA CIVIL 2.",
+        "27-11-2026 08:59:06\tREMISION A DESPACHO\tCLJJ0\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "27-11-2026 12:48:02\tDECRETO (-)\tCEHB0\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "27-11-2026 12:48:13\tDEVOLUCION A SECRETARIA\tCEHB0\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "27-11-2026 13:49:33\tNOTIFICACION A PARTES\tCDCC1\tSECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+      ]
+    },
+    {
+      "nurej": "10208118",
+      "caso": "Desalojo_Pokonas_J11",
+      "fechas_detectadas": [
+        "28-10-2026 16:23:48\tNOTIFICACION A PARTES\tCVS00\tJUZGADO PUBLICO CIVIL 11",
+        "26-11-2026 07:30:18\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO PUBLICO CIVIL 11",
+        "26-11-2026 07:30:18\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO PUBLICO CIVIL 11",
+        "26-11-2026 11:51:48\tREMISION A DESPACHO\tMPM00\tJUZGADO PUBLICO CIVIL 11",
+        "27-11-2026 14:23:48\tDEVOLUCION A SECRETARIA\tQPC01\tJUZGADO PUBLICO CIVIL 11"
+      ]
+    },
+    {
+      "nurej": "10215137",
+      "caso": "Magis_J7_TD40",
+      "fechas_detectadas": [
+        "24-11-2026 18:44:53\tDEVOLUCION A SECRETARIA\tRMN00\tJUZGADO DISCIPLINARIO 2.",
+        "25-11-2026 15:23:06\tNOTIFICACION A PARTES\tPCJD0\tJUZGADO DISCIPLINARIO 2.",
+        "26-11-2026 15:39:49\tREMISION A DESPACHO\tPCJD0\tJUZGADO DISCIPLINARIO 2.",
+        "26-11-2026 16:43:38\tDEVOLUCION A SECRETARIA\tRMN00\tJUZGADO DISCIPLINARIO 2.",
+        "27-11-2026 13:43:24\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO DISCIPLINARIO 2."
+      ]
+    },
+    {
+      "nurej": "10216301",
+      "caso": "Magis_Nuevo_10216301",
+      "fechas_detectadas": [
+        "26-11-2026 12:27:26\tAUTO (observación)\tEVOA0\tJUZGADO DISCIPLINARIO 1.",
+        "26-11-2026 12:27:43\tDEVOLUCION A SECRETARIA\tEVOA0\tJUZGADO DISCIPLINARIO 1.",
+        "27-11-2026 11:09:30\tNOTIFICACION A PARTES\tNRP00\tJUZGADO DISCIPLINARIO 1.",
+        "27-11-2026 11:10:42\tEDITAR DIRECCIONES\tNRP00\tJUZGADO DISCIPLINARIO 1.",
+        "27-11-2026 13:45:19\tNOTIFICADO POR SIREJ-WEB\tWEBSI\tJUZGADO DISCIPLINARIO 1."
+      ]
+    }
+  ],
+  "siguen_bloqueados_secretaria": [
+    {
+      "nurej": "10171640",
+      "caso": "Rojas_Pokonas_J8",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 8)"
+    },
+    {
+      "nurej": "1070782",
+      "caso": "Conde_Pokonas_J8",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 8)"
+    },
+    {
+      "nurej": "10151264",
+      "caso": "Ganadero_Segundo_Tarjetas_J14",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 14)"
+    },
+    {
+      "nurej": "10191502-1",
+      "caso": "Valentina_Gonzales_Cautelar_J7",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 7)"
+    },
+    {
+      "nurej": "10122780",
+      "caso": "Hoffmann_J14",
+      "estado_conservado": "BLOQUEADO_SECRETARIA"
+    },
+    {
+      "nurej": "10137921",
+      "caso": "BISA_J11",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 11)"
+    },
+    {
+      "nurej": "10171639",
+      "caso": "Rojas_Florida_J13",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 13)"
+    },
+    {
+      "nurej": "10172582",
+      "caso": "Lisandro_J14",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 14)"
+    },
+    {
+      "nurej": "10172582-1",
+      "caso": "Lisandro_J14_Inc",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 14)"
+    },
+    {
+      "nurej": "10191502",
+      "caso": "Valentina_Gonzales_Base_J7",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 7)"
+    },
+    {
+      "nurej": "10191502-2",
+      "caso": "Valentina_Gonzales_J7",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 7)"
+    },
+    {
+      "nurej": "10199786",
+      "caso": "Rojas3_Pokonas_J8",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO PUBLICO CIVIL 11)"
+    },
+    {
+      "nurej": "1010169733",
+      "caso": "Auditoria_Alterado_Sarah",
+      "estado_conservado": "SOLO_AUDITORIA_BLOQUEADO"
+    },
+    {
+      "nurej": "10156331",
+      "caso": "CNS2_Lab3",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.)"
+    },
+    {
+      "nurej": "10170320",
+      "caso": "Elizabeth_Barrios_Lab4",
+      "estado_conservado": "APERSONADO_ARCHIVO (SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.)"
+    },
+    {
+      "nurej": "10170321",
+      "caso": "Yovana_Lab3",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.)"
+    },
+    {
+      "nurej": "10170325",
+      "caso": "Blanca_Lab3",
+      "estado_conservado": "APERSONADO_ARCHIVO (SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.)"
+    },
+    {
+      "nurej": "10170328",
+      "caso": "Fernanda_Salazar_Lab4",
+      "estado_conservado": "APERSONADO_ARCHIVO (JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.)"
+    },
+    {
+      "nurej": "10170497",
+      "caso": "Alejandra_Garcia_Lab1",
+      "estado_conservado": "APERSONADO_ARCHIVO (SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.)"
+    },
+    {
+      "nurej": "10172230",
+      "caso": "Pedro_Compulsa_SalaSoc",
+      "estado_conservado": "SOLO_AUDITORIA_BLOQUEADO"
+    },
+    {
+      "nurej": "10209417",
+      "caso": "Carla_Lab3",
+      "estado_conservado": "ENVIADO_SALA_SOCIAL_1RA (18168005)"
+    },
+    {
+      "nurej": "10121458",
+      "caso": "Palacios_Fam3",
+      "estado_conservado": "BLOQUEADO_SECRETARIA"
+    },
+    {
+      "nurej": "102200842",
+      "caso": "Accion_Libertad_36",
+      "estado_conservado": "SOLO_AUDITORIA_BLOQUEADO"
+    }
+  ],
+  "fuero_penal_o_auditoria": [
+    {
+      "nurej": "110101022600186",
+      "caso": "Jaylin_Nicolas_SP2",
+      "estado": "FUERO_PENAL_EFORO_MP"
+    },
+    {
+      "nurej": "11010150187335",
+      "caso": "Penal_Conexo_Marcela",
+      "estado": "FUERO_PENAL_EFORO_MP"
+    },
+    {
+      "nurej": "50133091",
+      "caso": "Nayeli_Huarachi_Penal",
+      "estado": "PENDIENTE"
+    }
+  ]
+}

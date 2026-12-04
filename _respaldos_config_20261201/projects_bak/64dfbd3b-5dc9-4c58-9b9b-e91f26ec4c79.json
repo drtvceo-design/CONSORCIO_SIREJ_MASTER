@@ -1,0 +1,28 @@
+{
+  "id":  "64dfbd3b-5dc9-4c58-9b9b-e91f26ec4c79",
+  "name":  "magistratura grenny bolling viruez",
+  "projectResources":  {
+    "resources":  [
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/impresiones%2024%20de%20noviembre/_ARCHIVADOS_HISTORICO_Y_DUPLICADOS"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/casos%20actualizados%20al%2020%20de%20noviembre/GRENNY%20BOLLIN%20VIRUEZ%20"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/procesos%20laborales%20"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/autos%20%20sara"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/casos%20penales%20y%20magistratura/penal%20bolling"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

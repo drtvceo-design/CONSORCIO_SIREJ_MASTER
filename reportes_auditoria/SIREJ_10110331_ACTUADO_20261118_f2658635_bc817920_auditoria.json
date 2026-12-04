@@ -1,0 +1,27 @@
+{
+  "archivo": "SIREJ_10110331_ACTUADO_20261118_f2658635_bc817920.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51159,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial de apersonamiento ante la Sala Social, Administrativa, Contenciosa y Contenciosa Administrativa ratificando el domicilio procesal telemático (Ciudadanía Digital / WhatsApp) para evitar notificaciones en estrados, y solicitar el sorteo inmediato de Vocal Relator para la resolución del recurso.",
+    "archivo": "SIREJ_10110331_ACTUADO_20261118_f2658635_bc817920.pdf",
+    "fecha_documento": "18 de noviembre de 2026 (Auto de Radicatoria); Recepción el 16 de noviembre de 2026; Pase a despacho el 17 de noviembre de 2026.",
+    "fojas_identificadas": [
+      "Fs. 131"
+    ],
+    "juzgado_o_sala": "Sala Social, Administrativa, Contenciosa y Contenciosa Administrativa",
+    "normas_bolivianas_aplicables": [
+      "Art. 264 de la Ley N° 439 (CPC) - Radicación y sorteo en efecto devolutivo",
+      "Arts. 82 y 84 de la Ley N° 439 (CPC) - Domicilio procesal",
+      "Ley N° 164 y reglamentación SIREJ - Validez de notificaciones telemáticas y Ciudadanía Digital"
+    ],
+    "nurej": "10110331 (Extraído del nombre del archivo. En el texto: NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Certificación de recepción de testimonio de apelación en efecto devolutivo (131 fojas) y Auto de Radicatoria de 18 de noviembre de 2026 dictado por la Sala Social. El tribunal fija de oficio el domicilio procesal de las partes en la Secretaría de la Sala, exigiéndoles asistencia física.",
+    "tipo_documento": "Auto de Radicatoria y Certificación de Recepción de Testimonio de Apelación",
+    "vicios_o_contradicciones": [
+      "Falta absoluta de identificación de las partes y NUREJ en el texto de la resolución.",
+      "Fijación arbitraria del domicilio procesal en la Secretaría de la Sala (notificación en estrados), ignorando el domicilio telemático (Ciudadanía Digital/WhatsApp) ya constituido por las partes en primera instancia, lo que restringe el derecho a la defensa y contradice la implementación del Buzón Judicial SIREJ."
+    ]
+  }
+}

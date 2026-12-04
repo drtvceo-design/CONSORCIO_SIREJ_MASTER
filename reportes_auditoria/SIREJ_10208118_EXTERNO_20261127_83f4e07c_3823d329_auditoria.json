@@ -1,0 +1,31 @@
+{
+  "archivo": "SIREJ_10208118_EXTERNO_20261127_83f4e07c_3823d329.pdf",
+  "estado": "SUCCESS",
+  "tokens": 61553,
+  "resultado": {
+    "accion_inmediata": "Exigir a Secretaría la rectificación del rótulo en SIREJ en 24 horas y al Juez la emisión en el día del Auto de Admisión definitivo con Anotación Preventiva, Prohibición de Innovar y Citación con habilitación de horas y días inhábiles.",
+    "archivo": "SIREJ_10208118_EXTERNO_20261127_83f4e07c_3823d329.pdf",
+    "fecha_documento": "27 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 669–670 (NUREJ 1070782)",
+      "fs. 1767–1768 vlta. (NUREJ 10121458)",
+      "fs. 1794 (NUREJ 10121458)"
+    ],
+    "juzgado_o_sala": "JUZGADO PÚBLICO CIVIL Y COMERCIAL N° 11 DE LA CAPITAL (SUCRE - CHUQUISACA)",
+    "normas_bolivianas_aplicables": [
+      "Arts. 115.II, 117.I, 122 y 180.I CPE",
+      "Arts. 105, 363, 491 inc. 3, 1319, 1429.II, 1453, 1455, 1479.I y 1538 Código Civil",
+      "Arts. 62, 112, 121, 148, 149, 150, 157, 210, 211, 227, 253, 254, 296.VII, 310, 326 y 400.II Código Procesal Civil",
+      "Art. 78.I Ley N° 164",
+      "Arts. 94 y 95 Ley N° 025"
+    ],
+    "nurej": "10208118",
+    "plazo_critico": "24 horas para rectificar rótulo en SIREJ React y emisión 'en el día' del Auto de Admisión definitivo.",
+    "resumen_ejecutivo": "Memorial de apersonamiento conjunto del propietario registral (100%) y apoderado SEPREC, exigiendo el Auto de Admisión definitivo para la demanda de Reivindicación y Desalojo de Casa Pokonas, fundamentando la inexistencia de prejudicialidad penal frente a una sentencia penal absolutoria apelada entre terceros.",
+    "tipo_documento": "Memorial",
+    "vicios_o_contradicciones": [
+      "Rótulo erróneo en el sistema SIREJ React («DENUNCIANTE / DENUNCIADO» en lugar de «DEMANDANTE / DEMANDADO» en un proceso ordinario civil).",
+      "Uso de obiter dicta de un juez penal sin competencia civil respecto a documentos privados anulables."
+    ]
+  }
+}

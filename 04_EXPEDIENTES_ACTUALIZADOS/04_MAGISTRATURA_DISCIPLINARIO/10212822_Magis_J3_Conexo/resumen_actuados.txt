@@ -1,6 +1,6 @@
 ================================================================================
 EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10212822 (Magis_J3_Conexo)
-Verificación (America/La_Paz): 2026-11-26 09:40:56 -0400 | RPA: 5571820JCSG
+Verificación (America/La_Paz): 2026-11-28 08:06:58 -0400 | RPA: 5571820JCSG
 Unidad Jurisdiccional : JUZGADO DISCIPLINARIO 2.
 Estado Actual         : CONCLUIDO | Proceso: FALTA GRAVISIMA
 Fecha Registro        : 22-09-2026 13:53:48 | Casillero: SI

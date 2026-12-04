@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10212822_ACTUADO_20261021_334d4610_b3e1fcf6.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50974,
+  "resultado": {
+    "accion_inmediata": "Formular Explicación, Complementación y Enmienda (Art. 226.III CPC) y/o Recurso de Reposición con alternativa de apelación (Arts. 253 y 254 CPC) denunciando la respuesta evasiva y exigiendo resolución expresa y fundamentada sobre el memorial que motivó este decreto.",
+    "archivo": "SIREJ_10212822_ACTUADO_20261021_334d4610_b3e1fcf6.pdf",
+    "fecha_documento": "21 de octubre de 2026",
+    "fojas_identificadas": [
+      "149 (citada en el texto)"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 24 CPE (Derecho a petición y respuesta formal y pronta)",
+      "Art. 115.II CPE (Debido Proceso)",
+      "Art. 226.III CPC (Explicación, complementación y enmienda)",
+      "Art. 253 y 254 CPC (Reposición con alternativa de apelación)"
+    ],
+    "nurej": "10212822 (Obtenido del nombre de archivo. En el texto: NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Se trata de un decreto o providencia corta y evasiva fechada el 21 de octubre de 2026, que instruye 'Estese a procedimiento y Auto de 05 de septiembre de 2026 cursante a fs. 149'. El texto extraído carece de autoridades firmantes, datos de juzgado y NUREJ interno, constituyendo una resolución de tipo remisa que no atiende el fondo de lo peticionado.",
+    "tipo_documento": "Decreto / Providencia (Evasiva)",
+    "vicios_o_contradicciones": [
+      "Resolución evasiva ('estese a'): Vulneración al principio de congruencia, exhaustividad y derecho de petición por falta de pronunciamiento expreso sobre la solicitud en curso.",
+      "Falta de encabezado identificatorio: No señala Juzgado, Sala, Causa ni NUREJ dentro del documento.",
+      "Ausencia de firmas de autoridad judicial y secretario en el texto extraído."
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 ================================================================================
 EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10170309 (Daniela_Paniagua_Lab1)
-Verificación (America/La_Paz): 2026-11-26 09:40:56 -0400 | RPA: 5571820JCSG
+Verificación (America/La_Paz): 2026-11-28 08:06:58 -0400 | RPA: 5571820JCSG
 Unidad Jurisdiccional : SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1. (Origen J1° Lab.)
 Estado Actual         : CON ADMISIÓN | Proceso: Derechos y Beneficios Sociales
 Fecha Registro        : 26-08-2024 17:40:13 | Casillero: SI

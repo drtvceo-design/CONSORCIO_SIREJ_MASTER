@@ -1,0 +1,85 @@
+{
+  "modo": "EJECUTADO_VIVO",
+  "endpoint_cdp": "http://[::1]:9222",
+  "pestana_aislada_cerrada": true,
+  "bloqueo_nurej_fijo_intacto": {
+    "activo": true,
+    "nurej_fijo": "10110331",
+    "caso": "Marcela Ivonne Vargas Vargas — Juzgado 4° del Trabajo (Causa 30/21)",
+    "orden": "ORDEN EXPRESA DEL DR. IGNACIO P. TAPIA VARGAS: PROHIBIDO CAMBIAR EL NUREJ EN SIREJ / CHROME HASTA FINALIZAR CON MARCELA VARGAS (10110331).",
+    "fecha_orden": "2026-11-27T18:49:17-04:00"
+  },
+  "escudo_anti_websi_activo": true,
+  "fecha_barrido": "2026-11-29 18:35:13 -0400",
+  "total_procesados": 1,
+  "total_ok": 1,
+  "total_pdfs_internos_descargados": 0,
+  "total_omitidos_websi": 265,
+  "resultados": [
+    {
+      "nurej": "10110331",
+      "fuero": "02_LABORAL_CNS",
+      "caso": "Marcela_Vargas_Lab4",
+      "estado_lectura": "OK_HABILITADO",
+      "idexpediente": 301042,
+      "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+      "estado_proceso": "CON SENTENCIA",
+      "carpeta_capturas": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Vargas_Lab4/capturas_vivas_20261129_183421",
+      "xhr_verificado": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Vargas_Lab4/capturas_vivas_20261129_183421/xhr_verificado_10110331_id_301042.json",
+      "totales": {
+        "seguimiento": 545,
+        "actuadosexternos": 1,
+        "externos_recepcionados_true": 1,
+        "seguimientonotificacion": 265
+      },
+      "srl_en_lista_partes": true,
+      "partes_verificadas": [
+        "{\"id\": 2116352, \"nombre\": \"CLINICA VASER LIPO CENTER  \", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1324848, \"nombre\": \"IGNACIO PASTOR TAPIA VARGAS\", \"tipo\": \"DENUNCIADO\"}",
+        "{\"id\": 1324846, \"nombre\": \"MARCELA IVONNE VARGAS VARGAS\", \"tipo\": \"DENUNCIANTE\"}",
+        "{\"id\": 1324847, \"nombre\": \"EDWIN TARRAGA GUTIERRES\", \"tipo\": \"DTE. REPRESENTANTE\"}"
+      ],
+      "ultimo_actuado": {
+        "actuado_uid": "9a05ac9176a270a9",
+        "fecha": "2026-11-28 01:06:58",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usuario": "WEBSI"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "b47f21ceb64bb7e5",
+        "fecha": "2026-11-27 15:44:10",
+        "nronotificacion": "10110331-134",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4."
+      },
+      "cruces": [
+        {
+          "cruce_id": "7298e8ed99899b30",
+          "nurej": "10110331",
+          "actuado_uid_externo": "74d2e38257ee0931",
+          "cargo_externo": "18611748",
+          "descripcion_externa": "RECEP.DOC.SIREJ-WEB(DEMANDA)-Sirej-Web5571820JCSG-18611748",
+          "fecha_envio": "2026-11-27 06:47:10",
+          "recepcionado": true,
+          "recepcionado_origen": "xhr:recepcionado",
+          "fecha_recepcion": "2026-11-27 06:47:10",
+          "actuado_uid_match": "7aedcbbdb45c07ef",
+          "fecha_actuado_match": "2026-11-27 15:44:10",
+          "glosa_actuado_match": "NOTIFICACION A PARTES",
+          "unidad_actuado_match": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+          "tipo_match": "TEMPORAL_PROVEIDO",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCIONADO_Y_PROVEIDO_OK",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 18:35:13 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas": [],
+      "pdfs_internos_descargados": [],
+      "omitidos_websi": 265,
+      "bloqueo_matriz": "HABILITADO"
+    }
+  ]
+}

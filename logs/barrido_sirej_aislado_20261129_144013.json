@@ -1,0 +1,69 @@
+{
+  "modo": "EJECUTADO_VIVO",
+  "endpoint_cdp": "http://[::1]:9222",
+  "pestana_aislada_cerrada": true,
+  "bloqueo_nurej_fijo_intacto": {
+    "activo": true,
+    "nurej_fijo": "10110331",
+    "caso": "Marcela Ivonne Vargas Vargas — Juzgado 4° del Trabajo (Causa 30/21)",
+    "orden": "ORDEN EXPRESA DEL DR. IGNACIO P. TAPIA VARGAS: PROHIBIDO CAMBIAR EL NUREJ EN SIREJ / CHROME HASTA FINALIZAR CON MARCELA VARGAS (10110331).",
+    "fecha_orden": "2026-11-27T18:49:17-04:00"
+  },
+  "escudo_anti_websi_activo": true,
+  "fecha_barrido": "2026-11-29 14:40:13 -0400",
+  "total_procesados": 7,
+  "total_ok": 0,
+  "total_pdfs_internos_descargados": 0,
+  "total_omitidos_websi": 0,
+  "resultados": [
+    {
+      "nurej": "10212822",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "caso": "Magis_J3_Conexo",
+      "estado_lectura": "ERROR",
+      "error": "Locator.count: Target page, context or browser has been closed"
+    },
+    {
+      "nurej": "10214583",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "caso": "SalaDisc_45",
+      "estado_lectura": "ERROR",
+      "error": "Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "nurej": "10215025",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "caso": "Magis_J3_TD39",
+      "estado_lectura": "ERROR",
+      "error": "Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "nurej": "10215137",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "caso": "Magis_J7_TD40",
+      "estado_lectura": "ERROR",
+      "error": "Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "nurej": "10216299",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "caso": "Magis_Nuevo_10216299",
+      "estado_lectura": "ERROR",
+      "error": "Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "nurej": "10216301",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "caso": "Magis_Nuevo_10216301",
+      "estado_lectura": "ERROR",
+      "error": "Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "nurej": "10216352",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "caso": "Magis_Nuevo_Sarah_JD1",
+      "estado_lectura": "ERROR",
+      "error": "Page.evaluate: Target page, context or browser has been closed"
+    }
+  ]
+}

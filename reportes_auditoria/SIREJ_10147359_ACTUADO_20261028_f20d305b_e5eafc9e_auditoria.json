@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10147359_ACTUADO_20261028_f20d305b_e5eafc9e.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50626,
+  "resultado": {
+    "accion_inmediata": "Presentar Explicación, Complementación y Enmienda (Art. 226.III CPC) por oscuridad e incongruencia en la denegación de carátula SIREJ WEB y falta de datos, o Recurso de Reposición con alternativa de Apelación (Art. 253 y 254 CPC) dentro del plazo legal.",
+    "archivo": "SIREJ_10147359_ACTUADO_20261028_f20d305b_e5eafc9e.pdf",
+    "fecha_documento": "29 de octubre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 82.I Ley N° 439 (CPC)",
+      "Art. 84.I y II Ley N° 439 (CPC)",
+      "Art. 399 Ley N° 439 (CPC)",
+      "Art. 400 Ley N° 439 (CPC)"
+    ],
+    "nurej": "10147359 (Dato extraído del nombre del archivo, en el texto NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Decreto incompleto y escasamente motivado que responde a un memorial dividido en varios numerales. La Página 1 está prácticamente vacía (posible resolución mutilada, solo dice 'Sistema de Registro Judicial SIREJ'). Carece de los elementos esenciales del encabezado (juez, tribunal, partes, fojas). Deniega tener adjuntada la carátula de recepción del SIREJ WEB y aplica los Arts. 399 y 400 del CPC sin mayor fundamentación.",
+    "tipo_documento": "Decreto / Providencia (Posible AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR EN PÁGINA 1)",
+    "vicios_o_contradicciones": [
+      "Ausencia total de encabezado de identificación (NUREJ, Juez, Partes, Materia) evidenciando un actuado fragmentado o mal compaginado.",
+      "Página 1 vacía con solo el sello de SIREJ, lo que constituye un indicio de mutilación de fojas procesales.",
+      "Incongruencia omisiva al rechazar la carátula de recepción del SIREJ WEB desconociendo la validez del sistema informático oficial y ciudadanía digital."
+    ]
+  }
+}

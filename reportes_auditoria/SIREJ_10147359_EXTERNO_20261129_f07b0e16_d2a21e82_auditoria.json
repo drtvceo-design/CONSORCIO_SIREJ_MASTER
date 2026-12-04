@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10147359_EXTERNO_20261129_f07b0e16_d2a21e82.pdf",
+  "estado": "SUCCESS",
+  "tokens": 63823,
+  "resultado": {
+    "accion_inmediata": "Plantear Incidente Autónomo de Nulidad por impersonería, mandato revocado (ej. Poder 365/2020 revocado el 20/05/2025) y falta de actualización de Matrícula de Comercio, dentro del NUREJ 10147359 (Juzgado 7° Civil), conforme a las reglas del Frente Banco Ganadero.",
+    "archivo": "SIREJ_10147359_EXTERNO_20261129_f07b0e16_d2a21e82.pdf",
+    "fecha_documento": "06/11/2026 (Fecha de solicitud)",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Código de Comercio (Arts. 29, 31, 165)",
+      "Decreto Supremo 4596 (SEPREC)",
+      "Ley N° 1398 (Registro de Comercio)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (Atribuible al 10147359 por el nombre del archivo y el QR 9W29XVMAN6)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Certificado Específico SEPREC N° 1199780/2026 (QR: 9W29XVMAN6) emitido el 06/11/2026 a solicitud de Ivan Luna Arias. Detalla el historial de poderes, revocatorias y actualizaciones de matrícula (N° 1028421024) del Banco Ganadero S.A. desde 1993, constituyendo la prueba documental de 50 páginas para sustentar impersonería y falta de capacidad procesal.",
+    "tipo_documento": "Certificado Específico SEPREC",
+    "vicios_o_contradicciones": [
+      "Conforme a las reglas del caso, este certificado evidencia la falta de actualización de Matrícula (722 días continuos) y revocatorias de mandato previas a actos procesales/remates (ej. Poder 365/2020 en Pág. 40)."
+    ]
+  }
+}

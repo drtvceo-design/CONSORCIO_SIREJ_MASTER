@@ -54,5 +54,61 @@
     "idunidad": 18168009,
     "recepcionado": true,
     "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615281",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "27-11-2026 13:35:33",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 357571,
+    "idseguimiento": 18615281,
+    "idunidad": 18168009,
+    "recepcionado": true,
+    "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615286",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "27-11-2026 13:35:55",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 357571,
+    "idseguimiento": 18615286,
+    "idunidad": 18266007,
+    "recepcionado": true,
+    "unidad": "JUZGADO PUBLICO CIVIL 7"
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615289",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "27-11-2026 13:36:56",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 357571,
+    "idseguimiento": 18615289,
+    "idunidad": 18266007,
+    "recepcionado": true,
+    "unidad": "JUZGADO PUBLICO CIVIL 7"
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18615298",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "27-11-2026 13:37:59",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 357571,
+    "idseguimiento": 18615298,
+    "idunidad": 18266007,
+    "recepcionado": true,
+    "unidad": "JUZGADO PUBLICO CIVIL 7"
   }
 ]

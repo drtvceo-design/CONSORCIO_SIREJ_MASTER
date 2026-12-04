@@ -1,0 +1,58 @@
+{
+  "i": 2,
+  "nurej": "10137920",
+  "status": "HABILITADO",
+  "unidad": "JUZGADO PUBLICO CIVIL 14",
+  "estado": "CON SENTENCIA",
+  "fecha": "26-01-2023 15:17:18",
+  "proceso": "EJECUTIVOS",
+  "casillero": true,
+  "despacho": true,
+  "partes": [
+    "CLAUDIA DANIELA DREW HURTADO (DENUNCIADO)",
+    "IGNACIO PASTOR TAPIA VARGAS (DENUNCIADO)",
+    "BANCO BISA S. A. (DENUNCIANTE)",
+    "LUCIA VARGAS SANDOVAL (DENUNCIANTE)",
+    "MARTHA LILIANA PRADEL CABALLERO (DTE. REPRESENTANTE)",
+    "BANCO GANADERO (TERCERO)"
+  ],
+  "totalAct": 316,
+  "ultimos": [
+    {
+      "f": "17-11-2026 15:26:26",
+      "a": "NOTIFICACION A PARTES",
+      "u": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+      "usr": "CDCC1"
+    },
+    {
+      "f": "18-11-2026 12:02:37",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO PUBLICO CIVIL 14",
+      "usr": "CRC01"
+    },
+    {
+      "f": "18-11-2026 14:34:00",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 14",
+      "usr": "JACZ0"
+    },
+    {
+      "f": "19-11-2026 10:44:41",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO PUBLICO CIVIL 14",
+      "usr": "JACZ0"
+    },
+    {
+      "f": "23-11-2026 08:40:25",
+      "a": "REPARTO VOCALES SEC. SALA CIVIL 2",
+      "u": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+      "usr": "CLJJ0"
+    },
+    {
+      "f": "23-11-2026 08:40:25",
+      "a": "REPARTO VOCALES SEC. SALA CIVIL 2",
+      "u": "Dra. SANDRA MEDRANO BAUTISTA Vocal 1 - SALA CIVIL 2.",
+      "usr": "CLJJ0"
+    }
+  ]
+}

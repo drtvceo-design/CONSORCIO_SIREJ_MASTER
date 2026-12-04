@@ -1,0 +1,25 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261120_9ced4856_065325a3.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50888,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial de apersonamiento en segunda instancia (Testimonio de Apelación en efecto devolutivo), constituyendo expresamente domicilio procesal electrónico (Ciudadanía Digital / WhatsApp) para neutralizar la fijación de oficio del domicilio en Secretaría.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261120_9ced4856_065325a3.pdf",
+    "fecha_documento": "19 de noviembre de 2026 (Recepción); 20 de noviembre de 2026 (Decreto de Radicatoria)",
+    "fojas_identificadas": [
+      "Fs. 484"
+    ],
+    "juzgado_o_sala": "Sala Social, Administrativa, Contenciosa y Contenciosa Administrativa",
+    "normas_bolivianas_aplicables": [
+      "Arts. 82 y 84 del Código Procesal Civil (Citados en el documento)",
+      "Ley N° 164 (Aplicación preferente de Ciudadanía Digital y domicilio electrónico)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (Inferido 10140091 por el nombre del archivo)",
+    "plazo_critico": "Apersonamiento inmediato tras notificación con la radicatoria.",
+    "resumen_ejecutivo": "El actuado certifica la recepción de un testimonio de apelación en efecto devolutivo constante de 484 fojas el 19/11/2026. Seguidamente, el 20/11/2026 la Sala Social emite decreto de radicatoria y fija de oficio el domicilio procesal en la Secretaría del Tribunal, amparándose en los Arts. 82 y 84 del CPC.",
+    "tipo_documento": "Decreto de Radicatoria y Constancia de Recepción de Testimonio",
+    "vicios_o_contradicciones": [
+      "El Tribunal señala oficiosamente como domicilio procesal la Secretaría de la Sala invocando los Arts. 82 y 84 del CPC, inobservando la prelación del domicilio telemático (Ciudadanía Digital) establecido por las Leyes 164 y 1173."
+    ]
+  }
+}

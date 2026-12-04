@@ -1,0 +1,57 @@
+{
+  "i": 29,
+  "nurej": "10214583",
+  "status": "HABILITADO",
+  "unidad": "JUZGADO DISCIPLINARIO 1.",
+  "estado": "CONCLUIDO",
+  "fecha": "23-10-2026 12:16:45",
+  "proceso": "FALTA GRAVISIMA",
+  "casillero": true,
+  "despacho": false,
+  "partes": [
+    "BETTY NOGALES BOHORQUEZ (JUEZA) (DDO. REPRESENTANTE)",
+    "OFICIAL DE DILIGECIAS (DDO. REPRESENTANTE)",
+    "RODRIGO VACA GUZMAN (SECREATARIO) (DDO. REPRESENTANTE)",
+    "JUZGADO PUBLICO CIVIL Y COMERCIAL N° 7 DE LA CAPITAL (DENUNCIADO)",
+    "IGNACIO PASTOR TAPIA VARGAS (DENUNCIANTE)"
+  ],
+  "totalAct": 18,
+  "ultimos": [
+    {
+      "f": "29-10-2026 22:17:09",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO DISCIPLINARIO 1.",
+      "usr": "EVOA0"
+    },
+    {
+      "f": "30-10-2026 14:40:29",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DISCIPLINARIO 1.",
+      "usr": "NRP00"
+    },
+    {
+      "f": "03-11-2026 16:47:51",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO DISCIPLINARIO 1.",
+      "usr": "RJZF0"
+    },
+    {
+      "f": "03-11-2026 18:00:49",
+      "a": "AUTO (concesión de recurso de apelación)",
+      "u": "JUZGADO DISCIPLINARIO 1.",
+      "usr": "EVOA0"
+    },
+    {
+      "f": "03-11-2026 18:01:05",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO DISCIPLINARIO 1.",
+      "usr": "EVOA0"
+    },
+    {
+      "f": "04-11-2026 08:08:36",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DISCIPLINARIO 1.",
+      "usr": "NRP00"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10212822_ACTUADO_20261021_32ad63e6_cfc58ee0.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50173,
+  "resultado": {
+    "accion_inmediata": "Revisar físicamente el Auto de 05 de septiembre de 2026 cursante a fs. 149 para conocer el fondo de lo dispuesto y, en caso de causar agravio, computar plazo para la interposición de recursos desde su respectiva notificación.",
+    "archivo": "SIREJ_10212822_ACTUADO_20261021_32ad63e6_cfc58ee0.pdf",
+    "fecha_documento": "21 de octubre de 2026",
+    "fojas_identificadas": [
+      "fs. 149"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Ley N° 439 (CPC) - Art. 211 (Providencias)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Decreto/Providencia que únicamente ordena estar a lo dispuesto mediante un Auto anterior de fecha 05 de septiembre de 2026. El documento es un recorte o carece de la formalidad de encabezado (sin juzgado, partes ni NUREJ).",
+    "tipo_documento": "Decreto / Providencia",
+    "vicios_o_contradicciones": [
+      "NO CONSTA EN EL DOCUMENTO el NUREJ (omisión de encabezado).",
+      "NO CONSTA EN EL DOCUMENTO el juzgado o sala.",
+      "Carece de partes, carátula o identificación de la causa, siendo un proveído aislado."
+    ]
+  }
+}

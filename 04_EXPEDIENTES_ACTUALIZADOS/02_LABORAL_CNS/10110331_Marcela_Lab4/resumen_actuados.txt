@@ -1,6 +1,6 @@
 ================================================================================
 EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10110331 (Marcela_Lab4)
-Verificación (America/La_Paz): 2026-11-26 09:40:55 -0400 | RPA: 5571820JCSG
+Verificación (America/La_Paz): 2026-11-28 08:06:57 -0400 | RPA: 5571820JCSG
 Unidad Jurisdiccional : JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4. / SALA SOCIAL 1.
 Estado Actual         : CON SENTENCIA | Proceso: Derechos y Beneficios Sociales
 Fecha Registro        : 27-07-2021 16:22:00 | Casillero: SI

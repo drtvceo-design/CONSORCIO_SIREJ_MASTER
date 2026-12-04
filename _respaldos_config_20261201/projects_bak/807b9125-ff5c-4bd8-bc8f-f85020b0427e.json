@@ -1,0 +1,22 @@
+{
+  "id":  "807b9125-ff5c-4bd8-bc8f-f85020b0427e",
+  "name":  "LISANDRO CAMACHO Y ORLANDO PALACIOS",
+  "projectResources":  {
+    "resources":  [
+      {
+        "folderUri":  "file:///Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo%40gmail.com"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/descargas%20whatsapp"
+      },
+      {
+        "folderUri":  "file:///Users/kuchimac/Desktop/casos%20civiles%20no%20bancarios%20"
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

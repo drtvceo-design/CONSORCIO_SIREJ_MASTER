@@ -1,0 +1,100 @@
+{
+  "modo": "EJECUTADO_VIVO",
+  "endpoint_cdp": "http://[::1]:9222",
+  "pestana_aislada_cerrada": true,
+  "bloqueo_nurej_fijo_intacto": {
+    "activo": true,
+    "nurej_fijo": "10110331",
+    "caso": "Marcela Ivonne Vargas Vargas — Juzgado 4° del Trabajo (Causa 30/21)",
+    "orden": "ORDEN EXPRESA DEL DR. IGNACIO P. TAPIA VARGAS: PROHIBIDO CAMBIAR EL NUREJ EN SIREJ / CHROME HASTA FINALIZAR CON MARCELA VARGAS (10110331).",
+    "fecha_orden": "2026-11-27T18:49:17-04:00"
+  },
+  "escudo_anti_websi_activo": true,
+  "fecha_barrido": "2026-11-29 11:56:09 -0400",
+  "total_procesados": 1,
+  "total_ok": 1,
+  "total_pdfs_internos_descargados": 0,
+  "total_omitidos_websi": 75,
+  "resultados": [
+    {
+      "nurej": "10170498",
+      "fuero": "02_LABORAL_CNS",
+      "caso": "Nohelia_Nunez_Lab3",
+      "estado_lectura": "OK_HABILITADO",
+      "idexpediente": 393158,
+      "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+      "estado_proceso": "APELACION DE SENTENCIA",
+      "carpeta_capturas": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170498_Nohelia_Nunez_Lab3/capturas_vivas_20261129_115533",
+      "xhr_verificado": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10170498_Nohelia_Nunez_Lab3/capturas_vivas_20261129_115533/xhr_verificado_10170498_id_393158.json",
+      "totales": {
+        "seguimiento": 123,
+        "actuadosexternos": 2,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 59
+      },
+      "srl_en_lista_partes": false,
+      "partes_verificadas": [],
+      "ultimo_actuado": {
+        "actuado_uid": "f5f6f750bc076a24",
+        "fecha": "2026-10-15 09:58:41",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usuario": "RHMI1"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "94d3611cf181f55d",
+        "fecha": "2026-09-02 14:56:07",
+        "nronotificacion": "10170498-27",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3."
+      },
+      "cruces": [
+        {
+          "cruce_id": "892d4e74e2d777b1",
+          "nurej": "10170498",
+          "actuado_uid_externo": "775d9da5b036ade8",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 11:56:09 -0400"
+        },
+        {
+          "cruce_id": "892d4e74e2d777b1",
+          "nurej": "10170498",
+          "actuado_uid_externo": "775d9da5b036ade8",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 11:56:09 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [],
+      "alertas": [],
+      "pdfs_internos_descargados": [],
+      "omitidos_websi": 75,
+      "bloqueo_matriz": "HABILITADO"
+    }
+  ]
+}

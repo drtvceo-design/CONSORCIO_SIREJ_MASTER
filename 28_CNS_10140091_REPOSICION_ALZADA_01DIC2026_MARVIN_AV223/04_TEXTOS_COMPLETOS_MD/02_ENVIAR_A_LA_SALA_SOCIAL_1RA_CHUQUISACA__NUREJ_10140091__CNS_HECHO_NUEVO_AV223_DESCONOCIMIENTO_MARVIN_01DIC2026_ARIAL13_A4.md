@@ -1,0 +1,27 @@
+# SEÑORES VOCALES DE LA SALA SOCIAL, ADMINISTRATIVA, CONTENCIOSA Y CONTENCIOSA ADMINISTRATIVA PRIMERA — TDJ CHUQUISACA
+**NUREJ:** `10140091` | Causa N° 08/2023 — Alzada Radicada el 20/11/2026 (fs. 484) contra Auto N° 34 (C.N.S. Nota de Cargo 01/22)
+
+**SUMA: 1) INCORPORA EN LA ALZADA RADICADA HECHO NUEVO VINCULANTE DE ESTA PROPIA SALA: AUTO DE VISTA N° 223/2026 DE 27/11/2026 (TOMO XXXI, FS. 133–136) QUE SUPERA EL AUTO N° 251/2026; 2) PONE EN CONOCIMIENTO PROVEÍDO SIN NÚMERO DE 01/12/2026 («NUREJ: 10») DEL JUZGADO 3° QUE DESCONOCE AL REPRESENTANTE LEGAL LIC. MARVIN MEDRANO; 3) SOLICITA SANEAMIENTO OFICIOSO EN ALZADA (ART. 17.I LEY 025), RECONOCIMIENTO DE VASER LIPO CENTER S.R.L., NO APREMIO SOCIO CUOTISTA Y VERIFICACIÓN / HABILITACIÓN SIREJ-WEB.- OTROSÍES.**
+
+1. VASER LIPO CENTER S.R.L. (NIT/SEPREC N° 183728027), representada por su Gerente vigente inscrito en SEPREC, LIC. MARVIN GILMAR MEDRANO CHAMOSO (C.I. 12740296, Poder N° 224/2026 QR: F37moRvsfJC2, Cert. SEPREC N° 1176350/2026 QR: GX5X12Y891, Art. 120 in fine CPT); y 2. DR. IGNACIO PASTOR TAPIA VARGAS (C.I. 1115682 CH.), solo ad cautelam bajo reserva del velo societario (Art. 195 C.Com., SCP 0140/2019-S2, AV N° 131/2026 y AV N° 223/2026); patrocinados por el DR. JULIO CÉSAR SAAVEDRA GONZALES (RPA 5571820JCSG), dentro de la alzada radicada el 20/11/2026 en el NUREJ 10140091 (Causa N° 08/2023 — C.N.S.), ante Sus Probidades respetuosamente exponemos y pedimos:
+
+## I. HECHO NUEVO VINCULANTE DE ESTA PROPIA SALA: AUTO DE VISTA N° 223/2026 DE 27/11/2026
+A fin de que sea valorado al resolver la alzada radicada en esta Sala (fs. 484, contra el Auto N° 34 de 13/11/2026), incorporamos como hecho nuevo judicial sobreviniente (Arts. 128.III y 148.I CPC) el Auto de Vista N° 223/2026 de 27 de noviembre de 2026 emitido por esta misma Sala Social Primera (Tomo XXXI, fs. 133–136, NUREJ 10110331 — Caso Marcela Vargas). Dicha resolución posterior supera el escenario fáctico del Auto N° 251/2026 (01/10/2026), pues verifica los certificados SEPREC N° 1176350/2026 y Poder N° 224/2026, reconoce expresamente a MARVIN GILMAR MEDRANO CHAMOSO como representante legal vigente de VASER LIPO CENTER S.R.L. y excluye de ejecución y apremio al socio cuotista Dr. Ignacio Pastor Tapia Vargas (Art. 195 C.Com., SCP 0140/2019-S2).
+
+## II. DESCONOCIMIENTO REITERADO EN PROVEÍDO SIN NÚMERO DE 01/12/2026 («NUREJ: 10») Y MUTABILIDAD C.N.S.
+Estando radicada la alzada ante Sus Probidades, el Juzgado 3° del Trabajo dictó el proveído/auto sin número de 01 de diciembre de 2026 (encabezado incompleto «NUREJ: 10», notificado vía SIREJ-WEB el 02/12/2026) desconociendo nuevamente al Lic. Marvin Medrano —contra el cual ya se interpone en el día Enmienda 24h y Reposición con Alternativa de Apelación—. Ello coincide con las contradicciones documentadas de la propia C.N.S. (Cargos SIREJ-WEB 18638372, 18638373, 18638390 y 18638393), que alterna indebidamente entre persona natural y jurídica (Patronal 06-923-00056 de VASER LIPO CENTER S.R.L.) ocultando el salto de 1.279 fojas.
+
+## III. SANEAMIENTO OFICIOSO EN ALZADA, VERIFICACIÓN DE FIRMAS Y HABILITACIÓN SIREJ-WEB
+Conforme al Art. 17.I de la Ley N° 025 y Art. 106.I del CPC, solicitamos a Sus Probidades ejercer saneamiento directo al resolver esta alzada: (a) reconocer directamente en segunda instancia a VASER LIPO CENTER S.R.L. vía Lic. Marvin Medrano (Poder 224/2026); (b) aplicar en espejo el Auto de Vista N° 223/2026 disponiendo la exclusión y no apremio del socio cuotista Dr. Ignacio Tapia; y (c) verificar firmas e incorporar los comprobantes SIREJ-WEB 18638372–18638393, manteniendo habilitado el acceso SIREJ-WEB en Sala y Juzgado de origen.
+
+## IV. PETITORIO CONCRETO
+- 1. Tener por incorporado en la alzada radicada (fs. 484) el hecho nuevo vinculante Auto de Vista N° 223/2026 de 27/11/2026 (Tomo XXXI, fs. 133–136) y tener presente el proveído sin número de 01/12/2026 («NUREJ: 10») dictado en el Juzgado 3°.
+- 2. En ejercicio del saneamiento procesal de oficio (Art. 17.I Ley N° 025, Art. 106.I CPC), RECONOCER DIRECTAMENTE la personería de VASER LIPO CENTER S.R.L. mediante el Lic. Marvin Gilmar Medrano Chamoso (Poder 224/2026) y APLICAR EN ESPEJO EL AV N° 223/2026 excluyendo de ejecución, multa y apremio al socio cuotista Dr. Ignacio Pastor Tapia Vargas.
+- 3. Instruir al Juzgado 3° del Trabajo abstenerse de emitir mandamiento de apremio o medidas coactivas contra la persona natural del socio cuotista y corregir el registro de partes SIREJ.
+- 4. Verificar firmas e incorporar los comprobantes SIREJ-WEB 18638372, 18638373, 18638390, 18638391, 18638392 y 18638393, disponiendo mantener habilitado o habilitar de inmediato el acceso SIREJ-WEB / SIREJ-React del patrocinio y de VASER LIPO CENTER S.R.L.
+
+**Otrosí 1° (Prueba QR y Domicilio Telemático):** Se adjunta y ratifica con fe QR (Art. 78 Ley 164): Auto de Vista N° 223/2026 (27/11/2026, Tomo XXXI fs. 133–136), Auto de Vista Firme N° 131/2026 (02/09/2026), Cert. SEPREC 1176350/2026 (QR: GX5X12Y891) y Poder 224/2026 (QR: F37moRvsfJC2). Domicilio: Calle Colón N° 526, Of. 1 (Sucre); WhatsApp +591 69674560 / +591 76123237; Ciudadanía Digital C.I. 1115682; SIREJ-React RPA 5571820JCSG.
+
+**Otrosí 2° (Reserva de Libertad Personal):** Se deja expresa reserva de Acción de Libertad preventiva inmediata (Art. 125 CPE) ante cualquier orden de apremio contra el socio cuotista.
+
+**Será justicia. — Sucre, 03 de diciembre de 2026.**

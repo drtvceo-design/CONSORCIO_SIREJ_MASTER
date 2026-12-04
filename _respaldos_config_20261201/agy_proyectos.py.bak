@@ -1,0 +1,546 @@
+#!/usr/bin/env python3
+"""
+Selector y Lanzador Interactivo Depurado de Proyectos para AGY CLI (agy-api).
+Al iniciar separa claramente:
+  [1] Proyectos del IDE (Antigravity)
+  [2] Demás Proyectos Reales (depurados, sin duplicados ni carpetas auxiliares)
+  [3] Ver TODOS los Proyectos (IDE + Demás)
+Todas las carpetas permanecen intactas en su ubicación original.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import shlex
+import shutil
+import sys
+import unicodedata
+from pathlib import Path
+from typing import Any
+
+HUB_DIR = Path.home() / "proyectos" / "00_HUB_PROYECTOS_AGY"
+CATALOGO_JSON = HUB_DIR / "catalogo_proyectos.json"
+RECIENTES_JSON = HUB_DIR / "recientes.json"
+CUSTOM_JSON = HUB_DIR / "proyectos_personalizados.json"
+SYNC_SCRIPT = HUB_DIR / "sincronizar_catalogo.py"
+
+MOTORES = ["agy-api", "agy-semanal", "agy"]
+USE_COLOR = sys.stdout.isatty() and os.environ.get("NO_COLOR") is None
+
+
+def c(code: str, text: str) -> str:
+    if not USE_COLOR:
+        return text
+    return f"\033[{code}m{text}\033[0m"
+
+
+def norm(text: str) -> str:
+    nfkd = unicodedata.normalize("NFKD", text.lower())
+    return "".join(ch for ch in nfkd if not unicodedata.combining(ch))
+
+
+def clear_screen() -> None:
+    if sys.stdout.isatty():
+        os.system("clear")
+
+
+def ensure_catalog(force_sync: bool = False) -> dict[str, Any]:
+    need_sync = force_sync or not CATALOGO_JSON.exists()
+    if not need_sync:
+        try:
+            data = json.loads(CATALOGO_JSON.read_text(encoding="utf-8"))
+            if "proyectos_ide" not in data or "proyectos_otros" not in data:
+                need_sync = True
+            else:
+                return data
+        except Exception:
+            need_sync = True
+
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("sincronizar_catalogo", str(SYNC_SCRIPT))
+    if spec and spec.loader:
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        mod.sync()
+    return json.loads(CATALOGO_JSON.read_text(encoding="utf-8"))
+
+
+def load_recents(proyectos_by_id: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    if not RECIENTES_JSON.exists():
+        return []
+    try:
+        ids = json.loads(RECIENTES_JSON.read_text(encoding="utf-8"))
+        out = []
+        for pid in ids:
+            item = proyectos_by_id.get(pid)
+            if item and os.path.isdir(item["ruta"]):
+                out.append(item)
+        return out[:5]
+    except Exception:
+        return []
+
+
+def save_recent(proj_id: str) -> None:
+    try:
+        ids: list[str] = []
+        if RECIENTES_JSON.exists():
+            ids = json.loads(RECIENTES_JSON.read_text(encoding="utf-8"))
+        ids = [x for x in ids if x != proj_id]
+        ids.insert(0, proj_id)
+        RECIENTES_JSON.write_text(json.dumps(ids[:10], indent=2) + "\n", encoding="utf-8")
+    except Exception:
+        pass
+
+
+def resolve_motor_bin(motor: str) -> str:
+    local_bin = Path.home() / ".local" / "bin" / motor
+    if local_bin.exists() and os.access(local_bin, os.X_OK):
+        return str(local_bin)
+    found = shutil.which(motor)
+    if found:
+        return found
+    raise FileNotFoundError(f"No se encontró '{motor}' en ~/.local/bin ni en PATH.")
+
+
+def search_projects(proyectos: list[dict[str, Any]], query: str) -> list[dict[str, Any]]:
+    tokens = [t for t in norm(query).split() if t]
+    if not tokens:
+        return proyectos
+    scored: list[tuple[int, int, str, dict[str, Any]]] = []
+    for p in proyectos:
+        name_n = norm(p["nombre"])
+        tags_n = norm(" ".join(p.get("tags", [])))
+        sub_n = norm(p.get("subgrupo", ""))
+        path_n = norm(p["ruta"])
+        haystack = f"{name_n} {tags_n} {sub_n} {path_n}"
+        if all(tok in haystack for tok in tokens):
+            score = 0
+            for tok in tokens:
+                if tok in name_n:
+                    score += 10
+                if name_n.startswith(tok):
+                    score += 5
+                if tok in tags_n:
+                    score += 4
+            # Priorizar proyectos del IDE ligeramente en empate
+            grp_rank = 0 if p.get("grupo") == "ide" else 1
+            scored.append((-score, grp_rank, p["nombre"].lower(), p))
+    scored.sort(key=lambda x: (x[0], x[1], x[2]))
+    return [x[3] for x in scored]
+
+
+def short_path(path_str: str) -> str:
+    home_str = str(Path.home())
+    if path_str.startswith(home_str):
+        return "~" + path_str[len(home_str):]
+    return path_str
+
+
+def print_header(motor: str, continuar: bool, vincular: bool, data: dict[str, Any]) -> None:
+    clear_screen()
+    bar = "═" * 78
+    print(c("1;36", bar))
+    print(c("1;37", "   LANZADOR DE PROYECTOS — AGY CLI (IDE + Demás Proyectos Reales)"))
+    print(c("1;36", bar))
+    estado_motor = c("1;32", motor)
+    estado_ses = c("1;33", "Continuar (-c)") if continuar else c("1;36", "Sesión nueva")
+    estado_vinc = c("1;32", "SÍ (--add-dir)") if vincular else c("90", "NO (solo carpeta)")
+    print(
+        f"  Motor: {estado_motor}  |  Sesión: {estado_ses}  |  Vinculadas: {estado_vinc}  |  "
+        f"IDE: {data['total_ide']} · Demás: {data['total_otros']}"
+    )
+    print(c("90", "─" * 78))
+
+
+def add_custom_project_interactive(data: dict[str, Any]) -> dict[str, Any]:
+    print()
+    print(c("1;33", "Agregar carpeta personalizada al catálogo (puedes arrastrarla desde Finder aquí):"))
+    raw = input("  Ruta de la carpeta (Enter para cancelar): ").strip()
+    if not raw:
+        return data
+    try:
+        parts = shlex.split(raw)
+        cleaned = parts[0] if parts else raw
+    except Exception:
+        cleaned = raw.strip("'\"")
+    p = Path(cleaned).expanduser()
+    if not p.is_dir():
+        print(c("1;31", f"  No es una carpeta válida: {p}"))
+        input("  Presiona Enter para continuar...")
+        return data
+
+    nombre = input(f"  Nombre visible [{p.name}]: ").strip() or p.name
+    tags_raw = input("  Etiquetas opcionales (ej. nurej cliente): ").strip()
+    tags = tags_raw.split() if tags_raw else []
+
+    customs: list[dict[str, Any]] = []
+    if CUSTOM_JSON.exists():
+        try:
+            customs = json.loads(CUSTOM_JSON.read_text(encoding="utf-8"))
+        except Exception:
+            customs = []
+    customs.append({"nombre": nombre, "ruta": str(p.resolve()), "tags": tags})
+    CUSTOM_JSON.write_text(json.dumps(customs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(c("1;32", f"  Agregado '{nombre}'. Actualizando catálogo..."))
+    return ensure_catalog(force_sync=True)
+
+
+def launch_project(
+    proj: dict[str, Any],
+    motor: str,
+    continuar: bool,
+    vincular: bool,
+    extra_agy_args: list[str],
+    dry_run: bool = False,
+) -> None:
+    ruta = proj["ruta"]
+    if not os.path.isdir(ruta):
+        print(c("1;31", f"\nError: la carpeta no existe: {ruta}"))
+        sys.exit(1)
+
+    motor_bin = resolve_motor_bin(motor)
+    cmd = [motor_bin]
+    extras_validos: list[str] = []
+    if vincular:
+        for ed in proj.get("extra_dirs", []):
+            if os.path.isdir(ed) and os.path.realpath(ed) != os.path.realpath(ruta):
+                cmd.extend(["--add-dir", ed])
+                extras_validos.append(ed)
+    if continuar:
+        cmd.append("-c")
+    cmd.extend(extra_agy_args)
+
+    save_recent(proj["id"])
+
+    etiqueta = "[IDE]" if proj.get("grupo") == "ide" else f"[{proj.get('subgrupo', 'Proyecto')}]"
+    print()
+    print(c("1;36", "═" * 78))
+    print(c("1;32", f"  ▶ Abriendo {etiqueta}: {proj['nombre']}"))
+    print(f"  📁 Ubicación original: {c('1;37', ruta)}")
+    if extras_validos:
+        print(f"  🔗 Carpetas vinculadas ({len(extras_validos)}):")
+        for ed in extras_validos:
+            print(f"     + {short_path(ed)}")
+    print(f"  🚀 Motor: {c('1;33', motor)}" + (" (continuando última conversación)" if continuar else ""))
+    print(c("1;36", "═" * 78))
+    print()
+
+    if dry_run:
+        print("DRY_RUN_CWD:", ruta)
+        print("DRY_RUN_CMD:", " ".join(shlex.quote(x) for x in cmd))
+        sys.exit(0)
+
+    os.chdir(ruta)
+    local_bin = str(Path.home() / ".local" / "bin")
+    cur_path = os.environ.get("PATH", "")
+    if local_bin not in cur_path.split(":"):
+        os.environ["PATH"] = f"{local_bin}:{cur_path}"
+    os.execvp(motor_bin, cmd)
+
+
+def show_project_list_loop(
+    titulo: str,
+    items: list[dict[str, Any]],
+    all_projects: list[dict[str, Any]],
+    motor: str,
+    continuar: bool,
+    vincular: bool,
+    data: dict[str, Any],
+    extra_agy_args: list[str],
+    group_by_subgrupo: bool = False,
+    dry_run: bool = False,
+) -> tuple[str, bool, bool]:
+    while True:
+        print_header(motor, continuar, vincular, data)
+        print(c("1;33", f"  {titulo} ({len(items)})"))
+        print()
+        if not items:
+            print(c("31", "  Sin coincidencias. Escribe otra palabra o 'b' para volver."))
+        else:
+            last_sg = None
+            for idx, p in enumerate(items, start=1):
+                if group_by_subgrupo:
+                    sg = p.get("subgrupo", "")
+                    if sg != last_sg:
+                        last_sg = sg
+                        print(c("1;34", f"  ── {sg} ──"))
+                badge_ide = c("1;35", "[IDE] ") if p.get("grupo") == "ide" and not titulo.startswith("1.") else ""
+                extra_badge = c("36", f" [+{len(p['extra_dirs'])}]") if p.get("extra_dirs") else ""
+                print(f"  {c('1;32', f'[{idx:2d}]')} {badge_ide}{c('1;37', p['nombre'])}{extra_badge}")
+                print(f"       {c('90', short_path(p['ruta']))}")
+        print()
+        print(c("90", "─" * 78))
+        hint = "Enter=abrir #1 | " if len(items) == 1 else ""
+        print(f"  {hint}Número=abrir | Texto=filtrar | {c('1', 'b')}=menú | {c('1', 'm')}=motor | {c('1', 'c')}=continuar | {c('1', 'v')}=vinculadas | {c('1', 'q')}=salir")
+        try:
+            ans = input(c("1;36", "  Elige > ")).strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\nSaliendo.")
+            sys.exit(0)
+
+        if ans == "" and len(items) == 1:
+            launch_project(items[0], motor, continuar, vincular, extra_agy_args, dry_run=dry_run)
+            return motor, continuar, vincular
+
+        low = ans.lower()
+        if low in ("q", "salir", "exit"):
+            sys.exit(0)
+        if low in ("b", "volver", "menu", "menú"):
+            return motor, continuar, vincular
+        if low == "m":
+            motor = MOTORES[(MOTORES.index(motor) + 1) % len(MOTORES)]
+            continue
+        if low == "c":
+            continuar = not continuar
+            continue
+        if low == "v":
+            vincular = not vincular
+            continue
+
+        if ans.isdigit():
+            n = int(ans)
+            if 1 <= n <= len(items):
+                launch_project(items[n - 1], motor, continuar, vincular, extra_agy_args, dry_run=dry_run)
+                return motor, continuar, vincular
+            continue
+
+        if ans:
+            items = search_projects(all_projects, ans)
+            titulo = f"Búsqueda: «{ans}»"
+            group_by_subgrupo = False
+
+
+def interactive_main(
+    data: dict[str, Any],
+    motor: str,
+    continuar: bool,
+    vincular: bool,
+    initial_view: str | None,
+    initial_query: str | None,
+    extra_agy_args: list[str],
+    dry_run: bool = False,
+) -> None:
+    if initial_query:
+        matches = search_projects(data["proyectos"], initial_query)
+        if len(matches) == 1:
+            launch_project(matches[0], motor, continuar, vincular, extra_agy_args, dry_run=dry_run)
+            return
+        motor, continuar, vincular = show_project_list_loop(
+            f"Búsqueda: «{initial_query}»",
+            matches,
+            data["proyectos"],
+            motor,
+            continuar,
+            vincular,
+            data,
+            extra_agy_args,
+            group_by_subgrupo=False,
+            dry_run=dry_run,
+        )
+    elif initial_view == "ide":
+        motor, continuar, vincular = show_project_list_loop(
+            "1. PROYECTOS DEL IDE (Antigravity)",
+            data["proyectos_ide"],
+            data["proyectos"],
+            motor,
+            continuar,
+            vincular,
+            data,
+            extra_agy_args,
+            group_by_subgrupo=False,
+            dry_run=dry_run,
+        )
+    elif initial_view == "otros":
+        motor, continuar, vincular = show_project_list_loop(
+            "2. DEMÁS PROYECTOS REALES (Depurados)",
+            data["proyectos_otros"],
+            data["proyectos"],
+            motor,
+            continuar,
+            vincular,
+            data,
+            extra_agy_args,
+            group_by_subgrupo=True,
+            dry_run=dry_run,
+        )
+
+    while True:
+        proyectos_ide = data["proyectos_ide"]
+        proyectos_otros = data["proyectos_otros"]
+        todos = data["proyectos"]
+        by_id = {p["id"]: p for p in todos}
+        recents = load_recents(by_id)
+
+        print_header(motor, continuar, vincular, data)
+
+        if recents:
+            print(c("1;33", "  ★ RECIENTES:"))
+            for idx, rp in enumerate(recents, start=1):
+                tag_i = c("1;35", "[IDE] ") if rp.get("grupo") == "ide" else ""
+                print(f"    {c('1;35', f'[r{idx}]')} {tag_i}{c('1;37', rp['nombre'])}  {c('90', short_path(rp['ruta']))}")
+            print()
+
+        print(c("1;33", "  📂 SELECCIONA QUÉ PROYECTOS VER:"))
+        print(f"    {c('1;32', '[1]')} {c('1;37', 'Proyectos del IDE (Antigravity)')}                 {c('1;35', f'({len(proyectos_ide)} proyectos)')}")
+        print(f"    {c('1;32', '[2]')} {c('1;37', 'Demás Proyectos Reales (depurados)')}              {c('36', f'({len(proyectos_otros)} proyectos)')}")
+        print(f"    {c('1;32', '[3]')} {c('1;37', 'Ver TODOS los Proyectos (IDE + Demás)')}           {c('1;36', f'({len(todos)} totales)')}")
+        print()
+        print(c("90", "─" * 78))
+        print("  Escribe " + c("1;32", "1, 2 o 3") + ", un " + c("1;35", "reciente (r1..r5)") + " o " + c("1;33", "BUSCA DIRECTO POR NOMBRE / NUREJ"))
+        print(f"  Atajos: {c('1', 'm')}=motor | {c('1', 'c')}=continuar (-c) | {c('1', 'v')}=vinculadas | {c('1', 'a')}=agregar carpeta | {c('1', 'u')}=actualizar | {c('1', 'q')}=salir")
+
+        try:
+            ans = input(c("1;36", "  Opción o búsqueda > ")).strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\nSaliendo.")
+            sys.exit(0)
+
+        if not ans:
+            continue
+        low = ans.lower()
+        if low in ("q", "salir", "exit"):
+            sys.exit(0)
+        if low == "m":
+            motor = MOTORES[(MOTORES.index(motor) + 1) % len(MOTORES)]
+            continue
+        if low == "c":
+            continuar = not continuar
+            continue
+        if low == "v":
+            vincular = not vincular
+            continue
+        if low == "u":
+            print(c("1;33", "\n  Sincronizando proyectos del IDE y proyectos reales..."))
+            data = ensure_catalog(force_sync=True)
+            continue
+        if low == "a":
+            data = add_custom_project_interactive(data)
+            continue
+
+        if low.startswith("r") and low[1:].isdigit():
+            ri = int(low[1:])
+            if 1 <= ri <= len(recents):
+                launch_project(recents[ri - 1], motor, continuar, vincular, extra_agy_args, dry_run=dry_run)
+                return
+            continue
+
+        if ans == "1":
+            motor, continuar, vincular = show_project_list_loop(
+                "1. PROYECTOS DEL IDE (Antigravity)",
+                proyectos_ide,
+                todos,
+                motor,
+                continuar,
+                vincular,
+                data,
+                extra_agy_args,
+                group_by_subgrupo=False,
+                dry_run=dry_run,
+            )
+            continue
+        if ans == "2":
+            motor, continuar, vincular = show_project_list_loop(
+                "2. DEMÁS PROYECTOS REALES (Depurados)",
+                proyectos_otros,
+                todos,
+                motor,
+                continuar,
+                vincular,
+                data,
+                extra_agy_args,
+                group_by_subgrupo=True,
+                dry_run=dry_run,
+            )
+            continue
+        if ans == "3":
+            motor, continuar, vincular = show_project_list_loop(
+                "3. TODOS LOS PROYECTOS (IDE + Demás)",
+                todos,
+                todos,
+                motor,
+                continuar,
+                vincular,
+                data,
+                extra_agy_args,
+                group_by_subgrupo=True,
+                dry_run=dry_run,
+            )
+            continue
+
+        # Búsqueda libre directa por texto / NUREJ / CUD
+        matches = search_projects(todos, ans)
+        motor, continuar, vincular = show_project_list_loop(
+            f"Búsqueda: «{ans}»",
+            matches,
+            todos,
+            motor,
+            continuar,
+            vincular,
+            data,
+            extra_agy_args,
+            group_by_subgrupo=False,
+            dry_run=dry_run,
+        )
+
+
+def print_full_list(data: dict[str, Any]) -> None:
+    print(f"Total: {data['total']} ({data['total_ide']} del IDE + {data['total_otros']} demás reales)\n")
+    print(f"=== [1] PROYECTOS DEL IDE ({data['total_ide']}) ===")
+    for i, p in enumerate(data["proyectos_ide"], start=1):
+        ex = f" [+{len(p['extra_dirs'])}]" if p.get("extra_dirs") else ""
+        print(f"  {i:2d}. {p['nombre']}{ex}\n      {p['ruta']}")
+    print(f"\n=== [2] DEMÁS PROYECTOS REALES ({data['total_otros']}) ===")
+    cur_sg = None
+    for i, p in enumerate(data["proyectos_otros"], start=1):
+        if p["subgrupo"] != cur_sg:
+            cur_sg = p["subgrupo"]
+            print(f"  -- {cur_sg} --")
+        ex = f" [+{len(p['extra_dirs'])}]" if p.get("extra_dirs") else ""
+        print(f"  {i:2d}. {p['nombre']}{ex}\n      {p['ruta']}")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        prog="agy-proyecto",
+        description="Selector de proyectos (IDE vs Demás vs Todos) para abrir AGY CLI (agy-api).",
+    )
+    parser.add_argument("busqueda", nargs="*", help="Filtro rápido opcional (ej. franklin, ganadero, 10209417)")
+    parser.add_argument("--ide", action="store_true", help="Entrar directo a los Proyectos del IDE")
+    parser.add_argument("--otros", action="store_true", help="Entrar directo a los Demás Proyectos Reales")
+    parser.add_argument("-m", "--motor", choices=MOTORES, default="agy-api", help="Motor AGY (default: agy-api)")
+    parser.add_argument("-c", "--continuar", action="store_true", help="Continuar última conversación (-c)")
+    parser.add_argument("--solo-carpeta", action="store_true", help="Abrir sin carpetas vinculadas (--add-dir)")
+    parser.add_argument("-l", "--list", action="store_true", help="Listar todos los proyectos y salir")
+    parser.add_argument("-u", "--actualizar", action="store_true", help="Re-sincronizar proyectos y enlaces")
+    parser.add_argument("--dry-run", action="store_true", help="Mostrar comando sin ejecutar agy")
+
+    args, extra_agy_args = parser.parse_known_args()
+    data = ensure_catalog(force_sync=args.actualizar)
+
+    if args.actualizar and not args.busqueda and not args.list and not args.ide and not args.otros:
+        print(f"Catálogo actualizado: {data['total_ide']} del IDE + {data['total_otros']} demás = {data['total']} totales.")
+        return
+
+    if args.list:
+        print_full_list(data)
+        return
+
+    initial_view = "ide" if args.ide else ("otros" if args.otros else None)
+    query = " ".join(args.busqueda).strip() or None
+    interactive_main(
+        data=data,
+        motor=args.motor,
+        continuar=args.continuar,
+        vincular=not args.solo_carpeta,
+        initial_view=initial_view,
+        initial_query=query,
+        extra_agy_args=extra_agy_args,
+        dry_run=args.dry_run,
+    )
+
+
+if __name__ == "__main__":
+    main()

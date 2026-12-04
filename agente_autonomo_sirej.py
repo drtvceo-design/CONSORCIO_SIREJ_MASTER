@@ -389,10 +389,16 @@ def ejecutar_prueba_en_vivo() -> int:
 
 
 def ejecutar_ciclo_autonomo(forzar: bool = False) -> int:
+    from guardia_acceso_sirej import acceso_sirej_autorizado
     from playwright.sync_api import sync_playwright
 
     asegurar_directorios()
     inicializar_esquema_db()
+
+    if not acceso_sirej_autorizado():
+        log.info("[AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.")
+        sincronizar_google_drive()
+        return 0
 
     if not forzar and not es_horario_habil_sucre():
         log.info("Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.")
@@ -486,6 +492,7 @@ def main() -> int:
     ap.add_argument("--prueba", action="store_true", help="Ejecuta sesión de prueba real E2E en Chrome vivo")
     ap.add_argument("--ciclo", action="store_true", help="Ejecuta un ciclo autónomo completo + sync Google Drive")
     ap.add_argument("--forzar", action="store_true", help="Ejecuta el ciclo incluso fuera de horario hábil")
+    ap.add_argument("--autorizado", action="store_true", help="Autoriza expresamente esta ejecución puntual en SIREJ")
     ap.add_argument("--sync-drive", action="store_true", help="Sincroniza de inmediato con Google Drive local")
     args = ap.parse_args()
 

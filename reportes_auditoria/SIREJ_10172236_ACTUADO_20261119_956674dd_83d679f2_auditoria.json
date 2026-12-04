@@ -1,0 +1,31 @@
+{
+  "archivo": "SIREJ_10172236_ACTUADO_20261119_956674dd_83d679f2.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51067,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial de Explicación, Complementación y Enmienda (Art. 226.III y IV del CPC) exigiendo corregir el NUREJ/Causa mutilados y exigir motivación expresa sobre la exclusión del representante legal (vulneración del Art. 195 del Código de Comercio). Simultáneamente, interponer Reposición con Alternativa de Apelación contra la conminatoria de pago de multa y la denegatoria evasiva de los Otrosíes 2 y 3.",
+    "archivo": "SIREJ_10172236_ACTUADO_20261119_956674dd_83d679f2.pdf",
+    "fecha_documento": "19 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario del Tribunal Departamental de Justicia de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Artículo 400.I del Código Procesal Civil (CPC)",
+      "Artículo 84 del Código Procesal Civil (CPC)",
+      "Artículo 24 numeral 7 del Código Procesal Civil (CPC)",
+      "Artículo 195 del Código de Comercio (C.Com) - Vulnerado",
+      "Artículo 115.II de la Constitución Política del Estado (CPE) - Vulnerado"
+    ],
+    "nurej": "10 (Truncado/Mutilado - Debería ser 10172236)",
+    "plazo_critico": "TRES (3) DÍAS comunes para la contestación al traslado del recurso de reposición. Conminatoria vigente de pago de multa instituida bajo apercibimiento.",
+    "resumen_ejecutivo": "El actuado judicial admite y corre en traslado el recurso de reposición bajo alternativa de apelación contra el Auto N° 636 interpuesto por VASER LIPO CENTER S.R.L. Sin embargo, el documento presenta mutilación en su encabezado (NUREJ 10, Causa en blanco), impone conminatorias y apercibimientos de multas compulsivas al abogado patrocinante, rechaza peticiones (Otrosíes 2 y 3) de manera evasiva y vulnera frontalmente el Art. 195 del Código de Comercio al afirmar contradictoriamente que Marvin Gilmar Medrano Chamoso \"no es parte del proceso\" a pesar de reconocerlo como representante legal de la empresa demandada.",
+    "tipo_documento": "Decreto / Providencia (con características de Auto Interlocutorio encubierto)",
+    "vicios_o_contradicciones": [
+      "Encabezado mutilado e incompleto: Señala 'NUREJ: 10' y 'CAUSA: [en blanco]', lo que vicia de nulidad la identificación del proceso.",
+      "Contradicción sobre personería y vulneración del Art. 195 C.Com: El juzgado admite el recurso presentado por VASER LIPO CENTER S.R.L. 'mediante su representante legal', pero párrafos más abajo determina arbitrariamente que 'Marvin Gilmar Medrano Chamoso no es parte del proceso', fracturando el debido proceso y la representación societaria legal.",
+      "Amenaza disciplinaria coactiva: Utiliza el Art. 24 num. 7 del CPC y el Art. 84 del CPC para coartar el derecho a la defensa material y técnica, amenazando al abogado patrocinante con multas progresivas por el simple ejercicio de fundamentación de agravios.",
+      "Denegación de justicia en Otrosíes: Falla sin motivación los Otrosíes 2 y 3 limitándose a un 'Cumpla con el art. 84 del CPC' y derivando el seguimiento a SIREJ WEB sin proveer las solicitudes de fondo."
+    ]
+  }
+}

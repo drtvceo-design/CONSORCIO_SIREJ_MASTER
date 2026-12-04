@@ -904,3 +904,15 @@ Call log:
 2026-11-27 15:06:00,829 [INFO] [41/45] Escaneando 10216352 (Magis_Nuevo_Sarah_JD1)...
 2026-11-27 15:06:11,099 [INFO] [42/45] Escaneando 102200842 (Accion_Libertad_36)...
 2026-11-27 15:06:19,327 [INFO] ESCANEO COMPLETADO: 19 habilitados | 4 con novedades | 23 aun restringidos por Secretaria.
+2026-11-28 08:30:05,260 [WARNING] ORDEN ACTIVA BLOQUEO_NUREJ_FIJO=10110331: Rotacion automatica detenida para no cambiar el NUREJ de Marcela Vargas.
+2026-11-28 15:00:04,355 [WARNING] ORDEN ACTIVA BLOQUEO_NUREJ_FIJO=10110331: Rotacion automatica detenida para no cambiar el NUREJ de Marcela Vargas.
+2026-11-29 08:30:05,507 [WARNING] ORDEN ACTIVA BLOQUEO_NUREJ_FIJO=10110331: Rotacion automatica detenida para no cambiar el NUREJ de Marcela Vargas.
+2026-11-29 15:00:18,485 [WARNING] ORDEN ACTIVA BLOQUEO_NUREJ_FIJO=10110331: Rotacion automatica detenida para no cambiar el NUREJ de Marcela Vargas.
+2026-11-30 08:30:03,241 [WARNING] ORDEN ACTIVA BLOQUEO_NUREJ_FIJO=10110331: Rotacion automatica detenida para no cambiar el NUREJ de Marcela Vargas.
+2026-11-30 15:00:00,284 [WARNING] ORDEN ACTIVA BLOQUEO_NUREJ_FIJO=10110331: Rotacion automatica detenida para no cambiar el NUREJ de Marcela Vargas.
+2026-12-01 08:30:00,348 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Sincronización automática bloqueada: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 15:00:06,169 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Sincronización automática bloqueada: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 08:30:05,179 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Sincronización automática bloqueada: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 15:00:05,589 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Sincronización automática bloqueada: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 08:30:05,146 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Sincronización automática bloqueada: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 15:00:05,295 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Sincronización automática bloqueada: acceso a SIREJ permitido solo cuando el titular lo indique.

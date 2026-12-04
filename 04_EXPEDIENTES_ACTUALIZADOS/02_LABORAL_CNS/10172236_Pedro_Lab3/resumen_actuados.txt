@@ -1,6 +1,6 @@
 ================================================================================
 EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10172236 (Pedro_Lab3)
-Verificación (America/La_Paz): 2026-11-26 09:40:55 -0400 | RPA: 5571820JCSG
+Verificación (America/La_Paz): 2026-11-28 08:06:57 -0400 | RPA: 5571820JCSG
 Unidad Jurisdiccional : JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3. / SALA SOCIAL 1.
 Estado Actual         : APELACION DE SENTENCIA | Proceso: Derechos y Beneficios Sociales
 Fecha Registro        : 27-09-2024 09:16:44 | Casillero: SI

@@ -1,0 +1,36 @@
+{
+  "archivo": "SIREJ_10215380_ACTUADO_20261119_b5416a6b_faa84cf9.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52695,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Reposición con Alternativa de Apelación y solicitud de Explicación, Complementación y Enmienda (Art. 226 CPC) denunciando el vicio absoluto de identidad (copia-pega de plantilla) en el embargo y exigiendo corrección inmediata del nombre del representante y la razón social antes de cualquier notificación o envío de oficios a ASFI.",
+    "archivo": "SIREJ_10215380_ACTUADO_20261119_b5416a6b_faa84cf9.pdf",
+    "fecha_documento": "19 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 1 - 3"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO (Inferido por NUREJ: Juzgado Público Civil 13vo de Sucre)",
+    "normas_bolivianas_aplicables": [
+      "Art. 306 num. 2 inc. a) CPC",
+      "Art. 310 CPC",
+      "Art. 311 CPC",
+      "Art. 326 CPC",
+      "Art. 48.IV CPE",
+      "Art. 315.II CPC",
+      "Arts. 74 - 75 CPC",
+      "Art. 82 CPC",
+      "Art. 222 CPC",
+      "Art. 84 CPC (Ley 439)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (Consta en el nombre del archivo: 10215380)",
+    "plazo_critico": "Seis (6) días hábiles (para reconocimiento de firmas y rúbricas bajo conminatoria)",
+    "resumen_ejecutivo": "Auto que admite proceso preliminar de reconocimiento de firmas y ordena medida cautelar de embargo y retención ASFI por Bs 239.514 contra Sara Loayza y Cecilia García. Sin embargo, el actuado es producto de una burda clonación de plantilla (copia y pega): deforma los nombres del demandante (Vaser Lupo / Maevin), duplica numerales y otrosíes, y comete el vicio extremo de atribuir la responsabilidad del embargo a un tercero ajeno a la causa ('Franco Antonio Suarez Orozco').",
+    "tipo_documento": "Auto Interlocutorio / Providencia de Admisión de Medidas Preparatorias y Cautelares",
+    "vicios_o_contradicciones": [
+      "Mutación de identidad del demandante: En el Punto 1, atribuye la responsabilidad absoluta del embargo a un tercero inexistente en la causa ('FRANCO ANTONIO SUAREZ OROZCO') en lugar de Vaser Lipo Center S.R.L. / Marvin Medrano.",
+      "Deformación de la Razón Social y Representante: Nombra a 'MAEVIN GILMAR MEDRANO CHAMOSO' en vez de Marvin, y a 'VASER LUPO CENTER S..L.' en vez de VASER LIPO CENTER S.R.L.",
+      "Duplicidad del numeral romano: Existen dos acápites consecutivos marcados como 'II.-'.",
+      "Repetición y desorden caótico de Otrosíes: En la pág. 1 repite 'Al otrosí 1º' dos veces seguidas (con error ortográfico 'emn'). En la pág. 2, tras responder hasta el otrosí 5º, vuelve a insertar incongruentemente 'Al otrosí 1º del memorial que antecede' y 'Al otrosí 2º'."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "archivo": "SIREJ_10215137_ACTUADO_20261124_f63a3274_cc2ccc28.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50392,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Reposición (con alternativa de apelación si corresponde) contra este proveído en el plazo de 3 días, argumentando falta de fundamentación y acceso a la justicia; o en su defecto, ingresar una nueva denuncia subsanada bajo el amparo de la SCP 0475/2025-S4 y SCP 1840/2013 conforme a las reglas operativas del Frente Banco Ganadero (NUREJ 10215137).",
+    "archivo": "SIREJ_10215137_ACTUADO_20261124_f63a3274_cc2ccc28.pdf",
+    "fecha_documento": "24 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 256"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO (Inferido por reglas operativas para NUREJ 10215137: Juzgado Disciplinario 2°).",
+    "normas_bolivianas_aplicables": [
+      "Acuerdo N° 020/2018, Artículo 44.I, numeral 4 (Reglamento de Procesos Disciplinarios para la Jurisdicción Ordinaria y Agroambiental)"
+    ],
+    "nurej": "10215137 (Extraído del nombre del archivo, NO CONSTA EN EL DOCUMENTO en sí)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El documento es un proveído/decreto emitido el 24 de noviembre de 2026 que rechaza el memorial antecedente, ordenando \"estarse a lo dispuesto\" por un Auto anterior de 16 de noviembre de 2026 (cursante a fs. 256). Dicho Auto previo había tenido por no presentada la denuncia disciplinaria bajo el argumento de incumplimiento del Art. 44.I num. 4 del Acuerdo N° 020/2018. Finaliza exhortando al impetrante a sujetarse al procedimiento disciplinario.",
+    "tipo_documento": "Decreto / Proveído",
+    "vicios_o_contradicciones": [
+      "Falta de fundamentación: Rechaza de plano el nuevo memorial remitiéndose mecánicamente al Auto de 16 de noviembre de 2026 (fs. 256), sin considerar si el escrito que se provee contenía una subsanación, hecho nuevo o recurso de impugnación.",
+      "Congelamiento procesal: Impide la tramitación de nuevos incidentes procesales escudándose en una resolución previa de archivo o rechazo, vulnerando el derecho a la defensa y petición."
+    ]
+  }
+}

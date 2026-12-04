@@ -1,0 +1,28 @@
+{
+  "archivo": "SIREJ_10215137_ACTUADO_20261118_9d9eb844_a3952936.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50600,
+  "resultado": {
+    "accion_inmediata": "Revisar inmediatamente el Auto de 16 de noviembre de 2026 cursante a fs. 256. Interponer Recurso de Reposición (con alternativa de apelación si corresponde) contra este proveído por falta de fundamentación y por ser evasivo, exigiendo que la autoridad jurisdiccional se pronuncie expresamente sobre lo impetrado.",
+    "archivo": "SIREJ_10215137_ACTUADO_20261118_9d9eb844_a3952936.pdf",
+    "fecha_documento": "18 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 256 (mencionada por remisión al Auto de 16 de noviembre de 2026)"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Derecho al debido proceso, tutela judicial efectiva y resolución motivada)",
+      "Art. 17 Ley N° 025 (Nulidad de actos por carencia de formalidades procesales)",
+      "Art. 226 CPC (Explicación, complementación y enmienda)",
+      "Arts. 253 y 254 CPC (Recurso de Reposición)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO (Inferido como 10215137 únicamente por el nombre del archivo)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Providencia de mero trámite (decreto) extremadamente escueta fechada el 18 de noviembre de 2026. El juzgador evade un pronunciamiento de fondo limitándose a disponer 'Estese a procedimiento y Auto de 16 de noviembre de 2026 cursante a fs. 256'. Se detecta carencia de individualización procesal al no señalar NUREJ ni autoridad en el cuerpo del texto.",
+    "tipo_documento": "Decreto / Proveído (Posible resolución evasiva o escaneo incompleto)",
+    "vicios_o_contradicciones": [
+      "Ausencia total de encabezado de individualización (Juzgado, Sala, NUREJ, partes) en el cuerpo extraído del documento. Posible ESCANEO INCOMPLETO O AUTO EN BLANCO.",
+      "Motivación aparente o nula: La resolución es evasiva ('Estese a...'), negando respuesta fundamentada y congruente a la solicitud que la originó, vulnerando el debido proceso."
+    ]
+  }
+}

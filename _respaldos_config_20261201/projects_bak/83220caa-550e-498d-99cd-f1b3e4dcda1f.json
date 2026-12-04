@@ -1,0 +1,16 @@
+{
+  "id": "83220caa-550e-498d-99cd-f1b3e4dcda1f",
+  "name": "GoogleDrive-drtvceo@gmail.com",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo%40gmail.com"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

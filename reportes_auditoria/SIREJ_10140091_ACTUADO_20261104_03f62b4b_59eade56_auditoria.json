@@ -1,0 +1,27 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261104_03f62b4b_59eade56.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49714,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial de forma inmediata denunciando la notificación con documento en blanco, ilegible o sin OCR en el sistema SIREJ. Solicitar el saneamiento procesal (Art. 105 y ss. CPC) y exigir que se notifique con una copia legible y completa del actuado, pidiendo la suspensión de cualquier plazo hasta que se materialice una notificación válida que garantice el derecho a la defensa (Art. 115.II CPE).",
+    "archivo": "SIREJ_10140091_ACTUADO_20261104_03f62b4b_59eade56.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO (Inferida por el nombre del archivo: 04/11/2026)",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Debido proceso y derecho a la defensa)",
+      "Art. 105 y 106 CPC (Saneamiento procesal y nulidad de actuados)",
+      "Art. 252 CPT (Supletoriedad de la norma civil en materia procesal laboral)"
+    ],
+    "nurej": "10140091 (Inferido del nombre del archivo, NO CONSTA EN EL DOCUMENTO EXTRAÍDO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El archivo PDF adjunto se compone de 6 páginas cuyo contenido de texto extraído está completamente en blanco. Según la instrucción, se reporta expresamente como un POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR, impidiendo materialmente conocer la decisión judicial y vulnerando el derecho a la defensa.",
+    "tipo_documento": "NO CONSTA EN EL DOCUMENTO (Posible resolución en blanco o escaneo sin OCR)",
+    "vicios_o_contradicciones": [
+      "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR: Las 6 páginas del documento no contienen texto extraíble.",
+      "Vicio de nulidad absoluta por vulneración al debido proceso y derecho a la defensa, al ser materialmente imposible conocer y responder a la resolución o actuado judicial notificado."
+    ]
+  }
+}

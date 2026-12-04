@@ -1,0 +1,94 @@
+{
+  "nurej": "10212822",
+  "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+  "caso": "Magis_J3_Conexo",
+  "unidad": "JUZGADO DISCIPLINARIO 2.",
+  "fecha_generacion_bo": "2026-11-29 14:49:31 -0400",
+  "solo_pre_despacho_cero_envios": true,
+  "motivos_inclusion": [],
+  "piezas_individuales": [
+    {
+      "orden": 1,
+      "categoria": "ANEXO_QR_BASE",
+      "archivo": "01_ANEXO_QR_BASE_anexo_civil_qr.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/anexo_civil_qr.pdf",
+      "bytes": 338786,
+      "mb": 0.323,
+      "sha256": "e37192111b11ff2bf082614e408db9a191f6f3bdf70886337c80a040be97ae63"
+    },
+    {
+      "orden": 2,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "02_RESOLUCION_INTERNA_SIREJ_SIREJ_10212822_ACTUADO_20261021_32ad63e6_cfc58ee0.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20261021_32ad63e6_cfc58ee0.pdf",
+      "bytes": 39361,
+      "mb": 0.038,
+      "sha256": "cfc58ee00a08196844f6b7f98b451e84042470d1ecfc5e3209914e57a527590f"
+    },
+    {
+      "orden": 3,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "03_RESOLUCION_INTERNA_SIREJ_SIREJ_10212822_ACTUADO_20261021_334d4610_b3e1fcf6.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20261021_334d4610_b3e1fcf6.pdf",
+      "bytes": 40662,
+      "mb": 0.039,
+      "sha256": "b3e1fcf6a8a69fa14c59b075b5da35d3c939a824d349b26784afb40b125b2edc"
+    },
+    {
+      "orden": 4,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "04_RESOLUCION_INTERNA_SIREJ_SIREJ_10212822_ACTUADO_20261006_4b1afeb9_832c5382.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20261006_4b1afeb9_832c5382.pdf",
+      "bytes": 39205,
+      "mb": 0.037,
+      "sha256": "832c53826829eff15cb034294502187524ca8dc5338f1823a2c94f20754d4aae"
+    },
+    {
+      "orden": 5,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "05_RESOLUCION_INTERNA_SIREJ_SIREJ_10212822_ACTUADO_20261005_372677ff_fc612450.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20261005_372677ff_fc612450.pdf",
+      "bytes": 57675,
+      "mb": 0.055,
+      "sha256": "fc612450bdd62084db0cfe5f79103630e63524c61372519f026fccfe5f84dfd4"
+    },
+    {
+      "orden": 6,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "06_RESOLUCION_INTERNA_SIREJ_SIREJ_10212822_ACTUADO_20260924_34015fd3_15e5204a.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/pdfs_internos/SIREJ_10212822_ACTUADO_20260924_34015fd3_15e5204a.pdf",
+      "bytes": 103316,
+      "mb": 0.099,
+      "sha256": "15e5204a32472e843555ed7ca060860010d00dec4987d912266b9ce44dbe4a62"
+    },
+    {
+      "orden": 7,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "07_CAPTURA_VIVA_SIREJ_02_10212822_ACTUADOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/capturas_vivas_20261129_144234/02_10212822_ACTUADOS.pdf",
+      "bytes": 236435,
+      "mb": 0.225,
+      "sha256": "4574d0a026f02c10d81aa11bee702d0457f631257ffc7e3fea18a523db814dde"
+    },
+    {
+      "orden": 8,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "08_CAPTURA_VIVA_SIREJ_03_10212822_DOCUMENTOS_EXTERNOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10212822_Magis_J3_Conexo/capturas_vivas_20261129_144234/03_10212822_DOCUMENTOS_EXTERNOS.pdf",
+      "bytes": 202969,
+      "mb": 0.194,
+      "sha256": "4ff703682cfb99653fa836096028c5af2f56b2fdafba5f712f75e99adf5ef3e1"
+    }
+  ],
+  "tomos_unificados": [
+    {
+      "tomo": 1,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10212822_TOMO_01.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10212822/ANEXO_PRUEBAS_UNIFICADO_10212822_TOMO_01.pdf",
+      "bytes": 1001197,
+      "mb": 0.955,
+      "menor_9_5_mb": true,
+      "sha256": "07aadad3664a87908f8a953ef5961b10c34132aa23eb53bbd36607f556de8c19"
+    }
+  ]
+}

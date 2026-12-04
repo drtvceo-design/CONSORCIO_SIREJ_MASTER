@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10172234_ACTUADO_20261123_f6fcaa7d_13bb5896.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50991,
+  "resultado": {
+    "accion_inmediata": "Realizar el cómputo del plazo legal (3 días hábiles) desde la notificación electrónica al demandante (Milton Chavez Romero). Aguardar su pronunciamiento o vencimiento del plazo para exigir la resolución de fondo, reiterando en todo momento la correcta identidad societaria VASER LIPO CENTER S.R.L. y su representación legal (Art. 195 C.Com.).",
+    "archivo": "SIREJ_10172234_ACTUADO_20261123_f6fcaa7d_13bb5896.pdf",
+    "fecha_documento": "23 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 4º del Trabajo y Seguridad Social, Administrativo, Coactivo Fiscal y Tributario de Sucre",
+    "normas_bolivianas_aplicables": [
+      "Código de Comercio: Art. 195 (Separación patrimonial societaria de la S.R.L.)",
+      "Código Procesal Civil (Ley N° 439): Arts. 73 y 115 (Traslados y plazos legales para el pronunciamiento)"
+    ],
+    "nurej": "10172234",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Decreto (Providencia) de mero trámite dictado el 23 de noviembre de 2026 dentro del NUREJ 10172234. El Juzgado 4º del Trabajo ordena correr en traslado un memorial (probablemente presentado por la parte demandada) para que el demandante Milton Chavez Romero tome conocimiento y se pronuncie, difiriendo la resolución de fondo hasta que esto ocurra.",
+    "tipo_documento": "Decreto / Providencia de Traslado",
+    "vicios_o_contradicciones": [
+      "Defecto de Personería/Denominación: El encabezado indica 'Demandado: CLÍNICA VASER LIPO CENTER', omitiendo el tipo societario obligatorio 'S.R.L.' (NIT/SEPREC 183728027) y desconociendo al representante legal Marvin Gilmar Medrano Chamoso, vulnerando el Art. 195 del Código de Comercio.",
+      "Indeterminación del plazo: La providencia ordena que sea a 'conocimiento' sin señalar el plazo perentorio específico aplicable para el traslado."
+    ]
+  }
+}

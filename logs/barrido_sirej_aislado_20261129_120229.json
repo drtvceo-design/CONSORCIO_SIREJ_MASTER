@@ -1,0 +1,109 @@
+{
+  "modo": "EJECUTADO_VIVO",
+  "endpoint_cdp": "http://[::1]:9222",
+  "pestana_aislada_cerrada": true,
+  "bloqueo_nurej_fijo_intacto": {
+    "activo": true,
+    "nurej_fijo": "10110331",
+    "caso": "Marcela Ivonne Vargas Vargas — Juzgado 4° del Trabajo (Causa 30/21)",
+    "orden": "ORDEN EXPRESA DEL DR. IGNACIO P. TAPIA VARGAS: PROHIBIDO CAMBIAR EL NUREJ EN SIREJ / CHROME HASTA FINALIZAR CON MARCELA VARGAS (10110331).",
+    "fecha_orden": "2026-11-27T18:49:17-04:00"
+  },
+  "escudo_anti_websi_activo": true,
+  "fecha_barrido": "2026-11-29 12:02:29 -0400",
+  "total_procesados": 1,
+  "total_ok": 1,
+  "total_pdfs_internos_descargados": 0,
+  "total_omitidos_websi": 4,
+  "resultados": [
+    {
+      "nurej": "10216301",
+      "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+      "caso": "Magis_Nuevo_10216301",
+      "estado_lectura": "OK_HABILITADO",
+      "idexpediente": 456056,
+      "unidad": "JUZGADO DISCIPLINARIO 1.",
+      "estado_proceso": "CON OBSERVACION",
+      "carpeta_capturas": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_120154",
+      "xhr_verificado": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_120154/xhr_verificado_10216301_id_456056.json",
+      "totales": {
+        "seguimiento": 11,
+        "actuadosexternos": 2,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 2
+      },
+      "srl_en_lista_partes": false,
+      "partes_verificadas": [],
+      "ultimo_actuado": {
+        "actuado_uid": "4f44a184528b4205",
+        "fecha": "2026-11-27 13:45:19",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO DISCIPLINARIO 1.",
+        "usuario": "WEBSI"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "72f0ee9268ff8ca2",
+        "fecha": "2026-11-27 11:09:30",
+        "nronotificacion": "10216301-1",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DISCIPLINARIO 1."
+      },
+      "cruces": [
+        {
+          "cruce_id": "f1c04af8f4490ba0",
+          "nurej": "10216301",
+          "actuado_uid_externo": "9476a78d8239f938",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 12:02:29 -0400"
+        },
+        {
+          "cruce_id": "f1c04af8f4490ba0",
+          "nurej": "10216301",
+          "actuado_uid_externo": "9476a78d8239f938",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 12:02:29 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h",
+          "pdf_enviado": "08B_MAGIS_JD1__NUREJ_10216301__SUBSANACION_Y_COMPLEMENTACION_PREVENTIVA_72H_INFORMALISMO_ART7_ACUERDO_020_2018_Y_PRUEBAS_QR_A4.pdf",
+          "cargo_pdf": "CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134746_A4.pdf",
+          "fecha_envio": "2026-11-27 13:47:47 -0400"
+        }
+      ],
+      "alertas": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h (2026-11-27 13:47:47 -0400)."
+      ],
+      "pdfs_internos_descargados": [],
+      "omitidos_websi": 4,
+      "bloqueo_matriz": "HABILITADO"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "archivo": "SIREJ_10212822_ACTUADO_20261005_372677ff_fc612450.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52533,
+  "resultado": {
+    "accion_inmediata": "Presentar nueva denuncia disciplinaria estructurada taxativamente (un hecho = un numeral de la Ley N° 025) cumpliendo con el Art. 195 de la Ley N° 025 y el Art. 44 del Acuerdo 020/2018, o alternativamente interponer Recurso de Apelación ante la Sala Disciplinaria del Consejo de la Magistratura alegando excesivo ritualismo formal.",
+    "archivo": "SIREJ_10212822_ACTUADO_20261005_372677ff_fc612450.pdf",
+    "fecha_documento": "05 de octubre de 2026",
+    "fojas_identificadas": [
+      "fs. 127 a 132",
+      "fs. 133 a 134 vta."
+    ],
+    "juzgado_o_sala": "Juzgado Disciplinario Nº 2 del Distrito de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Constitución Política del Estado (Art. 115.II)",
+      "Ley N° 025 (Arts. 186, 187, 188 y 195)",
+      "Acuerdo N° 020/2018 del Consejo de la Magistratura (Arts. 7 núm. 1, 43, 44.I y 71)"
+    ],
+    "nurej": "10212822 (Derivado del nombre del archivo). En el texto se mencionan como antecedentes los NUREJ 10170321 y 10172236.",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Resolución del Juzgado Disciplinario Nº 2 que dispone tener POR NO PRESENTADA la denuncia interpuesta contra Grenny Bolling Viruez y personal del Juzgado 3° del Trabajo. El juez argumenta que el memorial de subsanación de 02 de octubre de 2026 no cumplió con individualizar las faltas y subsanar los requisitos del Art. 44.I del Acuerdo 020/2018, ordenando el archivo pero salvaguardando el derecho de volver a presentar la denuncia.",
+    "tipo_documento": "Auto Interlocutorio / Resolución de rechazo (Tiene por no presentada la denuncia)",
+    "vicios_o_contradicciones": [
+      "Contradicción temporal en la motivación: en el primer considerando menciona que el Auto de observación es de '24 de septiembre de 2026', mientras que en el segundo considerando cita erróneamente un 'Auto de observación de 24 de septiembre de 2024', evidenciando falta de prolijidad en la revisión del proyecto de resolución.",
+      "Vicio de ritualismo formal excesivo: rechaza la denuncia limitando el acceso a la justicia al exigir subsanaciones de forma cuando los denunciantes ya introdujeron prueba documental y jurisprudencia que probarían la existencia material de faltas vinculadas a los NUREJ 10170321 y 10172236."
+    ]
+  }
+}

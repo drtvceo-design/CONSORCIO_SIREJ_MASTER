@@ -1,0 +1,33 @@
+{
+  "archivo": "SIREJ_10137920_ACTUADO_20261126_c8a0d2d6_51eb08bd.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52486,
+  "resultado": {
+    "accion_inmediata": "Vigilar la devolución del expediente al Juzgado Público Civil y Comercial N° 14 y aguardar la notificación con el nuevo Auto que dicte la Jueza A-quo sobre la apelación alternada. Si el nuevo Auto rechaza indebidamente el recurso afectando el derecho a la defensa, interponer Recurso de Compulsa. En paralelo, impulsar el incidente de nulidad original, toda vez que las observaciones de forma ya fueron subsanadas en primera instancia.",
+    "archivo": "SIREJ_10137920_ACTUADO_20261126_c8a0d2d6_51eb08bd.pdf",
+    "fecha_documento": "26 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 285-289 (memorial de incidente de nulidad)",
+      "fs. 289 vta. (providencia recurrida de 17 de junio de 2026)",
+      "fs. 293-299 (memorial de reposición bajo alternativa de apelación)",
+      "fs. 347 vta - 348 vta (Auto concesorio anulado)"
+    ],
+    "juzgado_o_sala": "Sala Civil y Comercial Segunda del Tribunal Departamental de Justicia de Chuquisaca (Origen: Juzgado Público Civil y Comercial N° 14 de la Capital)",
+    "normas_bolivianas_aplicables": [
+      "Art. 253 del Código Procesal Civil (Reposición)",
+      "Art. 256 del Código Procesal Civil (Apelación)",
+      "Art. 258 del Código Procesal Civil (Prohibición de apelar providencias de simple sustanciación)",
+      "Art. 218.II.1.b y Art. 218.II.4 del Código Procesal Civil (Facultades del Tribunal de Alzada)",
+      "Art. 17.IV de la Ley N° 025 del Órgano Judicial"
+    ],
+    "nurej": "10137920",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El Auto de Vista S.C.C. II Nº 674/2.026 anula parcialmente el Auto de fs. 347 vta-348 vta (que concedía la apelación), bajo el argumento de que el recurrente impugnó una providencia de simple sustanciación (fs. 289 vta), lo cual está expresamente prohibido por el art. 258 del CPC. La Sala ordena a la Jueza A-quo emitir un nuevo auto observando dicha limitación legal, lo que en la práctica forzará un rechazo de la apelación en primera instancia.",
+    "tipo_documento": "Auto de Vista",
+    "vicios_o_contradicciones": [
+      "La Sala advierte que el recurrente cometió un acto incoherente: subsanó las observaciones de la providencia y al mismo tiempo la apeló.",
+      "La apelación fue interpuesta contra una providencia de simple sustanciación, contraviniendo la prohibición expresa del art. 258 del CPC.",
+      "La Sala no declara directamente inadmisible el recurso, sino que anula en parte el Auto concesorio y devuelve la carga a la Jueza A-quo para que emita uno nuevo rechazándolo en base al art. 258 del CPC."
+    ]
+  }
+}

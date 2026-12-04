@@ -1,0 +1,31 @@
+{
+  "nurej": "10169733",
+  "fecha_auditoria": "2026-12-01",
+  "archivos_fisicos_escaneados": 609,
+  "piezas_binarias_unicas_sha256": 411,
+  "grupos_duplicados_sha256": 144,
+  "anexos_ofrecidos_otrosi_1": 20,
+  "anexos_huerfanos": [],
+  "piezas_retenidas_por_juzgado": [
+    {
+      "pieza": "Testimonio íntegro de Alzada contra Auto N° 515 (23/09/2026, fs. 455–457 vta.) con recaudos cubiertos el 30/09/2026",
+      "estado": "RETENIDO POR JUZGADO 3° (>60 DÍAS)",
+      "accion": "Conminatoria 24h (Art. 263.I CPC) y Queja Directa (Art. 281.II CPC) ante Sala Social 1ª con Dossier Espejo."
+    },
+    {
+      "pieza": "Desglose físico y fotocopias legalizadas de fs. 393–395 (Reconocimiento de Deuda con huella por Bs. 163.305,00 -> NUREJ 10215380)",
+      "estado": "ORDENADO EL 12/11/2026 · BLOQUEADO POR DECRETOS NUREJ: 10 DEL 12/11 Y 18/11",
+      "accion": "Ejecución inmediata en el día (Credencial RPA original ya acreditada en Cargo 18563595 de 17/11)."
+    },
+    {
+      "pieza": "Certificación Literal del Libro Diario y Libro de Tomas de Razón 2026 (causa de los 4 Autos en Blanco, 6 Decretos NUREJ: 10 y salto de 602 números)",
+      "estado": "SILENCIADO DESDE OTROSÍ 2° DEL CARGO 18563595 (17/11/2026)",
+      "accion": "Exigido en Petitorio 3(d) bajo Art. 24 CPE, Art. 94.I LOJ, SCP 0018/2018-S4 y SCP 0300/2020-S4."
+    },
+    {
+      "pieza": "Resolución o Auto de Sala emitido antes de la devolución opaca del 06/11/2026 (Actuados [177–178])",
+      "estado": "NO PUBLICADO EN SIREJ (idlugarsecundario=-999)",
+      "accion": "Solicitada publicación íntegra en SIREJ en Petitorio 1 del Incidente Espejo ante Sala Social 1ª."
+    }
+  ]
+}

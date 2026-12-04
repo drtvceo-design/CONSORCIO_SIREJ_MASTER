@@ -1,0 +1,109 @@
+{
+  "modo": "EJECUTADO_VIVO",
+  "endpoint_cdp": "http://[::1]:9222",
+  "pestana_aislada_cerrada": true,
+  "bloqueo_nurej_fijo_intacto": {
+    "activo": true,
+    "nurej_fijo": "10110331",
+    "caso": "Marcela Ivonne Vargas Vargas — Juzgado 4° del Trabajo (Causa 30/21)",
+    "orden": "ORDEN EXPRESA DEL DR. IGNACIO P. TAPIA VARGAS: PROHIBIDO CAMBIAR EL NUREJ EN SIREJ / CHROME HASTA FINALIZAR CON MARCELA VARGAS (10110331).",
+    "fecha_orden": "2026-11-27T18:49:17-04:00"
+  },
+  "escudo_anti_websi_activo": true,
+  "fecha_barrido": "2026-11-29 11:52:51 -0400",
+  "total_procesados": 1,
+  "total_ok": 1,
+  "total_pdfs_internos_descargados": 0,
+  "total_omitidos_websi": 9,
+  "resultados": [
+    {
+      "nurej": "10215380",
+      "fuero": "01_CIVIL_BANCARIO",
+      "caso": "Cobro_Civil_Loayza_J13",
+      "estado_lectura": "OK_HABILITADO",
+      "idexpediente": 454954,
+      "unidad": "JUZGADO PUBLICO CIVIL 13",
+      "estado_proceso": "observada",
+      "carpeta_capturas": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10215380_Cobro_Civil_Loayza_J13/capturas_vivas_20261129_115216",
+      "xhr_verificado": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/01_CIVIL_BANCARIO/10215380_Cobro_Civil_Loayza_J13/capturas_vivas_20261129_115216/xhr_verificado_10215380_id_454954.json",
+      "totales": {
+        "seguimiento": 15,
+        "actuadosexternos": 2,
+        "externos_recepcionados_true": 0,
+        "seguimientonotificacion": 4
+      },
+      "srl_en_lista_partes": false,
+      "partes_verificadas": [],
+      "ultimo_actuado": {
+        "actuado_uid": "4d3cbde48841d6bf",
+        "fecha": "2026-11-26 10:39:18",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO PUBLICO CIVIL 13",
+        "usuario": "WEBSI"
+      },
+      "ultima_notificacion_casillero": {
+        "actuado_uid": "e0d74c2ea0e95464",
+        "fecha": "2026-11-23 14:49:19",
+        "nronotificacion": "10215380-2",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO PUBLICO CIVIL 13"
+      },
+      "cruces": [
+        {
+          "cruce_id": "1d4a7e3d35d54a49",
+          "nurej": "10215380",
+          "actuado_uid_externo": "0e38b2392a233020",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 11:52:51 -0400"
+        },
+        {
+          "cruce_id": "1d4a7e3d35d54a49",
+          "nurej": "10215380",
+          "actuado_uid_externo": "0e38b2392a233020",
+          "cargo_externo": "",
+          "descripcion_externa": "",
+          "fecha_envio": "",
+          "recepcionado": false,
+          "recepcionado_origen": "no_consta",
+          "fecha_recepcion": "",
+          "actuado_uid_match": "",
+          "fecha_actuado_match": "",
+          "glosa_actuado_match": "",
+          "unidad_actuado_match": "",
+          "tipo_match": "SIN_MATCH",
+          "dias_habiles_transcurridos": 0,
+          "dictamen_cruce": "RECEPCION_NO_DETERMINADA",
+          "alerta_juridica": "",
+          "fecha_cruce": "2026-11-29 11:52:51 -0400"
+        }
+      ],
+      "envios_db_sin_reflejo": [
+        {
+          "clave_envio": "10215380__01_J13_Enmienda_ASFI_239514",
+          "pdf_enviado": "01_JUZGADO_13_CIVIL__NUREJ_10215380__MEMORIAL_FIRMADO_ENMIENDA_NOMBRES_ASFI_239514_Y_ANEXOS_QR.pdf",
+          "cargo_pdf": "CARGO_SIREJ_10215380_01_J13_Enmienda_ASFI_239514_20261126_123910.pdf",
+          "fecha_envio": "2026-11-26 12:39:10 -0400"
+        }
+      ],
+      "alertas": [
+        "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10215380__01_J13_Enmienda_ASFI_239514 (2026-11-26 12:39:10 -0400)."
+      ],
+      "pdfs_internos_descargados": [],
+      "omitidos_websi": 9,
+      "bloqueo_matriz": "HABILITADO"
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "10147359": {
+    "caso": "Ganadero_J7",
+    "unidad_actual": "JUZGADO PUBLICO CIVIL 7",
+    "estado": "con sentencia inicial",
+    "en_despacho": false,
+    "total_actuados": 440,
+    "ultimos_actuados": [
+      {
+        "fecha": "02-12-2026 08:15:01",
+        "actuado": "EDITAR DIRECCIONES",
+        "unidad": "JUZGADO PUBLICO CIVIL 7",
+        "usr": "KEJQ0",
+        "idseg": null,
+        "hito": "EDIRECCION"
+      },
+      {
+        "fecha": "02-12-2026 08:15:16",
+        "actuado": "EDITAR DIRECCIONES",
+        "unidad": "JUZGADO PUBLICO CIVIL 7",
+        "usr": "KEJQ0",
+        "idseg": null,
+        "hito": "EDIRECCION"
+      },
+      {
+        "fecha": "02-12-2026 08:19:30",
+        "actuado": "EDITAR PARTES",
+        "unidad": "JUZGADO PUBLICO CIVIL 7",
+        "usr": "KEJQ0",
+        "idseg": null,
+        "hito": "W"
+      },
+      {
+        "fecha": "02-12-2026 08:19:38",
+        "actuado": "EDITAR DIRECCIONES",
+        "unidad": "JUZGADO PUBLICO CIVIL 7",
+        "usr": "KEJQ0",
+        "idseg": null,
+        "hito": "EDIRECCION"
+      }
+    ],
+    "externos_01_03dic": [
+      {
+        "fecha": "02-12-2026 15:04:15",
+        "idseg": 18636588,
+        "actuado": "RECEP.DOC.SIREJ-WEB(RECURSO DE REPOSICIÓN)-Sirej-Web5571820JCSG-18636588",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 15:04:52",
+        "idseg": 18636593,
+        "actuado": "RECEP.DOC.SIREJ-WEB(RECURSO DE REPOSICIÓN)-Sirej-Web5571820JCSG-18636593",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 15:42:06",
+        "idseg": 18637135,
+        "actuado": "RECEP.DOC.SIREJ-WEB(DEMANDA EN LA VIA INCIDENTAL)-Sirej-Web5571820JCSG-18637135",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 15:42:32",
+        "idseg": 18637145,
+        "actuado": "RECEP.DOC.SIREJ-WEB(DEMANDA EN LA VIA INCIDENTAL)-Sirej-Web5571820JCSG-18637145",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 15:48:35",
+        "idseg": 18637257,
+        "actuado": "RECEP.DOC.SIREJ-WEB(PERITAJES)-Sirej-Web5571820JCSG-18637257",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "recep": true
+      },
+      {
+        "fecha": "03-12-2026 02:43:18",
+        "idseg": 18638397,
+        "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18638397",
+        "unidad": "JUZGADO PUBLICO CIVIL 7",
+        "recep": true
+      },
+      {
+        "fecha": "03-12-2026 02:43:44",
+        "idseg": 18638398,
+        "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18638398",
+        "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2.",
+        "recep": true
+      }
+    ]
+  },
+  "10137920": {
+    "caso": "BISA_J14",
+    "unidad_actual": "JUZGADO PUBLICO CIVIL 14",
+    "estado": "CON SENTENCIA",
+    "en_despacho": true,
+    "total_actuados": 331,
+    "ultimos_actuados": [
+      {
+        "fecha": "01-12-2026 12:19:16",
+        "actuado": "RECEPCION DE EXPEDIENTE",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "VVA00",
+        "idseg": null,
+        "hito": "F"
+      },
+      {
+        "fecha": "01-12-2026 12:19:40",
+        "actuado": "RECEPCION DE EXPEDIENTE",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "VVA00",
+        "idseg": null,
+        "hito": "F"
+      },
+      {
+        "fecha": "01-12-2026 15:38:08",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "CRC01",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "03-12-2026 02:19:07",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "WEBSI",
+        "idseg": null,
+        "hito": "NOTSWEB"
+      }
+    ],
+    "externos_01_03dic": [
+      {
+        "fecha": "03-12-2026 02:17:59",
+        "idseg": 18638395,
+        "actuado": "RECEP.DOC.SIREJ-WEB(INFORMES)-Sirej-Web5571820JCSG-18638395",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "recep": true
+      },
+      {
+        "fecha": "03-12-2026 02:44:05",
+        "idseg": 18638399,
+        "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18638399",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "recep": true
+      }
+    ]
+  },
+  "10122780": {
+    "caso": "Hoffmann — Juzgado 14° Civil",
+    "unidad_actual": "JUZGADO PUBLICO CIVIL 14",
+    "estado": "observada",
+    "en_despacho": false,
+    "total_actuados": 383,
+    "ultimos_actuados": [
+      {
+        "fecha": "26-11-2026 08:15:39",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "SCCH0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "30-11-2026 14:42:52",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "CRC01",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "30-11-2026 14:43:11",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "SCCH0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 14:50:29",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "CRC01",
+        "idseg": null,
+        "hito": "A"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10151264": {
+    "caso": "Banco Ganadero Tarjetas — Juzgado 14° Civil",
+    "unidad_actual": "JUZGADO PUBLICO CIVIL 14",
+    "estado": "con sentencia inicial",
+    "en_despacho": true,
+    "total_actuados": 84,
+    "ultimos_actuados": [
+      {
+        "fecha": "27-08-2026 08:19:01",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "SCCH0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "27-08-2026 16:18:05",
+        "actuado": "DECRETO (-)",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "CRC01",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "27-08-2026 16:21:46",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "CRC01",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-09-2026 10:26:36",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO PUBLICO CIVIL 14",
+        "usr": "JACZ0",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10215380": {
+    "caso": "Cobro_Civil_Loayza_J13",
+    "unidad_actual": "JUZGADO PUBLICO CIVIL 13",
+    "estado": "observada",
+    "en_despacho": false,
+    "total_actuados": 17,
+    "ultimos_actuados": [
+      {
+        "fecha": "26-11-2026 10:39:18",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO PUBLICO CIVIL 13",
+        "usr": "WEBSI",
+        "idseg": null,
+        "hito": "NOTSWEB"
+      },
+      {
+        "fecha": "26-11-2026 10:39:18",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO PUBLICO CIVIL 13",
+        "usr": "WEBSI",
+        "idseg": null,
+        "hito": "NOTSWEB"
+      },
+      {
+        "fecha": "01-12-2026 10:24:34",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO PUBLICO CIVIL 13",
+        "usr": "EIBY0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-12-2026 15:59:11",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO PUBLICO CIVIL 13",
+        "usr": "SPS01",
+        "idseg": null,
+        "hito": "A"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10110331": {
+    "caso": "Marcela_Lab4",
+    "unidad_actual": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+    "estado": "CON SENTENCIA",
+    "en_despacho": true,
+    "total_actuados": 560,
+    "ultimos_actuados": [
+      {
+        "fecha": "01-12-2026 18:15:56",
+        "actuado": "DECRETO (-)",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "01-12-2026 18:24:50",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 09:19:53",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      },
+      {
+        "fecha": "02-12-2026 15:39:07",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "MGAR0",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": [
+      {
+        "fecha": "02-12-2026 15:08:34",
+        "idseg": 18636642,
+        "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18636642",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "recep": true
+      }
+    ]
+  },
+  "10172234": {
+    "caso": "Milton_Chavez_Lab4",
+    "unidad_actual": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+    "estado": "PRESENTADO",
+    "en_despacho": true,
+    "total_actuados": 108,
+    "ultimos_actuados": [
+      {
+        "fecha": "30-11-2026 10:12:57",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "GAA00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-12-2026 08:18:04",
+        "actuado": "DECRETO (-)",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "OVG00",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "01-12-2026 08:19:25",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "OVG00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 11:57:19",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "MGAR0",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10170328": {
+    "caso": "Fernanda Salazar — Juzgado 4° Trabajo",
+    "unidad_actual": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 174,
+    "ultimos_actuados": [
+      {
+        "fecha": "30-11-2026 10:21:17",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "GAA00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-12-2026 16:32:03",
+        "actuado": "DECRETO (-)",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "OVG00",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "01-12-2026 16:32:10",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "OVG00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 15:44:05",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.",
+        "usr": "MGAR0",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10170320": {
+    "caso": "Elizabeth Barrios — Sala Social 1ª",
+    "unidad_actual": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "estado": "CON SENTENCIA",
+    "en_despacho": false,
+    "total_actuados": 135,
+    "ultimos_actuados": [
+      {
+        "fecha": "01-12-2026 16:31:05",
+        "actuado": "DECRETO (-)",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "01-12-2026 16:36:47",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-12-2026 16:38:27",
+        "actuado": "EDITAR PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "GEST7",
+        "idseg": null,
+        "hito": "W"
+      },
+      {
+        "fecha": "02-12-2026 09:17:47",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10170309": {
+    "caso": "Daniela_Paniagua_Lab1",
+    "unidad_actual": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "estado": "CON ADMISIÓN ",
+    "en_despacho": false,
+    "total_actuados": 138,
+    "ultimos_actuados": [
+      {
+        "fecha": "22-09-2026 12:17:56",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "13-10-2026 14:33:18",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "13-10-2026 14:33:24",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "15-10-2026 10:16:18",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "RHMI1",
+        "idseg": null,
+        "hito": "A"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10170497": {
+    "caso": "Alejandra García — Sala Social 1ª",
+    "unidad_actual": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 112,
+    "ultimos_actuados": [
+      {
+        "fecha": "24-11-2026 16:31:19",
+        "actuado": "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-18597601",
+        "unidad": "PLATAFORMA - SUCRE",
+        "usr": "CMSR0",
+        "idseg": null,
+        "hito": "U"
+      },
+      {
+        "fecha": "25-11-2026 10:57:07",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 10:19:16",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 10:20:07",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10169732": {
+    "caso": "Cecilia_Garcia_Lab3",
+    "unidad_actual": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 130,
+    "ultimos_actuados": [
+      {
+        "fecha": "24-11-2026 16:38:24",
+        "actuado": "RECEP.DOC.EXT.(MEMORIAL)-OGP-CMSR0-18597666",
+        "unidad": "PLATAFORMA - SUCRE",
+        "usr": "CMSR0",
+        "idseg": null,
+        "hito": "U"
+      },
+      {
+        "fecha": "25-11-2026 10:59:10",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 10:16:06",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 10:16:19",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10169733": {
+    "caso": "Sarah_Lab3",
+    "unidad_actual": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 209,
+    "ultimos_actuados": [
+      {
+        "fecha": "01-12-2026 09:18:48",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "GGJJ0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-12-2026 11:32:26",
+        "actuado": "DECRETO, (-)",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "BVG00",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "01-12-2026 15:00:00",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "BVG00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 08:24:44",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "RFA00",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": [
+      {
+        "fecha": "02-12-2026 15:09:18",
+        "idseg": 18636655,
+        "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18636655",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 16:03:17",
+        "idseg": 18637563,
+        "actuado": "RECEP.DOC.SIREJ-WEB(OFICIOS)-Sirej-Web5571820JCSG-18637563",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      }
+    ]
+  },
+  "10170321": {
+    "caso": "Yovana Yucra — Juzgado 3° Trabajo",
+    "unidad_actual": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 246,
+    "ultimos_actuados": [
+      {
+        "fecha": "01-12-2026 10:46:07",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "GGJJ0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-12-2026 11:03:29",
+        "actuado": "DECRETO, (-)",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "BVG00",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "01-12-2026 11:27:31",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "BVG00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "02-12-2026 08:21:27",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "RFA00",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10170325": {
+    "caso": "Blanca — Sala Social 1ª",
+    "unidad_actual": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 162,
+    "ultimos_actuados": [
+      {
+        "fecha": "01-12-2026 18:10:34",
+        "actuado": "DECRETO (-)",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "01-12-2026 18:13:35",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-12-2026 18:14:25",
+        "actuado": "EDITAR PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "GEST7",
+        "idseg": null,
+        "hito": "W"
+      },
+      {
+        "fecha": "02-12-2026 09:15:41",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10170498": {
+    "caso": "Nohelia_Nunez_Lab3",
+    "unidad_actual": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 123,
+    "ultimos_actuados": [
+      {
+        "fecha": "22-09-2026 12:17:42",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "13-10-2026 14:33:39",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "MFER0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "13-10-2026 14:33:48",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "LVC00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "15-10-2026 09:58:41",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "usr": "RHMI1",
+        "idseg": null,
+        "hito": "A"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10172236": {
+    "caso": "Pedro_Lab3",
+    "unidad_actual": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 197,
+    "ultimos_actuados": [
+      {
+        "fecha": "27-11-2026 08:10:28",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "GGJJ0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "27-11-2026 13:22:08",
+        "actuado": "APELACION (DEVOLUTIVO)",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "BVG00",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "30-11-2026 11:40:30",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "BVG00",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "01-12-2026 10:00:15",
+        "actuado": "NOTIFICACION A PARTES",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "RFA00",
+        "idseg": null,
+        "hito": "NOTIFICACION"
+      }
+    ],
+    "externos_01_03dic": [
+      {
+        "fecha": "01-12-2026 09:59:50",
+        "idseg": 18626464,
+        "actuado": "RECEP.DOC.SIREJ-WEB(INCIDENTE)-Sirej-Web5571820JCSG-18626464",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "01-12-2026 09:59:53",
+        "idseg": 18626465,
+        "actuado": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18626465",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "01-12-2026 09:59:56",
+        "idseg": 18626466,
+        "actuado": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18626466",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "01-12-2026 12:35:03",
+        "idseg": 18628216,
+        "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18628216",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "01-12-2026 12:35:05",
+        "idseg": 18628218,
+        "actuado": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18628218",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "01-12-2026 12:35:08",
+        "idseg": 18628219,
+        "actuado": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18628219",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 15:08:56",
+        "idseg": 18636647,
+        "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18636647",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 16:02:08",
+        "idseg": 18637542,
+        "actuado": "RECEP.DOC.SIREJ-WEB(OFICIOS)-Sirej-Web5571820JCSG-18637542",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      }
+    ]
+  },
+  "10209417": {
+    "caso": "Carla Loayza — Juzgado 3° Trabajo",
+    "unidad_actual": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+    "estado": "CON SENTENCIA",
+    "en_despacho": false,
+    "total_actuados": 147,
+    "ultimos_actuados": [
+      {
+        "fecha": "17-11-2026 08:02:44",
+        "actuado": "REMISION A DESPACHO",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "GGJJ0",
+        "idseg": null,
+        "hito": "A"
+      },
+      {
+        "fecha": "17-11-2026 10:00:18",
+        "actuado": "RECEP.DOC.EXT.(MEMORIAL)-18563088",
+        "unidad": "PLATAFORMA - SUCRE",
+        "usr": "TFM02",
+        "idseg": null,
+        "hito": "U"
+      },
+      {
+        "fecha": "17-11-2026 10:51:36",
+        "actuado": "SENTENCIA (-)",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "BVG00",
+        "idseg": null,
+        "hito": "X"
+      },
+      {
+        "fecha": "01-12-2026 18:27:43",
+        "actuado": "DEVOLUCION A SECRETARIA",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "BVG00",
+        "idseg": null,
+        "hito": "A"
+      }
+    ],
+    "externos_01_03dic": []
+  },
+  "10140091": {
+    "caso": "CNS1_Lab3",
+    "unidad_actual": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+    "estado": "APELACION DE SENTENCIA  ",
+    "en_despacho": false,
+    "total_actuados": 310,
+    "ultimos_actuados": [
+      {
+        "fecha": "02-12-2026 16:58:43",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "WEBSI",
+        "idseg": null,
+        "hito": "NOTSWEB"
+      },
+      {
+        "fecha": "02-12-2026 17:00:10",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "WEBSI",
+        "idseg": null,
+        "hito": "NOTSWEB"
+      },
+      {
+        "fecha": "02-12-2026 17:00:11",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "WEBSI",
+        "idseg": null,
+        "hito": "NOTSWEB"
+      },
+      {
+        "fecha": "02-12-2026 17:01:10",
+        "actuado": "NOTIFICADO POR SIREJ-WEB",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "usr": "WEBSI",
+        "idseg": null,
+        "hito": "NOTSWEB"
+      }
+    ],
+    "externos_01_03dic": [
+      {
+        "fecha": "02-12-2026 22:25:30",
+        "idseg": 18638372,
+        "actuado": "RECEP.DOC.SIREJ-WEB(INFORMES)-Sirej-Web5571820JCSG-18638372",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 22:26:39",
+        "idseg": 18638373,
+        "actuado": "RECEP.DOC.SIREJ-WEB(INFORMES)-Sirej-Web5571820JCSG-18638373",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 23:32:45",
+        "idseg": 18638390,
+        "actuado": "RECEP.DOC.SIREJ-WEB(EXHORTO SUPLICATORIO)-Sirej-Web5571820JCSG-18638390",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 23:34:08",
+        "idseg": 18638391,
+        "actuado": "RECEP.DOC.SIREJ-WEB(OTROS)-Sirej-Web5571820JCSG-18638391",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "02-12-2026 23:35:34",
+        "idseg": 18638392,
+        "actuado": "RECEP.DOC.SIREJ-WEB(INFORMES)-Sirej-Web5571820JCSG-18638392",
+        "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+        "recep": true
+      },
+      {
+        "fecha": "03-12-2026 01:11:53",
+        "idseg": 18638393,
+        "actuado": "RECEP.DOC.SIREJ-WEB(INCIDENTE)-Sirej-Web5571820JCSG-18638393",
+        "unidad": "SECRETARIA SALA SOCIAL Y ADMINISTRATIVA 1.",
+        "recep": true
+      }
+    ]
+  }
+}

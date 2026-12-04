@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10216301_ACTUADO_20261126_d269d147_483baba5.pdf",
+  "estado": "SUCCESS",
+  "tokens": 53947,
+  "resultado": {
+    "accion_inmediata": "Redactar y presentar Memorial de Subsanación de Denuncia Disciplinaria en el plazo fatal de 3 días hábiles. El escrito debe desglosar cada infracción disciplinaria de forma autónoma (1 a 1), vincular el elemento probatorio exacto a cada hecho y fundamentar el agravio directo a título personal por el embargo de cuentas bancarias propias, aplicando la reserva del velo societario de Vaser Lipo Center S.R.L. (Art. 195 C.Com.).",
+    "archivo": "SIREJ_10216301_ACTUADO_20261126_d269d147_483baba5.pdf",
+    "fecha_documento": "26 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juez Disciplinario Nº 1 del Distrito Judicial de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Acuerdo N° 020/2018 (Reglamento de Procesos Disciplinarios), Arts. 43, 44.I.1, 44.I.4 y 44.I.5",
+      "Ley N° 025 del Órgano Judicial",
+      "Código de Comercio, Art. 195 (Separación Patrimonial)",
+      "Constitución Política del Estado, Art. 115.II (Debido Proceso)"
+    ],
+    "nurej": "10216301 (Según nombre del archivo; en el texto impreso: NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "Tres (3) días hábiles computables a partir de su legal notificación",
+    "resumen_ejecutivo": "El Juez Disciplinario N° 1 observa la denuncia interpuesta contra la Jueza 3° Laboral (Grenny Bolling Viruez) y otorga 3 días para subsanar: 1) Legitimación y afectación personal separada de Vaser Lipo Center S.R.L., 2) Relación desglosada y unívoca de hechos y faltas, 3) Vinculación probatoria individualizada. El documento presenta un encabezado truncado propio de resoluciones emitidas en blanco y exhibe exceso ritual en el fraccionamiento de la denuncia.",
+    "tipo_documento": "Auto de Observación a Denuncia Disciplinaria (Examen Preliminar)",
+    "vicios_o_contradicciones": [
+      "Posible AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR: El encabezado superior indica únicamente 'Sistema de Registro Judicial SIREJ' sin contener el NUREJ, causa, ni partes impresas en la cintilla oficial.",
+      "Contradicción e incongruencia omisiva: El Juez exige deslindar la afectación personal frente a la jurídica, ignorando de manera flagrante el Art. 195 del Código de Comercio, pese a que el propio Auto reconoce en el Considerando II.1 que el denunciante sufrió 'medidas sobre cuentas bancarias personales' por la autoridad denunciada.",
+      "Exceso ritual manifiesto: Exige una fragmentación artificial y unívoca (apartado 2.a y 2.b) para actos procesales que conforman un bloque continuado de vulneraciones (ej. audiencias y compulsa vinculadas)."
+    ]
+  }
+}

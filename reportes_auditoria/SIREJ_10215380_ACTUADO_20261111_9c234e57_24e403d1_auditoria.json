@@ -1,0 +1,28 @@
+{
+  "archivo": "SIREJ_10215380_ACTUADO_20261111_9c234e57_24e403d1.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51318,
+  "resultado": {
+    "accion_inmediata": "Redactar y presentar memorial de subsanación en el plazo perentorio de 3 días: 1) Aclarar la naturaleza jurídica de la diligencia preliminar solicitada (numerales II y IV de la suma) diferenciándola de la demanda principal. 2) Fundamentar la medida cautelar cumpliendo estrictamente los requisitos del Art. 311 del Código Procesal Civil.",
+    "archivo": "SIREJ_10215380_ACTUADO_20261111_9c234e57_24e403d1.pdf",
+    "fecha_documento": "11 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO (Por contexto del archivo corresponde al Juzgado Público Civil 13vo)",
+    "normas_bolivianas_aplicables": [
+      "Art. 5 del Código Procesal Civil (Orden público de normas procesales)",
+      "Art. 311 del Código Procesal Civil (Requisitos para medidas cautelares)",
+      "Art. 113.I del Código Procesal Civil (Subsanación de demanda bajo apercibimiento de tenerse por no presentada)",
+      "Art. 72.III del Código Procesal Civil (Señalamiento de domicilio en estrados/secretaría)"
+    ],
+    "nurej": "10215380 (Extraído del nombre del archivo; NO CONSTA EN EL DOCUMENTO físico)",
+    "plazo_critico": "3 días hábiles para subsanar observaciones, bajo apercibimiento legal (Art. 113.I CPC).",
+    "resumen_ejecutivo": "Decreto de observación judicial de 11 de noviembre de 2026 que otorga un plazo fatal de 3 días para aclarar una diligencia preliminar y fundamentar una medida cautelar. El texto denota ausencia total de encabezado identificatorio (Resolución/Auto en blanco parcial) y presenta errores tipográficos groseros por falta de revisión.",
+    "tipo_documento": "Decreto / Proveído de Observación Previa",
+    "vicios_o_contradicciones": [
+      "Ausencia total de encabezado identificatorio (No consta Juzgado, NUREJ ni nombres de las partes en el cuerpo del documento, posible Resolución en Blanco o encabezado mutilado).",
+      "Múltiples errores de tipeo oficiales que demuestran nula revisión de la autoridad: 'Ek impetrante' por 'El impetrante'; 'medida cautela' por 'medida cautelar'; 'precio a disponer' por 'previo a disponer'; 'tèngase'."
+    ]
+  }
+}

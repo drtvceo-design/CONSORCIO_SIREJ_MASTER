@@ -1,6 +1,6 @@
 ================================================================================
 EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10172234 (Milton_Chavez_Lab4)
-Verificación (America/La_Paz): 2026-11-26 09:40:55 -0400 | RPA: 5571820JCSG
+Verificación (America/La_Paz): 2026-11-28 08:06:58 -0400 | RPA: 5571820JCSG
 Unidad Jurisdiccional : JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4.
 Estado Actual         : PRESENTADO (EN DESPACHO) | Proceso: Derechos y Beneficios Sociales
 Fecha Registro        : 27-09-2024 | Casillero: SI

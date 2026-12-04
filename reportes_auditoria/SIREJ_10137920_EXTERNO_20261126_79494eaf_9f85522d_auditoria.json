@@ -1,0 +1,35 @@
+{
+  "archivo": "SIREJ_10137920_EXTERNO_20261126_79494eaf_9f85522d.pdf",
+  "estado": "SUCCESS",
+  "tokens": 59315,
+  "resultado": {
+    "accion_inmediata": "Presentación del memorial de Explicación, Complementación y Enmienda en Plataforma SIREJ dentro de las 24 horas (hasta el 27/11/2026) ante la Sala Civil y Comercial Segunda.",
+    "archivo": "SIREJ_10137920_EXTERNO_20261126_79494eaf_9f85522d.pdf",
+    "fecha_documento": "26 de noviembre de 2026",
+    "fojas_identificadas": [
+      "4533 a 4535, N° 674, Tomo I (Libro de Tomas de Razón Sala Civil)",
+      "355 fojas en 2 cuerpos (Segundo Testimonio)",
+      "Fs. 289 vlta.",
+      "Fs. 347 vta a 348 vta",
+      "Fs. 539, 540, 541 vlta, 542 vlta (expediente principal)"
+    ],
+    "juzgado_o_sala": "Sala Civil y Comercial Segunda del Tribunal Departamental de Justicia de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Ley N° 439 (CPC): Arts. 69, 106.I, 226.I, III y IV, 258",
+      "CPE: Arts. 24, 115.II, 180.I",
+      "Código de Comercio: Arts. 29.5, 31, 33, 76, 165, 195",
+      "Ley N° 025: Art. 17.I",
+      "Ley N° 393: Art. 432"
+    ],
+    "nurej": "10137920",
+    "plazo_critico": "VEINTICUATRO (24) HORAS de momento a momento desde la notificación del jueves 26 de noviembre de 2026.",
+    "resumen_ejecutivo": "Memorial de Explicación, Complementación y Enmienda interpuesto contra el Auto de Vista S.C.C. II Nº 674/2.026. El documento denuncia omisiones de pronunciamiento sobre puntos reservados (certificación SEPREC N° 1199706/2026) y exige aclarar la anulación parcial para resguardar la competencia de la Jueza de primera instancia (Juzgado 14° Civil) en la tramitación de los incidentes de nulidad y acumulación.",
+    "tipo_documento": "Memorial de Explicación, Complementación y Enmienda",
+    "vicios_o_contradicciones": [
+      "Dualidad terminológica (Auto N° S/N vs providencia) respecto a la resolución de 17 de junio de 2026.",
+      "Falta de pronunciamiento (incongruencia omisiva) sobre los puntos reservados 'A la resolución a emitirse' en el decreto de 16/11/2026.",
+      "Omisión material en el nombre de la coejecutada (Claudia Daniela Drew Hurtado).",
+      "Falta de individualización del Auto Interlocutorio Simple N° 1262 del 28 de octubre de 2026."
+    ]
+  }
+}

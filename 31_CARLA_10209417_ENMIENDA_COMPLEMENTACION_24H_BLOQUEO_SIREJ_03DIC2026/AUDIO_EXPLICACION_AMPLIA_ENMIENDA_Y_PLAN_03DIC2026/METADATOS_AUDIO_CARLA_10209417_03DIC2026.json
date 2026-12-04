@@ -1,0 +1,41 @@
+{
+  "duracion_segundos": 1384.7,
+  "duracion_mmss": "23:05",
+  "voz": "Vindemiatrix",
+  "modelo": "gemini-3.8-flash-tts",
+  "mp3_hd": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/31_CARLA_10209417_ENMIENDA_COMPLEMENTACION_24H_BLOQUEO_SIREJ_03DIC2026/AUDIO_EXPLICACION_AMPLIA_ENMIENDA_Y_PLAN_03DIC2026/AUDIO_AMPLIO_CARLA_10209417_ENMIENDA_PRUEBAS_ERRORES_Y_PLAN_03DIC2026.mp3",
+  "mp3_hd_mb": 31.69,
+  "m4a_hd": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/31_CARLA_10209417_ENMIENDA_COMPLEMENTACION_24H_BLOQUEO_SIREJ_03DIC2026/AUDIO_EXPLICACION_AMPLIA_ENMIENDA_Y_PLAN_03DIC2026/AUDIO_AMPLIO_CARLA_10209417_ENMIENDA_PRUEBAS_ERRORES_Y_PLAN_03DIC2026.m4a",
+  "m4a_whatsapp": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/31_CARLA_10209417_ENMIENDA_COMPLEMENTACION_24H_BLOQUEO_SIREJ_03DIC2026/AUDIO_EXPLICACION_AMPLIA_ENMIENDA_Y_PLAN_03DIC2026/AUDIO_WHATSAPP_CARLA_10209417_ENMIENDA_Y_PLAN_03DIC2026.m4a",
+  "m4a_whatsapp_mb": 10.61,
+  "desktop_mp3": "/Users/kuchimac/Desktop/AUDIO_AMPLIO_CARLA_10209417_ENMIENDA_PRUEBAS_ERRORES_Y_PLAN_03DIC2026.mp3",
+  "carpeta_roja_mp3": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/AUDIO_AMPLIO_CARLA_10209417_ENMIENDA_PRUEBAS_ERRORES_Y_PLAN_03DIC2026.mp3",
+  "guion_md": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/31_CARLA_10209417_ENMIENDA_COMPLEMENTACION_24H_BLOQUEO_SIREJ_03DIC2026/AUDIO_EXPLICACION_AMPLIA_ENMIENDA_Y_PLAN_03DIC2026/GUION_COMPLETO_AUDIO_AMPLIO_CARLA_10209417_03DIC2026.md",
+  "bloques": [
+    {
+      "slug": "01_Confirmacion_Envio_SIREJ_y_Tiempo_Procesal",
+      "titulo": "Bloque 1 — Confirmación del Envío en SIREJ-WEB de Hoy (12:39:08), Bloqueo Comprobado y Tiempo Procesal Ganado",
+      "dur_seg": 231.2
+    },
+    {
+      "slug": "02_Que_Pedimos_Exactamente_Seis_Pedidos_Nucleares",
+      "titulo": "Bloque 2 — Qué Pedimos Exactamente en el Memorial (Los Seis Pedidos Simétricos y el Recurso Insertado)",
+      "dur_seg": 247.3
+    },
+    {
+      "slug": "03_Que_Pruebas_Enviamos_Hoy_y_Que_Llevamos_Manana",
+      "titulo": "Bloque 3 — Qué Pruebas Exactas Subimos Hoy en las 28 Páginas y Qué Presentamos Mañana en Físico en OGP",
+      "dur_seg": 206.4
+    },
+    {
+      "slug": "04_Recopilacion_Integral_de_Todos_los_Errores_que_Atacamos",
+      "titulo": "Bloque 4 — Recopilación Sistemática de Todos los Errores que Atacamos (19 Anormalidades y 10 Vicios Demoledores de la Sentencia)",
+      "dur_seg": 421.8
+    },
+    {
+      "slug": "05_Plan_Estrategico_Completo_Paso_a_Paso_y_Cierre",
+      "titulo": "Bloque 5 — Plan Estratégico Completo Paso a Paso (Hoy, Mañana, Apelación Suspensiva + 3 Diferidas y Escudo de Sala)",
+      "dur_seg": 276.2
+    }
+  ]
+}

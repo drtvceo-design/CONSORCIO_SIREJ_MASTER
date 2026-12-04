@@ -1,0 +1,22 @@
+{
+  "id": "3c360b7b-0309-414a-a13d-cdf1bd0ffb5d",
+  "name": "B ISA",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///Users/kuchimac/Desktop/PARA%20IMPRIMIR%20LOS%20DOCUMENTOS"
+      },
+      {
+        "folderUri": "file:///Users/kuchimac/Desktop/bancos/bisa%20civil%20"
+      },
+      {
+        "folderUri": "file:///Users/kuchimac/Desktop/descargas%20whatsapp/descargas%20sala%20civil%202%20"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

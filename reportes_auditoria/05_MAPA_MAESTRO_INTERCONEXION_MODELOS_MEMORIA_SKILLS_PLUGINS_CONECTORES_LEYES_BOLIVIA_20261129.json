@@ -1,0 +1,1058 @@
+{
+  "generado_en": "2026-11-29 13:09:00 -0400",
+  "arquitectura_coherente": {
+    "memoria_compartida_sqlite": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/cerebro_sirej.db",
+    "cli_memoria": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/memoria_modelos_db.py",
+    "indice_memoria_md": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_COMPARTIDA_MODELOS.md",
+    "estado_vivo_sirej_md": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md",
+    "hub_interconexion_symlinks": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION",
+    "modelos_interconectados": [
+      "Antigravity (Subagentes y Workflows)",
+      "Gemini",
+      "Claude",
+      "Google Colab (.ipynb)",
+      "NotebookLM (Metadatos/Fuentes Drive)",
+      "AVA Voz Neuronal"
+    ]
+  },
+  "conteos": {
+    "plugins_globales": 30,
+    "plugins_workspace": 1,
+    "skills_globales_sueltas": 8,
+    "skills_en_plugins": 168,
+    "servidores_mcp_configurados": 16,
+    "conectores_google_workspace_oauth2": 6,
+    "agentes_nativos_workspace": 53,
+    "especialistas_frente_y_transversales": 10,
+    "workflows_rapidos": 15,
+    "ejes_biblioteca_leyes_bolivia": 10,
+    "documentos_leyes_y_codigos_bolivia": 93,
+    "cuadernos_colab_docs_notebooklm_enlazados": 47
+  },
+  "symlinks_hub": [
+    {
+      "nombre": "01_BIBLIOTECA_LEYES_Y_CODIGOS_BOLIVIA",
+      "destino": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/01_BIBLIOTECA_LEYES_Y_CODIGOS_BOLIVIA"
+    },
+    {
+      "nombre": "02_CENTRAL_SKILLS_PLUGINS_CONECTORES",
+      "destino": "/Users/kuchimac/.gemini/antigravity/scratch/00_CENTRAL_SKILLS_PLUGINS_Y_CONECTORES",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/02_CENTRAL_SKILLS_PLUGINS_CONECTORES"
+    },
+    {
+      "nombre": "03_GOOGLE_COLAB_CUADERNOS_UNIFICADOS",
+      "destino": "/Users/kuchimac/.gemini/antigravity/scratch/00_CUADERNOS_UNIFICADOS_CONSORCIO",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/03_GOOGLE_COLAB_CUADERNOS_UNIFICADOS"
+    },
+    {
+      "nombre": "04_DESPACHO_JURIDICO_COLAB_LOCAL",
+      "destino": "/Users/kuchimac/.gemini/antigravity/scratch/Despacho_Juridico_Colab",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/04_DESPACHO_JURIDICO_COLAB_LOCAL"
+    },
+    {
+      "nombre": "05_NOTEBOOKLM_ORLANDO_METADATOS",
+      "destino": "/Users/kuchimac/.gemini/antigravity/scratch/Orlando_Palacios/04_Metadatos_y_Asociacion_NotebookLM_Drive",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/05_NOTEBOOKLM_ORLANDO_METADATOS"
+    },
+    {
+      "nombre": "06_PLUGIN_GOOGLE_DOCS_FORENSE",
+      "destino": "/Users/kuchimac/.gemini/antigravity/scratch/00_CASOS_ORGANIZADOS_POR_RECURSOS/Plugin_Google_Docs_Despacho_Forense",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/06_PLUGIN_GOOGLE_DOCS_FORENSE"
+    },
+    {
+      "nombre": "07_DRIVE_COLAB_NOTEBOOKS_DRTVCEO",
+      "destino": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/07_DRIVE_COLAB_NOTEBOOKS_DRTVCEO"
+    },
+    {
+      "nombre": "08_DRIVE_BOVEDA_MAESTRA_DRTVCEO",
+      "destino": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/🏛️ 00_CONSORCIO_BOVEDA_MAESTRA",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/08_DRIVE_BOVEDA_MAESTRA_DRTVCEO"
+    },
+    {
+      "nombre": "09_DRIVE_UNIFICADO_3_CUENTAS",
+      "destino": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drignaciodelatv@gmail.com/Mi unidad/00_CONSORCIO_UNIFICADO_3_CUENTAS",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/09_DRIVE_UNIFICADO_3_CUENTAS"
+    },
+    {
+      "nombre": "10_DRIVE_PUENTE_GOOGLE_ONE_EMIR",
+      "destino": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-delatapiaemir@gmail.com/Mi unidad/00_PUENTE_GOOGLE_ONE_COMPARTIDO",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/10_DRIVE_PUENTE_GOOGLE_ONE_EMIR"
+    },
+    {
+      "nombre": "11_DRIVE_PUENTE_TRIPLE_CUENTA",
+      "destino": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_PUENTE_TRIPLE_CUENTA_CONSORCIO",
+      "verificado": true,
+      "enlace": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ECOSISTEMA_UNIFICADO_INTERCONEXION/11_DRIVE_PUENTE_TRIPLE_CUENTA"
+    }
+  ],
+  "plugins_globales": [
+    "boveda-saga-kuchiuya-multicuenta",
+    "canva",
+    "carla-loayza-efecto-diferido-multa-segunda-instancia-juzgado3",
+    "chrome-devtools-plugin",
+    "context7",
+    "data-agent-kit-plugin",
+    "destrabador-alzadas-dossier-a4",
+    "ecosistema-digital-panacea",
+    "figma",
+    "firebase",
+    "frente-banco-ganadero-juzgado7",
+    "frente-marcela-vargas-juzgado4-laboral-penal",
+    "gcalendar",
+    "gdocs",
+    "gdrive",
+    "gemini-api",
+    "gmail",
+    "google-antigravity-sdk",
+    "gsheets",
+    "gslides",
+    "juzgado3-supremacia-comercio-ley025-antipreclusion",
+    "mobbin",
+    "organizador-recursos-procesales",
+    "perfil-legal-es",
+    "recopilador-documental-forense",
+    "robotics",
+    "stripe",
+    "wordpress",
+    "zapier",
+    "zoho-crm-plugin"
+  ],
+  "plugins_workspace": [
+    "agentes-especializados-por-nurej"
+  ],
+  "skills_globales": [
+    "automatizador-control-nurej-enviados-pendientes",
+    "central-correos-consorcio-gmail",
+    "edicion-word-pages-memoriales-a4-oficio",
+    "investigacion-biomedica-bioestadistica",
+    "magistratura-ley025-procesos-disciplinarios-jurisdiccion",
+    "narrativa-juridica",
+    "pericia-medico-legal-bolivia",
+    "ubicador-documentos-impresion-directa"
+  ],
+  "servidores_mcp": [
+    "context7_context7",
+    "courtroom5",
+    "data-agent-kit-plugin_dak-bigquery",
+    "data-agent-kit-plugin_dak-composer",
+    "data-agent-kit-plugin_dak-data-agent-kit",
+    "data-agent-kit-plugin_dak-dataflow",
+    "data-agent-kit-plugin_dak-dataform",
+    "data-agent-kit-plugin_dak-gcs",
+    "data-agent-kit-plugin_dak-kc",
+    "data-agent-kit-plugin_dak-notebook",
+    "gemini-api_gemini-api-docs",
+    "gopls-mcp-server",
+    "hostinger-billing",
+    "hostinger-dns",
+    "hostinger-domains",
+    "legalzoom"
+  ],
+  "conectores_google_workspace": [
+    "gdrive",
+    "gdocs",
+    "gsheets",
+    "gslides",
+    "gmail",
+    "gcalendar"
+  ],
+  "biblioteca_leyes_bolivia_por_eje": {
+    "00_EXTENSION_WORD_PAGES_A4_OFICIO": [
+      {
+        "archivo": "SKILL.md",
+        "tamano_kb": 5.2,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/00_EXTENSION_WORD_PAGES_A4_OFICIO/SKILL.md"
+      }
+    ],
+    "01_Constitucion_y_Procesal_Constitucional": [
+      {
+        "archivo": "01_Constitucion_Politica_del_Estado_2009_Texto_A.pdf",
+        "tamano_kb": 385.7,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/01_Constitucion_y_Procesal_Constitucional/01_Constitucion_Politica_del_Estado_2009_Texto_A.pdf"
+      },
+      {
+        "archivo": "02_Constitucion_Politica_del_Estado_2009_Texto_B.pdf",
+        "tamano_kb": 610.8,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/01_Constitucion_y_Procesal_Constitucional/02_Constitucion_Politica_del_Estado_2009_Texto_B.pdf"
+      },
+      {
+        "archivo": "03_Ley_027_Tribunal_Constitucional_Plurinacional.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/01_Constitucion_y_Procesal_Constitucional/03_Ley_027_Tribunal_Constitucional_Plurinacional.pdf"
+      },
+      {
+        "archivo": "04_Ley_254_Codigo_Procesal_Constitucional.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/01_Constitucion_y_Procesal_Constitucional/04_Ley_254_Codigo_Procesal_Constitucional.pdf"
+      },
+      {
+        "archivo": "05_Ley_1104_Creacion_Salas_Constitucionales_2018.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/01_Constitucion_y_Procesal_Constitucional/05_Ley_1104_Creacion_Salas_Constitucionales_2018.pdf"
+      },
+      {
+        "archivo": "06_Ley_929_Modificacion_Ley_025_y_Ley_027_2017.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/01_Constitucion_y_Procesal_Constitucional/06_Ley_929_Modificacion_Ley_025_y_Ley_027_2017.pdf"
+      },
+      {
+        "archivo": "07_DS_5675_2026_Organizacion_del_Organo_Ejecutivo_Gaceta.pdf",
+        "tamano_kb": 2242.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/01_Constitucion_y_Procesal_Constitucional/07_DS_5675_2026_Organizacion_del_Organo_Ejecutivo_Gaceta.pdf"
+      },
+      {
+        "archivo": "08_Pruebas_Sala_Constitucional_Proceso_Trabajo.docx",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/01_Constitucion_y_Procesal_Constitucional/08_Pruebas_Sala_Constitucional_Proceso_Trabajo.docx"
+      }
+    ],
+    "02_Civil_Procesal_Civil_y_Remates": [
+      {
+        "archivo": "01_DL_12760_Codigo_Civil_Boliviano_Texto_Oficial.pdf",
+        "tamano_kb": 710.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/01_DL_12760_Codigo_Civil_Boliviano_Texto_Oficial.pdf"
+      },
+      {
+        "archivo": "02_Codigo_Civil_Bolivia_Compilado_Leyes_Bolivia.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/02_Codigo_Civil_Bolivia_Compilado_Leyes_Bolivia.pdf"
+      },
+      {
+        "archivo": "03_Codigo_Civil_Bolivia_Edicion_14284.pdf",
+        "tamano_kb": 47.9,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/03_Codigo_Civil_Bolivia_Edicion_14284.pdf"
+      },
+      {
+        "archivo": "04_Codigo_Civil_Libro_I_Personas_y_Domicilio.pdf",
+        "tamano_kb": 1681.2,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/04_Codigo_Civil_Libro_I_Personas_y_Domicilio.pdf"
+      },
+      {
+        "archivo": "05_Ley_439_Codigo_Procesal_Civil_2013_Arts_416_428_Remates.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/05_Ley_439_Codigo_Procesal_Civil_2013_Arts_416_428_Remates.pdf"
+      },
+      {
+        "archivo": "06_Ley_439_Codigo_Procesal_Civil_Edicion_Carpeta_Madre.pdf",
+        "tamano_kb": 484.6,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/06_Ley_439_Codigo_Procesal_Civil_Edicion_Carpeta_Madre.pdf"
+      },
+      {
+        "archivo": "07_Ley_483_Ley_del_Notariado_Plurinacional_2014_TSJ.pdf",
+        "tamano_kb": 267.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/07_Ley_483_Ley_del_Notariado_Plurinacional_2014_TSJ.pdf"
+      },
+      {
+        "archivo": "08_Estudio_Avaluo_Judicial_y_Ejecucion_Inmobiliaria_Bolivia.pdf",
+        "tamano_kb": 850.9,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/08_Estudio_Avaluo_Judicial_y_Ejecucion_Inmobiliaria_Bolivia.pdf"
+      },
+      {
+        "archivo": "09_Estudio_Impugnacion_Remate_Judicial_Precio_Vil_y_Fraude_Bancario.pdf",
+        "tamano_kb": 89.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/09_Estudio_Impugnacion_Remate_Judicial_Precio_Vil_y_Fraude_Bancario.pdf"
+      },
+      {
+        "archivo": "10_Doctrina_Remate_Precio_Vil_y_Cosa_Juzgada_Aparente.pdf",
+        "tamano_kb": 850.7,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/10_Doctrina_Remate_Precio_Vil_y_Cosa_Juzgada_Aparente.pdf"
+      },
+      {
+        "archivo": "11_Auto_de_Vista_324_2026_Sala_Civil_Segunda_Chuquisaca.pdf",
+        "tamano_kb": 3025.8,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/11_Auto_de_Vista_324_2026_Sala_Civil_Segunda_Chuquisaca.pdf"
+      },
+      {
+        "archivo": "12_Auto_de_Vista_579_2026_Sala_Civil_Segunda_Chuquisaca.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/12_Auto_de_Vista_579_2026_Sala_Civil_Segunda_Chuquisaca.pdf"
+      },
+      {
+        "archivo": "13_Auto_de_Vista_SCCI_618_2026_Sala_Civil_Segunda_Chuquisaca.pdf",
+        "tamano_kb": 8165.3,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/13_Auto_de_Vista_SCCI_618_2026_Sala_Civil_Segunda_Chuquisaca.pdf"
+      },
+      {
+        "archivo": "14_Derecho_Comparado_Ley_30229_Remates_Judiciales_Electronicos.pdf",
+        "tamano_kb": 18.8,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/02_Civil_Procesal_Civil_y_Remates/14_Derecho_Comparado_Ley_30229_Remates_Judiciales_Electronicos.pdf"
+      }
+    ],
+    "03_Banca_ASFI_Ley393_VIS_y_Deudas": [
+      {
+        "archivo": "01_Ley_393_Servicios_Financieros_Texto_Completo_A.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/01_Ley_393_Servicios_Financieros_Texto_Completo_A.pdf"
+      },
+      {
+        "archivo": "02_Ley_393_Servicios_Financieros_Texto_Completo_B.pdf",
+        "tamano_kb": 636.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/02_Ley_393_Servicios_Financieros_Texto_Completo_B.pdf"
+      },
+      {
+        "archivo": "03_DS_1842_2013_Regimen_Tasas_de_Interes_Vivienda_Interes_Social_VIS.pdf",
+        "tamano_kb": 122.4,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/03_DS_1842_2013_Regimen_Tasas_de_Interes_Vivienda_Interes_Social_VIS.pdf"
+      },
+      {
+        "archivo": "04_Ley_1670_05_Nov_2025_Suspension_Embargos_Remates_VIS_y_Diferimiento_ASFI.pdf",
+        "tamano_kb": 81.6,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/04_Ley_1670_05_Nov_2025_Suspension_Embargos_Remates_VIS_y_Diferimiento_ASFI.pdf"
+      },
+      {
+        "archivo": "05_DS_5484_05_Nov_2025_Reglamento_Ley_1670_Diferimiento_y_Alivio_VIS.pdf",
+        "tamano_kb": 90.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/05_DS_5484_05_Nov_2025_Reglamento_Ley_1670_Diferimiento_y_Alivio_VIS.pdf"
+      },
+      {
+        "archivo": "06_Ley_1670_1995_Ley_del_Banco_Central_de_Bolivia_BCB.pdf",
+        "tamano_kb": 103.2,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/06_Ley_1670_1995_Ley_del_Banco_Central_de_Bolivia_BCB.pdf"
+      },
+      {
+        "archivo": "07_DS_5384_07_May_2025_Reglamento_Empresas_Tecnologia_Financiera_ETF_PSAV.pdf",
+        "tamano_kb": 29.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/07_DS_5384_07_May_2025_Reglamento_Empresas_Tecnologia_Financiera_ETF_PSAV.pdf"
+      },
+      {
+        "archivo": "08_ASFI_2025_Informe_Oficial_ETF_Sandbox_y_Activos_Tokenizados.pdf",
+        "tamano_kb": 735.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/08_ASFI_2025_Informe_Oficial_ETF_Sandbox_y_Activos_Tokenizados.pdf"
+      },
+      {
+        "archivo": "09_BCB_RD_082_2024_Comunicado_Oficial_Habilitacion_Activos_Virtuales.pdf",
+        "tamano_kb": 177.7,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/09_BCB_RD_082_2024_Comunicado_Oficial_Habilitacion_Activos_Virtuales.pdf"
+      },
+      {
+        "archivo": "10_Analisis_Juridico_Ley_393_y_Procedimiento.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/10_Analisis_Juridico_Ley_393_y_Procedimiento.pdf"
+      },
+      {
+        "archivo": "11_Ley_393_Obligatoriedad_y_Cumplimiento_Regulatorio.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/11_Ley_393_Obligatoriedad_y_Cumplimiento_Regulatorio.pdf"
+      },
+      {
+        "archivo": "12_Jurisprudencia_Bancaria_Boliviana_Cumplimiento_Obligatorio.docx",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/12_Jurisprudencia_Bancaria_Boliviana_Cumplimiento_Obligatorio.docx"
+      },
+      {
+        "archivo": "13_Estudio_Ley_Diferimiento_de_Creditos_Beneficios_2026.docx",
+        "tamano_kb": 6083.5,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/13_Estudio_Ley_Diferimiento_de_Creditos_Beneficios_2026.docx"
+      },
+      {
+        "archivo": "14_Reclamo_ODECO_ASFI_Anatocismo_y_Ley_1670.pdf",
+        "tamano_kb": 90.9,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/14_Reclamo_ODECO_ASFI_Anatocismo_y_Ley_1670.pdf"
+      },
+      {
+        "archivo": "15_Informe_y_Reclamos_ASFI_Prueba_Documental_Ganadero.pdf",
+        "tamano_kb": 74.4,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/03_Banca_ASFI_Ley393_VIS_y_Deudas/15_Informe_y_Reclamos_ASFI_Prueba_Documental_Ganadero.pdf"
+      }
+    ],
+    "04_Comercio_SEPREC_Tributario_y_RWA": [
+      {
+        "archivo": "01_DL_14379_Codigo_de_Comercio_Bolivia_Texto_Completo.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/01_DL_14379_Codigo_de_Comercio_Bolivia_Texto_Completo.pdf"
+      },
+      {
+        "archivo": "02_MDPyEP_Compendio_SEPREC_Ley_1398_y_Desarrollo_Productivo.pdf",
+        "tamano_kb": 23528.4,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/02_MDPyEP_Compendio_SEPREC_Ley_1398_y_Desarrollo_Productivo.pdf"
+      },
+      {
+        "archivo": "03_Fideicomiso_Mercantil_y_Real_de_a_8_RWA_Bolivia.pdf",
+        "tamano_kb": 20521.8,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/03_Fideicomiso_Mercantil_y_Real_de_a_8_RWA_Bolivia.pdf"
+      },
+      {
+        "archivo": "04_Sinopsis_Corporativa_Real_de_a_8_Tokenizacion.pdf",
+        "tamano_kb": 78.7,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/04_Sinopsis_Corporativa_Real_de_a_8_Tokenizacion.pdf"
+      },
+      {
+        "archivo": "05_TRD_Real_de_a_8_Tokenization_Arquitectura_RWA.docx",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/05_TRD_Real_de_a_8_Tokenization_Arquitectura_RWA.docx"
+      },
+      {
+        "archivo": "06_Carta_Activos_Criptograficos_Marco_Bolivia.pdf",
+        "tamano_kb": 317.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/06_Carta_Activos_Criptograficos_Marco_Bolivia.pdf"
+      },
+      {
+        "archivo": "07_Reporte_Internacional_RWA_Tokenization_Key_Trends_2025.pdf",
+        "tamano_kb": 24164.2,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/07_Reporte_Internacional_RWA_Tokenization_Key_Trends_2025.pdf"
+      },
+      {
+        "archivo": "08_Modelo_Acta_Constitucion_Asociacion_Accidental_Arts_365_371_CCom.pdf",
+        "tamano_kb": 3.1,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/08_Modelo_Acta_Constitucion_Asociacion_Accidental_Arts_365_371_CCom.pdf"
+      },
+      {
+        "archivo": "09_Defensa_Velo_Societario_Deudas_SRL_Art_195_CCom.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/09_Defensa_Velo_Societario_Deudas_SRL_Art_195_CCom.pdf"
+      },
+      {
+        "archivo": "10_CASARED_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/10_CASARED_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf"
+      },
+      {
+        "archivo": "11_EL_CENTENIAL_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/11_EL_CENTENIAL_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf"
+      },
+      {
+        "archivo": "12_BOMGO_CLUB_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/12_BOMGO_CLUB_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf"
+      },
+      {
+        "archivo": "13_SALAR_OPULENCELIQOURS_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/13_SALAR_OPULENCELIQOURS_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf"
+      },
+      {
+        "archivo": "14_VASER_LIPO_CENTER_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf",
+        "tamano_kb": 507.1,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/14_VASER_LIPO_CENTER_SRL_Certificado_Renovacion_Matricula_SEPREC_2026_2027.pdf"
+      },
+      {
+        "archivo": "15_Legajo_Prueba_Impersoneria_SEPREC_Caduco_Banco_Ganadero.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/04_Comercio_SEPREC_Tributario_y_RWA/15_Legajo_Prueba_Impersoneria_SEPREC_Caduco_Banco_Ganadero.pdf"
+      }
+    ],
+    "05_Laboral_Seguridad_Social_CNS": [
+      {
+        "archivo": "01_Ley_General_del_Trabajo_08_Dic_1942.pdf",
+        "tamano_kb": 47.8,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/05_Laboral_Seguridad_Social_CNS/01_Ley_General_del_Trabajo_08_Dic_1942.pdf"
+      },
+      {
+        "archivo": "02_Reglamento_Interno_Caja_Nacional_de_Salud_CNS.pdf",
+        "tamano_kb": 856.4,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/05_Laboral_Seguridad_Social_CNS/02_Reglamento_Interno_Caja_Nacional_de_Salud_CNS.pdf"
+      },
+      {
+        "archivo": "03_Auto_de_Vista_139_2026_Sala_Social_y_Administrativa_Chuquisaca.pdf",
+        "tamano_kb": 2342.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/05_Laboral_Seguridad_Social_CNS/03_Auto_de_Vista_139_2026_Sala_Social_y_Administrativa_Chuquisaca.pdf"
+      },
+      {
+        "archivo": "04_DS_5722_22_Sep_2026_Regimen_Pasantias_y_Practicas_Entidades_Publicas.pdf",
+        "tamano_kb": 882.8,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/05_Laboral_Seguridad_Social_CNS/04_DS_5722_22_Sep_2026_Regimen_Pasantias_y_Practicas_Entidades_Publicas.pdf"
+      },
+      {
+        "archivo": "05_Certificado_No_Adeudo_AFP_Referencia.pdf",
+        "tamano_kb": 4779.6,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/05_Laboral_Seguridad_Social_CNS/05_Certificado_No_Adeudo_AFP_Referencia.pdf"
+      }
+    ],
+    "06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025": [
+      {
+        "archivo": "01_Codigo_Penal_Boliviano_Actualizado_2019_Ley_1768.pdf",
+        "tamano_kb": 9437.6,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/01_Codigo_Penal_Boliviano_Actualizado_2019_Ley_1768.pdf"
+      },
+      {
+        "archivo": "02_Codigo_Penal_Bolivia_Edicion_General.pdf",
+        "tamano_kb": 534.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/02_Codigo_Penal_Bolivia_Edicion_General.pdf"
+      },
+      {
+        "archivo": "03_DL_10426_Codigo_Penal_Boliviano_Base_1972.pdf",
+        "tamano_kb": 111.1,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/03_DL_10426_Codigo_Penal_Boliviano_Base_1972.pdf"
+      },
+      {
+        "archivo": "04_Ley_1970_Codigo_de_Procedimiento_Penal_1999.pdf",
+        "tamano_kb": 623.7,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/04_Ley_1970_Codigo_de_Procedimiento_Penal_1999.pdf"
+      },
+      {
+        "archivo": "05_Codigo_Procesal_Penal_Bolivia_Compilado.pdf",
+        "tamano_kb": 527.4,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/05_Codigo_Procesal_Penal_Bolivia_Compilado.pdf"
+      },
+      {
+        "archivo": "06_Compendio_Codigo_Penal_y_Procedimiento_Penal.pdf",
+        "tamano_kb": 1197.6,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/06_Compendio_Codigo_Penal_y_Procedimiento_Penal.pdf"
+      },
+      {
+        "archivo": "07_Ley_025_Ley_del_Organo_Judicial_y_Regimen_Disciplinario_TSJ.pdf",
+        "tamano_kb": 852.9,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/07_Ley_025_Ley_del_Organo_Judicial_y_Regimen_Disciplinario_TSJ.pdf"
+      },
+      {
+        "archivo": "09_DS_5706_14_Sep_2026_Cero_Corrupcion_y_Seguimiento_Jueces_Art40_aa.pdf",
+        "tamano_kb": 1178.2,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/09_DS_5706_14_Sep_2026_Cero_Corrupcion_y_Seguimiento_Jueces_Art40_aa.pdf"
+      },
+      {
+        "archivo": "10_Biblioteca_CEJAMERICAS_Reforma_Procesal_Penal.pdf",
+        "tamano_kb": 265.6,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/10_Biblioteca_CEJAMERICAS_Reforma_Procesal_Penal.pdf"
+      },
+      {
+        "archivo": "11_Estudio_Delito_Apropiacion_Indebida_de_Fondos_Financieros_Art363_Quater.pdf",
+        "tamano_kb": 87.1,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/06_Penal_Corrupcion_Ley004_y_Magistratura_Ley025/11_Estudio_Delito_Apropiacion_Indebida_de_Fondos_Financieros_Art363_Quater.pdf"
+      }
+    ],
+    "07_Familia_Ninez_Adulto_Mayor_Discapacidad": [
+      {
+        "archivo": "01_Ley_603_Codigo_de_las_Familias_y_del_Proceso_Familiar_2014.pdf",
+        "tamano_kb": 1519.3,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/07_Familia_Ninez_Adulto_Mayor_Discapacidad/01_Ley_603_Codigo_de_las_Familias_y_del_Proceso_Familiar_2014.pdf"
+      },
+      {
+        "archivo": "02_Ley_548_Codigo_Nina_Nino_y_Adolescente_2014.pdf",
+        "tamano_kb": 691.5,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/07_Familia_Ninez_Adulto_Mayor_Discapacidad/02_Ley_548_Codigo_Nina_Nino_y_Adolescente_2014.pdf"
+      },
+      {
+        "archivo": "03_Alegato_Terceria_Adulto_Mayor_Ley369_Lucia_Vargas_Sandoval.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/07_Familia_Ninez_Adulto_Mayor_Discapacidad/03_Alegato_Terceria_Adulto_Mayor_Ley369_Lucia_Vargas_Sandoval.pdf"
+      }
+    ],
+    "08_TIC_Firma_Digital_QR_Ley164_Ley1080": [
+      {
+        "archivo": "01_Ley_164_General_Telecomunicaciones_TIC_y_Firma_Digital_Art78.pdf",
+        "tamano_kb": 165.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/08_TIC_Firma_Digital_QR_Ley164_Ley1080/01_Ley_164_General_Telecomunicaciones_TIC_y_Firma_Digital_Art78.pdf"
+      },
+      {
+        "archivo": "02_Ley_1080_Ciudadania_Digital_2018.pdf",
+        "tamano_kb": 1099.4,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/08_TIC_Firma_Digital_QR_Ley164_Ley1080/02_Ley_1080_Ciudadania_Digital_2018.pdf"
+      },
+      {
+        "archivo": "03_Ley_483_Notariado_Plurinacional_y_SINPLU_QR.pdf",
+        "tamano_kb": 267.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/08_TIC_Firma_Digital_QR_Ley164_Ley1080/03_Ley_483_Notariado_Plurinacional_y_SINPLU_QR.pdf"
+      },
+      {
+        "archivo": "04_Ejemplo_Verificacion_QR_SINPLU_DIRNOPLU_Testimonio_168_2026.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/08_TIC_Firma_Digital_QR_Ley164_Ley1080/04_Ejemplo_Verificacion_QR_SINPLU_DIRNOPLU_Testimonio_168_2026.pdf"
+      },
+      {
+        "archivo": "05_Ejemplo_Verificacion_QR_SEPREC_Poder_167_2026_Cert_1135597.pdf",
+        "tamano_kb": 0.0,
+        "verificado": false,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/08_TIC_Firma_Digital_QR_Ley164_Ley1080/05_Ejemplo_Verificacion_QR_SEPREC_Poder_167_2026_Cert_1135597.pdf"
+      }
+    ],
+    "09_Descargas_Oficiales_Actualizadas_2026": [
+      {
+        "archivo": "ASFI_2025_Empresas_Tecnologia_Financiera_ETF_DS5384_Activos_Tokenizados.pdf",
+        "tamano_kb": 735.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/ASFI_2025_Empresas_Tecnologia_Financiera_ETF_DS5384_Activos_Tokenizados.pdf"
+      },
+      {
+        "archivo": "BCB_RD_082_2024_Comunicado_Oficial_Activos_Virtuales.pdf",
+        "tamano_kb": 177.7,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/BCB_RD_082_2024_Comunicado_Oficial_Activos_Virtuales.pdf"
+      },
+      {
+        "archivo": "DS_5384_2025_Empresas_Tecnologia_Financiera_ETF_ASFI.pdf",
+        "tamano_kb": 29.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/DS_5384_2025_Empresas_Tecnologia_Financiera_ETF_ASFI.pdf"
+      },
+      {
+        "archivo": "DS_5484_2025_Reglamento_Ley_1670_Diferimiento_VIS_ASFI.pdf",
+        "tamano_kb": 90.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/DS_5484_2025_Reglamento_Ley_1670_Diferimiento_VIS_ASFI.pdf"
+      },
+      {
+        "archivo": "DS_5675_13_Ago_2026_ASFI.pdf",
+        "tamano_kb": 2242.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/DS_5675_13_Ago_2026_ASFI.pdf"
+      },
+      {
+        "archivo": "DS_5688_31_Ago_2026_ASFI.pdf",
+        "tamano_kb": 961.6,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/DS_5688_31_Ago_2026_ASFI.pdf"
+      },
+      {
+        "archivo": "DS_5706_14_Sep_2026_ASFI.pdf",
+        "tamano_kb": 1178.2,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/DS_5706_14_Sep_2026_ASFI.pdf"
+      },
+      {
+        "archivo": "DS_5722_22_Sep_2026_ASFI.pdf",
+        "tamano_kb": 882.8,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/DS_5722_22_Sep_2026_ASFI.pdf"
+      },
+      {
+        "archivo": "Ley_025_2010_Ley_del_Organo_Judicial_TSJ.pdf",
+        "tamano_kb": 852.9,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/Ley_025_2010_Ley_del_Organo_Judicial_TSJ.pdf"
+      },
+      {
+        "archivo": "Ley_1080_2018_Ciudadania_Digital_ASFI.pdf",
+        "tamano_kb": 1099.4,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/Ley_1080_2018_Ciudadania_Digital_ASFI.pdf"
+      },
+      {
+        "archivo": "Ley_164_2011_Telecomunicaciones_TIC_y_Firma_Digital_Minedu.pdf",
+        "tamano_kb": 165.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/Ley_164_2011_Telecomunicaciones_TIC_y_Firma_Digital_Minedu.pdf"
+      },
+      {
+        "archivo": "Ley_1670_1995_Banco_Central_de_Bolivia_BCB.pdf",
+        "tamano_kb": 245.5,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/Ley_1670_1995_Banco_Central_de_Bolivia_BCB.pdf"
+      },
+      {
+        "archivo": "Ley_1670_2025_Suspension_Embargos_VIS_y_Diferimiento_ASFI.pdf",
+        "tamano_kb": 81.6,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/Ley_1670_2025_Suspension_Embargos_VIS_y_Diferimiento_ASFI.pdf"
+      },
+      {
+        "archivo": "Ley_483_2014_Ley_del_Notariado_Plurinacional_TSJ.pdf",
+        "tamano_kb": 267.0,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/Ley_483_2014_Ley_del_Notariado_Plurinacional_TSJ.pdf"
+      },
+      {
+        "archivo": "Ley_548_2014_Codigo_Nina_Nino_y_Adolescente.pdf",
+        "tamano_kb": 691.5,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/Ley_548_2014_Codigo_Nina_Nino_y_Adolescente.pdf"
+      },
+      {
+        "archivo": "Ley_603_2014_Codigo_de_las_Familias_y_Proceso_Familiar.pdf",
+        "tamano_kb": 1519.3,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/Ley_603_2014_Codigo_de_las_Familias_y_Proceso_Familiar.pdf"
+      },
+      {
+        "archivo": "MDPyEP_2025_Compendio_Gestion_SEPREC_Ley1398_y_Desarrollo_Productivo.pdf",
+        "tamano_kb": 23528.4,
+        "verificado": true,
+        "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL/00_BIBLIOTECA_UNIFICADA_CODIGOS_LEYES_BOLIVIA_Y_RWA_SEPREC/09_Descargas_Oficiales_Actualizadas_2026/MDPyEP_2025_Compendio_Gestion_SEPREC_Ley1398_y_Desarrollo_Productivo.pdf"
+      }
+    ]
+  },
+  "colab_docs_notebooklm": [
+    {
+      "origen": "Scratch_Despacho_Colab",
+      "nombre": ".vscode",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Despacho_Juridico_Colab/.vscode"
+    },
+    {
+      "origen": "Scratch_Despacho_Colab",
+      "nombre": "00_CONTROL_AUTOMATIZADO_PROCESOS_POR_NUREJ_ENVIADOS_Y_PENDIENTES_2026.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Despacho_Juridico_Colab/00_CONTROL_AUTOMATIZADO_PROCESOS_POR_NUREJ_ENVIADOS_Y_PENDIENTES_2026.ipynb"
+    },
+    {
+      "origen": "Scratch_Despacho_Colab",
+      "nombre": "CONSORCIO_MASTER.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Despacho_Juridico_Colab/CONSORCIO_MASTER.ipynb"
+    },
+    {
+      "origen": "Scratch_Despacho_Colab",
+      "nombre": "CONSORCIO_MASTER_COLAB.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Despacho_Juridico_Colab/CONSORCIO_MASTER_COLAB.ipynb"
+    },
+    {
+      "origen": "Scratch_Despacho_Colab",
+      "nombre": "CONSORCIO_MASTER_V2_UNIFICADO.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Despacho_Juridico_Colab/CONSORCIO_MASTER_V2_UNIFICADO.ipynb"
+    },
+    {
+      "origen": "Scratch_Despacho_Colab",
+      "nombre": "Memorial_Lisandro_Camacho_NUREJ_10172582_13_Nov_2026_DEPURADO.md",
+      "tipo": ".md",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Despacho_Juridico_Colab/Memorial_Lisandro_Camacho_NUREJ_10172582_13_Nov_2026_DEPURADO.md"
+    },
+    {
+      "origen": "Scratch_Despacho_Colab",
+      "nombre": "Proyecto_Memorial_Magistral_Lisandro_Camacho_NUREJ_10172582_CNS_Escape_Horario_y_TEPT.md",
+      "tipo": ".md",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Despacho_Juridico_Colab/Proyecto_Memorial_Magistral_Lisandro_Camacho_NUREJ_10172582_CNS_Escape_Horario_y_TEPT.md"
+    },
+    {
+      "origen": "Scratch_Cuadernos_Unificados",
+      "nombre": "00_CONTROL_AUTOMATIZADO_PROCESOS_POR_NUREJ_2026.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_CUADERNOS_UNIFICADOS_CONSORCIO/00_CONTROL_AUTOMATIZADO_PROCESOS_POR_NUREJ_2026.ipynb"
+    },
+    {
+      "origen": "Scratch_Cuadernos_Unificados",
+      "nombre": "00_Colab_Notebooks_Drive_Nube",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_CUADERNOS_UNIFICADOS_CONSORCIO/00_Colab_Notebooks_Drive_Nube"
+    },
+    {
+      "origen": "Scratch_Cuadernos_Unificados",
+      "nombre": "01_CONSORCIO_MASTER_V2_UNIFICADO.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_CUADERNOS_UNIFICADOS_CONSORCIO/01_CONSORCIO_MASTER_V2_UNIFICADO.ipynb"
+    },
+    {
+      "origen": "Scratch_Cuadernos_Unificados",
+      "nombre": "02_LABORATORIO_MEDICO_CIENTIFICO_FORENSE.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_CUADERNOS_UNIFICADOS_CONSORCIO/02_LABORATORIO_MEDICO_CIENTIFICO_FORENSE.ipynb"
+    },
+    {
+      "origen": "Scratch_Cuadernos_Unificados",
+      "nombre": "03_Cuaderno_Interactivo_Orlando_Palacios.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_CUADERNOS_UNIFICADOS_CONSORCIO/03_Cuaderno_Interactivo_Orlando_Palacios.ipynb"
+    },
+    {
+      "origen": "Scratch_Cuadernos_Unificados",
+      "nombre": "04_Cuaderno_Interactivo_Marcela_Vargas.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/00_CUADERNOS_UNIFICADOS_CONSORCIO/04_Cuaderno_Interactivo_Marcela_Vargas.ipynb"
+    },
+    {
+      "origen": "Scratch_Marcela_Colab",
+      "nombre": "Marcela_Vargas_Nov_Dic_2026.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/.gemini/antigravity/scratch/Cuaderno_Inicio_Acciones_Penales_Marcela_Vargas/03_Cuadernos_Interactivos_Colab/Marcela_Vargas_Nov_Dic_2026.ipynb"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "00_CONECTOR_APPLE_TECHNOLOGY_DRIVE_NOTEBOOKLM_COLAB.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/00_CONECTOR_APPLE_TECHNOLOGY_DRIVE_NOTEBOOKLM_COLAB.ipynb"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "00_CONTROL_AUTOMATIZADO_PROCESOS_POR_NUREJ_ENVIADOS_Y_PENDIENTES_2026.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/00_CONTROL_AUTOMATIZADO_PROCESOS_POR_NUREJ_ENVIADOS_Y_PENDIENTES_2026.ipynb"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "00_ESTUDIO_GENERADOR_MULTICUENTA_SAGA_KUCHIUYA_OMNI_VIDEO.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/00_ESTUDIO_GENERADOR_MULTICUENTA_SAGA_KUCHIUYA_OMNI_VIDEO.ipynb"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "00_INDICES_CASOS_VARIOS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/00_INDICES_CASOS_VARIOS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "00_INDICE_CONSOLIDADO_ENLACES_MAESTROS.gdoc",
+      "tipo": ".gdoc",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/00_INDICE_CONSOLIDADO_ENLACES_MAESTROS.gdoc"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "00_SALIDAS_MAGISTRATURA_025",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/00_SALIDAS_MAGISTRATURA_025"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "01_ELEUSIS_ICONO_SA",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/01_ELEUSIS_ICONO_SA"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "01_ELEUSIS_ICONO_SA_13_CUADERNOS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/01_ELEUSIS_ICONO_SA_13_CUADERNOS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "02_LABORALES_TOTAL",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/02_LABORALES_TOTAL"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "02_LABORALES_TOTAL_10_CUADERNOS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/02_LABORALES_TOTAL_10_CUADERNOS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "03_BANCO_BISA_Y_EJECUTIVOS_BANCARIOS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/03_BANCO_BISA_Y_EJECUTIVOS_BANCARIOS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "03_KARAPANZA_IN",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/03_KARAPANZA_IN"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "03_KARAPANZA_IN_2_CUADERNOS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/03_KARAPANZA_IN_2_CUADERNOS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "04_BANCO_GANADERO_4_CUADERNOS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/04_BANCO_GANADERO_4_CUADERNOS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "04_BANCO_GANADERO_Y_CIVILES",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/04_BANCO_GANADERO_Y_CIVILES"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "04_QUERELLA_FRANKLIN_Y_CASA_POKONAS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/04_QUERELLA_FRANKLIN_Y_CASA_POKONAS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "05_COLAB_NOTEBOOKS_GENERAL",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/05_COLAB_NOTEBOOKS_GENERAL"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "05_PROYECTO_ALKA_VASER_BIOTECNOLOGIA",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/05_PROYECTO_ALKA_VASER_BIOTECNOLOGIA"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "06_ADMINISTRACION_PAMELA_CLINICA_Y_DRTAPIAVARGAS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/06_ADMINISTRACION_PAMELA_CLINICA_Y_DRTAPIAVARGAS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "06_INTERLOCUTORIOS_Y_TELEMATICA_QR",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/06_INTERLOCUTORIOS_Y_TELEMATICA_QR"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "07_ADMINISTRACION_PAMELA_CLINICA_Y_DRTAPIAVARGAS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/07_ADMINISTRACION_PAMELA_CLINICA_Y_DRTAPIAVARGAS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "07_ADMINISTRACION_PAMELA_CLINICA_Y_RETORNO_2027",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/07_ADMINISTRACION_PAMELA_CLINICA_Y_RETORNO_2027"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "08_CASO_ORLANDO_PALACIOS_PATROCINIO_INFIEL_Y_DANOS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/08_CASO_ORLANDO_PALACIOS_PATROCINIO_INFIEL_Y_DANOS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "09_ECOSISTEMA_5_WEBS_Y_ACREDITACION_LEGAL_QR",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/09_ECOSISTEMA_5_WEBS_Y_ACREDITACION_LEGAL_QR"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "99_RESPALDO_BORRADORES_0KB_Y_DUPLICADOS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/99_RESPALDO_BORRADORES_0KB_Y_DUPLICADOS"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "CONSORCIO_MASTER_V2_UNIFICADO.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/CONSORCIO_MASTER_V2_UNIFICADO.ipynb"
+    },
+    {
+      "origen": "Drive_Colab_Notebooks_drtvceo",
+      "nombre": "Untitled0.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/Colab Notebooks/Untitled0.ipynb"
+    },
+    {
+      "origen": "Drive_Unificado_3_Cuentas",
+      "nombre": "00_LABORATORIO_MEDICO_CIENTIFICO_FORENSE.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drignaciodelatv@gmail.com/Mi unidad/00_CONSORCIO_UNIFICADO_3_CUENTAS/00_LABORATORIO_MEDICO_CIENTIFICO_FORENSE.ipynb"
+    },
+    {
+      "origen": "Drive_Unificado_3_Cuentas",
+      "nombre": "00_MIGRACION_COMPLETA_ICLOUD_A_GOOGLE_20TB",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drignaciodelatv@gmail.com/Mi unidad/00_CONSORCIO_UNIFICADO_3_CUENTAS/00_MIGRACION_COMPLETA_ICLOUD_A_GOOGLE_20TB"
+    },
+    {
+      "origen": "Drive_Unificado_3_Cuentas",
+      "nombre": "00_PROYECTOS_POR_NUREJ_27_CASOS_Y_3_CUENTAS",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drignaciodelatv@gmail.com/Mi unidad/00_CONSORCIO_UNIFICADO_3_CUENTAS/00_PROYECTOS_POR_NUREJ_27_CASOS_Y_3_CUENTAS"
+    },
+    {
+      "origen": "Drive_Unificado_3_Cuentas",
+      "nombre": "Colab Notebooks",
+      "tipo": "CARPETA",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drignaciodelatv@gmail.com/Mi unidad/00_CONSORCIO_UNIFICADO_3_CUENTAS/Colab Notebooks"
+    },
+    {
+      "origen": "Drive_Unificado_3_Cuentas",
+      "nombre": "Cuaderno_Interactivo_Acciones_Penales_Marcela_Vargas.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drignaciodelatv@gmail.com/Mi unidad/00_CONSORCIO_UNIFICADO_3_CUENTAS/Cuaderno_Interactivo_Acciones_Penales_Marcela_Vargas.ipynb"
+    },
+    {
+      "origen": "Drive_Unificado_3_Cuentas",
+      "nombre": "Cuaderno_Interactivo_Orlando_Palacios.ipynb",
+      "tipo": ".ipynb",
+      "ruta": "/Users/kuchimac/Library/CloudStorage/GoogleDrive-drignaciodelatv@gmail.com/Mi unidad/00_CONSORCIO_UNIFICADO_3_CUENTAS/Cuaderno_Interactivo_Orlando_Palacios.ipynb"
+    }
+  ],
+  "verificacion_pc_desktop_docs": [
+    {
+      "origen": "Desktop",
+      "ruta": "/Users/kuchimac/Desktop",
+      "accesible_en_sesion": false,
+      "items_visibles": 0,
+      "nota": "[Errno 1] Operation not permitted: '/Users/kuchimac/Desktop'"
+    },
+    {
+      "origen": "Documents",
+      "ruta": "/Users/kuchimac/Documents",
+      "accesible_en_sesion": false,
+      "items_visibles": 0,
+      "nota": "[Errno 1] Operation not permitted: '/Users/kuchimac/Documents'"
+    },
+    {
+      "origen": "Desktop/PARA IMPRIMIR LOS DOCUMENTOS",
+      "ruta": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS",
+      "accesible_en_sesion": false,
+      "items_visibles": 0,
+      "nota": "[Errno 1] Operation not permitted: '/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS'"
+    }
+  ]
+}

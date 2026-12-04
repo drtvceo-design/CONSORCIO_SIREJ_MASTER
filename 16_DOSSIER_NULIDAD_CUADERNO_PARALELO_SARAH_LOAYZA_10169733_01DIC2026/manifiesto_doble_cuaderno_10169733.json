@@ -1,0 +1,119 @@
+{
+  "nurej": "10169733",
+  "nurej_clonado_impugnado": "1010169733",
+  "causa": "63/2024",
+  "idexpediente": 391955,
+  "total_actuados_sirej": 203,
+  "fecha_compilacion": "2026-12-01",
+  "cero_envios_automaticos": true,
+  "carpeta_roja_a4": {
+    "incidente_juzgado_3": {
+      "path": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/ENVIAR_AL_JUZGADO_3_DEL_TRABAJO_SUCRE__NUREJ_10169733__SARAH_LOAYZA_INCIDENTE_NULIDAD_DOBLE_CUADERNO_PROCESAL_203_ACTUADOS_SIREJ_VS_FISICO_01DIC2026_A4.pdf",
+      "pages": 14,
+      "bytes": 836299,
+      "mb": 0.798,
+      "b64_len": 1115068,
+      "sha256": "b7ff09e9af98dd96fdcba2f91f48ce382a87b1d43444ceab871050c9926595cf",
+      "p1_top_band_min_lum": 255,
+      "blanks": []
+    },
+    "incidente_espejo_sala_social_1ra": {
+      "path": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/ENVIAR_A_LA_SALA_SOCIAL_PRIMERA_SUCRE__NUREJ_10169733__SARAH_LOAYZA_INCIDENTE_ESPEJO_DOBLE_CUADERNO_CLONADO_1010169733_Y_REMISION_AUTO515_01DIC2026_A4.pdf",
+      "pages": 13,
+      "bytes": 829361,
+      "mb": 0.791,
+      "b64_len": 1105816,
+      "sha256": "e093e51e8ca02f220e21ae863716c1b930ce6a7fc51ee116ffd3a23c58486dae",
+      "p1_top_band_min_lum": 255,
+      "blanks": []
+    },
+    "dossier_20_pruebas_unificado": {
+      "path": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/ENVIAR_AL_JUZGADO_3_DEL_TRABAJO_Y_SALA_SOCIAL_1RA_SUCRE__NUREJ_10169733__SARAH_LOAYZA_DOSSIER_20_PRUEBAS_SHA256_DOBLE_CUADERNO_PROCESAL_01DIC2026_A4.pdf",
+      "pages": 22,
+      "bytes": 2341445,
+      "mb": 2.233,
+      "b64_len": 3121928,
+      "sha256": "2ecdff037410285380fd2d69c40e54ec5b932d899b99ede38db7afa15ba99f7c",
+      "p1_top_band_min_lum": 255,
+      "blanks": []
+    }
+  },
+  "lote_firmado_listo_sirej_web": {
+    "incidente_juzgado_3_firmado": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_SARAH_DOBLE_CUADERNO_10169733_01DIC2026/01_JUZGADO_3_TRABAJO__NUREJ_10169733__SARAH_LOAYZA_INCIDENTE_NULIDAD_DOBLE_CUADERNO_PROCESAL_FIRMADO_QR_A4.pdf",
+      "pages": 14,
+      "bytes": 1238681,
+      "mb": 1.181,
+      "b64_len": 1651576,
+      "sha256": "957c79bd6380f28ce45e362c8be3df1dc5280172a647f8ec9f88633bb4b353fe",
+      "p1_top_band_min_lum": 255,
+      "blanks": []
+    },
+    "incidente_sala_social_1ra_firmado": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_SARAH_DOBLE_CUADERNO_10169733_01DIC2026/01_SALA_SOCIAL_1RA__NUREJ_10169733__SARAH_LOAYZA_INCIDENTE_ESPEJO_DOBLE_CUADERNO_Y_AUTO515_FIRMADO_QR_A4.pdf",
+      "pages": 13,
+      "bytes": 1231789,
+      "mb": 1.175,
+      "b64_len": 1642388,
+      "sha256": "95a2e0abdc01b1f85fa9f9f7b081147a5f24547b78b90bc1674347b35f00a6ba",
+      "p1_top_band_min_lum": 255,
+      "blanks": []
+    },
+    "tomo_I_pruebas": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_SARAH_DOBLE_CUADERNO_10169733_01DIC2026/02_DOSSIER_20_PRUEBAS_SHA256_NUREJ_10169733_TOMO_I_DE_II_SIREJ_CLONADO_1010169733_PLANILLA_Y_AUTOS_BLANCOS_A4.pdf",
+      "pages": 11,
+      "bytes": 1239933,
+      "mb": 1.182,
+      "b64_len": 1653244,
+      "sha256": "d49f167170e2da9e6a30b81712a5c720d415f352f2368e578a4e76002bc1bcc6",
+      "p1_top_band_min_lum": 255,
+      "blanks": []
+    },
+    "tomo_II_pruebas": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_SARAH_DOBLE_CUADERNO_10169733_01DIC2026/03_DOSSIER_20_PRUEBAS_SHA256_NUREJ_10169733_TOMO_II_DE_II_APREMIO_6_NUREJ10_CARGOS_SEPREC_QR_Y_AV131_A4.pdf",
+      "pages": 11,
+      "bytes": 1426542,
+      "mb": 1.36,
+      "b64_len": 1902056,
+      "sha256": "25488b45ab0840611a5cdc49f5f6a2a5b1cbbdda6f44f0043fc4cc3ee161127a",
+      "p1_top_band_min_lum": 255,
+      "blanks": []
+    }
+  },
+  "docx_editables": [
+    "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/SARAH_LOAYZA_10169733_DOBLE_CUADERNO_PROCESAL_01DIC2026/INCIDENTE_NULIDAD_DOBLE_CUADERNO_PROCESAL__NUREJ_10169733__SARAH_LOAYZA_JUZGADO_3_01DIC2026.docx",
+    "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/SARAH_LOAYZA_10169733_DOBLE_CUADERNO_PROCESAL_01DIC2026/INCIDENTE_ESPEJO_NULIDAD_DOBLE_CUADERNO_Y_AUTO515__NUREJ_10169733__SARAH_LOAYZA_SALA_SOCIAL_1RA_01DIC2026.docx"
+  ],
+  "auditoria_faltantes_y_duplicados": {
+    "nurej": "10169733",
+    "fecha_auditoria": "2026-12-01",
+    "archivos_fisicos_escaneados": 609,
+    "piezas_binarias_unicas_sha256": 411,
+    "grupos_duplicados_sha256": 144,
+    "anexos_ofrecidos_otrosi_1": 20,
+    "anexos_huerfanos": [],
+    "piezas_retenidas_por_juzgado": [
+      {
+        "pieza": "Testimonio íntegro de Alzada contra Auto N° 515 (23/09/2026, fs. 455–457 vta.) con recaudos cubiertos el 30/09/2026",
+        "estado": "RETENIDO POR JUZGADO 3° (>60 DÍAS)",
+        "accion": "Conminatoria 24h (Art. 263.I CPC) y Queja Directa (Art. 281.II CPC) ante Sala Social 1ª con Dossier Espejo."
+      },
+      {
+        "pieza": "Desglose físico y fotocopias legalizadas de fs. 393–395 (Reconocimiento de Deuda con huella por Bs. 163.305,00 -> NUREJ 10215380)",
+        "estado": "ORDENADO EL 12/11/2026 · BLOQUEADO POR DECRETOS NUREJ: 10 DEL 12/11 Y 18/11",
+        "accion": "Ejecución inmediata en el día (Credencial RPA original ya acreditada en Cargo 18563595 de 17/11)."
+      },
+      {
+        "pieza": "Certificación Literal del Libro Diario y Libro de Tomas de Razón 2026 (causa de los 4 Autos en Blanco, 6 Decretos NUREJ: 10 y salto de 602 números)",
+        "estado": "SILENCIADO DESDE OTROSÍ 2° DEL CARGO 18563595 (17/11/2026)",
+        "accion": "Exigido en Petitorio 3(d) bajo Art. 24 CPE, Art. 94.I LOJ, SCP 0018/2018-S4 y SCP 0300/2020-S4."
+      },
+      {
+        "pieza": "Resolución o Auto de Sala emitido antes de la devolución opaca del 06/11/2026 (Actuados [177–178])",
+        "estado": "NO PUBLICADO EN SIREJ (idlugarsecundario=-999)",
+        "accion": "Solicitada publicación íntegra en SIREJ en Petitorio 1 del Incidente Espejo ante Sala Social 1ª."
+      }
+    ]
+  },
+  "total_pruebas_sha256": 20
+}

@@ -1,0 +1,27 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261111_d338a493_6a57a7e5.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49745,
+  "resultado": {
+    "accion_inmediata": "Solicitar de forma inmediata al Juzgado de origen el saneamiento procesal, reposición o nulidad de la notificación telemática defectuosa, exigiendo que Secretaría resuba el actuado escaneado con OCR legible y se ordene nueva notificación para evitar indefensión absoluta (Art. 106 CPC).",
+    "archivo": "SIREJ_10140091_ACTUADO_20261111_d338a493_6a57a7e5.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 105.II CPC (Defecto procesal que produce indefensión)",
+      "Art. 106.I CPC (Nulidad de actuados de oficio o a petición de parte)",
+      "Art. 73.I CPC (Formalidades de las actuaciones procesales)"
+    ],
+    "nurej": "10140091 (Atribuido por el nombre de archivo, NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Tras la auditoría de las 5 páginas provistas, no se detectó texto alguno. Se reporta expresamente como un POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. Esta situación constituye un vicio de nulidad absoluta que vulnera el derecho a la defensa y al debido proceso, ya que imposibilita a la parte conocer el contenido de la resolución o memorial notificado.",
+    "tipo_documento": "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "DOCUMENTO ÍNTEGRAMENTE EN BLANCO: Las 5 páginas extraídas no contienen texto, firmas, ni metadatos del actuado.",
+      "INDEFENSIÓN MATERIAL: La carga de un documento judicial sin texto (o sin OCR) al sistema SIREJ impide que la parte notificada conozca el contenido, plazos y providencias de la autoridad jurisdiccional, configurando nulidad por indefensión absoluta."
+    ]
+  }
+}

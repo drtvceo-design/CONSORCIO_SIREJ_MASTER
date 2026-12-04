@@ -1,0 +1,821 @@
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 10:19:08,133 [INFO] ✓ Nuevo movimiento detectado y descargado en 10137920 (BISA_J14).
+2026-11-26 10:19:21,620 [INFO] ✓ Nuevo movimiento detectado y descargado en 10208118 (Desalojo_Pokonas_J11).
+2026-11-26 10:19:55,876 [INFO] ✓ Nuevo movimiento detectado y descargado en 10110331 (Marcela_Lab4).
+2026-11-26 10:20:08,973 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169733 (Sarah_Lab3).
+2026-11-26 10:20:41,824 [INFO] ✓ Nuevo movimiento detectado y descargado en 10172236 (Pedro_Lab3).
+2026-11-26 10:21:17,132 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169732 (Cecilia_Garcia_Lab3).
+2026-11-26 10:21:49,967 [INFO] ✓ Nuevo movimiento detectado y descargado en 10214583 (SalaDisc_45).
+2026-11-26 10:22:22,605 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215025 (Magis_J3_TD39).
+2026-11-26 10:22:53,663 [INFO] ✓ Nuevo movimiento detectado y descargado en 10170309 (Daniela_Paniagua_Lab1).
+2026-11-26 10:23:07,344 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216301 (Magis_Nuevo_10216301).
+2026-11-26 10:23:37,835 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 10:53:58,953 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-26 10:53:59,309 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 11:24:54,817 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215380 (Cobro_Civil_Loayza_J13).
+2026-11-26 11:25:41,971 [INFO] ✓ Nuevo movimiento detectado y descargado en 10140091 (CNS1_Lab3).
+2026-11-26 11:26:11,242 [INFO] ✓ Nuevo movimiento detectado y descargado en 10172234 (Milton_Chavez_Lab4).
+2026-11-26 11:26:45,611 [INFO] ✓ Nuevo movimiento detectado y descargado en 10170498 (Nohelia_Nunez_Lab3).
+2026-11-26 11:27:10,594 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215137 (Magis_J7_TD40).
+2026-11-26 11:27:39,507 [INFO] ✓ Nuevo movimiento detectado y descargado en 10212822 (Magis_J3_Conexo).
+2026-11-26 11:28:26,972 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216299 (Magis_Nuevo_10216299).
+2026-11-26 11:28:36,169 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 12:30:08,819 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 12:30:08,867 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 13:00:09,223 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 13:00:09,270 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 13:30:09,729 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 13:30:09,795 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 14:00:10,297 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 14:00:10,355 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 14:31:19,514 [INFO] ✓ Nuevo movimiento detectado y descargado en 10110331 (Marcela_Lab4).
+2026-11-26 14:31:34,157 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169733 (Sarah_Lab3).
+2026-11-26 14:34:08,585 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216299 (Magis_Nuevo_10216299).
+2026-11-26 14:34:18,945 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 15:08:23,886 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 15:39:07,014 [INFO] ✓ Nuevo movimiento detectado y descargado en 10208118 (Desalojo_Pokonas_J11).
+2026-11-26 15:42:34,999 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 16:13:24,118 [INFO] ✓ Nuevo movimiento detectado y descargado en 10208118 (Desalojo_Pokonas_J11).
+2026-11-26 16:16:55,197 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 16:49:16,792 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169732 (Cecilia_Garcia_Lab3).
+2026-11-26 16:50:14,901 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215025 (Magis_J3_TD39).
+2026-11-26 16:51:29,295 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 17:25:39,720 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 17:59:49,277 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-26 18:34:03,492 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 19:04:03,852 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 19:04:03,907 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 19:34:04,302 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 19:34:04,352 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 20:04:04,792 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 20:04:04,845 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 20:34:05,230 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 20:34:05,287 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 21:04:05,600 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 21:04:05,653 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 21:34:06,209 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 21:34:06,466 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 22:04:06,933 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 22:04:06,986 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 22:34:07,366 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 22:34:07,447 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 23:04:07,818 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 23:04:07,874 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-26 23:34:08,236 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-26 23:34:08,278 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 00:04:08,653 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 00:04:08,707 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 00:34:09,137 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 00:34:09,182 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 01:04:09,607 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 01:04:09,659 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 01:34:10,028 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 01:34:10,077 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 02:04:10,414 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 02:04:10,456 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 02:34:10,817 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 02:34:10,865 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 03:04:11,412 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 03:04:11,467 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 03:34:11,821 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 03:34:11,879 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 04:04:12,281 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 04:04:12,330 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 04:34:12,665 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 04:34:12,730 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 05:04:13,062 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 05:04:13,112 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 05:34:13,612 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 05:34:13,676 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 06:04:14,107 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 06:04:14,168 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 06:34:14,490 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 06:34:14,540 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 07:04:14,954 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 07:04:15,004 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 07:34:15,427 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 07:34:15,484 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 08:04:32,595 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 08:04:32,687 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 08:34:53,203 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 08:34:53,288 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 09:05:13,980 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 09:05:14,056 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 09:35:34,900 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 09:35:34,965 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 10:05:55,661 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 10:05:55,737 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 10:36:26,536 [INFO] ✓ Nuevo movimiento detectado y descargado en 10137920 (BISA_J14).
+2026-11-27 10:37:20,698 [INFO] ✓ Nuevo movimiento detectado y descargado en 10140091 (CNS1_Lab3).
+2026-11-27 10:38:28,135 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215137 (Magis_J7_TD40).
+2026-11-27 10:38:42,335 [INFO] ✓ Nuevo movimiento detectado y descargado en 10212822 (Magis_J3_Conexo).
+2026-11-27 10:39:34,184 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 11:09:55,116 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 11:09:55,192 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 11:40:15,918 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 11:40:15,988 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 12:10:36,883 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 12:10:36,962 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 12:40:37,226 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 12:40:37,268 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 13:10:38,550 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 13:10:38,601 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 13:40:38,999 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 13:40:39,041 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 14:10:39,357 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 14:10:39,398 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 14:41:20,066 [INFO] ✓ Nuevo movimiento detectado y descargado en 10137920 (BISA_J14).
+2026-11-27 14:41:55,662 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215380 (Cobro_Civil_Loayza_J13).
+2026-11-27 14:42:27,254 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169733 (Sarah_Lab3).
+2026-11-27 14:43:00,103 [INFO] ✓ Nuevo movimiento detectado y descargado en 10172236 (Pedro_Lab3).
+2026-11-27 14:43:32,571 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169732 (Cecilia_Garcia_Lab3).
+2026-11-27 14:44:06,575 [INFO] ✓ Nuevo movimiento detectado y descargado en 10214583 (SalaDisc_45).
+2026-11-27 14:44:39,241 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215025 (Magis_J3_TD39).
+2026-11-27 14:45:11,869 [INFO] ✓ Nuevo movimiento detectado y descargado en 10170309 (Daniela_Paniagua_Lab1).
+2026-11-27 14:45:44,285 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216299 (Magis_Nuevo_10216299).
+2026-11-27 14:46:14,020 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 15:16:49,655 [INFO] ✓ Nuevo movimiento detectado y descargado en 10137920 (BISA_J14).
+2026-11-27 15:17:04,764 [INFO] ✓ Nuevo movimiento detectado y descargado en 10208118 (Desalojo_Pokonas_J11).
+2026-11-27 15:17:40,489 [INFO] ✓ Nuevo movimiento detectado y descargado en 10110331 (Marcela_Lab4).
+2026-11-27 15:17:54,368 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169733 (Sarah_Lab3).
+2026-11-27 15:18:09,890 [INFO] ✓ Nuevo movimiento detectado y descargado en 10140091 (CNS1_Lab3).
+2026-11-27 15:18:24,534 [INFO] ✓ Nuevo movimiento detectado y descargado en 10172236 (Pedro_Lab3).
+2026-11-27 15:18:38,539 [INFO] ✓ Nuevo movimiento detectado y descargado en 10172234 (Milton_Chavez_Lab4).
+2026-11-27 15:19:08,908 [INFO] ✓ Nuevo movimiento detectado y descargado en 10170498 (Nohelia_Nunez_Lab3).
+2026-11-27 15:19:21,290 [INFO] ✓ Nuevo movimiento detectado y descargado en 10214583 (SalaDisc_45).
+2026-11-27 15:19:53,972 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215025 (Magis_J3_TD39).
+2026-11-27 15:20:27,413 [INFO] ✓ Nuevo movimiento detectado y descargado en 10170309 (Daniela_Paniagua_Lab1).
+2026-11-27 15:20:42,650 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216301 (Magis_Nuevo_10216301).
+2026-11-27 15:21:14,205 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216352 (Magis_Nuevo_Sarah_JD1).
+2026-11-27 15:21:23,183 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 15:52:22,669 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215380 (Cobro_Civil_Loayza_J13).
+2026-11-27 15:52:57,995 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169733 (Sarah_Lab3).
+2026-11-27 15:53:51,765 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169732 (Cecilia_Garcia_Lab3).
+2026-11-27 15:54:36,752 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215137 (Magis_J7_TD40).
+2026-11-27 15:55:08,680 [INFO] ✓ Nuevo movimiento detectado y descargado en 10212822 (Magis_J3_Conexo).
+2026-11-27 15:55:51,525 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216299 (Magis_Nuevo_10216299).
+2026-11-27 15:56:21,719 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 16:29:34,940 [INFO] ✓ Nuevo movimiento detectado y descargado en 10215025 (Magis_J3_TD39).
+2026-11-27 16:30:53,845 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 17:05:02,636 [INFO] ✓ Nuevo movimiento detectado y descargado en 10216352 (Magis_Nuevo_Sarah_JD1).
+2026-11-27 17:05:12,604 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 17:35:33,716 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+  - <ws connected> ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+
+2026-11-27 17:35:33,819 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 18:10:04,580 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/baabfca3-08b1-42c6-853b-ba000dd83de5
+2026-11-27 18:41:32,790 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169733 (Sarah_Lab3).
+2026-11-27 18:42:24,227 [INFO] ✓ Nuevo movimiento detectado y descargado en 10169732 (Cecilia_Garcia_Lab3).
+2026-11-27 18:44:35,777 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 19:14:36,172 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 19:14:36,452 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 19:44:37,011 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 19:44:37,055 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 20:14:37,468 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 20:14:37,513 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 20:44:37,908 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 20:44:37,963 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 21:14:38,361 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 21:14:38,408 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 21:44:38,797 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 21:44:38,867 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 22:14:39,242 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 22:14:39,285 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 22:44:39,657 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 22:44:39,701 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 23:14:40,093 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 23:14:40,131 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-27 23:44:40,578 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-27 23:44:40,620 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 00:14:41,159 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 00:14:41,203 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 00:44:41,626 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 00:44:41,678 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 01:14:42,199 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 01:14:42,254 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 01:44:42,741 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 01:44:42,791 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 02:14:43,121 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 02:14:43,164 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 02:44:43,640 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 02:44:43,687 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 03:14:44,956 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 03:14:45,120 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 03:44:45,601 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 03:44:45,644 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 04:14:46,287 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 04:14:46,337 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 04:44:46,746 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 04:44:46,797 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 05:14:47,269 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 05:14:47,336 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 05:44:47,931 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 05:44:47,996 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 06:14:48,498 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 06:14:48,548 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 06:44:48,972 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 06:44:49,016 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 07:14:49,387 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 07:14:49,433 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 07:44:49,870 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 07:44:49,924 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 08:14:50,272 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 08:14:50,349 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 08:44:50,784 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 08:44:50,870 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 09:14:51,399 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 09:14:51,453 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 09:44:51,967 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 09:44:52,017 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 10:14:52,412 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 10:14:52,461 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 10:44:52,914 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 10:44:52,960 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 11:14:53,407 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 11:14:53,460 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 11:44:53,895 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 11:44:53,939 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 12:14:54,541 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 12:14:54,587 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 12:44:54,978 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 12:44:55,024 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 13:14:55,442 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 13:14:55,496 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 13:44:55,879 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 13:44:55,929 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 14:14:56,278 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 14:14:56,324 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 14:44:56,750 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 14:44:56,801 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 15:14:57,180 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 15:14:57,236 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 15:44:57,868 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 15:44:57,920 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 16:14:58,226 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 16:14:58,277 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 16:44:58,630 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 16:44:58,691 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 17:14:59,007 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 17:14:59,055 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 17:44:59,544 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 17:44:59,595 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 18:15:00,153 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 18:15:00,205 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 18:45:03,418 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 18:45:03,468 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 19:15:03,953 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 19:15:04,002 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 19:45:04,520 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 19:45:04,923 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 20:15:06,309 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 20:15:06,582 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 20:45:07,241 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 20:45:07,303 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 21:15:07,852 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 21:15:07,911 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 21:45:08,608 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 21:45:08,684 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 22:15:09,531 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 22:15:09,578 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 22:45:10,086 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 22:45:10,132 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 23:15:28,857 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 23:15:28,905 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-28 23:45:29,418 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-28 23:45:29,486 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 00:15:30,104 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 00:15:30,164 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 00:45:30,614 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 00:45:30,667 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 01:15:31,139 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 01:15:31,198 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 01:45:31,746 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 01:45:31,801 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 02:15:32,287 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 02:15:32,341 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 02:45:32,800 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 02:45:32,855 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 03:15:33,231 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 03:15:33,273 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 03:45:33,891 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 03:45:33,935 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 04:15:34,326 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 04:15:34,364 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 04:45:34,665 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 04:45:34,705 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 05:15:35,166 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 05:15:35,205 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 05:45:35,653 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 05:45:35,692 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 06:15:36,120 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 06:15:36,165 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 06:45:36,547 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 06:45:36,590 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 07:15:37,031 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 07:15:37,078 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 07:45:37,409 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 07:45:37,452 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 08:15:37,789 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 08:15:37,833 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 08:45:38,212 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 08:45:38,253 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 09:15:38,596 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 09:15:38,647 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 09:45:38,986 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 09:45:39,031 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 10:15:39,490 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 10:15:39,537 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 10:45:39,931 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 10:45:39,982 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 11:15:45,966 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 11:15:46,501 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 11:45:47,064 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 11:45:47,114 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 12:15:47,755 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 12:15:47,813 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 12:45:48,280 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 12:45:48,320 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 13:15:48,709 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 13:15:48,757 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 13:45:49,342 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 13:45:49,384 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 14:15:49,764 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 14:15:49,810 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 14:45:50,246 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 14:45:50,301 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 15:15:50,633 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 15:15:50,671 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 15:45:50,980 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 15:45:51,018 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 16:15:51,359 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 16:15:51,400 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 16:45:51,817 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 16:45:51,857 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 17:15:52,250 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 17:15:52,300 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 17:45:52,730 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 17:45:52,774 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 18:15:53,284 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 18:15:53,332 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 18:45:53,777 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 18:45:53,821 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 19:15:54,509 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 19:15:54,581 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 19:45:55,120 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 19:45:55,190 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 20:15:55,672 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 20:15:55,713 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 20:45:56,036 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 20:45:56,082 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 21:15:56,408 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 21:15:56,470 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 21:45:56,867 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 21:45:56,914 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 22:15:57,238 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 22:15:57,282 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 22:45:57,635 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 22:45:57,692 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 23:15:57,992 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 23:15:58,038 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-29 23:45:58,517 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-29 23:45:58,567 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 00:15:59,036 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 00:15:59,086 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 00:45:59,351 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 00:45:59,402 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 01:15:59,748 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 01:15:59,789 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 01:46:00,155 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 01:46:00,203 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 02:16:00,593 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 02:16:00,644 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 02:46:01,033 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 02:46:01,081 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 03:16:01,418 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 03:16:01,471 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 03:46:01,836 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 03:46:01,887 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 04:16:02,262 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 04:16:02,303 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 04:46:02,570 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 04:46:02,617 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 05:16:02,952 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 05:16:02,999 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 05:46:03,292 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 05:46:03,337 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 06:16:03,801 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 06:16:03,851 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 06:46:04,258 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 06:46:04,304 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 07:16:04,826 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 07:16:04,872 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 07:46:05,262 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 07:46:05,304 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 11:46:14,789 [WARNING] Ciclo en espera (sesión Chrome no disponible): No hay pestaña autenticada en /admin y .env no contiene SIREJ_RPA_PASS. Inicie sesión en Chrome o configure .env local.
+2026-11-30 11:46:14,918 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 12:16:15,440 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 12:16:15,493 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 12:46:15,850 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 12:46:15,905 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 13:16:17,657 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 13:16:17,869 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 13:46:18,582 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 13:46:18,630 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 14:16:19,334 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-11-30 14:16:19,385 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 18:16:30,601 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 18:16:30,644 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 18:46:30,999 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 18:46:31,050 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 19:16:31,452 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 19:16:31,492 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 19:46:31,829 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 19:46:31,874 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 20:16:32,303 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 20:16:32,355 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 20:46:32,840 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 20:46:32,888 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 21:16:33,337 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 21:16:33,391 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 21:46:33,825 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 21:46:33,880 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 22:16:34,359 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 22:16:34,419 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 22:46:34,850 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 22:46:34,900 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 23:16:35,360 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 23:16:35,408 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-11-30 23:46:41,639 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-11-30 23:46:42,066 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 00:16:42,700 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 00:16:42,743 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 00:46:43,150 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 00:46:43,194 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 01:16:43,669 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 01:16:43,726 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 01:46:44,316 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 01:46:44,375 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 02:16:44,913 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 02:16:44,966 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 02:46:45,420 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 02:46:45,478 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 03:16:45,979 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 03:16:46,041 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 03:46:48,456 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 03:46:48,709 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 04:16:49,405 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 04:16:49,445 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 04:46:50,019 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 04:46:50,067 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 05:16:50,764 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 05:16:50,815 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 05:46:51,434 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 05:46:51,585 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 06:16:52,026 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 06:16:52,071 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 06:46:52,912 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 06:46:52,969 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 07:16:53,341 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 07:16:53,387 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 07:46:53,923 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 07:46:54,130 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 08:16:54,500 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 08:16:54,542 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 08:46:55,013 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 08:46:55,058 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 09:16:55,383 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 09:16:55,427 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/246256df-1c6b-4ab4-be06-a75cbb6feb46
+2026-12-01 09:47:18,363 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/246256df-1c6b-4ab4-be06-a75cbb6feb46
+
+2026-12-01 09:47:18,426 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 10:17:18,909 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 10:17:18,954 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 10:47:19,481 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 10:47:19,521 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 11:17:19,968 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 11:17:20,018 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+[CDP] Conectado vía DevToolsActivePort: ws://127.0.0.1:9222/devtools/browser/246256df-1c6b-4ab4-be06-a75cbb6feb46
+2026-12-01 11:47:20,988 [WARNING] Ciclo en espera (sesión Chrome no disponible): BrowserType.connect_over_cdp: WebSocket error: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/246256df-1c6b-4ab4-be06-a75cbb6feb46
+  - <ws error> ws://127.0.0.1:9222/devtools/browser/246256df-1c6b-4ab4-be06-a75cbb6feb46 error connect ECONNREFUSED 127.0.0.1:9222
+  - <ws connect error> ws://127.0.0.1:9222/devtools/browser/246256df-1c6b-4ab4-be06-a75cbb6feb46 connect ECONNREFUSED 127.0.0.1:9222
+  - <ws disconnected> ws://127.0.0.1:9222/devtools/browser/246256df-1c6b-4ab4-be06-a75cbb6feb46 code=1006 reason=
+
+2026-12-01 11:47:21,041 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 12:17:21,603 [INFO] Fuera de horario hábil judicial de Sucre; se sincroniza Google Drive y finaliza en reposo.
+2026-12-01 12:17:21,648 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 12:47:22,253 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 12:47:22,313 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 13:17:22,767 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 13:17:22,828 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 13:47:23,148 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 13:47:23,197 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 14:17:26,744 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 14:17:26,802 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 14:47:27,179 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 14:47:27,270 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 15:17:27,738 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 15:17:27,788 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 15:47:28,206 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 15:47:28,243 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 16:17:28,645 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 16:17:28,688 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 16:47:30,054 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 16:47:30,223 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 17:17:30,688 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 17:17:30,743 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 17:47:31,499 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 17:47:31,567 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 18:17:31,821 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 18:17:31,872 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 18:47:34,055 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 18:47:34,103 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 19:17:34,551 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 19:17:34,607 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 19:47:34,982 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 19:47:35,039 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 20:17:35,544 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 20:17:35,606 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 20:47:36,330 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 20:47:36,395 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 21:17:36,727 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 21:17:36,798 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 21:47:37,267 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 21:47:37,326 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 22:17:37,752 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 22:17:37,806 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 22:47:38,237 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 22:47:38,423 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 23:17:38,969 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 23:17:39,041 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-01 23:47:39,565 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-01 23:47:39,631 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 00:17:40,100 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 00:17:40,186 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 00:47:40,730 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 00:47:40,800 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 01:17:41,170 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 01:17:41,215 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 01:47:41,676 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 01:47:41,735 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 02:17:41,978 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 02:17:42,044 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 02:47:42,592 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 02:47:42,647 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 03:17:43,249 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 03:17:43,310 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 03:47:43,754 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 03:47:43,853 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 04:17:44,194 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 04:17:44,285 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 04:47:44,854 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 04:47:44,904 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 05:17:45,140 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 05:17:45,193 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 05:47:45,617 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 05:47:45,674 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 06:17:46,400 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 06:17:46,460 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 06:47:46,793 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 06:47:46,859 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 07:17:47,283 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 07:17:47,337 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 07:47:47,750 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 07:47:47,803 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 08:17:48,379 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 08:17:48,431 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 08:47:48,846 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 08:47:48,897 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 09:17:49,242 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 09:17:49,303 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 09:48:07,068 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 09:48:09,863 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 10:18:10,435 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 10:18:10,503 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 10:48:10,886 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 10:48:10,944 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 11:18:11,308 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 11:18:11,372 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 11:48:11,732 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 11:48:11,788 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 12:18:12,047 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 12:18:12,102 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 12:48:12,418 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 12:48:12,472 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 13:18:12,933 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 13:18:12,995 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 13:48:13,372 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 13:48:13,428 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 14:18:13,840 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 14:18:13,900 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 14:48:14,381 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 14:48:14,432 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 15:18:14,954 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 15:18:15,014 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 15:48:15,499 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 15:48:15,562 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 16:18:16,144 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 16:18:16,209 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 16:48:16,702 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 16:48:16,761 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 17:18:17,344 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 17:18:17,404 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 17:48:17,858 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 17:48:17,918 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 18:18:18,372 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 18:18:18,428 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 18:48:19,766 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 18:48:19,841 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 19:18:20,234 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 19:18:20,288 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 19:48:20,775 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 19:48:20,832 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 20:18:21,451 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 20:18:21,504 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 20:48:22,007 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 20:48:22,059 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 21:18:22,570 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 21:18:22,659 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 21:48:23,184 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 21:48:23,244 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 22:18:23,715 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 22:18:23,776 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 22:48:24,298 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 22:48:24,370 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 23:18:24,855 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 23:18:24,912 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-02 23:48:25,331 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-02 23:48:25,385 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 00:18:25,868 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 00:18:25,923 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 00:48:26,358 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 00:48:26,425 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 01:18:26,994 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 01:18:27,054 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 01:48:27,638 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 01:48:27,697 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 02:18:28,062 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 02:18:28,131 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 02:48:28,612 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 02:48:28,667 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 03:18:29,165 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 03:18:29,230 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 03:48:29,782 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 03:48:29,850 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 04:18:30,423 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 04:18:30,487 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 04:48:31,021 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 04:48:31,090 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 05:18:31,613 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 05:18:31,669 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 05:48:32,231 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 05:48:32,319 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 06:18:32,810 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 06:18:32,882 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 06:48:33,422 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 06:48:33,484 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 07:18:33,846 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 07:18:33,903 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 07:48:34,389 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 07:48:34,470 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 08:18:35,187 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 08:18:35,256 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 08:48:35,721 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 08:48:35,785 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 09:18:36,327 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 09:18:36,407 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 09:48:36,828 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 09:48:36,890 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 10:18:37,273 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 10:18:37,339 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 10:48:37,676 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 10:48:37,725 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 11:18:38,250 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 11:18:38,308 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 11:48:38,728 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 11:48:38,787 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 12:18:39,323 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 12:18:39,400 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 12:48:39,910 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 12:48:39,959 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 13:18:40,325 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 13:18:40,384 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 13:48:40,964 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 13:48:41,042 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 14:18:41,407 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 14:18:41,463 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 14:48:41,852 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 14:48:41,914 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 15:18:42,318 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 15:18:42,392 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 15:48:42,864 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 15:48:42,943 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 16:18:43,392 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 16:18:43,452 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 16:48:43,858 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 16:48:43,912 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 17:18:44,398 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 17:18:44,474 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 17:48:44,973 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 17:48:45,039 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 18:18:45,542 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 18:18:45,622 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 18:48:46,035 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 18:48:46,103 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 19:18:46,664 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 19:18:46,732 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 19:48:47,134 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 19:48:47,198 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 20:18:47,540 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 20:18:47,610 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 20:48:48,135 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 20:48:48,205 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 21:18:48,629 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 21:18:48,701 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 21:48:49,037 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 21:48:49,112 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 22:18:49,474 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 22:18:49,554 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 22:48:49,912 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 22:48:49,994 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 23:18:50,456 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 23:18:50,535 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-03 23:48:50,865 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-03 23:48:50,940 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-04 00:18:51,465 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-04 00:18:51,535 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-04 00:48:51,993 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-04 00:48:52,063 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-04 01:18:52,500 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-04 01:18:52,570 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-04 01:48:52,946 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-04 01:48:53,015 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-04 02:18:53,429 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-04 02:18:53,494 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-04 02:49:53,851 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-04 02:49:53,926 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-04 03:19:54,379 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-04 03:19:54,448 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO
+2026-12-04 03:49:59,643 [INFO] [AUTOBLOQUEO SIREJ ACTIVO] Ciclo automático pausado: acceso a SIREJ permitido solo cuando el titular lo indique.
+2026-12-04 03:50:00,430 [INFO] ✓ Sincronización Google Drive completada -> /Users/kuchimac/Library/CloudStorage/GoogleDrive-drtvceo@gmail.com/Mi unidad/00_SIREJ_EXPEDIENTES_ACTUALIZADOS_VIVO

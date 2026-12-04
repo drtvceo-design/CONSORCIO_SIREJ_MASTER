@@ -1,0 +1,131 @@
+{
+  "actualizado_en": "2026-11-26T22:56:00-04:00",
+  "titular_y_consorcio": {
+    "propietario_y_victima": "Dr. Ignacio Pastor Tapia Vargas",
+    "ci": "1115682 CH.",
+    "profesion_matricula": "Médico Cirujano Plástico (Matrícula Profesional N° T-677)",
+    "domicilio_real": "Condominio Bancario, Casa N° 103, Zona Bajo Tucsupaya, Sucre",
+    "domicilio_procesal_fisico": "Calle Colón N° 526, Planta Baja, Oficina N° 1, Sucre",
+    "domicilio_telematico": {
+      "casillero_sirej_rpa": "5571820JCSG",
+      "abogado_patrocinante": "Dr. Julio César Saavedra Gonzales (Matrícula RPA N° 5571820JCSG — HABILITADO · ICACH N° 4582)",
+      "whatsapp": [
+        "+591 69674560",
+        "+591 76123237"
+      ],
+      "ciudadania_digital": "1115682 CH."
+    },
+    "apoderado_seprec": {
+      "nombre": "Lic. Marvin Gilmar Medrano Chamoso",
+      "ci": "12740296",
+      "poder_casared": "Testimonio de Poder Especial N° 186/2026 (Código QR DIRNOPLU: DF8UK6GZOG)",
+      "poder_adicional_pokonas": "Testimonio de Poder N° 372/2023 (SINPLU: FyPew9ZoY5H5)"
+    },
+    "holding_auxilio_pericial_qr": [
+      {
+        "entidad": "Asociación Accidental «ELEUSIS ÍCONO»",
+        "instrumento": "Escritura Pública N° 116/2026 · Certificado SEPREC N° 1167778/2026",
+        "qr": "901A4BUK1U"
+      },
+      {
+        "entidad": "Asociación Accidental «PANACEA ÍCONO»",
+        "instrumento": "Escritura Pública N° 117/2026 · Certificado SEPREC N° 1167791/2026",
+        "qr": "7UX1K2IF0A"
+      },
+      {
+        "entidad": "CASARED S.R.L.",
+        "instrumento": "NIT y Matrícula SEPREC N° 474366027 · Poder N° 186/2026 (QR: DF8UK6GZOG)",
+        "qr": "RGYC7EFWG7"
+      },
+      {
+        "entidad": "EL CENTENIAL S.R.L.",
+        "instrumento": "NIT y Matrícula SEPREC N° 471860025 · Certificado SEPREC N° 1136039/2026",
+        "qr": "KTAA2YCNIA"
+      }
+    ]
+  },
+  "inmueble_casa_pokonas": {
+    "nombre": "Casa Patrimonial Zona Pokonas (Vivienda N° 14 Tipo B, Urbanización Pokonas)",
+    "ubicacion": "Calle Teresa Vda. de Kolle N° 162, Zona Pokonas, Sucre",
+    "matricula_ddrr": "1.01.1.99.0003004",
+    "avaluo_comercial_casared_usd": 405000.0,
+    "titularidad_consolidada": "100% de dominio pleno y alodial consolidado en el Asiento A-10 a favor exclusivo del Dr. Ignacio Pastor Tapia Vargas",
+    "tracto_tres_tercios": [
+      {
+        "asiento": "Asiento A-5 (28/04/2023)",
+        "alicuota": "1/3 (33,33%) en lo pro-indiviso",
+        "titulo": "Testimonio Judicial N° 182/2023 de 21/03/2023 (Adjudicación judicial por USD 50.150,46 en NUREJ 1070782, Juzgado 8° Civil)"
+      },
+      {
+        "asiento": "Asiento A-6",
+        "alicuota": "1/3 (33,33%)",
+        "titulo": "Escritura Pública N° 227/2023 (Código SINPLU: myEPDJN6hsWs) — Libre y alodial"
+      },
+      {
+        "asiento": "Asiento A-7 (11/05/2023)",
+        "alicuota": "1/3 (33,33%)",
+        "titulo": "Escritura Pública N° 762/2023 de 08/05/2023 (adquirida de Freddy Raúl Salazar Zárate y Celfa Asunta de las Nieves Jordán Zárate) — Libre y alodial"
+      },
+      {
+        "asiento": "Asiento A-10",
+        "alicuota": "100% consolidado",
+        "titulo": "Consolidación registral del dominio exclusivo a nombre del Dr. Ignacio Pastor Tapia Vargas"
+      }
+    ]
+  },
+  "inmueble_lote_la_florida": {
+    "nombre": "Lote de Terreno Zona Bajo Aranjuez – La Florida",
+    "matricula_ddrr": "1.01.1.99.0086067",
+    "avaluo_comercial_casared_usd": 45000.0,
+    "nurej_ejecucion": "10171639 (Juzgado Público Civil y Comercial N° 13 de Sucre — Dra. Patricia S. Salgueiro)",
+    "instrumento_base": "Testimonio N° 8/2023 de 05/01/2023 por USD 15.000,00 sin bancarización obligatoria",
+    "saldo_firme_auto_05_11_2024_usd": 7696.95,
+    "remate_en_reclusion": "Acta de Remate de 20/02/2026 por USD 10.730,44 ejecutada durante los 22 días de reclusión ilegítima en el Penal de San Roque (12/02 al 05/03/2026, declarada ilegal por Auto de Vista N° 131/2026 de 02/09/2026, Sala Social)",
+    "depositos_judiciales_resguardados": [
+      "Certificado de Depósito Judicial N° 0113670 por Bs. 77.363,20",
+      "Certificado de Depósito Judicial N° 0113669 por Bs. 13.090,80"
+    ],
+    "revocatoria_restitucion": "Decreto de 12/11/2026 (foja 869 reverso, sobre Informe Secretarial de foja 869 anverso) que dejó sin efecto la orden de restitución de fojas 858 (Auto de 29/10/2026)"
+  },
+  "pieza_reina_estelionato_y_alicuota": {
+    "resolucion": "Auto Interlocutorio N° 1069/2026 de 26 de octubre de 2026",
+    "fojas": "669 a 670",
+    "nurej_origen": "1070782 (Juan Félix Conde Angulo (†) c/ Walter Julio Pacheco Zárate y Mary Deissy Orosco Venegas de Pacheco)",
+    "juzgado": "Juzgado Público Civil y Comercial N° 8 de Sucre (Juez Dr. Freddy Panozo Galarza)",
+    "contenido_verificado": "Certifica con fe pública judicial que en el remate protocolizado en el Asiento A-5 el adjudicatario Dr. Ignacio Pastor Tapia Vargas solo adquirió una tercera parte (1/3 — 33,33%) en lo pro-indiviso y que la compra ulterior de las otras dos terceras partes (Asiento A-7 de 11/05/2023) no tiene relación con dicho remate; demostrando que el 05/05/2023 era física y jurídicamente imposible gravar el 100% en la Cláusula Quinta del Testimonio N° 894/2023 invocando únicamente el Asiento A-5 (Arts. 1363.I, 1369, 1372.I y 1374 CC)."
+  },
+  "demanda_desalojo_juzgado_11": {
+    "nurej": "10208118",
+    "idexpediente_sirej": 446282,
+    "idunidad_sirej": 18266011,
+    "juzgado": "Juzgado Público Civil y Comercial N° 11 de la Capital (Sucre)",
+    "estado_sirej_actual": "HABILITADO en consulta RPA 5571820JCSG · Estado procesal SIREJ: PRESENTADO (23/06/2026 11:04:00) · Rótulo erróneo en Lista Partes: DENUNCIANTE / DENUNCIADO",
+    "demandado": "Jaime Eduardo Santiestévez Padilla (C.I. N° 1113100-1V CH.)",
+    "objeto": "Demanda Ordinaria de Reivindicación de Propiedad (100% Matrícula 1.01.1.99.0003004), Desocupación y Entrega (Desalojo), Acción Negatoria, Inoponibilidad/Nulidad de Papeles Privados (PDWP2 y PDWP7), Compensación Líquida y Daños y Perjuicios",
+    "hitos_clave": [
+      "Cargo SIREJ N° 18449446 de 20/10/2026 (hrs. 15:44:01, F:17 D:34)",
+      "Auto de 27/10/2026 notificado en Secretaría el 28/10/2026 (Cédula N° 10208118-7) y vía SIREJ-WEB el 26/11/2026 a hrs. 07:30:18 (Seg. 18605645 y 18605646)",
+      "Sentencia Penal Absolutoria N° 42/2026 de 16/10/2026 (Acta N° 31/2026, NUREJ 101102012300275, UUID: 3266df96-9844-4cfa-b3fd-a6614bfe885b): confesión judicial de domicilio real en Calle Teresa Kolle N° 162 y ocupación gratuita (pág. 25), cobro previo del 61% USD 49.230,92 en NUREJ 1070782 (pág. 35) y desconocimiento jurado de firma en papel privado PDWP7 (pág. 36, impugnado en NUREJ 10199790)",
+      "Papel privado PDWP2 de supuesto anticrético nulo de pleno derecho por ausencia de Escritura Pública e inscripción en DD.RR. (Arts. 491 inc. 3, 493.I, 549 inc. 1, 1429 y 1430 CC) y extinguido al 100% por compensación líquida según Dictámenes Periciales N° 048 al 056/2026 de CASARED S.R.L."
+    ]
+  },
+  "contraparte_credioff_fm": {
+    "rotulo_clandestino": "CREDIOFF «F & M» (Oficina N° 204, Piso 2, Bloque 2, Edificio Multicentro Céspedes, Plaza 25 de Mayo N° 25, Sucre)",
+    "causante_fallecido": "Franklin Pascual Rojas Castellón († fallecido el 29/30 de octubre de 2025, Certificado de Defunción a fs. 139 del NUREJ 10171640 — C.I. 1018549 CHQ.)",
+    "autora_directa_y_ejecutante": "Miriam Holga Cabrera Verduguez Vda. de Rojas (C.I. 1060339 CH. / NIT unipersonal N° 703457033, domicilio Calle Manuel Meleán N° 104, Barrio Bancario, Sucre)",
+    "coautor_liquidador": "Lic. Fernando Rodrigo Rojas Cabrera",
+    "coherederos_apersonados": [
+      "Juan Pablo Rojas Cabrera (fs. 401 NUREJ 10171639)",
+      "Franz Orlando Rojas Cabrera (fs. 401 NUREJ 10171639)"
+    ],
+    "facturas_cruzadas_siat": [
+      "Factura Comercial Digital SIAT N° 6 de 01/06/2026 por Bs. 74.648,70 ('PAGO DE INTERES SOBRE PRESTAMO')",
+      "Factura Comercial Digital SIAT N° 7 de 01/06/2026 por Bs. 45.337,60 ('PAGO DE INTERES SOBRE PRESTAMO')"
+    ],
+    "autos_vista_llave_art400_cpc": [
+      "Auto de Vista S.C.C. II N° 611/2026 de 26/10/2026 (Sala Civil Segunda, págs. 4 y 10)",
+      "Auto de Vista SCCI N° 482/2026 de 17/09/2026 (Sala Civil Primera, NUREJ 10171639)",
+      "Auto de Vista SCCI N° 487/2026 de 18/09/2026 (Sala Civil Primera, NUREJ 10171640)"
+    ]
+  }
+}

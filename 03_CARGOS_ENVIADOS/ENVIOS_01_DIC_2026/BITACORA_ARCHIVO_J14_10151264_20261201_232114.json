@@ -1,0 +1,24 @@
+{
+  "fecha_hora_bo": "2026-12-01 23:21:15 -0400",
+  "ok_200": true,
+  "canal": "ARCHIVO_DIRECTO_UNIDAD (18266014 -> JUZGADO PUBLICO CIVIL 14)",
+  "nurej": "10151264",
+  "archivo_subido": "INCIDENTE_TRIPLE_DE_NULIDAD_GANADERO_J14_MAS_19_PRUEBAS_NUREJ_10151264_01DIC2026.pdf",
+  "paginas": 39,
+  "peso_mb": 2.354,
+  "sha256_pdf": "0344f9cad1756bdd0ebc759f6315fad4b85b30e9e9a09a4235fe9f6509096e0c",
+  "comprobante_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_01_DIC_2026/CARGO_SIREJ_J14_CIVIL_18266014_10151264_INCIDENTE_TRIPLE_19_PRUEBAS_20261201_232114.pdf",
+  "comprobante_png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_01_DIC_2026/CARGO_SIREJ_J14_CIVIL_18266014_10151264_INCIDENTE_TRIPLE_19_PRUEBAS_20261201_232114.png",
+  "comprobante_carpeta_roja": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/COMPROBANTE_OFICIAL_SIREJ_J14_CIVIL__NUREJ_10151264__INCIDENTE_TRIPLE_19_PRUEBAS_01DIC2026_A4.pdf",
+  "sha256_comprobante": "820867dda81b4ddc81e71fd38180dd94fb1d6c4343c576fa15c19f03cb83d53c",
+  "alerta_ui": "",
+  "panel_text": "Operaciones en Archivos\n\n\nBúsqueda de expediente en Archivo\nSeleccione el distrito donde desea buscar\nChuquisaca\n\n\n\t\nNurej\nBUSQUEDA ARCHIVO\n\t\nDescripción\tItem\nCódigo Topografico\tA1E-9B-9\nUnidad que archivo\tJUZGADO PUBLICO CIVIL 14\nTipo Proceso\tEJECUTIVOS\nNro Cuerpo\t1\nNro Fojas\t79\nNro Legajo\t250\nNúmero Expediente Archivo\t5826\nUnidad Actual\tJUZGADO PUBLICO CIVIL 14\n\n\n\n\n\n\n\n\n\n\nPresentar Memorial de Desarchivo\nFecha\tActuado\tUsuario\tOpciones\n01-12-2026 23:21:08\tRECEP.DOC.SIREJ-WEB(Memorial de Desarchivo)-Sirej-Web5571820JCSG-18631800\twebEx\t\n\n26-11-2026 23:01:52\tRECEP.DOC.SIREJ-WEB(Memorial de Desarchivo)-Sirej-Web5571820JCSG-18611734\twebEx\t\n\n26-11-2026 23:03:12\tRECEP.DOC.SIREJ-WEB(Memorial de Desarchivo)-Sirej-Web5571820JCSG-18611735\twebEx\t\n\n26-11-2026 23:04:33\tRECEP.DOC.SIREJ-WEB(Memorial de Desarchivo)-Sirej-Web5571820JCSG-18611736\twebEx\t\n\n27-11-2026 13:39:08\tRECEP.DOC.SIREJ-WEB(Memorial de Desarchivo)-Sirej-Web5571820JCSG-18615305\twebEx\t\n\n\nPaso 0.- Lista Distritos\nSeleccione el distrito donde desea Remitir\nChuquisaca\n\n\nEl documento externo fue anexado al expediente...\nPaso 1.- Unidad\nSeleccione la unidad a remitir el memorial de desarchivo\nJUZGADO PUBLICO CIVIL 14\n\n\nPaso 2 (*.PDF)(Maximo de 10MB), no olvide incluir la imagen del comprobante de pago por el servicio de desarchivo en el memorial.-\nPaso 3.-\nPRESENTAR DOCUMENTO DE DESARCHIVO\nREFRESCAR",
+  "post_xhrs": [
+    {
+      "method": "POST",
+      "url": "https://wssirej.organojudicial.gob.bo/wsSirejWebNacional/webresources/distrito/ac/",
+      "status": 200,
+      "body": 18631800
+    }
+  ]
+}

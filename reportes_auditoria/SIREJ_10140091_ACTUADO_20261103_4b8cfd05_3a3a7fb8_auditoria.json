@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20261103_4b8cfd05_3a3a7fb8.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50701,
+  "resultado": {
+    "accion_inmediata": "Presentar de inmediato un memorial de Explicación, Complementación y Enmienda (Art. 226.III CPC) y/o Incidente de Nulidad de Notificación, denunciando la indefensión por resolución inaccesible y adjuntando el archivo PDF en blanco como prueba. Solicitar la suspensión de todo plazo hasta que se notifique con una copia íntegra y legible.",
+    "archivo": "SIREJ_10140091_ACTUADO_20261103_4b8cfd05_3a3a7fb8.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO (En nombre de archivo: 2026-11-03)",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO (Corresponde al Juzgado 3° del Trabajo según NUREJ 10140091)",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Derecho a la defensa y al debido proceso)",
+      "Art. 226.III y IV CPC (Explicación, complementación y enmienda)",
+      "Art. 105.II y 106.I CPC (Nulidad por indefensión)"
+    ],
+    "nurej": "10140091 (Extraído del nombre de archivo. En texto: NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Auditoría del documento revela 6 páginas procesadas completamente vacías. Se trata de un AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. Este estado impide conocer lo resuelto por la autoridad judicial, vulnerando flagrantemente el derecho a la defensa y debiendo impugnarse inmediatamente para evitar cómputos de plazos indebidos.",
+    "tipo_documento": "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. El documento consta de 6 páginas pero no contiene texto extraíble, lo que constituye un vicio absoluto que genera indefensión material al no poderse conocer el contenido de la decisión judicial o actuado."
+    ]
+  }
+}

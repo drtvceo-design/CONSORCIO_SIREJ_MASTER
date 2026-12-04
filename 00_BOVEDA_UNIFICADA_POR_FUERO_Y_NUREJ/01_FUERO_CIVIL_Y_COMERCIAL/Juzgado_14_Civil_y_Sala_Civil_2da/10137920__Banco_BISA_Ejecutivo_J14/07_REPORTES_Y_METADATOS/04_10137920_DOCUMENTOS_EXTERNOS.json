@@ -1,0 +1,30 @@
+[
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18611384",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "26-11-2026 18:11:10",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 343201,
+    "idseguimiento": 18611384,
+    "idunidad": 18168009,
+    "recepcionado": true,
+    "unidad": "SECRETARIA DE SALA CIVIL, COMERCIAL Y SOCIAL 2."
+  },
+  {
+    "actuado": "RECEP.DOC.SIREJ-WEB(MEMORIAL)-Sirej-Web5571820JCSG-18611444",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "webEx",
+    "fecha": "26-11-2026 18:25:30",
+    "hito": "U",
+    "idactuado": -1101,
+    "idexpediente": 343201,
+    "idseguimiento": 18611444,
+    "idunidad": 18266014,
+    "recepcionado": true,
+    "unidad": "JUZGADO PUBLICO CIVIL 14"
+  }
+]

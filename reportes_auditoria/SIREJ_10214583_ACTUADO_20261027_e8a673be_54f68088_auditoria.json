@@ -1,0 +1,27 @@
+{
+  "archivo": "SIREJ_10214583_ACTUADO_20261027_e8a673be_54f68088.pdf",
+  "estado": "SUCCESS",
+  "tokens": 52676,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial de subsanación dentro de los 3 días hábiles: individualizar con nombre y apellido al Oficial de Diligencias y precisar la relación fáctica/nexo de causalidad (1 hecho = 1 numeral de la Ley N° 025) por cada servidor judicial.",
+    "archivo": "SIREJ_10214583_ACTUADO_20261027_e8a673be_54f68088.pdf",
+    "fecha_documento": "27 de octubre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juez Disciplinario 1º del Distrito Judicial de Chuquisaca",
+    "normas_bolivianas_aplicables": [
+      "Arts. 44.I núm. 2 y 4, 50, 53, 24 y 7.VIII del Reglamento de Procesos Disciplinarios (Acuerdo 020/2018)",
+      "Arts. 187 (núm. 3, 5, 8 y 14) y 188 (I. núm. 7 y 9; II) de la Ley N° 025",
+      "Art. 115.II de la Constitución Política del Estado"
+    ],
+    "nurej": "10214583",
+    "plazo_critico": "Tres (3) días hábiles para subsanar los aspectos extrañados, bajo apercibimiento de considerarla como no presentada.",
+    "resumen_ejecutivo": "El Juez Disciplinario 1º observa la denuncia contra la Jueza (Betty Nogales Bohórquez), Secretario (Rodrigo Vaca Guzmán) y Oficial de Diligencias del Juzgado 7º Civil, otorgando un plazo fatal de 3 días hábiles para subsanar el nombre del Oficial y precisar el nexo causal exacto de las faltas imputadas.",
+    "tipo_documento": "Auto de Observación a Denuncia Disciplinaria",
+    "vicios_o_contradicciones": [
+      "Exceso ritual manifiesto al exigir a la parte denunciante un 'examen de tipicidad' y subsunción legal exhaustiva en etapa inicial, tarea jurisdiccional propia del Auto de Admisión.",
+      "Falta de identificación de fojas ('NO CONSTA EN EL DOCUMENTO') y NUREJ en el cuerpo de la resolución."
+    ]
+  }
+}

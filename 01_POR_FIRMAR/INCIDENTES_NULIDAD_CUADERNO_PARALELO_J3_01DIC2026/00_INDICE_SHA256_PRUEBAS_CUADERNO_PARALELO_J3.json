@@ -1,0 +1,182 @@
+{
+  "total_pruebas": 19,
+  "cronometria_xhr": {
+    "sha_pedro_xhr": "04c6e7e00a2599234fb86909a105e76e011ce30476877d7ea3f7f8ec6e04c942",
+    "sha_sarah_xhr": "016c52ac15698c85a1bf1fcd0abef6528a82b9be0856420a8b0572ab7f28122c",
+    "size_pedro": 82480,
+    "size_sarah": 87509
+  },
+  "pruebas": [
+    {
+      "orden": 1,
+      "codigo": "PRUEBA A-01",
+      "eje": "EJE A — RESOLUCIONES TRUNCADAS EN «NUREJ: 10»",
+      "titulo": "Decreto de 20/08/2026 con encabezado mutilado «NUREJ: 10» y «CAUSA: [en blanco]» (Causa 47/2026)",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/New Doc 08-21-2026 08.50.pdf",
+      "sha256": "fdb85298ff1300a4422498b8518d33f0c98ab60fc588f8d61d0298172d5c79e8",
+      "valor_probatorio": "Acredita que desde el inicio del trámite se emitieron providencias amputando los 8 dígitos del NUREJ oficial 10209417 al prefijo «10»."
+    },
+    {
+      "orden": 2,
+      "codigo": "PRUEBA A-02",
+      "eje": "EJE A — RESOLUCIONES TRUNCADAS EN «NUREJ: 10»",
+      "titulo": "Decreto de 10/09/2026 con «NUREJ: 10», «CAUSA: [en blanco]» y fecha cronológicamente imposible",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/10209417- 811.pdf",
+      "sha256": "476756853fda5dace66f26ce53c2603098adbd4bb016201bbef1cf76651df7ca",
+      "valor_probatorio": "Demuestra facción fuera de plantilla SIREJ: encabeza «NUREJ: 10» y rechaza apelación alegando un auto del «26/09/2026» notificado el «27/08/2026»."
+    },
+    {
+      "orden": 3,
+      "codigo": "PRUEBA A-03",
+      "eje": "EJE A — RESOLUCIONES TRUNCADAS EN «NUREJ: 10»",
+      "titulo": "Decreto de 14/09/2026 con «JUZGADO: [en blanco]» y «NUREJ: [en blanco]» (Señalamiento de Audiencias)",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/10209417 - 814.pdf",
+      "sha256": "fa2a2e5d2739b670c717800f513df8a597abdfd2873152201682dca9876dc65d",
+      "valor_probatorio": "Prueba documental directa de providencia judicial sin identificación de Juzgado ni de NUREJ."
+    },
+    {
+      "orden": 4,
+      "codigo": "PRUEBA A-04",
+      "eje": "EJE A — RESOLUCIONES TRUNCADAS EN «NUREJ: 10»",
+      "titulo": "Decreto de 04/11/2026 con «NUREJ: 10» excluyendo al Rep. Legal SEPREC y remitiendo a SIREJ Web bloqueado",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/bollling metio lapata .pdf",
+      "sha256": "941d97e35e4bdb48ddc11081a9c92df5a231d742004e06e9f435acd24e9f63ed",
+      "valor_probatorio": "Acredita prejuzgamiento en simple decreto truncado «NUREJ: 10» («no es parte del presente proceso») y orden contradictoria de seguir por SIREJ Web."
+    },
+    {
+      "orden": 5,
+      "codigo": "PRUEBA A-05",
+      "eje": "EJE A — RESOLUCIONES TRUNCADAS EN «NUREJ: 10»",
+      "titulo": "Auto Interlocutorio N° 638 de 13/11/2026 suscrito con encabezado mutilado «NUREJ: 10» y «CAUSA: [en blanco]»",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/10209417 -638.pdf",
+      "sha256": "cb091304cc037e82de72b596c593de2bf3a94ead82edf5eab80f54fdf5707f0e",
+      "valor_probatorio": "Demuestra que incluso Autos Interlocutorios de 4 páginas se suscriben bajo «NUREJ: 10» fuera del generador automático SIREJ."
+    },
+    {
+      "orden": 6,
+      "codigo": "PRUEBA A-06",
+      "eje": "EJE A — RESOLUCIONES TRUNCADAS EN «NUREJ: 10»",
+      "titulo": "Decreto de 21/09/2026 truncado en «NUREJ: 10» en Causa Sarah Loayza (NUREJ 10169733, idseg=18322868)",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /reposicion atemporal sarah /Sara loayza compulsa/RECHAZA SARA .pdf",
+      "sha256": "704b7a41fde7a7ba2c8e23e91c81d479dacf8f84818cc1e45f6f5dcf1ef54822",
+      "valor_probatorio": "Acredita la repetición sistemática del mismo patrón «NUREJ: 10» en causas laborales paralelas del mismo Juzgado 3° del Trabajo."
+    },
+    {
+      "orden": 7,
+      "codigo": "PRUEBA B-01",
+      "eje": "EJE B — AUTOS SIN NÚMERO Y QUIEBRE DEL LIBRO DE TOMAS DE RAZÓN",
+      "titulo": "Auto Interlocutorio «Auto N° /2026» (SIN NÚMERO) de 26/08/2026 que rechaza Excepciones Previas SEPREC",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/improbada la excepcion carla .pdf",
+      "sha256": "f7c61d32c5d4a6e17af03a0c6b8e9bb5265731997dc17f4a6f18a0de9041ab16",
+      "valor_probatorio": "Demuestra resolución sustancial de personería societaria dictada con número en blanco sin asiento en el Libro de Tomas de Razón."
+    },
+    {
+      "orden": 8,
+      "codigo": "PRUEBA B-02",
+      "eje": "EJE B — AUTOS SIN NÚMERO Y QUIEBRE DEL LIBRO DE TOMAS DE RAZÓN",
+      "titulo": "Segundo «Auto N° /2026» (SIN NÚMERO) de 26/08/2026 de Relación Procesal",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/10209417- 408.pdf",
+      "sha256": "a42f063d7b93ef2a56c842ae6ee5fe91bd2e580de83af22558d98a163c97f3c7",
+      "valor_probatorio": "Segundo Auto Interlocutorio emitido el mismo día sin numeración oficial (Arts. 94.I.6 y 95.I.4 Ley N° 025)."
+    },
+    {
+      "orden": 9,
+      "codigo": "PRUEBA B-03",
+      "eje": "EJE B — AUTOS SIN NÚMERO Y QUIEBRE DEL LIBRO DE TOMAS DE RAZÓN",
+      "titulo": "Tercer Auto Interlocutorio «Auto N° [en blanco]» de 28/10/2026 (Bloqueo mediante Efecto Diferido)",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/juez niega carla .pdf",
+      "sha256": "df8b7e5816cb2080246cbc29165ba034aaf8510f1ea27bed6d5777ed9ea48eb7",
+      "valor_probatorio": "Auto en blanco que rechaza nulidad de audiencias sin Zoom y usa el efecto diferido como cerrojo contra la Sala Social."
+    },
+    {
+      "orden": 10,
+      "codigo": "PRUEBA B-04",
+      "eje": "EJE B — AUTOS SIN NÚMERO Y QUIEBRE DEL LIBRO DE TOMAS DE RAZÓN",
+      "titulo": "Cuarto Auto Interlocutorio «Auto N° [en blanco]» de 10/11/2026 (Ordena Compulsa retenida y declara no sancionable recurrir)",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/10209417 - 628.pdf",
+      "sha256": "66f7f5acdf763de9d6d8e47c76a1ce7f14adad4c8fbb71c9cef9ab22e8196cff",
+      "valor_probatorio": "Cuarto auto consecutivo sin número; su Considerando II desmiente frontalmente la multa impuesta 72h después en el Auto N° 639."
+    },
+    {
+      "orden": 11,
+      "codigo": "PRUEBA B-05",
+      "eje": "EJE B — AUTOS SIN NÚMERO Y QUIEBRE DEL LIBRO DE TOMAS DE RAZÓN",
+      "titulo": "Auto N° 639 de 13/11/2026 (Pág. 2): Niega certificar Libro de Tomas de Razón, mutila texto e impone multa de Bs. 1.000",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/10209417 -639.pdf",
+      "sha256": "041c74104f2ac1d8ece4f61dbd623cba3c99d7f06a1313b6fa548a1ce101e5ed",
+      "valor_probatorio": "Evidencia el encubrimiento de los autos en blanco al denegar certificar el Libro de Tomas de Razón (Punto CUARTO) y multar al abogado (Punto SEXTO)."
+    },
+    {
+      "orden": 12,
+      "codigo": "PRUEBA B-06A",
+      "eje": "EJE B — AUTOS SIN NÚMERO Y QUIEBRE DEL LIBRO DE TOMAS DE RAZÓN",
+      "titulo": "Salto de 602 Números el Mismo Día (13/11/2026) — Pieza 1: «Auto N° 636» en NUREJ 10172236 (Pedro Chávez)",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado laboral 3 /10172236 -636.pdf",
+      "sha256": "be1fb8eacf1f42d6e51cb4c775bffd7440b6e78d1eb037406d5b03cea3171f4e",
+      "valor_probatorio": "En fecha 13/11/2026 el Juzgado 3° numera esta resolución como «Auto N° 636»..."
+    },
+    {
+      "orden": 13,
+      "codigo": "PRUEBA B-06B",
+      "eje": "EJE B — AUTOS SIN NÚMERO Y QUIEBRE DEL LIBRO DE TOMAS DE RAZÓN",
+      "titulo": "Salto de 602 Números el Mismo Día (13/11/2026) — Pieza 2: «Auto N° 34» en NUREJ 10140091 (CNS)",
+      "archivo_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado laboral 3 /10140091 -34.pdf",
+      "sha256": "e17d41d36a18bc33dc0fb4ddbdc39c4720ff3c6386dba43c2959eaa01a924ffb",
+      "valor_probatorio": "...mientras el MISMO DÍA 13/11/2026 el mismo Juzgado 3° numera otra resolución como «Auto N° 34» (discordancia de 602 números correlativos)."
+    },
+    {
+      "orden": 14,
+      "codigo": "PRUEBA C-01",
+      "eje": "EJE C — CÓDIGOS NUREJ CLONADOS (ID: -999 EN SERVIDOR WSSIREJ) Y BLOQUEO SIREJ",
+      "titulo": "Captura y Respuesta Oficial wssirej del Código Clonado de 10 Dígitos «1010169733» (Sarah Loayza → id: -999)",
+      "archivo_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BOVEDA_UNIFICADA_POR_FUERO_Y_NUREJ/02_FUERO_LABORAL_Y_SOCIAL/Juzgado_03_Trabajo_y_Sala_Social_1a/10169733__Sarah_Loayza_Autos_Blancos/03_PRUEBAS_QR_Y_WHATSAPP/01_CONSULTA_SIREJ_1010169733.png",
+      "sha256": "e65499ba5623cd116dbd6fdd3c3a30c7278058d29c907c1704721bbaf124c787",
+      "valor_probatorio": "Certifica que el código «1010169733» estampado en los autos en blanco de 29/09/2026 NO EXISTE en el servidor del Órgano Judicial (id: -999)."
+    },
+    {
+      "orden": 15,
+      "codigo": "PRUEBA C-02",
+      "eje": "EJE C — CÓDIGOS NUREJ CLONADOS (ID: -999 EN SERVIDOR WSSIREJ) Y BLOQUEO SIREJ",
+      "titulo": "Captura y Respuesta Oficial wssirej del Código Clonado «10172230» (Pedro Chávez → id: -999, Apremio en Blanco)",
+      "archivo_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BOVEDA_UNIFICADA_POR_FUERO_Y_NUREJ/02_FUERO_LABORAL_Y_SOCIAL/Juzgado_03_Trabajo_y_Sala_Social_1a/10172236__Pedro_Chavez_Autos_Blancos/02_AUTOS_DECRETOS_Y_CEDULAS/NUREJ_10172230_Pedro_Compulsa_SalaSoc_BLOQUEADO_SECRETARIA_20261126_091128.png",
+      "sha256": "b0c89af86ac8086b616c278c24e4fc60986d16b23365b04d1050863cd5cc74ec",
+      "valor_probatorio": "Certifica que el código «10172230» (usado a 7m 26s del auto opuesto el 16/10/2026 para librar apremio por Bs. 253.564,14) devuelve id: -999."
+    },
+    {
+      "orden": 16,
+      "codigo": "PRUEBA C-03",
+      "eje": "EJE C — CÓDIGOS NUREJ CLONADOS (ID: -999 EN SERVIDOR WSSIREJ) Y BLOQUEO SIREJ",
+      "titulo": "Captura Oficial de Bloqueo SIREJ Web en NUREJ 10209417 al Abogado RPA 5571820JCSG (id: -999)",
+      "archivo_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BOVEDA_UNIFICADA_POR_FUERO_Y_NUREJ/02_FUERO_LABORAL_Y_SOCIAL/Juzgado_03_Trabajo/10209417__Carla_Loayza_Sin_Zoom/03_PRUEBAS_QR_Y_WHATSAPP/NUREJ_10209417_Carla_Lab3_BLOQUEADO_SECRETARIA_20261126_091002.png",
+      "sha256": "3615d7347cbf4a54fab293bcd0dc772dcee10ab6704fbc69978fa22dddc06631",
+      "valor_probatorio": "Demuestra la mordaza informática: Secretaría bloquea el acceso telemático mientras por decreto físico ordena hacer seguimiento en SIREJ Web."
+    },
+    {
+      "orden": 17,
+      "codigo": "PRUEBA D-01",
+      "eje": "EJE D — CARÁTULA FORZADA, VELO SOCIETARIO QR SEPREC Y COSA JUZGADA AV N° 131/2026",
+      "titulo": "Carátula Oficial SIREJ NUREJ 10209417 imponiendo a la fuerza representación inexistente frente a S.R.L.",
+      "archivo_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/SUBSANACION_AUTO_26_NOV_2026/PRUEBA_L2_1A_CARATULA_OFICIAL_10209417_REP_LEGAL_FORZADO.jpg",
+      "sha256": "1aec7d99be2332db1a72b774be7b3db35642f0fbd874cbefe91379a5312baad8",
+      "valor_probatorio": "Acredita la suplantación registral de origen contra la cual opera el saneamiento obligatorio del Art. 17.I Ley N° 025 y Art. 195 C.Com."
+    },
+    {
+      "orden": 18,
+      "codigo": "PRUEBA D-02",
+      "eje": "EJE D — CARÁTULA FORZADA, VELO SOCIETARIO QR SEPREC Y COSA JUZGADA AV N° 131/2026",
+      "titulo": "Certificado Oficial SEPREC N° 1176350/2026 (QR: GX5X12Y891) — «VASER LIPO CENTER S.R.L.» y Rep. Legal Lic. Marvin Medrano",
+      "archivo_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/10110331/11__CERTIFICADO_MATRICULA_COMERCIO_SEPREC_1176350_2026_VASER_LIPO_CENTER_SRL_MARVIN_MEDRANO_QR_GX5X12Y891.pdf",
+      "sha256": "e264bc8145edc65deb9b9554a87d4e44d8e9fe9f0e2d113bf3b01d0d36cb72a8",
+      "valor_probatorio": "Fe pública estatal verificable en 3 segundos (Art. 78.I Ley N° 164): única empleadora VASER LIPO CENTER S.R.L. (NIT 183728027)."
+    },
+    {
+      "orden": 19,
+      "codigo": "PRUEBA D-03",
+      "eje": "EJE D — CARÁTULA FORZADA, VELO SOCIETARIO QR SEPREC Y COSA JUZGADA AV N° 131/2026",
+      "titulo": "Auto de Vista Firme N° 131/2026 de 02/09/2026 (Sala Social y Administrativa de Chuquisaca — Cosa Juzgada Art. 195 C.Com.)",
+      "archivo_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_ACTUALIZADOS/02_LABORAL_CNS/00_AUTOS_DE_VISTA_SALA_SOCIAL_2026/01_PDFS_ORIGINALES/01__AV_131_2026__02_SEP_2026__NUREJ_10140091_CNS1.pdf",
+      "sha256": "6810dd23d0989ec540a9630b151b2397ea911067eaa7784eef8d240d03accd29",
+      "valor_probatorio": "Precedente rector firme de la Sala Superior que excluye al socio cuotista no administrador y explica por qué el Juzgado bloquea la alzada."
+    }
+  ]
+}

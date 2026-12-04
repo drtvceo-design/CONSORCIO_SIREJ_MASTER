@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "fecha_envio": "2026-12-03 12:39:09 -0400",
+  "fecha_humana": "03/12/2026 12:39:08",
+  "nurej": "10209417",
+  "canal": "SIREJ-WEB · PLATAFORMA SUCRE (18020001)",
+  "tab2_disabled_al_consultar": false,
+  "alerta_busqueda_previa": "Usted no esta registrado como (Patrocinante/Parte) del expediente, consulte con secretaria de juzgado.",
+  "cargo_detectado": "",
+  "cargos_nuevos": [],
+  "alerta_ui_post_envio": "HTTP 200 · JVBERi0xLjQKJeLjz9MKMSAwIG9iago8PC9GaWx0ZXIvRmxhdGVEZWNvZGUvTGVuZ3RoIDI4Pj5zdHJlYW0KeJwr5HIK4TI2UzA3UQhJ4XIN4Qrk4gIALPQD+gplbmRzdHJlYW0KZW5kb2JqCjMgMCBvYmoKPDwvR3JvdXA8PC9TL1RyYW5zcGFyZW5jeS9UeXBlL0dyb3VwL0NTL0RldmljZVJHQj4+L0NvbnRlbnRzIDEgMCBSL1R5cGUvUGFnZS9S",
+  "pdf_enviado": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_CARLA_ENMIENDA_24H_SENTENCIA66_03DIC2026/01_JUZGADO_3_TRABAJO__NUREJ_10209417__CARLA_ENMIENDA_24H_BLOQUEO_SIREJ_FIRMADO_CON_COMPROBANTE_Y_AV223_A4.pdf",
+  "pdf_size_mb": 1.625,
+  "pdf_sha256": "205620b5a989445d82f49fe509396ae9a80dff70f0f38f3ea2a6ee5a0d9e450e",
+  "comprobante_a4": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_03_DIC_2026_CARLA_ENMIENDA_24H_10209417/RECIBO_OFICIAL_SIREJ_CARLA_10209417_ENMIENDA_24H_REG_20261203_123908_A4.pdf",
+  "comprobante_carpeta_roja": "/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS/RECIBO_OFICIAL_SIREJ_CARLA_10209417_ENMIENDA_24H_REG_20261203_123908_A4.pdf",
+  "captura_png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_03_DIC_2026_CARLA_ENMIENDA_24H_10209417/CAPTURA_ENVIO_CARLA_10209417_ENMIENDA_24H_REG_20261203_123908.png",
+  "captura_bloqueo_previo_png": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_03_DIC_2026_CARLA_ENMIENDA_24H_10209417/00_CAPTURA_BLOQUEO_PREVIO_10209417_20261203_123852.png",
+  "pantalla_pdf_cdp": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/ENVIOS_03_DIC_2026_CARLA_ENMIENDA_24H_10209417/PANTALLA_SIREJ_CARLA_10209417_ENMIENDA_24H_REG_20261203_123908.pdf",
+  "ticket_pdf_oficial": null,
+  "post_responses": [
+    {
+      "url": "https://wssirej.organojudicial.gob.bo/wsSirejWebNacional/webresources/distrito/ac/",
+      "status": 200,
+      "content_type": "application/x-www-form-urlencoded",
+      "body": 0,
+      "raw_len": 1
+    },
+    {
+      "url": "https://wssirej.organojudicial.gob.bo/wsSirejWebNacional/webresources/distrito/actuadosexternos/",
+      "status": 200,
+      "content_type": "application/json",
+      "body": [
+        {
+          "idactuado": 0,
+          "idexpediente": 0,
+          "idseguimiento": 0,
+          "idunidad": 0
+        }
+      ],
+      "raw_len": 65
+    },
+    {
+      "url": "https://wssirej.organojudicial.gob.bo/wsSirejWebNacional/webresources/distrito/tiketpost/",
+      "status": 200,
+      "content_type": "application/pdf",
+      "body": "JVBERi0xLjQKJeLjz9MKMSAwIG9iago8PC9GaWx0ZXIvRmxhdGVEZWNvZGUvTGVuZ3RoIDI4Pj5zdHJlYW0KeJwr5HIK4TI2UzA3UQhJ4XIN4Qrk4gIALPQD+gplbmRzdHJlYW0KZW5kb2JqCjMgMCBvYmoKPDwvR3JvdXA8PC9TL1RyYW5zcGFyZW5jeS9UeXBlL0dyb3VwL0NTL0RldmljZVJHQj4+L0NvbnRlbnRzIDEgMCBSL1R5cGUvUGFnZS9SZXNvdXJjZXM8PC9Db2xvclNwYWNlPDwvQ1MvRGV2aWNlUkdCPj4vUHJvY1NldCBbL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSV0+Pi9QYXJlbnQgMiAwIFIvTWVkaWFCb3hbMCAwIDE3NSAxMTBdPj4KZW5kb2JqCjIgMCBvYmoKPDwvS2lkc1szIDAgUl0vVHlwZS9QYWdlcy9Db3VudCAxL0lUWFQoMi4xLjcpPj4KZW5kb2JqCjQgMCBvYmoKPDwvVHlwZS9DYXRhbG9nL1BhZ2VzIDIgMCBSL1ZpZXdlclByZWZlcmVuY2VzPDwvUHJpbnRTY2FsaW5nL0FwcERlZmF1bHQ+Pj4+CmVuZG9iago1IDAgb2JqCjw8L01vZERhdGUoRDoyMDI2MTIwMzEyMzkwMi0wNCcwMCcpL0NyZWF0b3IoSmFzcGVyUmVwb3J0cyBMaWJyYXJ5IHZlcnNpb24gNS42LjApL0NyZWF0aW9uRGF0ZShEOjIwMjYxMjAzMTIzOTAyLTA0JzAwJykvUHJvZHVjZXIoaVRleHQgMi4xLjcgYnkgMVQzWFQpPj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAxNSAwMDAwMCBuIAowMDAwMDAwMzI1IDAwMDAwIG4gCjAwMDAwMDAxMDkgMDAwMDAgbiAKMDAwMDAwMDM4OCAwMDAwMCBuIAowMDAwMDAwNDc5IDAwMDAwIG4gCnRyYWlsZXIKPDwvSW5mbyA1IDAgUi9JRCBbPDNhOWRhNjI1Mzc0Y2MyMjAzZmEyMWM2OTQ4ZjdlMzRmPjxmY2VhNWNjYTMxNTRiNTU5YTNjOGEwZDdmNWM4Y2Q2Yj5dL1Jvb3QgNCAwIFIvU2l6ZSA2Pj4Kc3RhcnR4cmVm",
+      "raw_len": 1216
+    }
+  ],
+  "panel_text_tail": "Operaciones en Plataforma\n\n\n\n\n\n\nPresentar Causa Nueva\nFecha\tActuado\tUsuario\tOpciones\n\t\t\t\n\n\nPaso 0.- Lista Distritos\nSeleccione el distrito donde desea Remitir\nChuquisaca\n\n\nEl documento externo fue anexado al expediente...\nPaso 1.- Lista Plataformas\nSeleccione la Plataforma\nPLATAFORMA - SUCRE\n\n\nPaso 2 Email personal.-\nEmail\nPaso 3 (*.PDF)(Maximo de 10MB), no olvide incluir la imagen del comprobante de pago por el servicio si corresponde.-\nPaso 4.-\nPRESENTAR DOCUMENTO A PLATAFORMA\nREFRESCAR"
+}

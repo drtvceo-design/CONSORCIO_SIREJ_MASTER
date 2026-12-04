@@ -1,0 +1,160 @@
+{
+  "nurej": "10172236",
+  "idexpediente": 395860,
+  "total_pruebas": 17,
+  "pruebas": [
+    {
+      "orden": 1,
+      "codigo": "PRUEBA P-01",
+      "bloque": "BLOQUE I — DATOS OFICIALES VIVOS DE SIREJ (IDEXPEDIENTE 395860 VS. CLONADO 10172230)",
+      "titulo": "Captura Viva SIREJ de «EXPEDIENTE Y PARTES» en NUREJ 10172236 (idexpediente=395860)",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/capturas_vivas_20261129_143309/01_10172236_EXPEDIENTE.png",
+      "sha256": "20e88bf235c71ea27715d025ec82dde7cca8ab91d02b7c4f670b022d5586934e",
+      "pertinencia": "Prueba que SIREJ mantiene inscrito el rótulo sin personería «CLINICA VASER LIPO» e Ignacio Tapia como supuesto representante, omitiendo a VASER LIPO CENTER S.R.L. y Marvin Medrano."
+    },
+    {
+      "orden": 2,
+      "codigo": "PRUEBA P-02",
+      "bloque": "BLOQUE I — DATOS OFICIALES VIVOS DE SIREJ (IDEXPEDIENTE 395860 VS. CLONADO 10172230)",
+      "titulo": "Captura Viva SIREJ de «ACTUADOS» (191 filas: 2 Autos en 7m 26s el 16/10, Auto s/n 13/11 y Devolución 25/11)",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/capturas_vivas_20261129_143309/02_10172236_ACTUADOS.png",
+      "sha256": "0fe378d564626d0ab855f0e70cc1f34f90649a3f5c3a0e8a09b2aaaccb336da1",
+      "pertinencia": "Acredita las filas [140] (14:00:20 idseg=18436331) y [141] (14:07:46 idseg=18436344), «AUTO, (-)» del 13/11 (idseg=18553138) y la devolución sin auto del 25/11/2026 (idseg=18601954)."
+    },
+    {
+      "orden": 3,
+      "codigo": "PRUEBA P-03",
+      "bloque": "BLOQUE I — DATOS OFICIALES VIVOS DE SIREJ (IDEXPEDIENTE 395860 VS. CLONADO 10172230)",
+      "titulo": "Captura Viva SIREJ de «DOCUMENTOS EXTERNOS» en Cero (idactuado=0 pese a 9 ingresos por Plataforma)",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/capturas_vivas_20261129_143309/03_10172236_DOCUMENTOS_EXTERNOS.png",
+      "sha256": "57ff1e027f192ee2d45723bc8099c7eb316e2e89270f8be3e34c4d12918057ae",
+      "pertinencia": "Demuestra que la pestaña de documentos externos aparece vacía (SIN_MATCH en cerebro_sirej.db) ocultando los memoriales presentados."
+    },
+    {
+      "orden": 4,
+      "codigo": "PRUEBA P-04",
+      "bloque": "BLOQUE I — DATOS OFICIALES VIVOS DE SIREJ (IDEXPEDIENTE 395860 VS. CLONADO 10172230)",
+      "titulo": "Captura y Respuesta JSON Oficial wssirej del Código Clonado «10172230» → {\"id\": -999, \"idunidad\": -999}",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BOVEDA_UNIFICADA_POR_FUERO_Y_NUREJ/02_FUERO_LABORAL_Y_SOCIAL/Juzgado_03_Trabajo_y_Sala_Social_1a/10172236__Pedro_Chavez_Autos_Blancos/02_AUTOS_DECRETOS_Y_CEDULAS/NUREJ_10172230_Pedro_Compulsa_SalaSoc_BLOQUEADO_SECRETARIA_20261126_091128.png",
+      "sha256": "b0c89af86ac8086b616c278c24e4fc60986d16b23365b04d1050863cd5cc74ec",
+      "pertinencia": "Prueba científica e informática plena: el código «10172230» bajo el cual se libró el apremio en blanco por Bs. 253.564,14 NO EXISTE en el servidor del Órgano Judicial."
+    },
+    {
+      "orden": 5,
+      "codigo": "PRUEBA P-05",
+      "bloque": "BLOQUE II — PRUEBAS FÍSICAS DEL CUADERNO PARALELO (AUTOS EN BLANCO, CAUSA 83/2023 Y SUPRESIÓN DE FOJA)",
+      "titulo": "Contraste Literal de los Dos Autos Opuestos de 16/10/2026 (NUREJ 10172236 vs. Apremio Clonado 10172230)",
+      "archivo": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /pedro compulsa segunda instancia /recuso de compulsa pedro .pdf",
+      "sha256": "467d118d6a6fffaa23ea83c33aade677dcd7e7133b9a5162407536a2c83b78d5",
+      "pertinencia": "Transcribe textualmente el Numeral 3 del 1er Auto (prohíbe ejecutar a terceros) frente al 2° Auto paralelo «10172230» del mismo día que ordena apremio en San Roque contra el cuotista."
+    },
+    {
+      "orden": 6,
+      "codigo": "PRUEBA P-06",
+      "bloque": "BLOQUE II — PRUEBAS FÍSICAS DEL CUADERNO PARALELO (AUTOS EN BLANCO, CAUSA 83/2023 Y SUPRESIÓN DE FOJA)",
+      "titulo": "Auto de Concesión de Compulsa de 21/10/2026 con «Auto N° [en blanco]» y Causa alterada a «83/2023»",
+      "archivo": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /pedro compulsa segunda instancia /recurso de compulsa pedro  .pdf",
+      "sha256": "07b88ad8a3813754b952e59e31f006d3e86447455c23c29e05544727b6f35a7f",
+      "pertinencia": "Tercer Auto sin número en Toma de Razón dentro de este proceso, alterando el año de la Causa de 83/2024 a «CAUSA: 83/2023» y recortando el 2° auto 10172230."
+    },
+    {
+      "orden": 7,
+      "codigo": "PRUEBA P-07",
+      "bloque": "BLOQUE II — PRUEBAS FÍSICAS DEL CUADERNO PARALELO (AUTOS EN BLANCO, CAUSA 83/2023 Y SUPRESIÓN DE FOJA)",
+      "titulo": "Primer Decreto Mutilado «NUREJ: 10 | CAUSA: [en blanco]» de 21/10/2026 que niega fojas QR presentadas",
+      "archivo": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /pedro compulsa segunda instancia /no reconoce amarvin .pdf",
+      "sha256": "93f9fc19bf99daba72e850161c12f9538f1545255b007957f0f59e1c0378d817",
+      "pertinencia": "Encabezado truncado «NUREJ: 10»; desconoce al representante SEPREC y declara falsamente que «no existe constancia de que se hubiese adjuntado foja alguna»."
+    },
+    {
+      "orden": 8,
+      "codigo": "PRUEBA P-08",
+      "bloque": "BLOQUE II — PRUEBAS FÍSICAS DEL CUADERNO PARALELO (AUTOS EN BLANCO, CAUSA 83/2023 Y SUPRESIÓN DE FOJA)",
+      "titulo": "Auto de Compulsa N° 21/2026 de 28/10/2026 (Pág. 2): Numeración post-facto «Auto N° 573» y salto Fs. 159v a 160",
+      "archivo": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /pedro compulsa segunda instancia /no compulsa pedro.pdf",
+      "sha256": "07b5b330ec3d5bb6051545f0ca39737b94c734247060e1bd54e5f49cb38bfa93",
+      "pertinencia": "Certifica que en el testimonio el Auto 573 pasa directo de «Fs. 159 – 159 vlta.» a la compulsa en «Fs. 160», demostrando la supresión física del Auto de apremio 10172230."
+    },
+    {
+      "orden": 9,
+      "codigo": "PRUEBA P-09A",
+      "bloque": "BLOQUE II — PRUEBAS FÍSICAS DEL CUADERNO PARALELO (AUTOS EN BLANCO, CAUSA 83/2023 Y SUPRESIÓN DE FOJA)",
+      "titulo": "Auto de Vista N° 210/2026 de 09/11/2026 (Pág. 1): Segunda foliación distinta (fs. 155 y vta.) del mismo Auto 573",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_ACTUALIZADOS/02_LABORAL_CNS/00_AUTOS_DE_VISTA_SALA_SOCIAL_2026/01_PDFS_ORIGINALES/05__AV_210_2026__09_NOV_2026__NUREJ_10172236_PEDRO_CHAVEZ.pdf",
+      "sha256": "1acc3780eceadf5081589e8a02c4dcb1bb66cab672552a9fc7cb77cc62724242",
+      "pertinencia": "Acredita que en el segundo testimonio el mismo Auto 573 aparece en «fs. 155 y vta.» (distinto de Fs. 159 del Auto 21/2026), ocultando otra vez el apremio clonado."
+    },
+    {
+      "orden": 10,
+      "codigo": "PRUEBA P-09B",
+      "bloque": "BLOQUE II — PRUEBAS FÍSICAS DEL CUADERNO PARALELO (AUTOS EN BLANCO, CAUSA 83/2023 Y SUPRESIÓN DE FOJA)",
+      "titulo": "Auto de Vista N° 210/2026 de 09/11/2026 (Pág. 4): Prohibición firme de ejecutar a terceros y multa ya pagada",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_ACTUALIZADOS/02_LABORAL_CNS/00_AUTOS_DE_VISTA_SALA_SOCIAL_2026/01_PDFS_ORIGINALES/05__AV_210_2026__09_NOV_2026__NUREJ_10172236_PEDRO_CHAVEZ.pdf",
+      "sha256": "1acc3780eceadf5081589e8a02c4dcb1bb66cab672552a9fc7cb77cc62724242",
+      "pertinencia": "Confirma que los actos ejecutivos NO pueden extenderse a terceros no obligados y deja constancia de que la multa de Bs. 1.000 ya había sido pagada en el Otrosí 4°."
+    },
+    {
+      "orden": 11,
+      "codigo": "PRUEBA P-10",
+      "bloque": "BLOQUE III — PDFS INTERNOS DESCARGADOS DE SIREJ EN NOVIEMBRE 2026 («NUREJ: 10» Y SALTO DE 602 NÚMEROS)",
+      "titulo": "Segundo Decreto Mutilado «NUREJ: 10 | CAUSA: [en blanco]» de 04/11/2026 (idseg=18507802)",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261104_486af507_c768ab06.pdf",
+      "sha256": "c768ab062934c39ca6955767f4feaa382bc5163f88f0cf32588b0eee0d08d1ce",
+      "pertinencia": "Descargado directamente de SIREJ: encabeza «NUREJ: 10» y al correr traslado prejuzga anticipadamente que Marvin Medrano «no es parte del proceso»."
+    },
+    {
+      "orden": 12,
+      "codigo": "PRUEBA P-11",
+      "bloque": "BLOQUE III — PDFS INTERNOS DESCARGADOS DE SIREJ EN NOVIEMBRE 2026 («NUREJ: 10» Y SALTO DE 602 NÚMEROS)",
+      "titulo": "Decreto de 09/11/2026 SIN NUREJ, SIN CAUSA Y SIN JUZGADO (idseg=18525694)",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261109_258ab732_f7041fa5.pdf",
+      "sha256": "f7041fa5927087fb51323d46551d3f013ffa33a4b14b57fe03d39db51ba0bad2",
+      "pertinencia": "Providencia huérfana de toda identificación procesal que conmina a pagar una multa que el AV N° 210/2026 del mismo día certificó ya pagada."
+    },
+    {
+      "orden": 13,
+      "codigo": "PRUEBA P-12A",
+      "bloque": "BLOQUE III — PDFS INTERNOS DESCARGADOS DE SIREJ EN NOVIEMBRE 2026 («NUREJ: 10» Y SALTO DE 602 NÚMEROS)",
+      "titulo": "Salto de 602 Números el 13/11/2026 — Pieza 1: «AUTO N° 636» en NUREJ 10172236 (idseg=18553138)",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261113_f0988fab_b0d02751.pdf",
+      "sha256": "b0d027512dd3e0703e987dbe6fba93801eee5bd655c1078e3ebae570c7e8ddb0",
+      "pertinencia": "Cita en Vistos el memorial (fs. 383–392) de VASER LIPO CENTER S.R.L., omite resolver su personería y la deuda de fs. 396–397 en el Por Tanto, y lleva el N° 636..."
+    },
+    {
+      "orden": 14,
+      "codigo": "PRUEBA P-12B",
+      "bloque": "BLOQUE III — PDFS INTERNOS DESCARGADOS DE SIREJ EN NOVIEMBRE 2026 («NUREJ: 10» Y SALTO DE 602 NÚMEROS)",
+      "titulo": "Salto de 602 Números el 13/11/2026 — Pieza 2: «Auto N° 34» dictado el MISMO DÍA por el mismo Juzgado 3°",
+      "archivo": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado laboral 3 /10140091 -34.pdf",
+      "sha256": "e17d41d36a18bc33dc0fb4ddbdc39c4720ff3c6386dba43c2959eaa01a924ffb",
+      "pertinencia": "...mientras el mismo 13/11/2026 el mismo Juzgado 3° numera otra resolución como «Auto N° 34» (discordancia imposible de 602 números en el Libro de Tomas de Razón)."
+    },
+    {
+      "orden": 15,
+      "codigo": "PRUEBA P-13",
+      "bloque": "BLOQUE III — PDFS INTERNOS DESCARGADOS DE SIREJ EN NOVIEMBRE 2026 («NUREJ: 10» Y SALTO DE 602 NÚMEROS)",
+      "titulo": "Tercer Decreto Mutilado «NUREJ: 10 | CAUSA: [en blanco]» de 19/11/2026 Autocontradictorio (idseg=18577408)",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10172236_Pedro_Lab3/pdfs_internos/SIREJ_10172236_ACTUADO_20261119_956674dd_83d679f2.pdf",
+      "sha256": "83d679f264c9838f2dcc4fe29ecf7a2e973241ed5df7dce534a690df4ddda54d",
+      "pertinencia": "En el párr. 1 tiene presente que «VASER LIPO CENTER S.R.L., mediante su representante legal» recurre el Auto 636, y en el párr. 5 niega al mismo representante."
+    },
+    {
+      "orden": 16,
+      "codigo": "PRUEBA P-14",
+      "bloque": "BLOQUE IV — FRAUDE PROCESAL DOCUMENTADO (FS. 396–397), VELO SOCIETARIO QR Y COSA JUZGADA AV 131/2026",
+      "titulo": "Reconocimiento de Deuda con Firma y Huella de Pedro Chávez Romero a Fs. 396–397 por Bs. 46.567,00 (10/07/2024)",
+      "archivo": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /pedro compulsa segunda instancia /deuda pedro .pdf",
+      "sha256": "e97fa62d6afe7317b7b10e838394a685cf3b7eda5184838b905d8f3a02612918",
+      "pertinencia": "Fojas 396–397 del cuaderno: Pedro Chávez firma y estampa huella digital reconociendo deber Bs. 46.567,00 a VASER LIPO CENTER S.R.L. excluyendo vínculo laboral (Art. 400.II CPC)."
+    },
+    {
+      "orden": 17,
+      "codigo": "PRUEBA P-15",
+      "bloque": "BLOQUE IV — FRAUDE PROCESAL DOCUMENTADO (FS. 396–397), VELO SOCIETARIO QR Y COSA JUZGADA AV 131/2026",
+      "titulo": "Certificado Oficial SEPREC N° 1176350/2026 (QR: GX5X12Y891) — «VASER LIPO CENTER S.R.L.» y Rep. Legal Lic. Marvin Medrano",
+      "archivo": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/10110331/11__CERTIFICADO_MATRICULA_COMERCIO_SEPREC_1176350_2026_VASER_LIPO_CENTER_SRL_MARVIN_MEDRANO_QR_GX5X12Y891.pdf",
+      "sha256": "e264bc8145edc65deb9b9554a87d4e44d8e9fe9f0e2d113bf3b01d0d36cb72a8",
+      "pertinencia": "Fe pública estatal QR verificable en 3 segundos (Art. 78.I Ley N° 164): única sociedad empleadora VASER LIPO CENTER S.R.L. (NIT 183728027)."
+    }
+  ]
+}

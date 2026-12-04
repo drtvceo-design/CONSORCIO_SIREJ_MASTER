@@ -1,0 +1,9 @@
+================================================================================
+EXPEDIENTE HABILITADO EN SIREJ REACT — NUREJ 10216299 (Magis_Nuevo_10216299)
+Verificación (America/La_Paz): 2026-11-28 08:06:58 -0400 | RPA: 5571820JCSG
+Unidad Jurisdiccional : CORREDOR DISCIPLINARIO
+Estado Actual         : PRESENTADO | Proceso: FALTA GRAVISIMA
+Fecha Registro        : 25-11-2026 13:10:14 | Casillero: SI
+Total Actuados        : 2
+Última Actuación      : 25-11-2026 13:43:45 -> RECEPCION DE EXPEDIENTE en CORREDOR rumbo a Juzgado Disciplinario (c/ Jueza 3° Laboral)
+================================================================================

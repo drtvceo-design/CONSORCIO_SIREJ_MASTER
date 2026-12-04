@@ -81,10 +81,18 @@ PROCESOS = [
     ("11010150187335", "05_PENAL_CONST", "Penal_Conexo_Marcela"),
 ]
 
+_log_handlers = [logging.StreamHandler()]
+try:
+    _log_handlers.insert(0, logging.FileHandler(LOG_PATH, encoding="utf-8"))
+except PermissionError:
+    try:
+        _log_handlers.insert(0, logging.FileHandler(BASE / "logs" / "gestor_sirej_sesion.log", encoding="utf-8"))
+    except Exception:
+        pass
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
-    handlers=[logging.FileHandler(LOG_PATH, encoding="utf-8"), logging.StreamHandler()],
+    handlers=_log_handlers,
 )
 
 
@@ -269,6 +277,11 @@ def ya_enviado_unico(conn: sqlite3.Connection, nurej: str, pdf_path: Path) -> bo
 def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False, solo_escanear: bool = False):
     import json
     import subprocess
+    from guardia_acceso_sirej import acceso_sirej_autorizado
+
+    if not solo_memoria and not acceso_sirej_autorizado():
+        logging.info("[AUTOBLOQUEO SIREJ ACTIVO] Sincronización automática bloqueada: acceso a SIREJ permitido solo cuando el titular lo indique.")
+        return
 
     lock_p = BASE / "BLOQUEO_NUREJ_FIJO.json"
     if lock_p.is_file() and not solo_memoria:
@@ -514,6 +527,11 @@ def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False
         json.dumps(reporte_escaneo, indent=2, ensure_ascii=False), encoding="utf-8"
     )
     guardar_memoria_viva(conn)
+    try:
+        from memoria_modelos_db import sincronizar_cerebros_federados
+        sincronizar_cerebros_federados(conn)
+    except Exception as e_fed:
+        logging.warning(f"Aviso al sincronizar cerebros federados: {e_fed}")
     conn.close()
     logging.info(
         f"ESCANEO COMPLETADO: {len(reporte_escaneo['habilitados'])} habilitados | "
@@ -523,10 +541,65 @@ def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False
 
 
 if __name__ == "__main__":
+    import json
     ap = argparse.ArgumentParser()
     ap.add_argument("--login", action="store_true")
     ap.add_argument("--sincronizar", action="store_true")
     ap.add_argument("--solo-memoria", action="store_true")
     ap.add_argument("--solo-escanear", action="store_true")
+    ap.add_argument("--autorizado", action="store_true", help="Autoriza expresamente esta sesión en SIREJ")
+    # Integración oficial del módulo de interceptación XHR, PDFs 'Opciones' SHA-256 anti-WEBSI y cruce recepcionado:true
+    ap.add_argument("--auditar-actuados", action="store_true", help="Intercepta seguimiento, actuadosexternos y casillero con cruce y SHA-256")
+    ap.add_argument("--nurej", type=str, default="", help="NUREJ objetivo para --auditar-actuados (ej. 10140091)")
+    ap.add_argument("--todos-habilitados", action="store_true", help="Barrido de todos los NUREJs propios HABILITADOS en pestaña aislada")
+    ap.add_argument("--dry-run", action="store_true", help="Simulación segura sin tocar Chrome ni escribir DB/JSON")
+    ap.add_argument("--ejecutar", action="store_true", help="Autoriza lectura viva en Chrome CDP (sin envíos)")
+    ap.add_argument("--descargar-pdfs", action="store_true", help="Descarga PDFs nuevos del botón 'Opciones' (pdfwordpost) hacia 04_EXPEDIENTES_SIREJ y documentos_entrada/")
+    ap.add_argument("--incluir-cedulas-websi", action="store_true", help="Permite Opciones sobre NOTIFICACION A PARTES (desactivado por defecto para evitar marca de lectura WEBSI)")
+    ap.add_argument("--pestana-nueva", action="store_true", help="Abre pestaña efímera aislada para respetar BLOQUEO_NUREJ_FIJO.json")
+    ap.add_argument("--ignorar-bloqueo-fijo", action="store_true", help="Permite cambiar NUREJ en pestaña activa pese a BLOQUEO_NUREJ_FIJO.json")
+    ap.add_argument("--max-pdfs", type=int, default=25, help="Tope máximo de PDFs nuevos a descargar por NUREJ (defecto 25)")
+    ap.add_argument("--armar-pre-despacho", action="store_true", help="Unifica pruebas < 9.5 MB en 01_POR_FIRMAR/PRE_REVISION_UNIFICADA_<FECHA>/<NUREJ>/")
     args = ap.parse_args()
-    ejecutar_sincronizacion(solo_login=args.login, solo_memoria=args.solo_memoria, solo_escanear=args.solo_escanear)
+
+    if args.auditar_actuados:
+        if not args.todos_habilitados and not args.nurej.strip():
+            ap.error("--auditar-actuados requiere --nurej <NUREJ> o --todos-habilitados")
+        from sirej_sincronizador_actuados import (
+            ahora_bo,
+            armar_bandeja_pre_revision_unificada,
+            sincronizar_nurej_actuados,
+        )
+        fuero_obj, caso_obj = "02_LABORAL_CNS", f"NUREJ_{args.nurej.strip()}"
+        if args.nurej.strip():
+            for n_p, f_p, c_p in PROCESOS:
+                if n_p == args.nurej.strip():
+                    fuero_obj = "02_LABORAL_CNS" if f_p == "02_LABORAL" else f_p
+                    caso_obj = "CNS1_Lab3" if n_p == "10140091" else c_p
+                    break
+        es_dry_run = args.dry_run or (not args.ejecutar)
+        resultado = sincronizar_nurej_actuados(
+            nurej=args.nurej.strip(),
+            todos_habilitados=args.todos_habilitados,
+            dry_run=es_dry_run,
+            descargar_pdfs=args.descargar_pdfs,
+            incluir_cedulas_websi=args.incluir_cedulas_websi,
+            pestana_nueva=args.pestana_nueva,
+            ignorar_bloqueo_fijo=args.ignorar_bloqueo_fijo,
+            max_pdfs=args.max_pdfs,
+            fuero_carpeta=fuero_obj,
+            etiqueta_caso=caso_obj,
+        )
+        if args.armar_pre_despacho and not es_dry_run:
+            resultado["pre_despacho_unificado"] = armar_bandeja_pre_revision_unificada(
+                resultado.get("resultados", []), fecha_slug=ahora_bo().strftime("%Y%m%d")
+            )
+        if not es_dry_run:
+            try:
+                from memoria_modelos_db import sincronizar_cerebros_federados
+                sincronizar_cerebros_federados()
+            except Exception as e_fed:
+                logging.warning(f"Aviso al sincronizar cerebros federados: {e_fed}")
+        print(json.dumps(resultado, indent=2, ensure_ascii=False))
+    else:
+        ejecutar_sincronizacion(solo_login=args.login, solo_memoria=args.solo_memoria, solo_escanear=args.solo_escanear)

@@ -1,0 +1,39 @@
+{
+  "model": "Gemini 4 Neon (High)",
+  "modelProvider": "gemini",
+  "permissions": {
+    "allow": [
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/gestor_sirej.py --help)",
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/gestor_sirej.py --auditar-actuados --nurej 10110331 --ejecutar)",
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/memoria_modelos_db.py --guardar-json \u003c(echo '{\"nurej\": \"10110331\", \"caso_frente\": \"Marcela Vargas\", \"tipo_registro\": \"CRUCE_SIREJ_VIVO\", \"titulo\": \"Cruce y Auditoría SIREJ: NUREJ 10110331 (Marcela Vargas)\", \"resumen_corto\": \"Auditoría viva en SIREJ. Estado HABILITADO. Última actuación: NOTIFICADO POR SIREJ-WEB el 28/11/2026. Memorial Cargo 18611748 recepcionado y proveído el 27/11/2026. Candado de NUREJ FIJO respetado.\", \"contenido_completo\": \"**Cruce y Auditoría SIREJ en Vivo (29/11/2026)**\\n\\n- **NUREJ:** `10110331` (Marcela_Vargas_Lab4)\\n- **Estado SIREJ:** `HABILITADO` (Con Sentencia).\\n- **Respeto a Candado:** El bloqueo de NUREJ FIJO (orden expresa de no cambiar en Chrome) se ha mantenido intacto; la verificación se hizo en una pestaña aislada efímera.\\n\\n**Actuaciones Críticas:**\\n- El memorial enviado por plataforma (**Cargo 18611748** el 27/11/2026 a las 06:47:10) ha sido exitosamente recepcionado y proveído en el sistema (actuado coincidente de `NOTIFICACION A PARTES` el 27/11/2026 a las 15:44:10). Dictamen de cruce: `RECEPCIONADO_Y_PROVEIDO_OK`.\\n- El último actuado registrado en seguimiento general es del **28/11/2026 a las 01:06:58** (`NOTIFICADO POR SIREJ-WEB`).\\n\\n**Sujetos Procesales Reconocidos en Plataforma:**\\n- `CLINICA VASER LIPO CENTER` (Denunciado)\\n- `IGNACIO PASTOR TAPIA VARGAS` (Denunciado)\\n- `MARCELA IVONNE VARGAS VARGAS` (Denunciante)\\n- `EDWIN TARRAGA GUTIERRES` (Dte. Representante)\\n\\n*(El escudo anti-WebSI protegió de descargas involuntarias para evitar marcar lectura prematura de 265 cédulas de notificación)*.\", \"cargos_sirej\": \"18611748\"}') --sincronizar-md)",
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/memoria_modelos_db.py --guardar-json /Users/kuchimac/CONSORCIO_SIREJ_MASTER/reporte_marcela_auditoria.json --sincronizar-md)",
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/memoria_modelos_db.py --guardar-json \u003c(echo '{\"nurej\": \"10110331\", \"caso_frente\": \"Marcela Vargas\", \"tipo_registro\": \"LINEA_TIEMPO_FORENSE\", \"titulo\": \"Reporte Forense de Línea de Tiempo: Expediente Paralelo en NUREJ 10110331\", \"resumen_corto\": \"Línea de tiempo forense detecta expediente paralelo, asimetría probatoria, cercenamiento de \u003e285 fojas en el testimonio de apelación y ocultamiento de memoriales de defensa (Cargos 18260472, 18545685, 18551905, 18611749).\", \"contenido_completo\": \"**REPORTE FORENSE DE LÍNEA DE TIEMPO Y AUDITORÍA SIREJ — NUREJ 10110331**\\n\\n**1. ANOMALÍAS DETECTADAS (EXPEDIENTE PARALELO)**\\n- **Unilateralidad y Borrado Selectivo:** Visibilidad del 100% de la actora frente a la **supresión/ocultamiento de los recursos críticos de la defensa** (Cargos `18260472`, `18545685`, `18551905` de 56 págs, y `18611748`).\\n- **Mutilación Física y Digital:** Salto injustificado de `\u003e415` fojas (ordenadas en `ACT_370` el 10/11) a solo `Fs. 131` en el Testimonio (`ACT_386` el 18/11), consolidando un **cercenamiento de ~285 fojas**.\\n- **Autos Fantasma:** Auto de Allanamiento s/n de `27/11/2026`, notificado por cédulas 133-134, pero **ausente** de ACTUADOS.\\n- **Desvío de Cargos:** El Cargo `18611749` (`10B`, Resguardo Doble Alzada) fue desviado ilegítimamente al archivo `GENE-88`.\\n\\n**2. LÍNEA DE TIEMPO FORENSE (HITOS CLAVE RECIENTES)**\\n- **10/11/2026:** `ACT_370` ordena remisión con más de 415 fojas.\\n- **12/11/2026:** Apremio asimétrico en \u003c24h (`Mandamiento 32/2026`). Ingreso del Cargo `18545685` silenciado.\\n- **13/11/2026:** Cargo `18551905` (Reposición / Apelación, 56 págs), sin proveer.\\n- **18/11/2026:** `ACT_386` sube Testimonio con solo `Fs. 131` (mutilado).\\n- **20/11/2026:** Alzada radicada en Sala Social 1ª.\\n- **24/11/2026:** Cargo `18597483` (Sala Social 1ª) entra al sistema, ausente en ACTUADOS.\\n- **27/11/2026:** Ingresan Cargos `18611748` (`10A`) en EXTERNO y `18611749` (`10B`) desviado a ARCHIVO GENE-88. Auto s/n de allanamiento (sin registro en ACTUADOS), notificado vía Cédulas 133-134.\\n- **28/11/2026:** Ráfaga de 139 registros WEBSI marca lectura asimétrica de 134 cédulas. Cargo `18611748` recepcionado.\", \"cargos_sirej\": \"18260472, 18545685, 18551905, 18611748, 18611749, 18597483\"}') --sincronizar-md)",
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/memoria_modelos_db.py --guardar-json /Users/kuchimac/CONSORCIO_SIREJ_MASTER/reporte_marcela_timeline.json --sincronizar-md)",
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/memoria_modelos_db.py --guardar-json /Users/kuchimac/CONSORCIO_SIREJ_MASTER/espera_marcela.json --sincronizar-md)",
+      "command(python3 -c \"import json; f=open('/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Vargas_Lab4/capturas_vivas_20261129_183421/xhr_verificado_10110331_id_301042.json', 'r'); d=json.load(f); print(d.keys())\")",
+      "command(python3 -c \"import json; f=open('/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Vargas_Lab4/capturas_vivas_20261129_183421/xhr_verificado_10110331_id_301042.json', 'r'); d=json.load(f); print(d['xhr_raw'].keys())\")",
+      "command(python3 -c \"import json; f=open('/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Vargas_Lab4/capturas_vivas_20261129_183421/xhr_verificado_10110331_id_301042.json', 'r'); d=json.load(f); print(d['xhr_raw']['seguimiento'][0] if d['xhr_raw']['seguimiento'] else 'empty')\")",
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/memoria_modelos_db.py --sincronizar-md)",
+      "command(/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/gestor_sirej.py --sincronizar)",
+      "command(grep)",
+      "command(find /Users/kuchimac/CONSORCIO_SIREJ_MASTER -type f \\( -name \"*18615286*\" -o -name \"*18615289*\" -o -name \"*18615298*\" -o -name \"*18618093*\" -o -name \"*18618094*\" \\))",
+      "command(find /Users/kuchimac/CONSORCIO_SIREJ_MASTER -type f -name \"*CARGO_SIREJ*\" -name \"*10110331*\")",
+      "command(cp)",
+      "command(lp)",
+      "command(find /Users/kuchimac/CONSORCIO_SIREJ_MASTER -type f -name \"*10110331*\")",
+      "command(find /Users/kuchimac -type f \\( -name \"*18618093*\" -o -name \"*18618094*\" \\) 2\u003e/dev/null)",
+      "command(curl -s http://localhost:9222/json)",
+      "command(pdftotext)",
+      "command(find /Users/kuchimac/Downloads /Users/kuchimac/Desktop -name \"*18618093*\" -o -name \"*18618094*\")"
+    ]
+  },
+  "statusLine": {
+    "type": "",
+    "command": "",
+    "enabled": true
+  },
+  "trustedWorkspaces": [
+    "/Users/kuchimac",
+    "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /fernansda"
+  ]
+}

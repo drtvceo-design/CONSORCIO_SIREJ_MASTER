@@ -1,0 +1,60 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20260930_33b0a1af_2f149195.pdf",
+  "estado": "SUCCESS",
+  "tokens": 53118,
+  "resultado": {
+    "accion_inmediata": "Proveer recaudos de ley dentro de las 48 horas bajo protesta y/o plantear Explicación, Complementación y Enmienda (Art. 226.III CPC) por los errores de fojas ('371-272' y '385391') y el Auto sin numeración.",
+    "archivo": "SIREJ_10140091_ACTUADO_20260930_33b0a1af_2f149195.pdf",
+    "fecha_documento": "30 de septiembre de 2026",
+    "fojas_identificadas": [
+      "fs. 1-22",
+      "fs. 23-28 vlta",
+      "fs. 29-31",
+      "fs. 32-38",
+      "fs. 40-41 y vlta",
+      "fs. 55-58 y vlta",
+      "fs. 76-77",
+      "fs. 88-91",
+      "fs. 92-95",
+      "fs. 97-100 y vlta",
+      "fs. 101-221 y vlta",
+      "fs. 224-274",
+      "fs. 275-292 y vlta",
+      "fs. 294-352 y vlta",
+      "fs. 353-355",
+      "fs. 356-364",
+      "fs. 365-367 y vlta",
+      "fs. 368-370",
+      "fs. 371-272 (ERROR)",
+      "fs. 379-384 y vlta",
+      "fs. 385391 (ERROR)",
+      "fs. 397-398",
+      "fs. 399-429",
+      "fs. 430-441 y vlta",
+      "fs. 442-449",
+      "fs. 446-447 y vlta",
+      "fs. 450-454",
+      "fs. 455-505",
+      "fs. 493-504",
+      "fs. 513-518",
+      "fs. 519-520",
+      "fs. 523-524"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario.",
+    "normas_bolivianas_aplicables": [
+      "Art. 259 CPC (Ley N° 439) - Provisión de recaudos",
+      "Arts. 279 y ss. CPC (Ley N° 439) - Compulsa",
+      "Art. 226.III CPC (Ley N° 439) - Explicación, Complementación y Enmienda"
+    ],
+    "nurej": "10140091",
+    "plazo_critico": "48 horas para provisión de recaudos (Art. 259 del CPC citado expresamente en la resolución).",
+    "resumen_ejecutivo": "Auto interlocutorio sin número que concede recurso de compulsa ordenando la remisión de testimonio a la Sala Social y Administrativa. Enumera una cantidad masiva de fojas con errores tipográficos críticos ('371-272' y '385391') e invoca el Art. 259 del CPC para el pago de recaudos de ley.",
+    "tipo_documento": "Auto Interlocutorio de Concesión de Compulsa",
+    "vicios_o_contradicciones": [
+      "Auto N° en blanco: Falta el número de la resolución.",
+      "Incongruencia retroactiva de foliación: Ordena testimonio de 'fs. 371-272', lo que es un absurdo lógico.",
+      "Error tipográfico en foliación: Menciona 'fs. 385391' sin el guion separador.",
+      "Contradicción en base normativa: Aplica el Art. 259 del CPC (propio de la apelación) a un recurso de COMPULSA."
+    ]
+  }
+}

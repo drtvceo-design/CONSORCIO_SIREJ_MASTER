@@ -1,0 +1,96 @@
+{
+  "nurej": "10216301",
+  "fuero": "04_MAGISTRATURA_DISCIPLINARIO",
+  "caso": "Magis_Nuevo_10216301",
+  "unidad": "JUZGADO DISCIPLINARIO 1.",
+  "fecha_generacion_bo": "2026-11-29 14:49:32 -0400",
+  "solo_pre_despacho_cero_envios": true,
+  "motivos_inclusion": [
+    "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10216301__08B_Magis_JD1_Subsanacion_Preventiva_72h (2026-11-27 13:47:47 -0400)."
+  ],
+  "piezas_individuales": [
+    {
+      "orden": 1,
+      "categoria": "ANEXO_QR_BASE",
+      "archivo": "01_ANEXO_QR_BASE_anexo_civil_qr.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/anexo_civil_qr.pdf",
+      "bytes": 338786,
+      "mb": 0.323,
+      "sha256": "e37192111b11ff2bf082614e408db9a191f6f3bdf70886337c80a040be97ae63"
+    },
+    {
+      "orden": 2,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "02_CARGO_PREVIO_12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301__COMPROBANTE_01__CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134746_A4_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10216301_Magis_Nuevo_10216301/12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301__COMPROBANTE_01__CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134746_A4_1PAG_A4.pdf",
+      "bytes": 179535,
+      "mb": 0.171,
+      "sha256": "dea776fe3f83e61846eb2b7d4df45be2249c1544256a075a69dc5aba9279e69c"
+    },
+    {
+      "orden": 3,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "03_CARGO_PREVIO_12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10216301_Magis_Nuevo_10216301/12__ENVIAR_A_JUZGADO_DISCIPLINARIO_1__NUREJ_10216301__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "bytes": 384922,
+      "mb": 0.367,
+      "sha256": "e578ed223e8a8e40d3069fb1b0b41044c46d34594112d6887039a87712516299"
+    },
+    {
+      "orden": 4,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "04_CARGO_PREVIO_CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134650_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10216301_Magis_Nuevo_10216301/CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134650_A4.pdf",
+      "bytes": 196437,
+      "mb": 0.187,
+      "sha256": "b0b4462be145a68e939b13958dbccd7483c3a0273c7e6ef78115b6093baca80d"
+    },
+    {
+      "orden": 5,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "05_CARGO_PREVIO_CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134746_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10216301_Magis_Nuevo_10216301/CARGO_SIREJ_10216301_08B_Magis_JD1_10216301_Subsanacion_72h_20261127_134746_A4.pdf",
+      "bytes": 180074,
+      "mb": 0.172,
+      "sha256": "f950e11de389f8e0ab9f4fec35cedaae0007810015993c5917168b51267427b4"
+    },
+    {
+      "orden": 8,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "08_RESOLUCION_INTERNA_SIREJ_SIREJ_10216301_ACTUADO_20261126_d269d147_483baba5.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/pdfs_internos/SIREJ_10216301_ACTUADO_20261126_d269d147_483baba5.pdf",
+      "bytes": 96151,
+      "mb": 0.092,
+      "sha256": "483baba5abed928b343707453aa24238b0191e4d4fcd9b31b46ba92fb3a4f5d9"
+    },
+    {
+      "orden": 9,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "09_CAPTURA_VIVA_SIREJ_02_10216301_ACTUADOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/02_10216301_ACTUADOS.pdf",
+      "bytes": 209197,
+      "mb": 0.2,
+      "sha256": "32b2882f113a2f7b8beabe385c76af09a3e4562cad3aa2c253d5eb8a4fa40fda"
+    },
+    {
+      "orden": 10,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "10_CAPTURA_VIVA_SIREJ_03_10216301_DOCUMENTOS_EXTERNOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/04_MAGISTRATURA_DISCIPLINARIO/10216301_Magis_Nuevo_10216301/capturas_vivas_20261129_144745/03_10216301_DOCUMENTOS_EXTERNOS.pdf",
+      "bytes": 203759,
+      "mb": 0.194,
+      "sha256": "0a7739257439d0dfa14a1204427989b87f501b395a38d75aeb482662962e89c7"
+    }
+  ],
+  "tomos_unificados": [
+    {
+      "tomo": 1,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10216301_TOMO_01.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10216301/ANEXO_PRUEBAS_UNIFICADO_10216301_TOMO_01.pdf",
+      "bytes": 1753324,
+      "mb": 1.672,
+      "menor_9_5_mb": true,
+      "sha256": "b3b72d90f654a3bfed6c156c209c5464ee217d5a95f4f0ddd56ecf1b5306c7bf"
+    }
+  ]
+}

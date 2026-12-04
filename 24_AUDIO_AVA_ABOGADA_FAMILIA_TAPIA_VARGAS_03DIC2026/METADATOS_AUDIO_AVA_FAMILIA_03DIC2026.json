@@ -1,0 +1,76 @@
+{
+  "duracion_segundos": 1552.3,
+  "duracion_mmss": "25:52",
+  "voz": "Vindemiatrix",
+  "modelo": "gemini-3.8-flash-tts",
+  "archivos": {
+    "mp3_hd": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/24_AUDIO_AVA_ABOGADA_FAMILIA_TAPIA_VARGAS_03DIC2026/AUDIO_AVA_ABOGADA_FAMILIA_TAPIA_VARGAS_03DIC2026.mp3",
+      "mb": 35.53
+    },
+    "m4a_hd": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/24_AUDIO_AVA_ABOGADA_FAMILIA_TAPIA_VARGAS_03DIC2026/AUDIO_AVA_ABOGADA_FAMILIA_TAPIA_VARGAS_03DIC2026.m4a",
+      "mb": 29.38
+    },
+    "m4a_whatsapp": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/24_AUDIO_AVA_ABOGADA_FAMILIA_TAPIA_VARGAS_03DIC2026/AUDIO_AVA_WHATSAPP_FAMILIA_TAPIA_VARGAS_03DIC2026.m4a",
+      "mb": 10.39
+    },
+    "markdown": {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/24_AUDIO_AVA_ABOGADA_FAMILIA_TAPIA_VARGAS_03DIC2026/INFORME_COMPLETO_AVA_ABOGADA_FAMILIA_TAPIA_VARGAS_03DIC2026.md",
+      "kb": 28.8
+    }
+  },
+  "capitulos": [
+    {
+      "slug": "01_Saludo_de_AVA_a_la_Familia",
+      "titulo": "Saludo de AVA a Don Freddy, Doña Lucía, Daniel y Alejandra — El Punto de Inflexión",
+      "duracion_seg": 127.2
+    },
+    {
+      "slug": "02_Banco_Ganadero_Corralito_Revertido_SEPREC_ASFI",
+      "titulo": "Banco Ganadero S.A. (Juzgado 7° Civil, Sala Civil 2ª y Juzgado 14° Civil) — Habitabilidad, SEPREC, ASFI y Corralito Revertido",
+      "duracion_seg": 247.1
+    },
+    {
+      "slug": "03_Banco_BISA_Mentira_SEPREC_y_Bloqueo",
+      "titulo": "Banco BISA S.A. (Juzgado 14° Civil y Juzgado 11° Civil) — Desenmascaramiento ante el SEPREC y Freno hasta 2027",
+      "duracion_seg": 132.3
+    },
+    {
+      "slug": "04_Gran_Victoria_Auto_de_Vista_Marcela_Socio_Cuotista",
+      "titulo": "La Gran Victoria de Hoy — Caso Marcela Vargas y la Jurisprudencia del Socio Cuotista (Auto de Vista N° 223/2026)",
+      "duracion_seg": 129.9
+    },
+    {
+      "slug": "05_Caja_Nacional_de_Salud_Mutacion_Frenada_en_Seco",
+      "titulo": "Caja Nacional de Salud (CNS) — Retroceso en Septiembre, Intento de Mutación de Persona Natural a Jurídica y Freno en Seco Hoy",
+      "duracion_seg": 111.9
+    },
+    {
+      "slug": "06_Lisandro_contra_las_Cuerdas_y_Bloqueo_a_Palacios",
+      "titulo": "Lisandro Camacho contra las Cuerdas y Bloqueo Total al Abogado Desleal Palacios",
+      "duracion_seg": 157.5
+    },
+    {
+      "slug": "07_Lalo_Hoffmann_Casa_Pokonas_Usureros_Rojas_y_Santiestevez",
+      "titulo": "Posición Segura con Lalo Hoffmann, Casa Pokonas, Usureros Rojas, Lote La Florida y Desalojo a Santiestévez",
+      "duracion_seg": 132.8
+    },
+    {
+      "slug": "08_Todos_los_Laborales_Bloqueados_y_Citacion_Civil_a_Sarah_y_Cecilia",
+      "titulo": "Todos los Procesos Laborales Bloqueados Uno por Uno y el Nacimiento de los Juicios Civiles en Contra (Sarah y Cecilia ya Citadas)",
+      "duracion_seg": 171.4
+    },
+    {
+      "slug": "09_Contraataque_2027_Repeticion_Penales_y_Danos_y_Perjuicios",
+      "titulo": "El Cambio de Papel para 2027 — De Demandado a Demandante: Acciones Penales, Repetición y Daños y Perjuicios",
+      "duracion_seg": 115.8
+    },
+    {
+      "slug": "10_Cierre_Tranquilizador_para_Freddy_Lucia_Daniel_y_Alejandra",
+      "titulo": "Mensaje Final de Calma, Orgullo y Esperanza para Don Freddy, Doña Lucía, Daniel y Alejandra",
+      "duracion_seg": 153.4
+    }
+  ]
+}

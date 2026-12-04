@@ -1,0 +1,178 @@
+{
+  "nurej": "10169733",
+  "fuero": "02_LABORAL_CNS",
+  "caso": "Sarah_Lab3",
+  "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 3.",
+  "fecha_generacion_bo": "2026-11-29 14:37:07 -0400",
+  "solo_pre_despacho_cero_envios": true,
+  "motivos_inclusion": [
+    "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10169733__06_ArchivoDirecto_SalaSocial1_18168005_Sarah_Queja_9Anexos (2026-11-26 21:09:01 -0400).",
+    "ENVIO LOCAL SIN REFLEJO EN DOCUMENTOS EXTERNOS: 10169733__06B_Juzgado3Lab_Sarah_Martirio_Espejo_Pruebas (2026-11-27 13:57:10 -0400)."
+  ],
+  "piezas_individuales": [
+    {
+      "orden": 1,
+      "categoria": "ANEXO_QR_BASE",
+      "archivo": "01_ANEXO_QR_BASE_anexo_laboral_srl_qr.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/anexo_laboral_srl_qr.pdf",
+      "bytes": 1477545,
+      "mb": 1.409,
+      "sha256": "e517ae1ca89e8c9e94e8549a2ee129e82bac5e4c31be7b11bb38067a4e477fd0"
+    },
+    {
+      "orden": 2,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "02_CARGO_PREVIO_06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733__COMPROBANTE_01__CARGO_SIREJ_SALA_SOCIAL_1RA_18168005_10169733_20261126_210901_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10169733_Sarah_Lab3/06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733__COMPROBANTE_01__CARGO_SIREJ_SALA_SOCIAL_1RA_18168005_10169733_20261126_210901_1PAG_A4.pdf",
+      "bytes": 173451,
+      "mb": 0.165,
+      "sha256": "85bd39fdc621ade6fb5c3ccf8f82a28e69abd808ce6aac7e119f9bbc23e3251c"
+    },
+    {
+      "orden": 3,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "03_CARGO_PREVIO_06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10169733_Sarah_Lab3/06__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10169733__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "bytes": 413332,
+      "mb": 0.394,
+      "sha256": "b46ad3ddc3f6854781e26a3891187aad730ca027a224f8576a0393e6c003306c"
+    },
+    {
+      "orden": 4,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "04_CARGO_PREVIO_37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10169733__COMPROBANTE_01__CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135709_A4_1PAG_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10169733_Sarah_Lab3/37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10169733__COMPROBANTE_01__CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135709_A4_1PAG_A4.pdf",
+      "bytes": 136183,
+      "mb": 0.13,
+      "sha256": "9999b9714a06e2021930309648e63a3d2b98fd0cbea7472f8cc56a594d268ed0"
+    },
+    {
+      "orden": 5,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "05_CARGO_PREVIO_37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10169733__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10169733_Sarah_Lab3/37__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10169733__PAQUETE_COMPLETO_CONFIRMACION_MAS_1_COMPROBANTE_S_A4.pdf",
+      "bytes": 375228,
+      "mb": 0.358,
+      "sha256": "060676ea8051a8258a2b2fd456e9ce0922f32dcd0aa182ad37dd3d052d13a706"
+    },
+    {
+      "orden": 6,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "06_CARGO_PREVIO_CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135621_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10169733_Sarah_Lab3/CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135621_A4.pdf",
+      "bytes": 216323,
+      "mb": 0.206,
+      "sha256": "17245517ef91fecb9f4c53b95371fc9ecd3c466593af58afaab2ab7d2e2730e9"
+    },
+    {
+      "orden": 7,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "07_CARGO_PREVIO_CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135709_A4.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10169733_Sarah_Lab3/CARGO_SIREJ_10169733_06B_Juzgado3Lab_Sarah_Espejo_Pruebas_20261127_135709_A4.pdf",
+      "bytes": 142399,
+      "mb": 0.136,
+      "sha256": "7cd7b85a076312ff522d8a1e568509c4c80b83dbf9ab3584b70de40bafa4aedd"
+    },
+    {
+      "orden": 8,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "08_CARGO_PREVIO_CARGO_SIREJ_SALA_SOCIAL_1RA_18168005_10169733_20261126_210901.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10169733_Sarah_Lab3/CARGO_SIREJ_SALA_SOCIAL_1RA_18168005_10169733_20261126_210901.pdf",
+      "bytes": 276834,
+      "mb": 0.264,
+      "sha256": "666044a848fc273b5cddc23d4a9fe73847b8d264ec885f392c4056231fd502c4"
+    },
+    {
+      "orden": 9,
+      "categoria": "CARGO_PREVIO",
+      "archivo": "09_CARGO_PREVIO_CARGO_Y_TICKET_COMPLETO_CON_NUREJ_10169733_SALA_SOCIAL_1RA_18611679.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/03_CARGOS_ENVIADOS/00_RECOPILACION_POR_NUREJ_ACTIVO_Y_NO_ACTIVO/01_NUREJS_ACTIVOS_HABILITADOS/10169733_Sarah_Lab3/CARGO_Y_TICKET_COMPLETO_CON_NUREJ_10169733_SALA_SOCIAL_1RA_18611679.pdf",
+      "bytes": 263412,
+      "mb": 0.251,
+      "sha256": "00c2b381b116f440cde6cd6c783032495af0d276e173790a57ca172b39f5422f"
+    },
+    {
+      "orden": 14,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "14_RESOLUCION_INTERNA_SIREJ_SIREJ_10169733_ACTUADO_20261119_0db3b095_887f8e90.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261119_0db3b095_887f8e90.pdf",
+      "bytes": 81423,
+      "mb": 0.078,
+      "sha256": "887f8e9064016448980f336709ae5a1493adaf74e9e6be503370e82ee9327c2f"
+    },
+    {
+      "orden": 15,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "15_RESOLUCION_INTERNA_SIREJ_SIREJ_10169733_ACTUADO_20261118_f95b03e6_369ed444.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261118_f95b03e6_369ed444.pdf",
+      "bytes": 58459,
+      "mb": 0.056,
+      "sha256": "369ed444c9d4bada9056296c42be1f9775ae7a82c8cdb543eb88cba31ccf6bab"
+    },
+    {
+      "orden": 16,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "16_RESOLUCION_INTERNA_SIREJ_SIREJ_10169733_ACTUADO_20261117_d04c2ff1_e2c74aae.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261117_d04c2ff1_e2c74aae.pdf",
+      "bytes": 8767530,
+      "mb": 8.361,
+      "sha256": "e2c74aaee0fa2814c0b8446dcbe273573a32e7cc1e6485ed850f38f7af590214"
+    },
+    {
+      "orden": 17,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "17_RESOLUCION_INTERNA_SIREJ_SIREJ_10169733_ACTUADO_20261112_16f812cd_58ad19eb.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261112_16f812cd_58ad19eb.pdf",
+      "bytes": 63177,
+      "mb": 0.06,
+      "sha256": "58ad19eb19c6c95fb97d1880f95bb61a1f096bb0e7ec4b1a5674967320c5e370"
+    },
+    {
+      "orden": 18,
+      "categoria": "RESOLUCION_INTERNA_SIREJ",
+      "archivo": "18_RESOLUCION_INTERNA_SIREJ_SIREJ_10169733_ACTUADO_20261110_780385ac_251eb386.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/pdfs_internos/SIREJ_10169733_ACTUADO_20261110_780385ac_251eb386.pdf",
+      "bytes": 87027,
+      "mb": 0.083,
+      "sha256": "251eb3862ea9298d8817d15f016a026f0235b7e143c8af1b454b25ac43a4619f"
+    },
+    {
+      "orden": 19,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "19_CAPTURA_VIVA_SIREJ_02_10169733_ACTUADOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/capturas_vivas_20261129_142706/02_10169733_ACTUADOS.pdf",
+      "bytes": 529960,
+      "mb": 0.505,
+      "sha256": "ec141a6f8d52316f48f34c3f03842ce27efcddcc26f644a922b9e82c00438161"
+    },
+    {
+      "orden": 20,
+      "categoria": "CAPTURA_VIVA_SIREJ",
+      "archivo": "20_CAPTURA_VIVA_SIREJ_03_10169733_DOCUMENTOS_EXTERNOS.pdf",
+      "origen": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10169733_Sarah_Lab3/capturas_vivas_20261129_142706/03_10169733_DOCUMENTOS_EXTERNOS.pdf",
+      "bytes": 204330,
+      "mb": 0.195,
+      "sha256": "5e904d071ba94539c77784acdaa2fb888b20a37fd8bcb4a31667d62d949e9d15"
+    }
+  ],
+  "tomos_unificados": [
+    {
+      "tomo": 1,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10169733_TOMO_01.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10169733/ANEXO_PRUEBAS_UNIFICADO_10169733_TOMO_01.pdf",
+      "bytes": 9460731,
+      "mb": 9.022,
+      "menor_9_5_mb": true,
+      "sha256": "2002d42f0550ac564d21fc265cc50bda1aaa31104e48875cdbadf0bcc4d1c0f8"
+    },
+    {
+      "tomo": 2,
+      "archivo": "ANEXO_PRUEBAS_UNIFICADO_10169733_TOMO_02.pdf",
+      "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10169733/ANEXO_PRUEBAS_UNIFICADO_10169733_TOMO_02.pdf",
+      "bytes": 3478096,
+      "mb": 3.317,
+      "menor_9_5_mb": true,
+      "sha256": "2864b727136afb8149e2185e1b5675836cf919215db6ed253ff9594c5be04573"
+    }
+  ]
+}

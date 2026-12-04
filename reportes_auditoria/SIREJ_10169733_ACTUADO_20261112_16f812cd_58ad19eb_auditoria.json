@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10169733_ACTUADO_20261112_16f812cd_58ad19eb.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50715,
+  "resultado": {
+    "accion_inmediata": "Interponer Recurso de Reposición (con alternativa de apelación) observando el truncamiento del NUREJ (10), la causa en blanco, la falta de fundamentación al rechazar el Otrosí y el error sobre el ente rector del RPA (Ministerio de Justicia, no de Gobierno). Presentar ad cautelam el certificado RPA (credencial/impresión) dentro de los 3 días.",
+    "archivo": "SIREJ_10169733_ACTUADO_20261112_16f812cd_58ad19eb.pdf",
+    "fecha_documento": "12 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "Juzgado de Partido 3º de Trabajo, SS, Adm., Coactivo Fiscal y Tributario. (TRIBUNAL DEPARTAMENTAL DE JUSTICIA DE CHUQUISACA)",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Debido Proceso y Fundamentación)",
+      "Art. 122 CPE (Nulidad de actos de quienes usurpan funciones que no les competen)",
+      "Ley N° 387 del Ejercicio de la Abogacía (RPA dependiente del Ministerio de Justicia, no de Gobierno)",
+      "Art. 253 y 254 Ley N° 439 - CPC (Recurso de Reposición)"
+    ],
+    "nurej": "10 (Encabezado truncado, presumiblemente corresponde al 10169733)",
+    "plazo_critico": "TRES días (para presentación de certificado de registro en el RPA)",
+    "resumen_ejecutivo": "Decreto del Juzgado 3º de Partido de Trabajo que ordena desglose, rechaza un Otrosí formulando juicios de valor subjetivos sobre la terminología del abogado y lo conmina a presentar certificado RPA en 3 días. Evidencia un encabezado mutilado (NUREJ '10' y CAUSA en blanco) e incurre en error inexcusable al citar al Ministerio de Gobierno como responsable del RPA (competencia privativa del Ministerio de Justicia).",
+    "tipo_documento": "Decreto / Providencia",
+    "vicios_o_contradicciones": [
+      "Encabezado truncado: El NUREJ indica '10' y el campo CAUSA está en blanco.",
+      "Falta de fundamentación: Rechaza el Otrosí basándose en apreciaciones subjetivas sobre 'terminologías' sin citar norma jurídica alguna.",
+      "Error institucional e incompetencia: Atribuye el registro del RPA al 'Ministerio de Gobierno' cuando por Ley N° 387 corresponde al Ministerio de Justicia y Transparencia Institucional."
+    ]
+  }
+}

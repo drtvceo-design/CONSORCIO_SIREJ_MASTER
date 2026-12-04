@@ -1,0 +1,6 @@
+{
+  "archivo": "SIREJ_10140091_ACTUADO_20260925_34e68302_d1c50649.pdf",
+  "estado": "ERROR",
+  "error": "error: agent executor error: generating and executing: Error 429, Message: Resource has been exhausted (e.g. check quota)., Status: RESOURCE_EXHAUSTED, Details: []\nAGY_ERROR: {\"short_error\":\"agent executor error: generating and executing: Error 429, Message: Resource has been exhausted (e.g. check quota)., Status: RESOURCE_EXHAUSTED, Details: []\",\"status\":\"RESOURCE_EXHAUSTED\",\"error_code\":429,\"code_kind\":\"http\",\"retryable\":true,\"error_id\":\"d061ed6b-beb9-47fa-95a9-24ca091fec63-9\"}",
+  "resultado": {}
+}

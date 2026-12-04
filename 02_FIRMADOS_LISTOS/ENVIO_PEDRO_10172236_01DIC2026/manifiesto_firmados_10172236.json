@@ -1,0 +1,60 @@
+{
+  "juzgado_3_18010003": [
+    {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_PEDRO_10172236_01DIC2026/01_JUZGADO_3_TRABAJO__NUREJ_10172236__PEDRO_CHAVEZ_INCIDENTE_NULIDAD_CUADERNO_PARALELO_FIRMADO_QR_A4.pdf",
+      "pages": 9,
+      "bytes": 825299,
+      "mb": 0.787,
+      "b64_len": 1100400,
+      "sha256": "d06e7379fe35d8b5ce911b4efb48fa7471e06ab62f468624de82fdeb97495191",
+      "blanks": []
+    },
+    {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_PEDRO_10172236_01DIC2026/02_JUZGADO_3_TRABAJO__NUREJ_10172236__DOSSIER_17_PRUEBAS_SHA256_TOMO_I_DE_II_A4.pdf",
+      "pages": 10,
+      "bytes": 1016542,
+      "mb": 0.969,
+      "b64_len": 1355392,
+      "sha256": "e2c775e4a195b72eb1447522c51a6dc7f00346c006407d8a7b9fd75161032d2c",
+      "blanks": []
+    },
+    {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_PEDRO_10172236_01DIC2026/03_JUZGADO_3_TRABAJO__NUREJ_10172236__DOSSIER_17_PRUEBAS_SHA256_TOMO_II_DE_II_QR_SEPREC_A4.pdf",
+      "pages": 10,
+      "bytes": 1018621,
+      "mb": 0.971,
+      "b64_len": 1358164,
+      "sha256": "452af886ae2ffd8740230ba4ec31d9eb798507a6d9b70d454a85644220cdaa78",
+      "blanks": []
+    }
+  ],
+  "sala_social_1ra_18168005": [
+    {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_PEDRO_10172236_01DIC2026/01_SALA_SOCIAL_1RA__NUREJ_10172236__PEDRO_CHAVEZ_INCIDENTE_ESPEJO_NULIDAD_CUADERNO_PARALELO_Y_CONTROL_ALZADA_FIRMADO_QR_A4.pdf",
+      "pages": 9,
+      "bytes": 835452,
+      "mb": 0.797,
+      "b64_len": 1113936,
+      "sha256": "7d88e029297b2776c9a35b1f21da7dcda62eda0785e64ab88e72bc7ddcaa866a",
+      "blanks": []
+    },
+    {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_PEDRO_10172236_01DIC2026/02_SALA_SOCIAL_1RA__NUREJ_10172236__DOSSIER_17_PRUEBAS_SHA256_TOMO_I_DE_II_A4.pdf",
+      "pages": 10,
+      "bytes": 1016542,
+      "mb": 0.969,
+      "b64_len": 1355392,
+      "sha256": "e2c775e4a195b72eb1447522c51a6dc7f00346c006407d8a7b9fd75161032d2c",
+      "blanks": []
+    },
+    {
+      "path": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/02_FIRMADOS_LISTOS/ENVIO_PEDRO_10172236_01DIC2026/03_SALA_SOCIAL_1RA__NUREJ_10172236__DOSSIER_17_PRUEBAS_SHA256_TOMO_II_DE_II_QR_SEPREC_A4.pdf",
+      "pages": 10,
+      "bytes": 1018621,
+      "mb": 0.971,
+      "b64_len": 1358164,
+      "sha256": "452af886ae2ffd8740230ba4ec31d9eb798507a6d9b70d454a85644220cdaa78",
+      "blanks": []
+    }
+  ]
+}

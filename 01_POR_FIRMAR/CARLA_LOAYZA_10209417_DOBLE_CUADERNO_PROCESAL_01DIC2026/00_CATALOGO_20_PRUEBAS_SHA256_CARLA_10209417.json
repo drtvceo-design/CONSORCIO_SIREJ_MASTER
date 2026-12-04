@@ -1,0 +1,222 @@
+[
+  {
+    "codigo": "P-01",
+    "titulo": "Extracción Oficial Servidor SIREJ Chuquisaca (144 Actuados · Estado Falso «CON SENTENCIA» · Externos=0)",
+    "archivo": "P01_EXTRACCION_VIVA_SIREJ_144_ACTUADOS_10209417_01DIC2026.pdf",
+    "ruta_original": "/Users/kuchimac/.gemini/antigravity/brain/f1de316c-b594-4c2c-aba2-3257c29eb275/scratch/P01_EXTRACCION_VIVA_SIREJ_144_ACTUADOS_10209417_01DIC2026.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/01__P-01__P01_EXTRACCION_VIVA_SIREJ_144_ACTUADOS_10209417_01DIC2026.pdf",
+    "paginas": 2,
+    "bytes": 221346,
+    "sha256": "f550edcb5ab558532c59d2a4a7c4288d9d5ac63b35346039bc998a72442b7775",
+    "valor_probatorio": "Prueba informática madre (idexpediente=447836, 01/12/2026 17:42:49): certifica «estado: CON SENTENCIA» sin sentencia, «casillero: false», «externos: 0», 0 actuaciones el 16/10/2026, Autos (-) grabados el 12/11/2026 y Cargo 18563088 congelado desde el 17/11/2026."
+  },
+  {
+    "codigo": "P-02",
+    "titulo": "1er Actuado Mutilado a «NUREJ: 10» — Decreto de 20/08/2026 (vs. SIREJ N° 33 idseg=18182247)",
+    "archivo": "New Doc 08-21-2026 08.50.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/New Doc 08-21-2026 08.50.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/02__P-02__New Doc 08-21-2026 08.50.pdf",
+    "paginas": 1,
+    "bytes": 582770,
+    "sha256": "fdb85298ff1300a4422498b8518d33f0c98ab60fc588f8d61d0298172d5c79e8",
+    "valor_probatorio": "Emitido en el cuaderno físico con encabezado truncado «NUREJ: 10» y «CAUSA: en blanco», desprendiendo la providencia de su llave informática de 8 dígitos (10209417)."
+  },
+  {
+    "codigo": "P-03",
+    "titulo": "2do Actuado Mutilado a «NUREJ: 10» y Fecha Imposible — Decreto de 10/09/2026 (vs. SIREJ N° 44 idseg=18279505)",
+    "archivo": "10209417- 811.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/10209417- 811.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/03__P-03__10209417- 811.pdf",
+    "paginas": 1,
+    "bytes": 74864,
+    "sha256": "476756853fda5dace66f26ce53c2603098adbd4bb016201bbef1cf76651df7ca",
+    "valor_probatorio": "Encabezado «NUREJ: 10 | CAUSA: en blanco»; rechaza apelación alegando una cronología físicamente imposible (dice que el auto es del «26 de septiembre de 2026» y fue notificado el «27 de agosto de 2026»)."
+  },
+  {
+    "codigo": "P-04",
+    "titulo": "3er Actuado con JUZGADO y NUREJ en Blanco — Decreto de 14/09/2026 (vs. SIREJ N° 49 idseg=18291217)",
+    "archivo": "10209417 - 814.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/10209417 - 814.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/04__P-04__10209417 - 814.pdf",
+    "paginas": 1,
+    "bytes": 11510,
+    "sha256": "fa2a2e5d2739b670c717800f513df8a597abdfd2873152201682dca9876dc65d",
+    "valor_probatorio": "Señala audiencias probatorias para el 15 y 16 de octubre de 2026 con los campos «JUZGADO: en blanco» y «NUREJ: en blanco»."
+  },
+  {
+    "codigo": "P-05",
+    "titulo": "4to Actuado Mutilado a «NUREJ: 10» — Decreto de 03/11/2026 (vs. SIREJ N° 116 idseg=18503135)",
+    "archivo": "10209417 - 03.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/10209417 - 03.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/05__P-05__10209417 - 03.pdf",
+    "paginas": 1,
+    "bytes": 42046,
+    "sha256": "b351eb9c8f971601ca26c306b28272bfeeab45fb2da9c7566486cbf500c105c8",
+    "valor_probatorio": "Dictado con «NUREJ: 10 | CAUSA: en blanco» apenas 34 minutos después del ingreso de los Cargos OGP 18502751 y 18502802 sin que mediara remisión a despacho de dichos memoriales."
+  },
+  {
+    "codigo": "P-06",
+    "titulo": "5to Actuado Mutilado a «NUREJ: 10» — Decreto de 04/11/2026 (vs. SIREJ N° 120 idseg=18507729)",
+    "archivo": "bollling metio lapata .pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/bollling metio lapata .pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/06__P-06__bollling metio lapata .pdf",
+    "paginas": 1,
+    "bytes": 24388,
+    "sha256": "941d97e35e4bdb48ddc11081a9c92df5a231d742004e06e9f435acd24e9f63ed",
+    "valor_probatorio": "Con «NUREJ: 10», excluye por simple decreto al representante SEPREC Lic. Marvin Medrano y en el Otrosí 2 ordena «hacer seguimiento mediante SIREJ WEB» estando el expediente bloqueado (id: -999 / casillero: false)."
+  },
+  {
+    "codigo": "P-07",
+    "titulo": "6to Actuado Mutilado a «NUREJ: 10» — Decreto de 06/11/2026 (vs. SIREJ N° 125 idseg=18519865)",
+    "archivo": "traslado carla .pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/01_DECRETOS_Y_PROVIDENCIAS_TRUNCADAS_NUREJ_10/traslado carla .pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/07__P-07__traslado carla .pdf",
+    "paginas": 1,
+    "bytes": 32337,
+    "sha256": "8747fc7e4a6cb89c78bda827d44a52689f1a9e0fe87b8134e8ff3e42b77b37cb",
+    "valor_probatorio": "Sexta providencia consecutiva emitida fuera de plantilla oficial con «NUREJ: 10» y «CAUSA: en blanco»."
+  },
+  {
+    "codigo": "P-08",
+    "titulo": "7mo Actuado Mutilado a «NUREJ: 10» y Posfechado — Auto N° 638 de 13/11/2026 (vs. SIREJ N° 140 de 12/11 18:29:13)",
+    "archivo": "10209417 -638.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/10209417 -638.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/08__P-08__10209417 -638.pdf",
+    "paginas": 4,
+    "bytes": 81045,
+    "sha256": "cb091304cc037e82de72b596c593de2bf3a94ead82edf5eab80f54fdf5707f0e",
+    "valor_probatorio": "Grabado en SIREJ el jueves 12/11/2026 a hrs. 18:29:13 como «AUTO (-)» sin número (idseg=18548929), e impreso en el cuaderno paralelo posfechado al 13/11/2026 con «NUREJ: 10» y «CAUSA: en blanco»."
+  },
+  {
+    "codigo": "P-09",
+    "titulo": "1er Auto Interlocutorio en Blanco — Auto N° /2026 de 26/08/2026 Excepciones (SIREJ N° 38 idseg=18213419)",
+    "archivo": "improbada la excepcion carla .pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/improbada la excepcion carla .pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/09__P-09__improbada la excepcion carla .pdf",
+    "paginas": 3,
+    "bytes": 91419,
+    "sha256": "f7c61d32c5d4a6e17af03a0c6b8e9bb5265731997dc17f4a6f18a0de9041ab16",
+    "valor_probatorio": "Emitido sin número correlativo de Toma de Razón («Auto N° /2026»); declara improbada la excepción de impersonería pese a reconocer de fs. 25 a 32 el Certificado SEPREC y estructura societaria."
+  },
+  {
+    "codigo": "P-10",
+    "titulo": "2do Auto Interlocutorio en Blanco — Auto N° /2026 de 26/08/2026 Relación Procesal (SIREJ N° 39 idseg=18213464)",
+    "archivo": "10209417- 408.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/10209417- 408.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/10__P-10__10209417- 408.pdf",
+    "paginas": 1,
+    "bytes": 78189,
+    "sha256": "a42f063d7b93ef2a56c842ae6ee5fe91bd2e580de83af22558d98a163c97f3c7",
+    "valor_probatorio": "Dictado 2 minutos y 56 segundos después del anterior sin número de registro en el Libro Copiador o de Tomas de Razón (Art. 95.I.4 LOJ)."
+  },
+  {
+    "codigo": "P-11",
+    "titulo": "3er Auto en Blanco — 28/10/2026: Valida Inspección de 16/10 Inexistente en SIREJ y Fija Efecto Diferido",
+    "archivo": "juez niega carla .pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/juez niega carla .pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/11__P-11__juez niega carla .pdf",
+    "paginas": 4,
+    "bytes": 48035,
+    "sha256": "df8b7e5816cb2080246cbc29165ba034aaf8510f1ea27bed6d5777ed9ea48eb7",
+    "valor_probatorio": "Sin número («Auto N° en blanco», idseg=18485026): rechaza nulidad de audiencias ignorando el Cargo Zoom 18297950 (SIREJ N° 57 de 15/09) y dando por válida una inspección del 16/10/2026 con CERO registros en SIREJ (salto N° 94 al N° 95)."
+  },
+  {
+    "codigo": "P-12",
+    "titulo": "4to Auto en Blanco — 10/11/2026: Declara No Sancionable Recurrir y Ordena Compulsa Ocultada en SIREJ",
+    "archivo": "10209417 - 628.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/10209417 - 628.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/12__P-12__10209417 - 628.pdf",
+    "paginas": 2,
+    "bytes": 32128,
+    "sha256": "66f7f5acdf763de9d6d8e47c76a1ce7f14adad4c8fbb71c9cef9ab22e8196cff",
+    "valor_probatorio": "Sin número (idseg=18531650): su Considerando II declara que recurrir es garantía no sancionable y ordena elevar Compulsa al superior, pero en SIREJ solo inscriben «APELACION (DIFERIDO)» y retienen el envío >21 días."
+  },
+  {
+    "codigo": "P-13",
+    "titulo": "Auto N° 639 Posfechado (12/11 en SIREJ vs. 13/11 en Papel): Doble «QUINTO», Niega Toma de Razón y Multa Bs. 1.000",
+    "archivo": "10209417 -639.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/02_AUTOS_EN_BLANCO_EFECTO_DIFERIDO_Y_MULTA_1000_BS/10209417 -639.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/13__P-13__10209417 -639.pdf",
+    "paginas": 2,
+    "bytes": 34734,
+    "sha256": "041c74104f2ac1d8ece4f61dbd623cba3c99d7f06a1313b6fa548a1ce101e5ed",
+    "valor_probatorio": "Inscrito en SIREJ el 12/11/2026 a hrs. 18:56:59 como «AUTO (-)» (idseg=18549067) y posfechado en papel al 13/11/2026; niega certificar Toma de Razón invocando falsamente el Art. 128 LOJ, duplica el numeral QUINTO e impone multa retroactiva de Bs. 1.000."
+  },
+  {
+    "codigo": "P-14",
+    "titulo": "Confesión Judicial Espontánea de la Actora Carla Loayza (Cargo SIREJ N° 18529351 de 09/11/2026 · Pág. 1 párr. 2)",
+    "archivo": "responde abogado carla .pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/04_RESPUESTAS_ABOGADO_CONTRAPARTE_CARLA_LOAYZA/responde abogado carla .pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/14__P-14__responde abogado carla .pdf",
+    "paginas": 4,
+    "bytes": 835869,
+    "sha256": "9d1caecd66730e6a79c05df3fe66d510e602be9eba852f9273562c9deb798292",
+    "valor_probatorio": "En la Página 1, párrafo 2 (SIREJ N° 129 idseg=18529351), la propia demandante confiesa espontáneamente (Art. 157.III CPC) la existencia diferenciada de «la persona jurídica de su clínica y su representante legal»."
+  },
+  {
+    "codigo": "P-15",
+    "titulo": "Cargo Oficial SIREJ N° 18563088 (17/11/2026 10:00:18 · Enmienda 24h y Apelación Multa) Congelado 14 Días",
+    "archivo": "Archivo_escaneado_20261122-2311.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/procesos laborales /carla loayza /00_BOVEDA_CENTRALIZADA_CARLA_LOAYZA_NUREJ_10209417/03_MEMORIALES_EXCEPCIONES_NULIDADES_Y_REPOSICION_NUESTROS/Archivo_escaneado_20261122-2311.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/15__P-15__Archivo_escaneado_20261122-2311.pdf",
+    "paginas": 12,
+    "bytes": 11316708,
+    "sha256": "accf67f0ad05e7b12ad3d3a9e846d9a0c75215cbff377bfc74113f039b0a324c",
+    "valor_probatorio": "Presentado en 19h 06m desde la notificación del 16/11 (SIREJ N° 144 idseg=18563088): mantiene «recepcionado: false», 0 pases a despacho y 0 resolución tras 14 días corridos, suspendiendo plazos y ejecutoria (Arts. 216, 226.IV y 398 CPC)."
+  },
+  {
+    "codigo": "P-16",
+    "titulo": "Comprobantes Oficiales SIREJ-WEB 18611679 y 18611718 (Sala Social 1ª, 26/11/2026) Ocultados en Externos=0",
+    "archivo": "10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417__COMPROBANTE_01__CARGO_SIREJ_SALA_SOCIAL_1RA_18168005_10209417_20261126_215027_A4_GRIS_1PAG_A4.pdf",
+    "ruta_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/08_PARA_IMPRIMIR_CON_COMPROBANTE/02_COMPROBANTES_SIREJ_WEB_LIMPIOS_A4/10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417__COMPROBANTE_01__CARGO_SIREJ_SALA_SOCIAL_1RA_18168005_10209417_20261126_215027_A4_GRIS_1PAG_A4.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/16__P-16__10__ENVIAR_A_SALA_SOCIAL_PRIMERA__NUREJ_10209417__COMPROBANTE_01__CARGO_SIREJ_SALA_SOCIAL_1RA_18168005_10209417_20261126_215027_A4_GRIS_1PAG_A4.pdf",
+    "paginas": 1,
+    "bytes": 185834,
+    "sha256": "003f0bcf440f853ecf1b9199974a4b872736a43e5b3692de8e96871c5567a1a7",
+    "valor_probatorio": "Acredita la recepción en el servidor judicial de la Queja Directa (Art. 281.II CPC) ante Sala Social 1ª, pese a lo cual el endpoint /distrito/actuadosexternos/ de 10209417 devuelve idactuado=0."
+  },
+  {
+    "codigo": "P-17",
+    "titulo": "Comprobante Oficial SIREJ-WEB Memorial Espejo 07B en Juzgado 3° (27/11/2026) Ocultado fuera de ACTUADOS",
+    "archivo": "39__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417__COMPROBANTE_01__CARGO_SIREJ_10209417_07B_Juzgado3Lab_Carla_Espejo_Pruebas_20261127_065259_A4_1PAG_A4.pdf",
+    "ruta_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/08_PARA_IMPRIMIR_CON_COMPROBANTE/02_COMPROBANTES_SIREJ_WEB_LIMPIOS_A4/39__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417__COMPROBANTE_01__CARGO_SIREJ_10209417_07B_Juzgado3Lab_Carla_Espejo_Pruebas_20261127_065259_A4_1PAG_A4.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/17__P-17__39__ENVIAR_A_JUZGADO_3_TRABAJO__NUREJ_10209417__COMPROBANTE_01__CARGO_SIREJ_10209417_07B_Juzgado3Lab_Carla_Espejo_Pruebas_20261127_065259_A4_1PAG_A4.pdf",
+    "paginas": 1,
+    "bytes": 194073,
+    "sha256": "41a8e470c9c28fb3090f06a305532af9798105102d91e738ed4cd60203766dfe",
+    "valor_probatorio": "Constancia electrónica oficial de ingreso al Juzgado 3° del Trabajo el 27/11/2026 omitida tanto en ACTUADOS (estancado en el 17/11/2026) como en DOCUMENTOS EXTERNOS (0)."
+  },
+  {
+    "codigo": "P-18",
+    "titulo": "Bloqueo Informático «id: -999» al Patrocinante RPA 5571820JCSG y Carátula Oficial Alterada en SIREJ",
+    "archivo": "01_CONSULTA_SIREJ_10209417.pdf",
+    "ruta_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/06_BOVEDA_CAPTURAS_CONGELADAS_26_NOV_2026/09_TESTIGOS_CLONACION_Y_BLOQUEO_MAGISTRATURA/10209417_Testigo_Bloqueado_Carla_Loayza_10209417/01_CONSULTA_SIREJ_10209417.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/18__P-18__01_CONSULTA_SIREJ_10209417.pdf",
+    "paginas": 2,
+    "bytes": 201043,
+    "sha256": "2974d9862081dd17f73fa4f4b9c91c8b79203410732cf6bf25dd53452acd13c2",
+    "valor_probatorio": "Certifica la denegación informática «Usted no esta registrado como (Patrocinante/Parte)» y respuesta {\"id\": -999} frente al Decreto de 04/11/2026 que ordenó hacer seguimiento por SIREJ Web."
+  },
+  {
+    "codigo": "P-19",
+    "titulo": "Certificado Matrícula de Comercio SEPREC N° 1176350/2026 (QR: GX5X12Y891) — VASER LIPO CENTER S.R.L. (Lic. Marvin Medrano)",
+    "archivo": "11__CERTIFICADO_MATRICULA_COMERCIO_SEPREC_1176350_2026_VASER_LIPO_CENTER_SRL_MARVIN_MEDRANO_QR_GX5X12Y891.pdf",
+    "ruta_original": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_ANEXOS_QR/10110331/11__CERTIFICADO_MATRICULA_COMERCIO_SEPREC_1176350_2026_VASER_LIPO_CENTER_SRL_MARVIN_MEDRANO_QR_GX5X12Y891.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/19__P-19__11__CERTIFICADO_MATRICULA_COMERCIO_SEPREC_1176350_2026_VASER_LIPO_CENTER_SRL_MARVIN_MEDRANO_QR_GX5X12Y891.pdf",
+    "paginas": 2,
+    "bytes": 79500,
+    "sha256": "e264bc8145edc65deb9b9554a87d4e44d8e9fe9f0e2d113bf3b01d0d36cb72a8",
+    "valor_probatorio": "Acredita con fe pública estatal verificable en 3 segundos (Art. 78 Ley 164) que la empleadora es VASER LIPO CENTER S.R.L. (NIT/SEPREC 183728027) representada por Marvin Gilmar Medrano Chamoso (Poder 224/2026)."
+  },
+  {
+    "codigo": "P-20",
+    "titulo": "Auto de Vista Firme N° 131/2026 de 02/09/2026 (Sala Social Chuquisaca) y Salto de 602 Números del 13/11/2026",
+    "archivo": "10140091 -34.pdf",
+    "ruta_original": "/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado laboral 3 /10140091 -34.pdf",
+    "symlink": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/CARLA_LOAYZA_10209417_DOBLE_CUADERNO_PROCESAL_01DIC2026/02_LEGAJO_20_PRUEBAS_ORIGINALES_SYMLINKS/20__P-20__10140091 -34.pdf",
+    "paginas": 3,
+    "bytes": 95866,
+    "sha256": "e17d41d36a18bc33dc0fb4ddbdc39c4720ff3c6386dba43c2959eaa01a924ffb",
+    "valor_probatorio": "Prueba pública trasladada del mismo Juzgado 3° (Art. 150.4 CPC): mientras el 13/11/2026 estampaban «Auto N° 638 y 639» en 10209417, el mismo despacho emitía el «Auto N° 34» en NUREJ 10140091 (salto de 605 números), donde rige el AV Firme N° 131/2026."
+  }
+]

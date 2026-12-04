@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10216299_ACTUADO_20261127_a482c137_d79c8602.pdf",
+  "estado": "SUCCESS",
+  "tokens": 50075,
+  "resultado": {
+    "accion_inmediata": "Presentar memorial de Explicación, Complementación y Enmienda / Reposición o solicitud inmediata de re-escaneo del actuado, denunciando formalmente el documento en blanco (Art. 226 CPC), y guardar el PDF actual como prueba de indefensión u ocultamiento.",
+    "archivo": "SIREJ_10216299_ACTUADO_20261127_a482c137_d79c8602.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO (Inferida 27/11/2026 por nombre de archivo)",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Debido Proceso y Derecho a la Defensa)",
+      "Art. 226 CPC (Explicación, Complementación y Enmienda)",
+      "Art. 187 num. 8 Ley N° 025 (Faltas disciplinarias por omisión/ocultamiento de piezas procesales)"
+    ],
+    "nurej": "10216299 (Inferido del nombre de archivo, en el texto: NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El documento auditado corresponde a un AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. Únicamente contiene el encabezado 'Sistema de Registro Judicial SIREJ' y un punto, careciendo de todo contenido sustancial. Genera indefensión absoluta material al no poder conocer el proveído o auto notificado.",
+    "tipo_documento": "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "POSIBLE AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR: El archivo fue cargado al SIREJ careciendo de texto, resolución, firma, fojas o contenido de juzgado. Consiste únicamente en el texto base de la plataforma y un punto (.)."
+    ]
+  }
+}

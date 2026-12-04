@@ -299,6 +299,8 @@ def construir_archivos_caso_10110331() -> tuple[Path, Path, Path | None]:
 
 def asegurar_chrome_cdp():
     """Verifica conexión al puerto 9222 en macOS; si está cerrado, lanza Chrome con perfil persistente."""
+    from guardia_acceso_sirej import exigir_acceso_sirej
+    exigir_acceso_sirej("sirej_editor_10110331")
     import urllib.request
 
     try:
@@ -325,6 +327,8 @@ def asegurar_chrome_cdp():
 
 def conectar_chrome_cdp(playwright_ctx):
     """Conecta con Chrome v158 por CDP HTTP o WebSocket DevToolsActivePort."""
+    from guardia_acceso_sirej import exigir_acceso_sirej
+    exigir_acceso_sirej("sirej_editor_10110331")
     try:
         return playwright_ctx.chromium.connect_over_cdp(CDP_URL, timeout=3500)
     except Exception:

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "courtroom5": {
+      "serverUrl": "https://mcp.courtroom5.com/v1"
+    },
+    "legalzoom": {
+      "serverUrl": "https://www.legalzoom.com/mcp"
+    },
+    "gopls-mcp-server": {
+      "command": "/Users/kuchimac/go/bin/gopls",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "PATH": "/usr/local/go/bin:/Users/kuchimac/go/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "i": 28,
+  "nurej": "10215137",
+  "status": "HABILITADO",
+  "unidad": "JUZGADO DISCIPLINARIO 2.",
+  "estado": "CONCLUIDO",
+  "fecha": "04-11-2026 10:13:33",
+  "proceso": "FALTA GRAVE",
+  "casillero": true,
+  "despacho": false,
+  "partes": [
+    "BETTY NOGALES BOHORQUEZ (DENUNCIADO)",
+    "JUEZA TITULAR DEL JUZGADO PUBLICO CIVIL Y COMERCIAL N°7 DE LA CAPITAL (DENUNCIADO)",
+    "KAREN ENILSE JAHEN QUISPE (DENUNCIADO)",
+    "OFICIAL DE DILIGENCIAS DEL JUZGADO PUBLICO DE CIVIL Y COMERCIAL N°7 DE LA CAPITAL (DENUNCIADO)",
+    "RODRIGO VACA GUZMAN (DENUNCIADO)",
+    "SECRETARIO ABOGADO DEL JUZGADO PUBLICO DE CIVIL Y COMERCIAL N°7 DE LA CAPITAL (DENUNCIADO)",
+    "IGNACIO PASTOR TAPIA VARGAS (DENUNCIANTE)"
+  ],
+  "totalAct": 26,
+  "ultimos": [
+    {
+      "f": "18-11-2026 18:06:44",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "GRR02"
+    },
+    {
+      "f": "23-11-2026 11:25:06",
+      "a": "RECEP.DOC.EXT.(MEMORIAL)-Secretaria-RMM0-18589191",
+      "u": "PLATAFORMA - SUCRE",
+      "usr": "TFM02"
+    },
+    {
+      "f": "24-11-2026 18:37:02",
+      "a": "REMISION A DESPACHO",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "PCJD0"
+    },
+    {
+      "f": "24-11-2026 18:44:43",
+      "a": "DECRETO (-)",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "RMN00"
+    },
+    {
+      "f": "24-11-2026 18:44:53",
+      "a": "DEVOLUCION A SECRETARIA",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "RMN00"
+    },
+    {
+      "f": "25-11-2026 15:23:06",
+      "a": "NOTIFICACION A PARTES",
+      "u": "JUZGADO DISCIPLINARIO 2.",
+      "usr": "PCJD0"
+    }
+  ]
+}

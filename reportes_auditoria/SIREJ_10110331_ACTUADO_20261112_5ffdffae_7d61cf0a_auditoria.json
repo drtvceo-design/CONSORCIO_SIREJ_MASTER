@@ -1,0 +1,27 @@
+{
+  "archivo": "SIREJ_10110331_ACTUADO_20261112_5ffdffae_7d61cf0a.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49553,
+  "resultado": {
+    "accion_inmediata": "Verificar el documento físico en el expediente y solicitar reposición del actuado en plataforma SIREJ o interponer Explicación, Complementación y Enmienda por resolución en blanco (Art. 226 CPC).",
+    "archivo": "SIREJ_10110331_ACTUADO_20261112_5ffdffae_7d61cf0a.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 226 CPC",
+      "Art. 5 CPC",
+      "Ley N° 025"
+    ],
+    "nurej": "10110331 (Inferido del nombre del archivo, en el texto: NO CONSTA EN EL DOCUMENTO)",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "El documento analizado está completamente vacío en su texto extraíble. Se clasifica como posible AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR, lo que impide su lectura electrónica e implica indefensión si se pretende notificar una resolución.",
+    "tipo_documento": "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+      "Falta absoluta de motivación, fundamentación, fecha y firma en el texto extraíble."
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "archivo": "SIREJ_10147359_ACTUADO_20261127_90af6f33_f17796a5.pdf",
+  "estado": "SUCCESS",
+  "tokens": 51110,
+  "resultado": {
+    "accion_inmediata": "Interponer Explicación, Complementación y Enmienda (Art. 226.III CPC) dentro del plazo de 24 horas, y/o Recurso de Reposición (Art. 253 CPC), denunciando expresamente la falta de identificación de JUZGADO y NUREJ, exigiendo un actuado con el encabezado íntegro para evitar indefensión y futuras nulidades.",
+    "archivo": "SIREJ_10147359_ACTUADO_20261127_90af6f33_f17796a5.pdf",
+    "fecha_documento": "27 de noviembre de 2026",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 226.III Código Procesal Civil (Ley 439) - Explicación, complementación y enmienda",
+      "Art. 253 Código Procesal Civil (Ley 439) - Recurso de Reposición",
+      "Art. 105 Código Procesal Civil (Ley 439) - Nulidad de actos procesales",
+      "Art. 115 Constitución Política del Estado - Debido Proceso"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Posible AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR. Se trata de un simple decreto o providencia del 27 de noviembre de 2026 que adolece de un encabezado mutilado (con los campos JUZGADO y NUREJ impresos pero vacíos). El documento resuelve de forma genérica los puntos de un memorial ('Al I', 'Al II y III', 'Al otrosí'), pero la omisión de los datos de radicatoria básicos constituye un vicio formal evidente.",
+    "tipo_documento": "Providencia / Decreto (con encabezado en blanco)",
+    "vicios_o_contradicciones": [
+      "Posible AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR (el encabezado presenta los rótulos pero ningún dato de relleno).",
+      "Falta de identificación del JUZGADO en el documento impreso.",
+      "Falta de identificación del NUREJ en el documento impreso (aunque se infiere del nombre del archivo)."
+    ]
+  }
+}

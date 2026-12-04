@@ -1,0 +1,41 @@
+{
+  "archivo": "SIREJ_10137920_EXTERNO_20261126_6f16315b_03416a62.pdf",
+  "estado": "SUCCESS",
+  "tokens": 61722,
+  "resultado": {
+    "accion_inmediata": "Solicitar emisión de Auto Interlocutorio motivado que resuelva la Reposición (Cargo SIREJ 18583533) sobre impersonería sobrevenida, sustanciar incidente de acumulación suspensiva (Art. 346.IV CPC) y ejecutar los puntos 3 y 4 del Auto Simple N° 1261 (presunción legal y rechazo de liquidación).",
+    "archivo": "SIREJ_10137920_EXTERNO_20261126_6f16315b_03416a62.pdf",
+    "fecha_documento": "26 de noviembre de 2026",
+    "fojas_identificadas": [
+      "fs. 4533-4535",
+      "fs. 513",
+      "fs. 539",
+      "fs. 540",
+      "fs. 541 vlta-542 vlta",
+      "fs. 555",
+      "fs. 10-13",
+      "fs. 245"
+    ],
+    "juzgado_o_sala": "JUZGADO PÚBLICO CIVIL Y COMERCIAL N° 14 DE SUCRE (Y SALA CIVIL Y COMERCIAL SEGUNDA DEL TDJ CHUQUISACA)",
+    "normas_bolivianas_aplicables": [
+      "Ley N° 439 (CPC): Arts. 69, 148.III, 151.II, 154, 210, 211, 226.III-IV, 234.V, 254.IV-V, 258, 259.2, 262.2, 294, 305.III, 317, 319, 320.4, 336, 342.II, 346.II-VI, 400.II",
+      "Código de Comercio (Ley 14379 y Ley 1398 SEPREC): Arts. 29.5, 30, 31, 33, 76, 165, 195, 800 y 1409",
+      "Ley N° 393: Arts. 4, 5.I, 64, 74, 78, 85, 86, 87, 119.I, 124, 432",
+      "CPE: Arts. 18, 24, 45, 48, 67, 68, 115.II, 180.I, 203",
+      "Ley N° 025: Arts. 17.I, 17.IV, 128.II",
+      "Ley N° 164 (Art. 78), Ley N° 1080, Ley N° 369",
+      "Código Penal (Arts. 199, 203, 335) y CPP (Art. 286.1)"
+    ],
+    "nurej": "10137920 (Acumulación con NUREJ 10137921)",
+    "plazo_critico": "Vencimiento del plazo perentorio de 3 a 5 días hábiles del Punto 3 del Auto Simple N° 1261 (exhibición contractual por el Banco)",
+    "resumen_ejecutivo": "Memorial radicado en Juzgado 14° Civil mediante el cual se pone a conocimiento el Auto de Vista N° 674/2026 (sin costas), se incorporan pruebas estatales por adquisición procesal (Certificado SEPREC) y se exige resolución interlocutoria de nulidad por impersonería de los mandatarios de Banco BISA S.A., prejudicialidad penal y acumulación suspensiva de procesos. Incluye captura de cargo de envío SIREJ-WEB N° 18611384 ante Sala Civil Segunda. Nota: Las páginas 11 a 19 se encuentran en blanco (escaneo o exportación con espacios vacíos).",
+    "tipo_documento": "Memorial Legal con Constancia SIREJ",
+    "vicios_o_contradicciones": [
+      "Impersonería sobrevenida e ineficacia del Poder N° 29/2026 por no figurar inscrito en SEPREC (Certificado 1199706/2026).",
+      "Falsedad ideológica en fs. 513 sobre inscripción registral de poderes.",
+      "Cosa juzgada aparente en Sentencia 44/2023 (NUREJ 10137921) sustentada en contrato mutilado y poder inexistente.",
+      "Rebeldía contumaz de Banco BISA en exhibición contractual que activa presunción en contra (Art. 151.II CPC).",
+      "Páginas 11 a 19 están completamente en blanco, reportado como escaneo/pdf en blanco de origen."
+    ]
+  }
+}

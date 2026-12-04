@@ -1,0 +1,26 @@
+{
+  "archivo": "SIREJ_10172236_ACTUADO_20261103_8a49dbaa_60face1d.pdf",
+  "estado": "SUCCESS",
+  "tokens": 49903,
+  "resultado": {
+    "accion_inmediata": "Interponer de forma inmediata Incidente de Nulidad de Notificación y/o Actuado por vulneración al derecho a la defensa y al debido proceso, al haberse subido a plataforma un archivo de 32 páginas totalmente en blanco o ilegible.",
+    "archivo": "SIREJ_10172236_ACTUADO_20261103_8a49dbaa_60face1d.pdf",
+    "fecha_documento": "NO CONSTA EN EL DOCUMENTO",
+    "fojas_identificadas": [
+      "NO CONSTA EN EL DOCUMENTO"
+    ],
+    "juzgado_o_sala": "NO CONSTA EN EL DOCUMENTO",
+    "normas_bolivianas_aplicables": [
+      "Art. 115.II CPE (Derecho a la defensa y debido proceso)",
+      "Art. 105 CPC (Especificidad y trascendencia de la nulidad)",
+      "Art. 106 CPC (Declaración de nulidad)"
+    ],
+    "nurej": "NO CONSTA EN EL DOCUMENTO",
+    "plazo_critico": "NO CONSTA EN EL DOCUMENTO",
+    "resumen_ejecutivo": "Se auditaron las 32 páginas del documento, resultando todas completamente en blanco (texto nulo). Se reporta expresamente como un AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR, lo que vicia de nulidad el acto comunicacional al generar estado de indefensión absoluta.",
+    "tipo_documento": "AUTO/RESOLUCIÓN EN BLANCO O ESCANEO SIN OCR",
+    "vicios_o_contradicciones": [
+      "Las 32 páginas del documento se encuentran totalmente en blanco u omitidas por error de escaneo/OCR, imposibilitando conocer el contenido de la resolución y generando indefensión absoluta en las partes."
+    ]
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "fecha_generacion_bo": "2026-11-29 14:49:32 -0400",
+  "carpeta_raiz": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129",
+  "total_casos_unificados": 19,
+  "casos": [
+    {
+      "nurej": "10110331",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10110331",
+      "piezas": 16,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10110331_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10110331/ANEXO_PRUEBAS_UNIFICADO_10110331_TOMO_01.pdf",
+          "bytes": 9897223,
+          "mb": 9.439,
+          "menor_9_5_mb": true,
+          "sha256": "a4d356618940a4fa0c5fb4bc5aa738d410f7e799ecf183cdcb18e53b27fab560"
+        },
+        {
+          "tomo": 2,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10110331_TOMO_02.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10110331/ANEXO_PRUEBAS_UNIFICADO_10110331_TOMO_02.pdf",
+          "bytes": 1396888,
+          "mb": 1.332,
+          "menor_9_5_mb": true,
+          "sha256": "5967d7e1980786d1692ccb0f4bf03e62e47c5f7a32a504fd931a6996fdd4180b"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10137920",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10137920",
+      "piezas": 16,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10137920_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10137920/ANEXO_PRUEBAS_UNIFICADO_10137920_TOMO_01.pdf",
+          "bytes": 9527690,
+          "mb": 9.086,
+          "menor_9_5_mb": true,
+          "sha256": "e2af33555a8d642dc497a46dfe839d69e5cb5fcd2d67b619a0a699410ee2e7ac"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10140091",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10140091",
+      "piezas": 16,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10140091_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10140091/ANEXO_PRUEBAS_UNIFICADO_10140091_TOMO_01.pdf",
+          "bytes": 9384269,
+          "mb": 8.95,
+          "menor_9_5_mb": true,
+          "sha256": "5040fb3a30712510d548f5cc4e62a22dfad8243f19475b7edd3fc0c5f724eaf8"
+        },
+        {
+          "tomo": 2,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10140091_TOMO_02.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10140091/ANEXO_PRUEBAS_UNIFICADO_10140091_TOMO_02.pdf",
+          "bytes": 9850992,
+          "mb": 9.395,
+          "menor_9_5_mb": true,
+          "sha256": "4f512612f3370a0f6996452ddd51d9ec37f459c62aa4704913c051fbc343eccf"
+        },
+        {
+          "tomo": 3,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10140091_TOMO_03.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10140091/ANEXO_PRUEBAS_UNIFICADO_10140091_TOMO_03.pdf",
+          "bytes": 213043,
+          "mb": 0.203,
+          "menor_9_5_mb": true,
+          "sha256": "80ee18e957e22cf018a1289e3ca365f459bb6f75f2ba35c0fd944a74e9d23f1d"
+        }
+      ],
+      "alertas_count": 1
+    },
+    {
+      "nurej": "10147359",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10147359",
+      "piezas": 34,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10147359/ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_01.pdf",
+          "bytes": 9956663,
+          "mb": 9.495,
+          "menor_9_5_mb": true,
+          "sha256": "bef15e704f63fd451664e399706516c10669eec7796ab0c33505405600b6ea9b"
+        },
+        {
+          "tomo": 2,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_02.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10147359/ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_02.pdf",
+          "bytes": 9911253,
+          "mb": 9.452,
+          "menor_9_5_mb": true,
+          "sha256": "ea62493208ddc15e24cdb2d426034d94c251e8864cfff652baeebbf29637b4d8"
+        },
+        {
+          "tomo": 3,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_03.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10147359/ANEXO_PRUEBAS_UNIFICADO_10147359_TOMO_03.pdf",
+          "bytes": 5921239,
+          "mb": 5.647,
+          "menor_9_5_mb": true,
+          "sha256": "dd515ae98f98c44846b5b2f65f690867e161ee7cd986b49608d9199ff59533de"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10169732",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10169732",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10169732_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10169732/ANEXO_PRUEBAS_UNIFICADO_10169732_TOMO_01.pdf",
+          "bytes": 2115416,
+          "mb": 2.017,
+          "menor_9_5_mb": true,
+          "sha256": "6e07521707d0a39e1a7dc8c2e512809c2e764ead5e1d3a5830b1331d444d612e"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10169733",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10169733",
+      "piezas": 16,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10169733_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10169733/ANEXO_PRUEBAS_UNIFICADO_10169733_TOMO_01.pdf",
+          "bytes": 9460731,
+          "mb": 9.022,
+          "menor_9_5_mb": true,
+          "sha256": "2002d42f0550ac564d21fc265cc50bda1aaa31104e48875cdbadf0bcc4d1c0f8"
+        },
+        {
+          "tomo": 2,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10169733_TOMO_02.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10169733/ANEXO_PRUEBAS_UNIFICADO_10169733_TOMO_02.pdf",
+          "bytes": 3478096,
+          "mb": 3.317,
+          "menor_9_5_mb": true,
+          "sha256": "2864b727136afb8149e2185e1b5675836cf919215db6ed253ff9594c5be04573"
+        }
+      ],
+      "alertas_count": 2
+    },
+    {
+      "nurej": "10170309",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10170309",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10170309_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10170309/ANEXO_PRUEBAS_UNIFICADO_10170309_TOMO_01.pdf",
+          "bytes": 8760075,
+          "mb": 8.354,
+          "menor_9_5_mb": true,
+          "sha256": "be16c362bfa3c51ebe7785f5f165984f9fa956b1009e98578a9c5958926f1838"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10170498",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10170498",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10170498_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10170498/ANEXO_PRUEBAS_UNIFICADO_10170498_TOMO_01.pdf",
+          "bytes": 2128322,
+          "mb": 2.03,
+          "menor_9_5_mb": true,
+          "sha256": "0ebae326db72ef9179f6a4a6491342257ec9597fd9ae4a945b42ac6ede11b186"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10172234",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10172234",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10172234_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10172234/ANEXO_PRUEBAS_UNIFICADO_10172234_TOMO_01.pdf",
+          "bytes": 2650449,
+          "mb": 2.528,
+          "menor_9_5_mb": true,
+          "sha256": "150b72cc26721cce9b45e3d08ce91d4a4b2ee26ebdac880281ad47f79b6fda92"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10172236",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10172236",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10172236_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10172236/ANEXO_PRUEBAS_UNIFICADO_10172236_TOMO_01.pdf",
+          "bytes": 9897585,
+          "mb": 9.439,
+          "menor_9_5_mb": true,
+          "sha256": "ccc699a9642bea053e46e70d685f6090d5ddf44c195b5f6f14100df0801b5b17"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10208118",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10208118",
+      "piezas": 15,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10208118_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10208118/ANEXO_PRUEBAS_UNIFICADO_10208118_TOMO_01.pdf",
+          "bytes": 6404735,
+          "mb": 6.108,
+          "menor_9_5_mb": true,
+          "sha256": "10acceb7e9ee922e663d845e70172b56036d96d03d9612c7fc723c968bcb5abc"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10212822",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10212822",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10212822_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10212822/ANEXO_PRUEBAS_UNIFICADO_10212822_TOMO_01.pdf",
+          "bytes": 1001197,
+          "mb": 0.955,
+          "menor_9_5_mb": true,
+          "sha256": "07aadad3664a87908f8a953ef5961b10c34132aa23eb53bbd36607f556de8c19"
+        }
+      ],
+      "alertas_count": 0
+    },
+    {
+      "nurej": "10214583",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10214583",
+      "piezas": 10,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10214583_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10214583/ANEXO_PRUEBAS_UNIFICADO_10214583_TOMO_01.pdf",
+          "bytes": 1940150,
+          "mb": 1.85,
+          "menor_9_5_mb": true,
+          "sha256": "287edc48940bb256442a207167e2f2ab695c646a1a2990df45c3da4e0ea94146"
+        }
+      ],
+      "alertas_count": 1
+    },
+    {
+      "nurej": "10215025",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10215025",
+      "piezas": 6,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10215025_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10215025/ANEXO_PRUEBAS_UNIFICADO_10215025_TOMO_01.pdf",
+          "bytes": 993938,
+          "mb": 0.948,
+          "menor_9_5_mb": true,
+          "sha256": "b0963aafc1d90ac88d9d447d274e5d3ed54e97f469704ea48ecd7ee1bb302f64"
+        }
+      ],
+      "alertas_count": 1
+    },
+    {
+      "nurej": "10215137",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10215137",
+      "piezas": 13,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10215137_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10215137/ANEXO_PRUEBAS_UNIFICADO_10215137_TOMO_01.pdf",
+          "bytes": 4002808,
+          "mb": 3.817,
+          "menor_9_5_mb": true,
+          "sha256": "a4c9e0411438e863b999d2aab70566eb3ac1dad95a8b52fc37f8ab09776494da"
+        }
+      ],
+      "alertas_count": 1
+    },
+    {
+      "nurej": "10215380",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10215380",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10215380_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10215380/ANEXO_PRUEBAS_UNIFICADO_10215380_TOMO_01.pdf",
+          "bytes": 1566246,
+          "mb": 1.494,
+          "menor_9_5_mb": true,
+          "sha256": "d22d8bdd5a4ddbb597f8cbcb9703dc21cc92d774ecc9e8eb568c944dcbe3ee87"
+        }
+      ],
+      "alertas_count": 1
+    },
+    {
+      "nurej": "10216299",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10216299",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10216299_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10216299/ANEXO_PRUEBAS_UNIFICADO_10216299_TOMO_01.pdf",
+          "bytes": 1687894,
+          "mb": 1.61,
+          "menor_9_5_mb": true,
+          "sha256": "afe6fd327ed2631357e591d49089537cec0c881245bc02f7b38c05f8d876624a"
+        }
+      ],
+      "alertas_count": 1
+    },
+    {
+      "nurej": "10216301",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10216301",
+      "piezas": 8,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10216301_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10216301/ANEXO_PRUEBAS_UNIFICADO_10216301_TOMO_01.pdf",
+          "bytes": 1753324,
+          "mb": 1.672,
+          "menor_9_5_mb": true,
+          "sha256": "b3b72d90f654a3bfed6c156c209c5464ee217d5a95f4f0ddd56ecf1b5306c7bf"
+        }
+      ],
+      "alertas_count": 1
+    },
+    {
+      "nurej": "10216352",
+      "carpeta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10216352",
+      "piezas": 7,
+      "tomos": [
+        {
+          "tomo": 1,
+          "archivo": "ANEXO_PRUEBAS_UNIFICADO_10216352_TOMO_01.pdf",
+          "ruta": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/01_POR_FIRMAR/PRE_REVISION_UNIFICADA_20261129/10216352/ANEXO_PRUEBAS_UNIFICADO_10216352_TOMO_01.pdf",
+          "bytes": 1559349,
+          "mb": 1.487,
+          "menor_9_5_mb": true,
+          "sha256": "255e0b77bccf2bb4117ed1a454ece326688dd72e81aeee28f93907b5d0bc98bf"
+        }
+      ],
+      "alertas_count": 1
+    }
+  ]
+}
