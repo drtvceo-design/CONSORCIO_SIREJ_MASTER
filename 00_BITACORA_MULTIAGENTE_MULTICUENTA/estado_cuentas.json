@@ -1,13 +1,52 @@
 {
-  "actualizado": "2026-12-04 04:13 -0400",
+  "actualizado": "2026-12-04 04:35 -0400",
   "fuente": "list_plugin_accounts (Antigravity)",
   "conectados": {
-    "gcalendar": {"cuenta": "drtvceo@gmail.com", "cli": "gcalendar"},
-    "gdocs": {"cuenta": "drtvceo@gmail.com", "cli": "gdocs"},
-    "gdrive": {"cuenta": "drtvceo@gmail.com", "cli": "gdrive"},
-    "gmail": {"cuenta": "drtvceo@gmail.com", "cli": "gmail"},
-    "gsheets": {"cuenta": "drtvceo@gmail.com", "cli": "gsheets"},
-    "gslides": {"cuenta": "drtvceo@gmail.com", "cli": "gslides"}
+    "gcalendar": {
+      "cuenta": "drtvceo@gmail.com",
+      "cli": "gcalendar"
+    },
+    "gdocs": {
+      "cuenta": "drtvceo@gmail.com",
+      "cli": "gdocs"
+    },
+    "gdrive": {
+      "cuenta": "drtvceo@gmail.com",
+      "cli": "gdrive"
+    },
+    "gmail": {
+      "cuenta": "drtvceo@gmail.com",
+      "cli": "gmail"
+    },
+    "gsheets": {
+      "cuenta": "drtvceo@gmail.com",
+      "cli": "gsheets"
+    },
+    "gslides": {
+      "cuenta": "drtvceo@gmail.com",
+      "cli": "gslides"
+    },
+    "wordpress": {
+      "cuenta": "WordPress.com: drtvceo (0 sitios con acceso de edición)",
+      "cli": "MCP wordpress_mcp"
+    }
   },
-  "pendientes": ["figma", "stripe", "wordpress", "zoho-crm-plugin"]
+  "pendientes": [
+    "figma",
+    "stripe",
+    "zoho-crm-plugin"
+  ],
+  "hostinger_wordpress_sitios": {
+    "karapanza.in": "31319118",
+    "coral-woodpecker-688846.hostingersite.com": "30563140",
+    "eleusis.apple-war.com": "25913150",
+    "civitai.kuchiuyas.com": "25913147",
+    "casa-red.universolife.com": "25913143",
+    "api.karapanza.in": "25913139",
+    "shop.boliviachic.com": "25913138",
+    "token.drtapiavargas.com": "25913135",
+    "porno.kuchiuyas.com": "25913133",
+    "info.universolife.com": "25913132",
+    "index.universolife.com": "25913131"
+  }
 }

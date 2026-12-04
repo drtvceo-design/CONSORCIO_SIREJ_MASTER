@@ -1,5 +1,5 @@
 # 08. Acceso de Agentes y Cuentas (Multicuenta)
-_Actualizado: 2026-12-04 04:23:05 -0400_
+_Actualizado: 2026-12-04 04:34:56 -0400_
 
 > [!IMPORTANT]
 > Este archivo NO contiene contraseñas, tokens ni claves. Solo nombres de cuenta, estado y ubicación del mecanismo de acceso.
@@ -23,12 +23,30 @@ _Actualizado: 2026-12-04 04:23:05 -0400_
 | `gmail` | drtvceo@gmail.com | gmail |
 | `gsheets` | drtvceo@gmail.com | gsheets |
 | `gslides` | drtvceo@gmail.com | gslides |
+| `wordpress` | WordPress.com: drtvceo (0 sitios con acceso de edición) | MCP wordpress_mcp |
 
 ## Plugins pendientes de inicio de sesión
 - `figma`
 - `stripe`
-- `wordpress`
 - `zoho-crm-plugin`
+
+## Sitios WordPress en Hostinger (MCP hostinger-wordpress-sites)
+| Sitio | ID Hostinger |
+| --- | --- |
+| `karapanza.in` | 31319118 |
+| `coral-woodpecker-688846.hostingersite.com` | 30563140 |
+| `eleusis.apple-war.com` | 25913150 |
+| `civitai.kuchiuyas.com` | 25913147 |
+| `casa-red.universolife.com` | 25913143 |
+| `api.karapanza.in` | 25913139 |
+| `shop.boliviachic.com` | 25913138 |
+| `token.drtapiavargas.com` | 25913135 |
+| `porno.kuchiuyas.com` | 25913133 |
+| `info.universolife.com` | 25913132 |
+| `index.universolife.com` | 25913131 |
+
+> [!NOTE]
+> WordPress.com (drtvceo) y Hostinger son cuentas distintas con claves distintas. No se sincronizan contraseñas: los sitios se administran por el MCP de Hostinger o por `ssh hostinger-kuchiuyas` + `wp-cli`. Para verlos también desde WordPress.com, conectar cada sitio con Jetpack desde su wp-admin.
 
 ## Accesos técnicos
 - **SIREJ:** credenciales solo en `.env` (permisos 600, excluido de git). Variables: `SIREJ_URL`, `SIREJ_USER`, `SIREJ_PASS`, `MODO_ENVIO_AUTONOMO`
