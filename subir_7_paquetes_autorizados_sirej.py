@@ -80,7 +80,22 @@ def conectar_cdp_paciente(pw, timeout_ms: int = 120000):
     return pw.chromium.connect_over_cdp(ws_url, timeout=timeout_ms)
 
 
+def obtener_nurej_fijo_bloqueado() -> str:
+    lock_p = BASE_DIR / "BLOQUEO_NUREJ_FIJO.json"
+    if lock_p.is_file():
+        try:
+            d = json.loads(lock_p.read_text(encoding="utf-8"))
+            if d.get("activo"):
+                return str(d.get("nurej_fijo", "")).strip()
+        except Exception:
+            pass
+    return ""
+
+
 def cargar_expediente_en_tab0(page, nurej: str) -> dict:
+    fijo = obtener_nurej_fijo_bloqueado()
+    if fijo and str(nurej).strip() != fijo:
+        raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {fijo} (Marcela Vargas): prohibido cambiar a {nurej}.")
     page.locator("#full-width-tab-0").click()
     time.sleep(0.4)
     page.evaluate("""() => {

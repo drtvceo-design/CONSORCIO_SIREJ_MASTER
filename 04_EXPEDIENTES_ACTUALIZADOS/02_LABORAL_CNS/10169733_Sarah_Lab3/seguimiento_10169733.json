@@ -6430,5 +6430,21 @@
     "nronotificacion": "",
     "recepcionado": false,
     "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4."
+  },
+  {
+    "actuado": "NOTIFICADO POR SIREJ-WEB",
+    "anulado": false,
+    "cerrado": true,
+    "codigousuario": "WEBSI",
+    "fecha": "27-11-2026 18:23:28",
+    "hito": "NOTSWEB",
+    "idactuado": -1301,
+    "idexpediente": 301042,
+    "idnotificacion": -999,
+    "idseguimientoexpediente": 18617560,
+    "idunidad": 18010007,
+    "nronotificacion": "",
+    "recepcionado": false,
+    "unidad": "JUZGADO DE PART. TRAB. Y SEG. SOCIAL 4."
   }
 ]

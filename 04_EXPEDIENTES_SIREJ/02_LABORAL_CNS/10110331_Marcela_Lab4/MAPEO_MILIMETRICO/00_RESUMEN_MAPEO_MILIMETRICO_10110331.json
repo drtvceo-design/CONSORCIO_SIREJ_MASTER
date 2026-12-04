@@ -1,0 +1,173 @@
+{
+  "fecha_mapeo": "2026-11-27T19:33:38-04:00",
+  "nurej": "10110331",
+  "idexpediente": 301042,
+  "partes": [
+    {
+      "id": 2116352,
+      "nombre": "CLINICA VASER LIPO CENTER  ",
+      "tipo": "DENUNCIADO"
+    },
+    {
+      "id": 1324848,
+      "nombre": "IGNACIO PASTOR TAPIA VARGAS",
+      "tipo": "DENUNCIADO"
+    },
+    {
+      "id": 1324846,
+      "nombre": "MARCELA IVONNE VARGAS VARGAS",
+      "tipo": "DENUNCIANTE"
+    },
+    {
+      "id": 1324847,
+      "nombre": "EDWIN TARRAGA GUTIERRES",
+      "tipo": "DTE. REPRESENTANTE"
+    }
+  ],
+  "total_actuados_sirej": 476,
+  "total_casillero_sirej": 265,
+  "docs_externos_pendientes": [
+    {
+      "i": 0,
+      "tds": [
+        "27-11-2026 06:47:10",
+        "RECEP.DOC.SIREJ-WEB(DEMANDA)-Sirej-Web5571820JCSG-18611748",
+        "webEx",
+        ""
+      ],
+      "btns": 2
+    }
+  ],
+  "auditoria_memoriales": [
+    {
+      "cargo_sirej": "17935783",
+      "fecha_actuado": "23-06-2026 11:16:46",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_17935783.pdf",
+      "bytes_pdf": 631044,
+      "paginas": 2,
+      "sha256": "1fa298bc0f897533355486e9e6cf73692fbad6699e79e1f4260af0169a6dda38",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18002866",
+      "fecha_actuado": "07-07-2026 15:20:58",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18002866.pdf",
+      "bytes_pdf": 703308,
+      "paginas": 4,
+      "sha256": "b7bc3f520e9d60e0e8840441e7512f99d869640002e7bb4ce49eb528ea37472f",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18071091",
+      "fecha_actuado": "23-07-2026 10:28:18",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18071091.pdf",
+      "bytes_pdf": 17824202,
+      "paginas": 23,
+      "sha256": "51d3364b746d4efc7b5bb2d907484b40bb5b21548b80c1b251ad316243a1d3e6",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18316833",
+      "fecha_actuado": "18-09-2026 10:52:21",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18316833.pdf",
+      "bytes_pdf": 5106859,
+      "paginas": 8,
+      "sha256": "1fefdacd066d2835863e4b7ff18f8b569087cd177e9cfaf7ee620710384b03fa",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18324008",
+      "fecha_actuado": "21-09-2026 11:09:49",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18324008.pdf",
+      "bytes_pdf": 20628530,
+      "paginas": 12,
+      "sha256": "9efee282e57b0212f8743dd3b0c36ebe3337deba49e8313479b87a5a940540a8",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18449421",
+      "fecha_actuado": "20-10-2026 15:40:25",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18449421.pdf",
+      "bytes_pdf": 6202679,
+      "paginas": 6,
+      "sha256": "7503daf5fc587d1a8be8b6495d8970ea55b221ccc761a1c40c566cc7c8833dcf",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18489943",
+      "fecha_actuado": "29-10-2026 10:08:04",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18489943.pdf",
+      "bytes_pdf": 21467352,
+      "paginas": 22,
+      "sha256": "10c22b0aa2af0c9a32549e11e930e0ce2f18ba6be40517ccdc98968382af55d5",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18545685",
+      "fecha_actuado": "12-11-2026 11:13:46",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18545685.pdf",
+      "bytes_pdf": 1883379,
+      "paginas": 2,
+      "sha256": "7d61cf0a6f8d9530cda9f2398e963fcad3e80eaea4c4c6e9f582327ffe0d3284",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18551905",
+      "fecha_actuado": "13-11-2026 11:40:05",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18551905.pdf",
+      "bytes_pdf": 14290172,
+      "paginas": 56,
+      "sha256": "a8f2cff0eab601754295cf14f2bb4db1cb0ba0689617d6749d4974fe95e7b654",
+      "extracto": ""
+    },
+    {
+      "cargo_sirej": "18567312",
+      "fecha_actuado": "17-11-2026 18:24:07",
+      "origen": "ACTUADOS_PLATAFORMA",
+      "unidad": "PLATAFORMA - SUCRE",
+      "tiene_boton_opciones": 1,
+      "estado_digital_sirej": "PDF_DESCARGABLE_VERIFICADO",
+      "archivo_pdf": "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/04_EXPEDIENTES_SIREJ/02_LABORAL_CNS/10110331_Marcela_Lab4/MAPEO_MILIMETRICO/MEMORIAL_18567312.pdf",
+      "bytes_pdf": 2373849,
+      "paginas": 4,
+      "sha256": "73f8620fee1f8646718adf2f73bfe36d8504f4b0a14dc3ed9b43a28dde76db4c",
+      "extracto": ""
+    }
+  ]
+}

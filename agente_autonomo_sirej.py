@@ -198,6 +198,16 @@ def obtener_o_autenticar_pagina_sirej(pw):
 
 def consultar_nurej_react(page, nurej: str, xhr_cache: dict) -> tuple[bool, dict]:
     """Consulta un NUREJ en #full-width-tab-0 sincronizando _valueTracker de React 16 y XHR expedientematricula."""
+    lock_p = BASE_DIR / "BLOQUEO_NUREJ_FIJO.json"
+    if lock_p.is_file():
+        try:
+            d_lock = json.loads(lock_p.read_text(encoding="utf-8"))
+            if d_lock.get("activo") and str(nurej).strip() != str(d_lock.get("nurej_fijo", "")).strip():
+                raise RuntimeError(f"BLOQUEO_NUREJ_FIJO activo en {d_lock.get('nurej_fijo')}: prohibido cambiar a {nurej}.")
+        except RuntimeError:
+            raise
+        except Exception:
+            pass
     xhr_cache.clear()
     click_tab_solo_lectura(page, "full-width-tab-0")
     time.sleep(0.25)

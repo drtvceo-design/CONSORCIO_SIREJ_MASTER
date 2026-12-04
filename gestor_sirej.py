@@ -270,6 +270,19 @@ def ejecutar_sincronizacion(solo_login: bool = False, solo_memoria: bool = False
     import json
     import subprocess
 
+    lock_p = BASE / "BLOQUEO_NUREJ_FIJO.json"
+    if lock_p.is_file() and not solo_memoria:
+        try:
+            d_lock = json.loads(lock_p.read_text(encoding="utf-8"))
+            if d_lock.get("activo"):
+                logging.warning(
+                    f"ORDEN ACTIVA BLOQUEO_NUREJ_FIJO={d_lock.get('nurej_fijo')}: "
+                    "Rotacion automatica detenida para no cambiar el NUREJ de Marcela Vargas."
+                )
+                return
+        except Exception:
+            pass
+
     conn = iniciar_db()
     if solo_memoria:
         guardar_memoria_viva(conn)
