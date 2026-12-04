@@ -1,5 +1,5 @@
 # 07. Censo y Sincronización de Scripts
-_Actualizado: 2026-12-04 04:45:22 -0400_
+_Actualizado: 2026-12-04 05:17:15 -0400_
 
 - **Scripts raíz:** 57 | **Compilan OK:** 57 | **Con error:** 0
 - **Regla:** no crear scripts SIREJ sueltos; usar `gestor_sirej.py` y los helpers verificados.

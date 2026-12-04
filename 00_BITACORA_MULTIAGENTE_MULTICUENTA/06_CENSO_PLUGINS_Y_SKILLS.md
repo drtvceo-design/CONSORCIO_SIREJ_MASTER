@@ -1,12 +1,13 @@
 # 06. Censo de Plugins y Skills
-_Actualizado: 2026-12-04 04:45:22 -0400_
+_Actualizado: 2026-12-04 05:17:15 -0400_
 
-- **Plugins instalados:** 32
-- **Skills totales:** 200 (plugin: 176, usuario: 8, integradas: 16)
+- **Plugins instalados:** 33
+- **Skills totales:** 214 (plugin: 190, usuario: 8, integradas: 16)
 
 ## Plugins
 | Plugin | Skills | Agentes | Reglas | Conectores | MCP |
 | --- | --- | --- | --- | --- | --- |
+| `adspirer-analytics` | 14 | 0 | 1 | - | - |
 | `boveda-saga-kuchiuya-multicuenta` | 3 | 1 | 1 | - | - |
 | `canva` | 6 | 0 | 0 | - | - |
 | `carla-loayza-efecto-diferido-multa-segunda-instancia-juzgado3` | 4 | 1 | 1 | - | - |
@@ -42,9 +43,23 @@ _Actualizado: 2026-12-04 04:45:22 -0400_
 
 ## Skills
 
-### Origen: plugin (176)
+### Origen: plugin (190)
 | Skill | Plugin | Descripción |
 | --- | --- | --- |
+| `adspirer-analytics-attribution` | adspirer-analytics | Diagnose attribution and the conversion funnel across channels — where conversions are credited, where the funnel drops and why ads may not convert... |
+| `adspirer-analytics-competitor-research` | adspirer-analytics | Find wasted ad spend and research the ads competitors are running from public ad libraries. Use when the user asks where budget is wasted, which ke... |
+| `adspirer-analytics-conversion-tracking` | adspirer-analytics | Audit and grade conversion tracking across Google, Meta, LinkedIn and other channels plus GA4, Tag Manager and the Meta Pixel. Use when the user as... |
+| `adspirer-analytics-cross-channel` | adspirer-analytics | Build blended cross-platform ad reports — spend, clicks, conversions, CPA, ROAS and trends by channel across Google, Meta, TikTok, LinkedIn, Amazon... |
+| `adspirer-analytics-performance-review` | adspirer-analytics | Read-only cross-channel scorecard for the connected ad platforms with spend, conversions, CPA and ROAS, a blended total, and the change against the... |
+| `adspirer-analytics-platform-reports` | adspirer-analytics | Report one ad platform in depth — Google, Meta, TikTok, LinkedIn, Amazon, Microsoft (Bing), ChatGPT or Walmart Ads — at campaign, ad group, ad, key... |
+| `adspirer-analytics-product-help` | adspirer-analytics | Answer questions about Adspirer Marketing Analytics itself — supported platforms, pricing, plans, usage quota, connections and troubleshooting — fr... |
+| `adspirer-analytics-setup` | adspirer-analytics | Connect and choose the ad accounts, GA4 properties, Search Console sites and Tag Manager containers to report on. Use when the user asks what is co... |
+| `adspirer-analytics-status` | adspirer-analytics | Show which ad accounts, GA4 properties, Search Console sites and Tag Manager containers are connected to Adspirer Marketing Analytics, and how much... |
+| `adspirer-analytics-strategy` | adspirer-analytics | Plan a read-only marketing-analytics answer and route it to the right Analytics skill. Use when a request is broad or mixed, such as 'how are my ad... |
+| `adspirer-analytics-tools` | adspirer-analytics | Call the read-only Adspirer Marketing Analytics MCP tools correctly: pick the platform router, discover operations, fetch the live schema and execu... |
+| `adspirer-analytics-tracking-audit` | adspirer-analytics | Read-only audit that grades conversion tracking across ad platforms, GA4, Tag Manager and the Meta Pixel, and lists the gaps to fix. Use when the u... |
+| `adspirer-analytics-wasted-spend` | adspirer-analytics | Read-only review of ad spend that is not converting, such as search terms, keywords, placements and audiences, across the connected ad platforms, w... |
+| `adspirer-analytics-web-analytics` | adspirer-analytics | Read Google Analytics 4, Google Search Console and Google Tag Manager — traffic, key events, organic queries and pages, URL inspection and tag conf... |
 | `boveda-central-saga-kuchiuya` | boveda-saga-kuchiuya-multicuenta | Centraliza, clasifica, ordena y verifica todas las imágenes, videos, presentaciones, proyectos y música (Suno / Gemini / KuchiTV / YouTube) de la S... |
 | `generador-video-gemini-multicuenta-familiar` | boveda-saga-kuchiuya-multicuenta | Genera videos Full HD / 4K (16:9 para YouTube @KUCHIUYA y 9:16 para KuchiTV / Reels), animaciones first-frame desde retratos NFT, transiciones Mini... |
 | `recolector-drive-gmail-suno-hostinger` | boveda-saga-kuchiuya-multicuenta | Recolecta y sincroniza activos de Los Kuchiuyas, Jabanchos, Ariplanteater y Suno AI desde Google Drive (6 cuentas Gmail + puente Google One), corre... |

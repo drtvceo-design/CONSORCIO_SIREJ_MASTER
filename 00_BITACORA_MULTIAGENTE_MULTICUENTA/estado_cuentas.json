@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04 04:45 -0400",
+  "actualizado": "2026-12-04 05:17 -0400",
   "fuente": "list_plugin_accounts (Antigravity)",
   "conectados": {
     "gcalendar": {
@@ -47,7 +47,9 @@
       "cli": "MCP hostinger-*"
     }
   },
-  "pendientes": [],
+  "pendientes": [
+    "adspirer-analytics (falta verificación por SMS al celular del titular)"
+  ],
   "hostinger_wordpress_sitios": {
     "karapanza.in": "31319118",
     "coral-woodpecker-688846.hostingersite.com": "30563140",
@@ -61,7 +63,7 @@
     "info.universolife.com": "25913132",
     "index.universolife.com": "25913131"
   },
-  "no_instalados": {
-    "ads": "Sin plugin de anuncios; opción de solo lectura: Adspirer Marketing Analytics"
+  "correo_hostinger": {
+    "service@apple-technology.com": "Acceso al webmail restablecido por el titular (04/12/2026); DNS de correo completo (MX, SPF, DKIM, DMARC)"
   }
 }

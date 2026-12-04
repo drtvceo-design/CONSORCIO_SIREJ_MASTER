@@ -29,7 +29,7 @@ _Actualizado: 2026-12-04 04:21 -0400_
 1. Revisar y subir `02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL` (público) con control de credenciales.
 2. Commit inicial de `03_CUENTA_DRIGNACIODELATV_...` y decidir remoto privado.
 3. Commits locales de `orlando palacios` y `milton`.
-4. Iniciar sesión en los plugins pendientes que se usen (WordPress para Hostinger).
+4. Completar el inicio de sesión de Adspirer (pide código SMS al celular) y vincular Google Ads, Meta, GA4 y Search Console en adspirer.ai/connections.
 5. Instalar extensiones recomendadas: Python, Pylance, Python Debugger y Hostinger Connector.
 6. Programar la bitácora diaria automática (`/schedule`).
 

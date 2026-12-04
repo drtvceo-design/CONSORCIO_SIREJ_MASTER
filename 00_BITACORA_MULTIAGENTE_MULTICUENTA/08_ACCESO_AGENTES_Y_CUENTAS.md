@@ -1,5 +1,5 @@
 # 08. Acceso de Agentes y Cuentas (Multicuenta)
-_Actualizado: 2026-12-04 04:45:22 -0400_
+_Actualizado: 2026-12-04 05:17:15 -0400_
 
 > [!IMPORTANT]
 > Este archivo NO contiene contraseñas, tokens ni claves. Solo nombres de cuenta, estado y ubicación del mecanismo de acceso.
@@ -30,7 +30,7 @@ _Actualizado: 2026-12-04 04:45:22 -0400_
 | `hostinger` | Cliente 1011697225, usuario u485132360, 32 sitios (14 WordPress, 2 otros, 14 Builder, 2 Horizons) | MCP hostinger-* |
 
 ## Plugins pendientes de inicio de sesión
-_Ninguno_
+- `adspirer-analytics (falta verificación por SMS al celular del titular)`
 
 ## Sitios WordPress en Hostinger (MCP hostinger-wordpress-sites)
 | Sitio | ID Hostinger |
