@@ -22,3 +22,8 @@
    - Por instrucción expresa del Dr. Ignacio Pastor Tapia Vargas, existe **un único archivo SQLite maestro** en `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/cerebro_sirej.db`. Queda prohibido crear o fragmentar copias secundarias `.db` (p. ej. `cerebros_federados/*.db`).
 8. **Plataforma Única Oficial del Despacho (`SOLO AGY`):**
    - Todo el trabajo jurídico, probatorio, telemático (`SIREJ`), documental (`A4` / `DOCX`) y creativo del despacho opera **100% y exclusivamente sobre Google Antigravity (`AGY`)**: **Antigravity App / IDE** (con el panel `despacho-servicios-globales_hub` y subagentes `@agy-neon-xhigh` / `@agy-neon-high`) y **AGY CLI** (`~/.local/bin/agy`, `agyp`, `agy-xhigh`, `agy-neon`, `agy-carbon`).
+
+## Bitácora Multiagente y Multicuenta (acceso obligatorio)
+- Al iniciar, leer `00_BITACORA_MULTIAGENTE_MULTICUENTA/00_INDICE_BITACORA.md` y `04_COORDINACION.md`.
+- Al terminar, registrar con `.venv/bin/python 00_BITACORA_MULTIAGENTE_MULTICUENTA/generar_bitacora.py --nota "..."` y guardar el texto íntegro en `cerebro_sirej.db` vía `memoria_modelos_db.py`.
+- Nunca escribir credenciales en la bitácora (solo nombres de cuenta y estado).

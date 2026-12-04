@@ -1,0 +1,13 @@
+{
+  "actualizado": "2026-12-04 04:13 -0400",
+  "fuente": "list_plugin_accounts (Antigravity)",
+  "conectados": {
+    "gcalendar": {"cuenta": "drtvceo@gmail.com", "cli": "gcalendar"},
+    "gdocs": {"cuenta": "drtvceo@gmail.com", "cli": "gdocs"},
+    "gdrive": {"cuenta": "drtvceo@gmail.com", "cli": "gdrive"},
+    "gmail": {"cuenta": "drtvceo@gmail.com", "cli": "gmail"},
+    "gsheets": {"cuenta": "drtvceo@gmail.com", "cli": "gsheets"},
+    "gslides": {"cuenta": "drtvceo@gmail.com", "cli": "gslides"}
+  },
+  "pendientes": ["figma", "stripe", "wordpress", "zoho-crm-plugin"]
+}
