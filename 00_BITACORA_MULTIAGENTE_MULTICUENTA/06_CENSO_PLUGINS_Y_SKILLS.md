@@ -1,5 +1,5 @@
 # 06. Censo de Plugins y Skills
-_Actualizado: 2026-12-04 05:20:00 -0400_
+_Actualizado: 2026-12-04 06:02:55 -0400_
 
 - **Plugins instalados:** 33
 - **Skills totales:** 214 (plugin: 190, usuario: 8, integradas: 16)

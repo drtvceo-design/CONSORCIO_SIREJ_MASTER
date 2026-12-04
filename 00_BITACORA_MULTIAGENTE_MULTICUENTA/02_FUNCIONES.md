@@ -1,5 +1,5 @@
 # 02. Funciones del Sistema
-_Actualizado: 2026-12-04 05:20:00 -0400_
+_Actualizado: 2026-12-04 06:02:55 -0400_
 
 ## Funciones nucleares
 | Función | Responsable | Herramienta / Archivo |
