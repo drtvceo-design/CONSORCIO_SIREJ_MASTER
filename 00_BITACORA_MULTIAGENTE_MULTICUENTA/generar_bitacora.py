@@ -376,6 +376,9 @@ def generar(nota: str = "") -> dict:
           "- [05 Censo de agentes y funciones](05_CENSO_AGENTES_Y_FUNCIONES.md)",
           "- [06 Censo de plugins y skills](06_CENSO_PLUGINS_Y_SKILLS.md)", "- [07 Censo de scripts](07_CENSO_SCRIPTS.md)",
           "- [08 Acceso de agentes y cuentas](08_ACCESO_AGENTES_Y_CUENTAS.md)",
+          "- [09 Áreas de trabajo y repositorios](09_AREAS_DE_TRABAJO_Y_REPOSITORIOS.md)", "- [10 Rutas verificadas](10_RUTAS.md)",
+          "- [11 Parches del día](11_PARCHES.md)", "- [12 Saneamiento](12_SANEAMIENTO.md)",
+          "- [Hoja de ruta](HOJA_DE_RUTA.md)", "- [Informe técnico de AVA](INFORME_TECNICO_AVA_04DIC2026.md)",
           "- [Tablero visual HTML](BITACORA_TABLERO.html)",
           "", "## Regenerar", "```bash",
           "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python /Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BITACORA_MULTIAGENTE_MULTICUENTA/generar_bitacora.py --nota \"...\"",
@@ -384,12 +387,12 @@ def generar(nota: str = "") -> dict:
 
     # Tablero HTML (visibilidad)
     secciones = []
-    for f in sorted(OUT.glob("0*.md")):
-        secciones.append(f"<details{' open' if f.name.startswith(('00', '01')) else ''}><summary>{html.escape(f.stem)}</summary>"
+    for f in sorted(list(OUT.glob("[01]*.md")) + [OUT / "HOJA_DE_RUTA.md"]):
+        secciones.append(f"<details{' open' if f.name.startswith(('00', '01', 'HOJA')) else ''}><summary>{html.escape(f.stem)}</summary>"
                          f"<pre>{html.escape(f.read_text(encoding='utf-8'))}</pre></details>")
     (OUT / "BITACORA_TABLERO.html").write_text(
         "<!doctype html><html lang='es'><meta charset='utf-8'><title>Bitácora Multiagente</title>"
-        "<style>body{font-family:-apple-system,Arial;margin:24px;background:#f6f6f6;color:#111}"
+        "<style>a{color:#036}body{font-family:-apple-system,Arial;margin:24px;background:#f6f6f6;color:#111}"
         "details{background:#fff;border:1px solid #ccc;border-radius:8px;margin:10px 0;padding:8px 14px}"
         "summary{font-weight:700;cursor:pointer;font-size:16px}pre{white-space:pre-wrap;font-size:12.5px}</style>"
         f"<h1>Bitácora Multiagente y Multicuenta</h1><p>Actualizado: {html.escape(sello)}</p>{''.join(secciones)}</html>",

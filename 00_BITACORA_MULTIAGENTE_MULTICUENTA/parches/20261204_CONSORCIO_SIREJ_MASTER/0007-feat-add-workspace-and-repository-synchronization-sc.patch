@@ -1,0 +1,148 @@
+From d36e283073bed43faa566b41cab8191fb5fc0627 Mon Sep 17 00:00:00 2001
+From: DRTVCEO <drtvceo@gmail.com>
+Date: Fri, 4 Dec 2026 04:21:08 -0400
+Subject: [PATCH 7/7] =?UTF-8?q?feat:=20add=20workspace=20and=20repository?=
+ =?UTF-8?q?=20synchronization=20script=20for=20multi-agent=20bit=C3=A1cora?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .../09_AREAS_DE_TRABAJO_Y_REPOSITORIOS.md     | 36 +++++++++++++++++++
+ .../10_RUTAS.md                               | 25 +++++++++++++
+ .../11_PARCHES.md                             |  9 +++++
+ .../sincronizar_areas_trabajo.py              | 11 ++++--
+ 4 files changed, 79 insertions(+), 2 deletions(-)
+ create mode 100644 00_BITACORA_MULTIAGENTE_MULTICUENTA/09_AREAS_DE_TRABAJO_Y_REPOSITORIOS.md
+ create mode 100644 00_BITACORA_MULTIAGENTE_MULTICUENTA/10_RUTAS.md
+ create mode 100644 00_BITACORA_MULTIAGENTE_MULTICUENTA/11_PARCHES.md
+
+diff --git a/00_BITACORA_MULTIAGENTE_MULTICUENTA/09_AREAS_DE_TRABAJO_Y_REPOSITORIOS.md b/00_BITACORA_MULTIAGENTE_MULTICUENTA/09_AREAS_DE_TRABAJO_Y_REPOSITORIOS.md
+new file mode 100644
+index 0000000..265286d
+--- /dev/null
++++ b/00_BITACORA_MULTIAGENTE_MULTICUENTA/09_AREAS_DE_TRABAJO_Y_REPOSITORIOS.md
+@@ -0,0 +1,36 @@
++# 09. Áreas de Trabajo y Repositorios
++_Actualizado: 2026-12-04 04:20:16 -0400_
++
++## Áreas de trabajo activas del IDE
++| Área | Existe | Git | Elementos |
++| --- | --- | --- | --- |
++| `/Users/kuchimac/Desktop/00_CENTRO_AUTOMATIZADO_PROCESOS_SKILLS_Y_CONECTORES/casrpeta mixta -impresiones- capturas-notas descargadas /escritorio antiguo/frnaklin` | sí | - | 19 |
++| `/Users/kuchimac/Desktop/00_CENTRO_AUTOMATIZADO_PROCESOS_SKILLS_Y_CONECTORES/casrpeta mixta -impresiones- capturas-notas descargadas /leyes ` | sí | - | 36 |
++| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/casos civiles no bancarios /DESALOJO JUZGADO 9` | sí | - | 10 |
++| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/casos civiles no bancarios /Franklin Rojas` | sí | - | 17 |
++| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado 9` | sí | sí | 42 |
++| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado laboral 3  copia/descargas juzgado 9` | sí | - | 41 |
++| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/juzgado 8-9` | sí | - | 7 |
++
++## Repositorios git
++| Repositorio | Rama | Remoto | Sincronía | Pendientes | Commits hoy | Último commit |
++| --- | --- | --- | --- | --- | --- | --- |
++| `CONSORCIO_SIREJ_MASTER` | main | https://github.com/drtvceo-design/CONSORCIO_SIREJ_MASTER.git | main...origin/main [ahead 1] | 10 | 6 | fce1685/2026-12-04 04:19:59 -0400/chore: add Hostinger extension recommendation and update shared model memory log |
++| `descargas juzgado 9` | main | https://github.com/drtvceo-design/descargas-juzgado-9.git | main...origin/main | 0 | 1 | 0be9fed/2026-12-04 03:46:33 -0400/Descargas WhatsApp Juzgado 9: 40 imágenes de actuados (16-17/11/2026) |
++| `orlando palacios` | main | (sin remoto) | main | 18 | 0 | 68c48c1/2026-11-15 18:34:43 -0400/feat: update VS Code launch configurations and add legal case documents |
++| `milton` | main | (sin remoto) | main | 5 | 0 | abba091/2026-11-15 02:57:57 -0400/chore: add Attach to Chrome debug configuration in launch.json |
++| `02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL` | main | https://github.com/drtvceo-design/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL.git | main...origin/main [ahead 1] | 358 | 0 | 8de7399/2026-11-26 05:55:40 -0400/feat: add legal memorials, documents, and evidentiary annexes for various NUREJ cases |
++| `03_CUENTA_DRIGNACIODELATV_POKONAS_PALACIOS_CIVILES_PENALES` | HEAD | (sin remoto) | No commits yet on main | 148 | 0 |  |
++| `Milton_Chavez` | main | (sin remoto) | main | 0 | 0 | 72b4904/2026-11-16 12:03:04 -0400/refactor: update VS Code launch configurations to use Python debugpy scripts for launching Chrome |
++| `GitHub_Biblioteca_Kuchiuya` | main | https://github.com/panacea-icono/biblioteca-kuchiuya.git | main...origin/main | 0 | 0 | 5081fc3/2025-09-07 14:13:47 -0400/chore(docs): sync ecosystem header |
++| `drtapia-voz` | main | https://github.com/drtvceo-design/drtapia-voz.git | main...origin/main | 0 | 0 | a5374bb/2026-01-03 02:30:34 -0400/docs: Añadir documentación completa del proyecto |
++| `REPOSITORIO-codigo` | main | https://github.com/drtvceo-design/REPOSITORIO-codigo.git | main...origin/main | 0 | 0 | 678b468/2026-06-21 02:42:21 -0400/fix: reparación estructural e integración máxima de Drive, Gmail y Gemini |
++| `consorcio-master` | main | (sin remoto) | main | 0 | 0 | 2cfae4a/2026-11-10 14:24:29 -0400/chore: respaldo inicial intacto de CONSORCIO_MASTER.ipynb |
++| `antigravity-gemini-gateway` | main | https://github.com/XRSec/antigravity-gemini-gateway.git | main...origin/main | 2 | 0 | 0eb0785/2026-10-17 05:18:15 +0800/feat(gateway): implement Antigravity Gemini Gateway with native Gemini REST passthrough, session sticky scheduling, and Web UI |
++
++## Worktrees
++- `/Users/kuchimac/.gemini/antigravity/worktrees/CONSORCIO_SIREJ_MASTER/sd_integration` (de `CONSORCIO_SIREJ_MASTER`)
++- `/Users/kuchimac/.gemini/antigravity/worktrees/sd_integration/revisar_ultimo_auto_franklin` (de `CONSORCIO_SIREJ_MASTER`)
++
++> [!NOTE]
++> La sincronización es de solo lectura (fetch + estado). El push solo se hace en repositorios autorizados por el titular.
+diff --git a/00_BITACORA_MULTIAGENTE_MULTICUENTA/10_RUTAS.md b/00_BITACORA_MULTIAGENTE_MULTICUENTA/10_RUTAS.md
+new file mode 100644
+index 0000000..b699be9
+--- /dev/null
++++ b/00_BITACORA_MULTIAGENTE_MULTICUENTA/10_RUTAS.md
+@@ -0,0 +1,25 @@
++# 10. Rutas Verificadas
++_Actualizado: 2026-12-04 04:20:16 -0400_
++
++| Ruta | Ubicación | Existe |
++| --- | --- | --- |
++| Raíz del gestor SIREJ | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER` | sí |
++| Base de datos de estado | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/cerebro_sirej.db` | sí |
++| Estado vivo legible | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md` | sí |
++| Memoria compartida (MD) | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_COMPARTIDA_MODELOS.md` | sí |
++| Índice cerebros federados (en cerebro_sirej.db) | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/INDICE_CEREBROS_FEDERADOS.md` | NO |
++| Bitácora multiagente | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BITACORA_MULTIAGENTE_MULTICUENTA` | sí |
++| Agentes especialistas | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas` | sí |
++| Agentes por NUREJ | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas/por_nurej` | sí |
++| Workflows | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/workflows` | sí |
++| Pruebas | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/tests` | sí |
++| Configuración depuración | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.vscode/launch.json` | sí |
++| Python del entorno | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python` | sí |
++| Carpeta Roja (impresión) | `/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS` | sí |
++| Descargas SIREJ | `/Users/kuchimac/Desktop/Sirej Descargas` | sí |
++| Perfil Chrome SIREJ (no versionar) | `/Users/kuchimac/sirej_chrome_perfil_fijo` | sí |
++| Plugins | `/Users/kuchimac/.gemini/config/plugins` | sí |
++| Skills de usuario | `/Users/kuchimac/.gemini/config/skills` | sí |
++| Proyectos por NUREJ | `/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ` | sí |
++| Bóveda Saga Kuchiuya (separada de litigios) | `/Users/kuchimac/.gemini/antigravity/scratch/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER` | sí |
++| Voz jurídica AVA | `/Users/kuchimac/.gemini/antigravity/scratch/voz_juridica` | sí |
+diff --git a/00_BITACORA_MULTIAGENTE_MULTICUENTA/11_PARCHES.md b/00_BITACORA_MULTIAGENTE_MULTICUENTA/11_PARCHES.md
+new file mode 100644
+index 0000000..cdedbd9
+--- /dev/null
++++ b/00_BITACORA_MULTIAGENTE_MULTICUENTA/11_PARCHES.md
+@@ -0,0 +1,9 @@
++# 11. Parches del Día
++_Actualizado: 2026-12-04 04:20:16 -0400_
++
++Parches de código y configuración (`.py`, `.md`, `.ini`, `.yml`, `.sh`, `.gitignore`, `.vscode`) con `git format-patch --no-binary`; se descartan parches mayores a 3 MB. PDFs, imágenes y bases de datos viajan por git, no por parche.
++Aplicar en otra copia: `git am <carpeta>/*.patch`.
++
++| Repositorio | Carpeta | Parches | KB |
++| --- | --- | --- | --- |
++| `CONSORCIO_SIREJ_MASTER` | `parches/20261204_CONSORCIO_SIREJ_MASTER` | 5 | 671.2 |
+diff --git a/00_BITACORA_MULTIAGENTE_MULTICUENTA/sincronizar_areas_trabajo.py b/00_BITACORA_MULTIAGENTE_MULTICUENTA/sincronizar_areas_trabajo.py
+index d746f06..1dd1954 100644
+--- a/00_BITACORA_MULTIAGENTE_MULTICUENTA/sincronizar_areas_trabajo.py
++++ b/00_BITACORA_MULTIAGENTE_MULTICUENTA/sincronizar_areas_trabajo.py
+@@ -51,7 +51,6 @@ RUTAS = [
+     ("Base de datos de estado", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/cerebro_sirej.db"),
+     ("Estado vivo legible", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md"),
+     ("Memoria compartida (MD)", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_COMPARTIDA_MODELOS.md"),
+-    ("Índice cerebros federados (en cerebro_sirej.db)", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/INDICE_CEREBROS_FEDERADOS.md"),
+     ("Bitácora multiagente", str(OUT)),
+     ("Agentes especialistas", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas"),
+     ("Agentes por NUREJ", "/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas/por_nurej"),
+@@ -112,8 +111,16 @@ def generar_parches(repos: list[dict]) -> list[dict]:
+         rango = f"{base}..HEAD" if base and not base.startswith(("ERROR", "fatal")) and "unknown" not in base else "--root"
+         args = ["git", "format-patch", "--no-binary", "-o", str(destino)]
+         args += [rango] if rango != "--root" else ["--root", "HEAD"]
++        args += ["--", "*.py", "*.md", "*.ini", "*.toml", "*.yml", "*.yaml", "*.sh", ".gitignore", ".vscode/*.json"]
+         sh(args, cwd=r["ruta"], timeout=180)
+         archivos = sorted(destino.glob("*.patch"))
++        for a in list(archivos):
++            if a.stat().st_size > 3 * 1024 * 1024 or a.stat().st_size == 0:
++                a.unlink()
++                archivos.remove(a)
++        if not archivos:
++            destino.rmdir()
++            continue
+         res.append({"repo": r["ruta"], "carpeta": str(destino), "parches": [a.name for a in archivos],
+                     "kb": round(sum(a.stat().st_size for a in archivos) / 1024, 1)})
+     return res
+@@ -152,7 +159,7 @@ def main() -> dict:
+ 
+     # 11
+     md = ["# 11. Parches del Día", f"_Actualizado: {sello}_", "",
+-          "Parches generados con `git format-patch --no-binary` (texto y código; los binarios se referencian por hash).",
++          "Parches de código y configuración (`.py`, `.md`, `.ini`, `.yml`, `.sh`, `.gitignore`, `.vscode`) con `git format-patch --no-binary`; se descartan parches mayores a 3 MB. PDFs, imágenes y bases de datos viajan por git, no por parche.",
+           "Aplicar en otra copia: `git am <carpeta>/*.patch`.", ""]
+     md += [tabla(["Repositorio", "Carpeta", "Parches", "KB"],
+                  [[f"`{Path(p['repo']).name.strip()}`", f"`parches/{Path(p['carpeta']).name}`", len(p["parches"]), p["kb"]] for p in parches])] if parches else ["_Sin commits hoy._"]
+-- 
+2.50.1 (Apple Git-155)
+

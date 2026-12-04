@@ -1,5 +1,5 @@
 # 08. Acceso de Agentes y Cuentas (Multicuenta)
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 > [!IMPORTANT]
 > Este archivo NO contiene contraseñas, tokens ni claves. Solo nombres de cuenta, estado y ubicación del mecanismo de acceso.

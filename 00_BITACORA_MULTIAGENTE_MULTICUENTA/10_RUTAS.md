@@ -1,5 +1,5 @@
 # 10. Rutas Verificadas
-_Actualizado: 2026-12-04 04:20:16 -0400_
+_Actualizado: 2026-12-04 04:22:56 -0400_
 
 | Ruta | Ubicación | Existe |
 | --- | --- | --- |
@@ -7,7 +7,6 @@ _Actualizado: 2026-12-04 04:20:16 -0400_
 | Base de datos de estado | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/cerebro_sirej.db` | sí |
 | Estado vivo legible | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md` | sí |
 | Memoria compartida (MD) | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_COMPARTIDA_MODELOS.md` | sí |
-| Índice cerebros federados (en cerebro_sirej.db) | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/INDICE_CEREBROS_FEDERADOS.md` | NO |
 | Bitácora multiagente | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BITACORA_MULTIAGENTE_MULTICUENTA` | sí |
 | Agentes especialistas | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas` | sí |
 | Agentes por NUREJ | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas/por_nurej` | sí |

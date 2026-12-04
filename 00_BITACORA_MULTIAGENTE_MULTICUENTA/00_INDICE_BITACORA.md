@@ -1,5 +1,5 @@
 # 00. Índice de la Bitácora Multiagente y Multicuenta
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 | Indicador | Valor |
 | --- | --- |
@@ -12,7 +12,7 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 | Cuentas Gmail del ecosistema | 6 |
 | Plugins OAuth conectados | 6 |
 | Plugins pendientes de sesión | 4 |
-| Commits de hoy | 4 |
+| Commits de hoy | 7 |
 
 ## Archivos
 - [01 Bitácora diaria](01_BITACORA_DIARIA.md)
@@ -23,6 +23,12 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 - [06 Censo de plugins y skills](06_CENSO_PLUGINS_Y_SKILLS.md)
 - [07 Censo de scripts](07_CENSO_SCRIPTS.md)
 - [08 Acceso de agentes y cuentas](08_ACCESO_AGENTES_Y_CUENTAS.md)
+- [09 Áreas de trabajo y repositorios](09_AREAS_DE_TRABAJO_Y_REPOSITORIOS.md)
+- [10 Rutas verificadas](10_RUTAS.md)
+- [11 Parches del día](11_PARCHES.md)
+- [12 Saneamiento](12_SANEAMIENTO.md)
+- [Hoja de ruta](HOJA_DE_RUTA.md)
+- [Informe técnico de AVA](INFORME_TECNICO_AVA_04DIC2026.md)
 - [Tablero visual HTML](BITACORA_TABLERO.html)
 
 ## Regenerar

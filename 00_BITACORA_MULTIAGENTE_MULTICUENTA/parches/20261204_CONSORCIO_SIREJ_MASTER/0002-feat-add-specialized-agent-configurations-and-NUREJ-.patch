@@ -1,7 +1,7 @@
 From 09b95444d07c3c92d237345b0bed1d9bf7f557c8 Mon Sep 17 00:00:00 2001
 From: DRTVCEO <drtvceo@gmail.com>
 Date: Fri, 4 Dec 2026 03:55:49 -0400
-Subject: [PATCH 2/6] feat: add specialized agent configurations and
+Subject: [PATCH 2/7] feat: add specialized agent configurations and
  NUREJ-based modules
 
 ---

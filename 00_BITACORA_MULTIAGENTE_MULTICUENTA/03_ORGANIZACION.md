@@ -1,5 +1,5 @@
 # 03. Organización
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 ## Frentes y cerebros federados
 | Cerebro | Frente |

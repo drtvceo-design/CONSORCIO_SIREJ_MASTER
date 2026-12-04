@@ -1,5 +1,5 @@
-<!doctype html><html lang='es'><meta charset='utf-8'><title>Bitácora Multiagente</title><style>body{font-family:-apple-system,Arial;margin:24px;background:#f6f6f6;color:#111}details{background:#fff;border:1px solid #ccc;border-radius:8px;margin:10px 0;padding:8px 14px}summary{font-weight:700;cursor:pointer;font-size:16px}pre{white-space:pre-wrap;font-size:12.5px}</style><h1>Bitácora Multiagente y Multicuenta</h1><p>Actualizado: 2026-12-04 04:15:39 -0400</p><details open><summary>00_INDICE_BITACORA</summary><pre># 00. Índice de la Bitácora Multiagente y Multicuenta
-_Actualizado: 2026-12-04 04:15:39 -0400_
+<!doctype html><html lang='es'><meta charset='utf-8'><title>Bitácora Multiagente</title><style>a{color:#036}body{font-family:-apple-system,Arial;margin:24px;background:#f6f6f6;color:#111}details{background:#fff;border:1px solid #ccc;border-radius:8px;margin:10px 0;padding:8px 14px}summary{font-weight:700;cursor:pointer;font-size:16px}pre{white-space:pre-wrap;font-size:12.5px}</style><h1>Bitácora Multiagente y Multicuenta</h1><p>Actualizado: 2026-12-04 04:23:05 -0400</p><details open><summary>00_INDICE_BITACORA</summary><pre># 00. Índice de la Bitácora Multiagente y Multicuenta
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 | Indicador | Valor |
 | --- | --- |
@@ -12,7 +12,7 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 | Cuentas Gmail del ecosistema | 6 |
 | Plugins OAuth conectados | 6 |
 | Plugins pendientes de sesión | 4 |
-| Commits de hoy | 4 |
+| Commits de hoy | 7 |
 
 ## Archivos
 - [01 Bitácora diaria](01_BITACORA_DIARIA.md)
@@ -23,6 +23,12 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 - [06 Censo de plugins y skills](06_CENSO_PLUGINS_Y_SKILLS.md)
 - [07 Censo de scripts](07_CENSO_SCRIPTS.md)
 - [08 Acceso de agentes y cuentas](08_ACCESO_AGENTES_Y_CUENTAS.md)
+- [09 Áreas de trabajo y repositorios](09_AREAS_DE_TRABAJO_Y_REPOSITORIOS.md)
+- [10 Rutas verificadas](10_RUTAS.md)
+- [11 Parches del día](11_PARCHES.md)
+- [12 Saneamiento](12_SANEAMIENTO.md)
+- [Hoja de ruta](HOJA_DE_RUTA.md)
+- [Informe técnico de AVA](INFORME_TECNICO_AVA_04DIC2026.md)
 - [Tablero visual HTML](BITACORA_TABLERO.html)
 
 ## Regenerar
@@ -58,8 +64,26 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
   - ID `266` · 10216050 · ESTRUCTURA_Y_COMPILADO · NUREJ 10216050 Estructura y compilado final memorial 04/12/2026
   - ID `267` · 10216050 · CONTROL_VERSIONES · Push y tags 04/12/2026 (CNS 10216050 y Juzgado 9)
   - ID `268` · - · BITACORA_SISTEMA · Bitácora multiagente y multicuenta creada (04/12/2026)
+
+## 2026-12-04 04:23 (America/La_Paz)
+- **Censo:** 32 plugins · 200 skills · 97 agentes/workflows · 57 scripts (0 con error)
+- **Memoria compartida:** 168 registros totales · 46 procesos en `procesos` · 3 registros hoy
+- **Cuentas OAuth conectadas:** 6 · **Pendientes de sesión:** 4
+- **Nota:** Áreas de trabajo y 12 repositorios sincronizados; parches livianos (código); saneamiento (.gitignore, temporales SQLite, .bak, lock); hoja de ruta; audio técnico AVA.
+- **Commits de hoy:**
+  - `d36e283` feat: add workspace and repository synchronization script for multi-agent bitácora
+  - `fce1685` chore: add Hostinger extension recommendation and update shared model memory log
+  - `18d1afd` docs: bitácora multiagente y multicuenta con censos de agentes, plugins, skills, scripts y accesos
+  - `00d1ce1` chore: launch.json, pytest y agente 10216050 sincronizado en cerebros federados
+  - `031ac72` feat: add specialized agent configurations and NUREJ-based modules
+  - `09b9544` feat: add specialized agent configurations and NUREJ-based modules
+  - `621213d` CNS 10216050: memorial excepción/nulidad ampliado, estructura y compilado (04/12/2026)
+- **Registros de memoria de hoy:**
+  - ID `266` · 10216050 · ESTRUCTURA_Y_COMPILADO · NUREJ 10216050 Estructura y compilado final memorial 04/12/2026
+  - ID `267` · 10216050 · CONTROL_VERSIONES · Push y tags 04/12/2026 (CNS 10216050 y Juzgado 9)
+  - ID `268` · - · BITACORA_SISTEMA · Bitácora multiagente y multicuenta creada (04/12/2026)
 </pre></details><details><summary>02_FUNCIONES</summary><pre># 02. Funciones del Sistema
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 ## Funciones nucleares
 | Función | Responsable | Herramienta / Archivo |
@@ -76,7 +100,7 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 ## Funciones por agente
 Ver detalle completo en `05_CENSO_AGENTES_Y_FUNCIONES.md`.
 </pre></details><details><summary>03_ORGANIZACION</summary><pre># 03. Organización
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 ## Frentes y cerebros federados
 | Cerebro | Frente |
@@ -138,7 +162,7 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 - Estado vivo: `MEMORIA_ESTADO_ACTUAL.md` · Memoria compartida: `MEMORIA_COMPARTIDA_MODELOS.md`
 - Agentes: `.agent/especialistas/` y `.agent/especialistas/por_nurej/` · Workflows: `.agent/workflows/`
 </pre></details><details><summary>04_COORDINACION</summary><pre># 04. Coordinación Multiagente y Multicuenta
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 ## Protocolo de trabajo
 1. **Al iniciar:** leer `00_INDICE_BITACORA.md`, `MEMORIA_ESTADO_ACTUAL.md` y el agente del NUREJ.
@@ -160,7 +184,7 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 - VASER LIPO CENTER S.R.L. por Marvin Medrano (C.I. 12740296); el Dr. Tapia solo ad cautelam.
 - NUREJ de solo auditoría: `1010169733` y `10172230`.
 </pre></details><details><summary>05_CENSO_AGENTES_Y_FUNCIONES</summary><pre># 05. Censo de Agentes y Funciones
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 | Tipo | Cantidad |
 | --- | --- |
@@ -282,7 +306,7 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 | `/recopilar` | .agent/workflows | Activa el Agente Recopilador Documental Forense SHA-256 para inventariar, clasificar, verificar comprobantes y auditar piezas faltantes sin duplica... |
 | `/sirej` | .agent/workflows | Entra autonomamente a SIREJ React, descarga novedades de los 35 procesos, envia apersonamientos firmados pendientes y actualiza la memoria viva. |
 </pre></details><details><summary>06_CENSO_PLUGINS_Y_SKILLS</summary><pre># 06. Censo de Plugins y Skills
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 - **Plugins instalados:** 32
 - **Skills totales:** 200 (plugin: 176, usuario: 8, integradas: 16)
@@ -537,7 +561,7 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 | `swarm_pane` | - | &gt;- |
 | `ui-plugin-navigation` | - | Discover UI plugin panels relevant to the current task and surface a one-click pill in chat to open (toggle) them in the side pane. Use when a runn... |
 </pre></details><details><summary>07_CENSO_SCRIPTS</summary><pre># 07. Censo y Sincronización de Scripts
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 - **Scripts raíz:** 57 | **Compilan OK:** 57 | **Con error:** 0
 - **Regla:** no crear scripts SIREJ sueltos; usar `gestor_sirej.py` y los helpers verificados.
@@ -603,7 +627,7 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 | `subir_sara_por_archivo_sala_social_18168005.py` | OK | 2026-11-26 21:14 | Ejecuta la vía directa indicada por el Dr. Ignacio Pastor Tapia Vargas (&quot;a sala por archivo&quot;): |  |
 | `unificador_maestro_sha256.py` | OK | 2026-11-28 19:14 | UNIFICADOR Y DEDUPLICADOR FORENSE MAESTRO SHA-256 (CONSORCIO_SIREJ_MASTER) | --dry-run --ejecutar --incluir-mac |
 </pre></details><details><summary>08_ACCESO_AGENTES_Y_CUENTAS</summary><pre># 08. Acceso de Agentes y Cuentas (Multicuenta)
-_Actualizado: 2026-12-04 04:15:39 -0400_
+_Actualizado: 2026-12-04 04:23:05 -0400_
 
 &gt; [!IMPORTANT]
 &gt; Este archivo NO contiene contraseñas, tokens ni claves. Solo nombres de cuenta, estado y ubicación del mecanismo de acceso.
@@ -645,4 +669,159 @@ _Actualizado: 2026-12-04 04:15:39 -0400_
 ## Acceso de agentes a la bitácora
 - Todo agente debe leer `00_BITACORA_MULTIAGENTE_MULTICUENTA/00_INDICE_BITACORA.md` al iniciar y registrar su trabajo con `generar_bitacora.py --nota &quot;...&quot;` y en `cerebro_sirej.db` vía `memoria_modelos_db.py`.
 - Ruta pública en GitHub: `https://github.com/drtvceo-design/CONSORCIO_SIREJ_MASTER/tree/main/00_BITACORA_MULTIAGENTE_MULTICUENTA`.
+</pre></details><details><summary>09_AREAS_DE_TRABAJO_Y_REPOSITORIOS</summary><pre># 09. Áreas de Trabajo y Repositorios
+_Actualizado: 2026-12-04 04:22:56 -0400_
+
+## Áreas de trabajo activas del IDE
+| Área | Existe | Git | Elementos |
+| --- | --- | --- | --- |
+| `/Users/kuchimac/Desktop/00_CENTRO_AUTOMATIZADO_PROCESOS_SKILLS_Y_CONECTORES/casrpeta mixta -impresiones- capturas-notas descargadas /escritorio antiguo/frnaklin` | sí | - | 19 |
+| `/Users/kuchimac/Desktop/00_CENTRO_AUTOMATIZADO_PROCESOS_SKILLS_Y_CONECTORES/casrpeta mixta -impresiones- capturas-notas descargadas /leyes ` | sí | - | 36 |
+| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/casos civiles no bancarios /DESALOJO JUZGADO 9` | sí | - | 10 |
+| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/casos civiles no bancarios /Franklin Rojas` | sí | - | 17 |
+| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado 9` | sí | sí | 42 |
+| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/descargas juzgado laboral 3  copia/descargas juzgado 9` | sí | - | 41 |
+| `/Users/kuchimac/Desktop/Nueva carpeta con ítems/descargas whatsapp/juzgado 8-9` | sí | - | 7 |
+
+## Repositorios git
+| Repositorio | Rama | Remoto | Sincronía | Pendientes | Commits hoy | Último commit |
+| --- | --- | --- | --- | --- | --- | --- |
+| `CONSORCIO_SIREJ_MASTER` | main | https://github.com/drtvceo-design/CONSORCIO_SIREJ_MASTER.git | main...origin/main | 6 | 7 | d36e283/2026-12-04 04:21:08 -0400/feat: add workspace and repository synchronization script for multi-agent bitácora |
+| `descargas juzgado 9` | main | https://github.com/drtvceo-design/descargas-juzgado-9.git | main...origin/main | 0 | 1 | 0be9fed/2026-12-04 03:46:33 -0400/Descargas WhatsApp Juzgado 9: 40 imágenes de actuados (16-17/11/2026) |
+| `orlando palacios` | main | (sin remoto) | main | 18 | 0 | 68c48c1/2026-11-15 18:34:43 -0400/feat: update VS Code launch configurations and add legal case documents |
+| `milton` | main | (sin remoto) | main | 5 | 0 | abba091/2026-11-15 02:57:57 -0400/chore: add Attach to Chrome debug configuration in launch.json |
+| `02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL` | main | https://github.com/drtvceo-design/02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL.git | main...origin/main [ahead 1] | 358 | 0 | 8de7399/2026-11-26 05:55:40 -0400/feat: add legal memorials, documents, and evidentiary annexes for various NUREJ cases |
+| `03_CUENTA_DRIGNACIODELATV_POKONAS_PALACIOS_CIVILES_PENALES` | HEAD | (sin remoto) | No commits yet on main | 148 | 0 |  |
+| `Milton_Chavez` | main | (sin remoto) | main | 0 | 0 | 72b4904/2026-11-16 12:03:04 -0400/refactor: update VS Code launch configurations to use Python debugpy scripts for launching Chrome |
+| `GitHub_Biblioteca_Kuchiuya` | main | https://github.com/panacea-icono/biblioteca-kuchiuya.git | main...origin/main | 0 | 0 | 5081fc3/2025-09-07 14:13:47 -0400/chore(docs): sync ecosystem header |
+| `drtapia-voz` | main | https://github.com/drtvceo-design/drtapia-voz.git | main...origin/main | 0 | 0 | a5374bb/2026-01-03 02:30:34 -0400/docs: Añadir documentación completa del proyecto |
+| `REPOSITORIO-codigo` | main | https://github.com/drtvceo-design/REPOSITORIO-codigo.git | main...origin/main | 0 | 0 | 678b468/2026-06-21 02:42:21 -0400/fix: reparación estructural e integración máxima de Drive, Gmail y Gemini |
+| `consorcio-master` | main | (sin remoto) | main | 0 | 0 | 2cfae4a/2026-11-10 14:24:29 -0400/chore: respaldo inicial intacto de CONSORCIO_MASTER.ipynb |
+| `antigravity-gemini-gateway` | main | https://github.com/XRSec/antigravity-gemini-gateway.git | main...origin/main | 2 | 0 | 0eb0785/2026-10-17 05:18:15 +0800/feat(gateway): implement Antigravity Gemini Gateway with native Gemini REST passthrough, session sticky scheduling, and Web UI |
+
+## Worktrees
+- `/Users/kuchimac/.gemini/antigravity/worktrees/CONSORCIO_SIREJ_MASTER/sd_integration` (de `CONSORCIO_SIREJ_MASTER`)
+- `/Users/kuchimac/.gemini/antigravity/worktrees/sd_integration/revisar_ultimo_auto_franklin` (de `CONSORCIO_SIREJ_MASTER`)
+
+&gt; [!NOTE]
+&gt; La sincronización es de solo lectura (fetch + estado). El push solo se hace en repositorios autorizados por el titular.
+</pre></details><details><summary>10_RUTAS</summary><pre># 10. Rutas Verificadas
+_Actualizado: 2026-12-04 04:22:56 -0400_
+
+| Ruta | Ubicación | Existe |
+| --- | --- | --- |
+| Raíz del gestor SIREJ | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER` | sí |
+| Base de datos de estado | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/cerebro_sirej.db` | sí |
+| Estado vivo legible | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_ESTADO_ACTUAL.md` | sí |
+| Memoria compartida (MD) | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/MEMORIA_COMPARTIDA_MODELOS.md` | sí |
+| Bitácora multiagente | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/00_BITACORA_MULTIAGENTE_MULTICUENTA` | sí |
+| Agentes especialistas | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas` | sí |
+| Agentes por NUREJ | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/especialistas/por_nurej` | sí |
+| Workflows | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.agent/workflows` | sí |
+| Pruebas | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/tests` | sí |
+| Configuración depuración | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.vscode/launch.json` | sí |
+| Python del entorno | `/Users/kuchimac/CONSORCIO_SIREJ_MASTER/.venv/bin/python` | sí |
+| Carpeta Roja (impresión) | `/Users/kuchimac/Desktop/PARA IMPRIMIR LOS DOCUMENTOS` | sí |
+| Descargas SIREJ | `/Users/kuchimac/Desktop/Sirej Descargas` | sí |
+| Perfil Chrome SIREJ (no versionar) | `/Users/kuchimac/sirej_chrome_perfil_fijo` | sí |
+| Plugins | `/Users/kuchimac/.gemini/config/plugins` | sí |
+| Skills de usuario | `/Users/kuchimac/.gemini/config/skills` | sí |
+| Proyectos por NUREJ | `/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ` | sí |
+| Bóveda Saga Kuchiuya (separada de litigios) | `/Users/kuchimac/.gemini/antigravity/scratch/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER` | sí |
+| Voz jurídica AVA | `/Users/kuchimac/.gemini/antigravity/scratch/voz_juridica` | sí |
+</pre></details><details><summary>11_PARCHES</summary><pre># 11. Parches del Día
+_Actualizado: 2026-12-04 04:22:56 -0400_
+
+Parches de código y configuración (`.py`, `.md`, `.ini`, `.yml`, `.sh`, `.gitignore`, `.vscode`) con `git format-patch --no-binary`; se descartan parches mayores a 3 MB. PDFs, imágenes y bases de datos viajan por git, no por parche.
+Aplicar en otra copia: `git am &lt;carpeta&gt;/*.patch`.
+
+| Repositorio | Carpeta | Parches | KB |
+| --- | --- | --- | --- |
+| `CONSORCIO_SIREJ_MASTER` | `parches/20261204_CONSORCIO_SIREJ_MASTER` | 6 | 682.3 |
+</pre></details><details><summary>12_SANEAMIENTO</summary><pre># 12. Saneamiento del Sistema
+
+_Actualizado: 2026-12-04 04:21 -0400_
+
+## Acciones ejecutadas hoy
+
+| N° | Acción | Resultado |
+| --- | --- | --- |
+| 1 | Perfil Chrome `.chrome_sirej_cdp/` (cookies, sesiones, contraseñas guardadas) | Excluido de git; retirado del commit del IDE antes del push (4.560 archivos, uno de 202 MB) |
+| 2 | `ACCESO_SIREJ_MANUAL.json` | Excluido de git |
+| 3 | Credenciales SIREJ | Solo en `.env` (permisos 600, excluido); ningún script tiene claves escritas |
+| 4 | Archivos temporales SQLite `cerebro_sirej.db-shm` y `-wal` | Retirados del control de versiones e ignorados |
+| 5 | Respaldo suelto `agente-nurej-10209417-carla-loayza.md.bak_20261203_1610` | Movido a `_respaldos_config_20261201/agentes_bak/` |
+| 6 | Patrones `*.pyc`, `*.bak_*`, `*.json.tmp`, `*.ldb`, `.DS_Store` | Agregados a `.gitignore` |
+| 7 | Bloqueo `.git/index.lock` huérfano del 28/11 | Eliminado |
+| 8 | Commits del IDE en espera de mensaje | Cerrados y rehechos con el mensaje del titular |
+| 9 | Parches de 864 MB (incluían PDFs) | Descartados; los parches ahora solo llevan código y configuración (680 KB) |
+| 10 | 57 scripts raíz | Todos compilan; 7 pruebas pytest en verde |
+| 11 | Agente faltante del NUREJ 10216050 | Creado y registrado en DB, índice y frente 03 |
+
+## Pendientes de saneamiento (requieren decisión del titular)
+
+| Repositorio | Situación | Recomendación |
+| --- | --- | --- |
+| `02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL` | Público en GitHub, 1 commit sin subir y 358 cambios sin commitear | Revisar contenido antes de subir (mismo control de credenciales) |
+| `03_CUENTA_DRIGNACIODELATV_POKONAS_PALACIOS_CIVILES_PENALES` | Sin primer commit, 148 archivos, sin remoto | Hacer commit inicial y decidir si se crea remoto privado |
+| `orlando palacios` | 18 cambios sin commitear, sin remoto | Commit local |
+| `milton` | 5 cambios sin commitear, sin remoto | Commit local |
+| `antigravity-gemini-gateway` | Repositorio de terceros con 2 cambios locales | No tocar |
+| Historial público de `CONSORCIO_SIREJ_MASTER` | Contiene firmas escaneadas desde noviembre | Evaluar limpieza de historial si se desea retirar las firmas |
+</pre></details><details open><summary>HOJA_DE_RUTA</summary><pre># Hoja de Ruta del Consorcio (Multiagente y Multicuenta)
+
+_Actualizado: 2026-12-04 04:21 -0400_
+
+## Estado del sistema hoy
+
+- **Áreas de trabajo:** 7 de 7 verificadas.
+- **Repositorios:** 12 inventariados; `CONSORCIO_SIREJ_MASTER` y `descargas-juzgado-9` sincronizados con GitHub.
+- **Censo:** 32 plugins, 200 skills, 97 agentes y workflows, 57 scripts sin errores, 7 pruebas en verde.
+- **Memoria:** `cerebro_sirej.db` con 46 procesos y más de 168 registros compartidos.
+- **Cuentas:** 6 cuentas Gmail; 6 plugins Google conectados con `drtvceo@gmail.com`; Figma, Stripe, WordPress y Zoho pendientes de sesión.
+- **Seguridad:** credenciales solo en `.env`; perfil Chrome y candado SIREJ fuera de git.
+
+## Fase 1. Hoy, 04/12/2026 (urgente)
+
+1. Presentar en ventanilla del Juzgado 4° del Trabajo el memorial de `NUREJ 10216050` (10 págs. A4, tres firmas, pruebas y boletas), y pedir cargo sellado.
+2. Pedir en el mismo acto el alta del Dr. Saavedra (`RPA 5571820JCSG`) en SIREJ-WEB.
+3. Al recibir notificación del Auto de 26/11: Enmienda en 24 horas (Art. 226 CPC).
+
+## Fase 2. Esta semana
+
+1. Si rechazan excepciones o nulidad: reposición con apelación en efecto suspensivo o devolutivo; recaudos en 48 horas.
+2. Queja o compulsa ante Sala Social 1ª si retienen el testimonio.
+3. Nota de Marvin Medrano a la CNS: baja patronal retroactiva a marzo 2022; queja ante ASUSS.
+4. Expandir el precedente del ERP (marzo 2022) a los coactivos `10140091` y `10156331`.
+
+## Fase 3. Sistema y repositorios
+
+1. Revisar y subir `02_CUENTA_DELATAPIAEMIR_LABORALES_Y_SOCIAL` (público) con control de credenciales.
+2. Commit inicial de `03_CUENTA_DRIGNACIODELATV_...` y decidir remoto privado.
+3. Commits locales de `orlando palacios` y `milton`.
+4. Iniciar sesión en los plugins pendientes que se usen (WordPress para Hostinger).
+5. Instalar extensiones recomendadas: Python, Pylance, Python Debugger y Hostinger Connector.
+6. Programar la bitácora diaria automática (`/schedule`).
+
+## Rutina diaria de agentes
+
+1. Leer `00_INDICE_BITACORA.md` y `04_COORDINACION.md`.
+2. Trabajar solo en su NUREJ o dominio; SIREJ en solo lectura.
+3. Guardar textos íntegros en `cerebro_sirej.db`.
+4. Ejecutar `sincronizar_areas_trabajo.py` y `generar_bitacora.py --nota &quot;...&quot;`.
+5. Commit sin secretos; push solo en repositorios autorizados.
+
+## Comandos
+
+```bash
+cd /Users/kuchimac/CONSORCIO_SIREJ_MASTER
+.venv/bin/python 00_BITACORA_MULTIAGENTE_MULTICUENTA/sincronizar_areas_trabajo.py
+.venv/bin/python 00_BITACORA_MULTIAGENTE_MULTICUENTA/generar_bitacora.py --nota &quot;...&quot;
+.venv/bin/python -m pytest
+```
+
+## Informe de voz
+
+- Audio técnico de AVA: `AUDIO_AVA_INFORME_TECNICO_SISTEMA_04DIC2026.m4a` (en esta carpeta y en la Carpeta Roja).
+- Guion completo: `INFORME_TECNICO_AVA_04DIC2026.md`.
 </pre></details></html>
