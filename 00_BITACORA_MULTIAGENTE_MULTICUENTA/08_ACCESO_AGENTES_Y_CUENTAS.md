@@ -1,5 +1,5 @@
 # 08. Acceso de Agentes y Cuentas (Multicuenta)
-_Actualizado: 2026-12-04 04:34:56 -0400_
+_Actualizado: 2026-12-04 04:45:22 -0400_
 
 > [!IMPORTANT]
 > Este archivo NO contiene contraseñas, tokens ni claves. Solo nombres de cuenta, estado y ubicación del mecanismo de acceso.
@@ -24,11 +24,13 @@ _Actualizado: 2026-12-04 04:34:56 -0400_
 | `gsheets` | drtvceo@gmail.com | gsheets |
 | `gslides` | drtvceo@gmail.com | gslides |
 | `wordpress` | WordPress.com: drtvceo (0 sitios con acceso de edición) | MCP wordpress_mcp |
+| `stripe` | Drtapiavargas (acct_1RXQd0QsjtzCrbN9, MODO REAL / live) | MCP stripe; escrituras requieren confirmación |
+| `zoho-crm-plugin` | Zoho CRM (1358 herramientas, 30 grupos) | MCP ZohoMCP |
+| `figma` | drtvceo@gmail.com, equipo starter, asiento View (solo lectura de diseños) | MCP figma |
+| `hostinger` | Cliente 1011697225, usuario u485132360, 32 sitios (14 WordPress, 2 otros, 14 Builder, 2 Horizons) | MCP hostinger-* |
 
 ## Plugins pendientes de inicio de sesión
-- `figma`
-- `stripe`
-- `zoho-crm-plugin`
+_Ninguno_
 
 ## Sitios WordPress en Hostinger (MCP hostinger-wordpress-sites)
 | Sitio | ID Hostinger |

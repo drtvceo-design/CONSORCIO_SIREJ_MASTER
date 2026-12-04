@@ -8,7 +8,7 @@ _Actualizado: 2026-12-04 04:21 -0400_
 - **Repositorios:** 12 inventariados; `CONSORCIO_SIREJ_MASTER` y `descargas-juzgado-9` sincronizados con GitHub.
 - **Censo:** 32 plugins, 200 skills, 97 agentes y workflows, 57 scripts sin errores, 7 pruebas en verde.
 - **Memoria:** `cerebro_sirej.db` con 46 procesos y más de 168 registros compartidos.
-- **Cuentas:** 6 cuentas Gmail; 6 plugins Google conectados con `drtvceo@gmail.com`; WordPress.com conectado (drtvceo, sin sitios); Figma, Stripe y Zoho pendientes de sesión; 11 sitios WordPress en Hostinger.
+- **Cuentas:** 6 cuentas Gmail; 6 plugins Google conectados con `drtvceo@gmail.com`; WordPress.com conectado (drtvceo, sin sitios); 11 sitios WordPress en Hostinger.
 - **Seguridad:** credenciales solo en `.env`; perfil Chrome y candado SIREJ fuera de git.
 
 ## Fase 1. Hoy, 04/12/2026 (urgente)
